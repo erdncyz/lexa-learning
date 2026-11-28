@@ -315,7 +315,8 @@ struct GoogleButton: View {
 @MainActor
 private final class AppleSignInFlow: NSObject, ASAuthorizationControllerDelegate, ASAuthorizationControllerPresentationContextProviding {
     private var continuation: CheckedContinuation<ASAuthorization, Error>?
-    /// İstek sürerken nesneyi canlı tutar (controller delegate'i zayıf tutar).
+    /// Controller kendini tutmaz; istek bitene kadar burada yaşar.
+    private var controller: ASAuthorizationController?
     private static var current: AppleSignInFlow?
 
     static func run(nonce: AppleNonce) async throws -> ASAuthorization {
@@ -328,6 +329,7 @@ private final class AppleSignInFlow: NSObject, ASAuthorizationControllerDelegate
         return try await withCheckedThrowingContinuation { continuation in
             flow.continuation = continuation
             let controller = ASAuthorizationController(authorizationRequests: [request])
+            flow.controller = controller
             controller.delegate = flow
             controller.presentationContextProvider = flow
             controller.performRequests()
@@ -338,6 +340,7 @@ private final class AppleSignInFlow: NSObject, ASAuthorizationControllerDelegate
         MainActor.assumeIsolated {
             continuation?.resume(returning: authorization)
             continuation = nil
+            self.controller = nil
         }
     }
 
@@ -345,15 +348,29 @@ private final class AppleSignInFlow: NSObject, ASAuthorizationControllerDelegate
         MainActor.assumeIsolated {
             continuation?.resume(throwing: error)
             continuation = nil
+            self.controller = nil
         }
     }
 
     nonisolated func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor {
-        MainActor.assumeIsolated {
-            UIApplication.shared.connectedScenes
-                .compactMap { $0 as? UIWindowScene }
-                .flatMap(\.windows)
-                .first(where: \.isKeyWindow) ?? ASPresentationAnchor()
+        if Thread.isMainThread {
+            return MainActor.assumeIsolated { Self.windowAnchor() }
         }
+        return DispatchQueue.main.sync {
+            MainActor.assumeIsolated { Self.windowAnchor() }
+        }
+    }
+
+    /// iPad incelemesinde anahtar pencere yoksa boş bir anchor Apple girişini hata ile kapatır.
+    private static func windowAnchor() -> ASPresentationAnchor {
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        let scene = scenes.first { $0.activationState == .foregroundActive } ?? scenes.first
+        if let window = scene?.keyWindow ?? scene?.windows.first(where: { !$0.isHidden }) ?? scene?.windows.first {
+            return window
+        }
+        guard let scene else { return ASPresentationAnchor() }
+        let window = UIWindow(windowScene: scene)
+        window.makeKeyAndVisible()
+        return window
     }
 }
