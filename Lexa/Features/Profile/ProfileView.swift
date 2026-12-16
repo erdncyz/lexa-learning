@@ -9,6 +9,7 @@ struct ProfileView: View {
     @State private var confirmSignOut = false
     @State private var showDeleteAccount = false
     @State private var legalPage: LegalPage?
+    @AppStorage(AppLanguage.storageKey, store: AppLanguage.store) private var language: AppLanguage = .system
     @AppStorage(AppAppearance.storageKey) private var appearance: AppAppearance = .system
 
     init(app: AppState) {
@@ -21,51 +22,61 @@ struct ProfileView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                    ScreenTitle(title: "Profil")
+                    ScreenTitle(title: L10n.text("Profil"))
                     accountCard
                     VStack(alignment: .leading, spacing: 4) {
-                        SectionTitle("Öğrenme Tercihlerim").padding(.bottom, 4)
-                        SettingRow(symbol: "globe", label: "Öğrenme Dili", value: preferences.language.name) { preferences.sheet = .language }
+                        SectionTitle(L10n.text("Öğrenme Tercihlerim")).padding(.bottom, 4)
+                        SettingRow(symbol: "globe", label: L10n.text("Öğrenme Dili"), value: preferences.language.name) { preferences.sheet = .language }
                         Divider().overlay(LexaColor.line.opacity(0.5))
-                        SettingRow(symbol: "chart.bar", label: "Kelime Seviyesi", value: preferences.level.rawValue) { preferences.sheet = .level }
+                        SettingRow(symbol: "chart.bar", label: L10n.text("Kelime Seviyesi"), value: preferences.level.rawValue) { preferences.sheet = .level }
                         Divider().overlay(LexaColor.line.opacity(0.5))
-                        SettingRow(symbol: "target", label: "Öğrenme Amacı", value: preferences.goalLabel) { preferences.sheet = .goal }
+                        SettingRow(symbol: "target", label: L10n.text("Öğrenme Amacı"), value: preferences.goalLabel) { preferences.sheet = .goal }
                     }
                     .lexaCard(padding: 18)
 
                     VStack(alignment: .leading, spacing: 4) {
-                        SectionTitle("Uygulama Ayarları").padding(.bottom, 4)
+                        SectionTitle(L10n.text("Uygulama Ayarları")).padding(.bottom, 4)
                         Menu {
-                            Picker("Görünüm", selection: $appearance) {
+                            Picker(L10n.text("Uygulama Dili"), selection: $language) {
+                                ForEach(AppLanguage.allCases, id: \.self) { option in
+                                    Text(option.title).tag(option)
+                                }
+                            }
+                        } label: {
+                            rowLabel(symbol: "globe", label: L10n.text("Uygulama Dili"), value: language.title)
+                        }
+                        Divider().overlay(LexaColor.line.opacity(0.5))
+                        Menu {
+                            Picker(L10n.text("Görünüm"), selection: $appearance) {
                                 ForEach(AppAppearance.allCases) { mode in
                                     Label(mode.title, systemImage: mode.symbol).tag(mode)
                                 }
                             }
                         } label: {
-                            rowLabel(symbol: "circle.lefthalf.filled", label: "Görünüm", value: appearance.title)
+                            rowLabel(symbol: "circle.lefthalf.filled", label: L10n.text("Görünüm"), value: appearance.title)
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         NavigationLink(value: ProfileRoute.notifications) {
-                            rowLabel(symbol: "bell", label: "Bildirimler", value: app.data.notifyOn ? "Açık" : "Kapalı")
+                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: app.data.notifyOn ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
-                        NavigationLink(value: ProfileRoute.help) { rowLabel(symbol: "bubble.left", label: "Yardım ve Destek") }
+                        NavigationLink(value: ProfileRoute.help) { rowLabel(symbol: "bubble.left", label: L10n.text("Yardım ve Destek")) }
                         Divider().overlay(LexaColor.line.opacity(0.5))
-                        NavigationLink(value: ProfileRoute.about) { rowLabel(symbol: "info.circle", label: "Hakkında") }
+                        NavigationLink(value: ProfileRoute.about) { rowLabel(symbol: "info.circle", label: L10n.text("Hakkında")) }
                     }
                     .buttonStyle(.plain)
                     .lexaCard(padding: 18)
 
                     if app.isSignedIn {
-                        Button("Çıkış Yap") { confirmSignOut = true }
+                        Button(L10n.text("Çıkış Yap")) { confirmSignOut = true }
                             .buttonStyle(.lexaSecondary)
-                        Button("Hesabı Sil") { showDeleteAccount = true }
+                        Button(L10n.text("Hesabı Sil")) { showDeleteAccount = true }
                             .font(LexaFont.ui(15, weight: .semibold))
                             .foregroundStyle(LexaColor.dangerInk)
                             .frame(maxWidth: .infinity, minHeight: 44)
                     }
 
-                    Text("LEXA · Sürüm \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0")")
+                    Text(L10n.text("LEXA · Sürüm %@", Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"))
                         .font(LexaFont.ui(13))
                         .foregroundStyle(LexaColor.ink2)
                         .frame(maxWidth: .infinity)
@@ -97,8 +108,8 @@ struct ProfileView: View {
         .sheet(isPresented: $showDeleteAccount) {
             DeleteAccountSheet(app: app)
         }
-        .confirmationDialog("Hesabından çıkmak istiyor musun?", isPresented: $confirmSignOut, titleVisibility: .visible) {
-            Button("Çıkış Yap", role: .destructive) { app.signOut() }
+        .confirmationDialog(L10n.text("Hesabından çıkmak istiyor musun?"), isPresented: $confirmSignOut, titleVisibility: .visible) {
+            Button(L10n.text("Çıkış Yap"), role: .destructive) { app.signOut() }
         }
         .fullScreenCover(item: $legalPage) { page in
             SafariSheet(url: page.url)
@@ -120,7 +131,7 @@ struct ProfileView: View {
             Text(name).font(LexaFont.ui(21, weight: .bold)).foregroundStyle(LexaColor.ink)
             Text(detail).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
             if !app.isSignedIn {
-                Button("Hesap Oluştur / Giriş Yap") { showAuth = true }
+                Button(L10n.text("Hesap Oluştur / Giriş Yap")) { showAuth = true }
                     .buttonStyle(.lexaPrimary)
                     .padding(.top, LexaSpacing.s)
             }
@@ -142,16 +153,16 @@ struct ProfileView: View {
     }
 
     private var name: String {
-        guard app.isSignedIn else { return "Misafir Kullanıcı" }
-        return app.data.displayName ?? app.user?.displayName ?? "Hesabın"
+        guard app.isSignedIn else { return L10n.text("Misafir Kullanıcı") }
+        return app.data.displayName ?? app.user?.displayName ?? L10n.text("Hesabın")
     }
 
     private var detail: String {
-        app.isSignedIn ? (app.user?.email ?? "") : "Hesabın olmadan devam ediyorsun."
+        app.isSignedIn ? (app.user?.email ?? "") : L10n.text("Hesabın olmadan devam ediyorsun.")
     }
 
     private var initial: String {
-        String(name.prefix(1)).uppercased(with: Locale(identifier: "tr_TR"))
+        String(name.prefix(1)).uppercased(with: AppLanguage.current.locale)
     }
 
     private func rowLabel(symbol: String, label: String, value: String? = nil) -> some View {
@@ -186,24 +197,24 @@ private struct DeleteAccountSheet: View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Hesabını Sil").font(LexaFont.ui(28, weight: .bold)).foregroundStyle(LexaColor.ink)
-                    Text("Bu işlem geri alınamaz. Hesabınla birlikte şunlar kalıcı olarak silinir:")
+                    Text(L10n.text("Hesabını Sil")).font(LexaFont.ui(28, weight: .bold)).foregroundStyle(LexaColor.ink)
+                    Text(L10n.text("Bu işlem geri alınamaz. Hesabınla birlikte şunlar kalıcı olarak silinir:"))
                         .font(LexaFont.ui(16)).foregroundStyle(LexaColor.ink2)
                 }
 
                 VStack(alignment: .leading, spacing: 10) {
-                    bullet("Kaydettiğin ve öğrendiğin kelimeler")
-                    bullet("Oluşturduğun desteler ve kendi kelimelerin")
-                    bullet("Öğrenme tercihlerin ve pratik ilerlemen")
+                    bullet(L10n.text("Kaydettiğin ve öğrendiğin kelimeler"))
+                    bullet(L10n.text("Oluşturduğun desteler ve kendi kelimelerin"))
+                    bullet(L10n.text("Öğrenme tercihlerin ve pratik ilerlemen"))
                 }
                 .lexaCard(padding: 18)
 
                 if provider == .apple || provider == .google {
-                    Text("Güvenliğin için devam etmeden önce \(provider == .apple ? "Apple" : "Google") ile kimliğini doğrula.")
+                    Text(L10n.text("Güvenliğin için devam etmeden önce %@ ile kimliğini doğrula.", provider == .apple ? "Apple" : "Google"))
                         .font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
                 } else {
                     AuthTextField(
-                        label: "Devam etmek için şifreni gir",
+                        label: L10n.text("Devam etmek için şifreni gir"),
                         text: $password,
                         error: nil,
                         content: .password,
@@ -223,13 +234,13 @@ private struct DeleteAccountSheet: View {
                 if isDeleting {
                     ProgressView().frame(maxWidth: .infinity, minHeight: 52)
                 } else if provider == .apple {
-                    AppleSignInButton(title: "Apple ile doğrula") { result, nonce in
+                    AppleSignInButton(title: L10n.text("Apple ile doğrula")) { result, nonce in
                         handleApple(result, nonce: nonce)
                     }
                 } else if provider == .google {
-                    GoogleButton(title: "Google ile doğrula") { Task { await handleGoogle() } }
+                    GoogleButton(title: L10n.text("Google ile doğrula")) { Task { await handleGoogle() } }
                 } else {
-                    Button("Hesabımı Kalıcı Olarak Sil") {
+                    Button(L10n.text("Hesabımı Kalıcı Olarak Sil")) {
                         focus = nil
                         pendingReauth = .password(password)
                         confirmFinal = true
@@ -238,7 +249,7 @@ private struct DeleteAccountSheet: View {
                     .disabled(password.isEmpty)
                 }
 
-                Button("Vazgeç") { dismiss() }
+                Button(L10n.text("Vazgeç")) { dismiss() }
                     .buttonStyle(.lexaSecondary)
                     .disabled(isDeleting)
             }
@@ -247,9 +258,9 @@ private struct DeleteAccountSheet: View {
         }
         .lexaScreenBackground()
         .interactiveDismissDisabled(isDeleting)
-        .confirmationDialog("Hesabın ve tüm verilerin silinecek. Emin misin?", isPresented: $confirmFinal, titleVisibility: .visible) {
-            Button("Hesabı Sil", role: .destructive) { Task { await delete() } }
-            Button("Vazgeç", role: .cancel) { pendingReauth = nil }
+        .confirmationDialog(L10n.text("Hesabın ve tüm verilerin silinecek. Emin misin?"), isPresented: $confirmFinal, titleVisibility: .visible) {
+            Button(L10n.text("Hesabı Sil"), role: .destructive) { Task { await delete() } }
+            Button(L10n.text("Vazgeç"), role: .cancel) { pendingReauth = nil }
         }
     }
 
@@ -272,14 +283,14 @@ private struct DeleteAccountSheet: View {
         switch result {
         case .success(let authorization):
             guard let credential = AppleCredential(authorization: authorization, rawNonce: nonce.raw) else {
-                errorMessage = "Apple ile doğrulanamadı. Lütfen tekrar dene."
+                errorMessage = L10n.text("Apple ile doğrulanamadı. Lütfen tekrar dene.")
                 return
             }
             pendingReauth = .apple(credential)
             confirmFinal = true
         case .failure(let error):
             if (error as? ASAuthorizationError)?.code == .canceled { return }
-            errorMessage = "Apple ile doğrulanamadı. Lütfen tekrar dene."
+            errorMessage = L10n.text("Apple ile doğrulanamadı. Lütfen tekrar dene.")
         }
     }
 

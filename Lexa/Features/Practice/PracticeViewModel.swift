@@ -9,6 +9,7 @@ final class PracticeViewModel {
     struct WeekDay: Identifiable {
         let id: String
         let short: String
+        let dayNumber: Int
         let isDone: Bool
         let isToday: Bool
     }
@@ -61,22 +62,25 @@ final class PracticeViewModel {
         return count
     }
 
-    var week: [WeekDay] {
+    func week(for today: Date) -> [WeekDay] {
         var calendar = Calendar(identifier: .gregorian)
         calendar.firstWeekday = 2
-        let today = Date()
         let monday = calendar.dateInterval(of: .weekOfYear, for: today)?.start ?? today
-        let labels = ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"]
+        let labels = [L10n.text("Pzt"), L10n.text("Sal"), L10n.text("Çar"), L10n.text("Per"), L10n.text("Cum"), L10n.text("Cmt"), L10n.text("Paz")]
         return labels.enumerated().map { offset, label in
             let day = calendar.date(byAdding: .day, value: offset, to: monday)!
             let key = DateKey.string(day)
-            return WeekDay(id: key, short: label, isDone: app.data.dailyPractice[key] != nil, isToday: calendar.isDate(day, inSameDayAs: today))
+            return WeekDay(
+                id: key, short: label, dayNumber: calendar.component(.day, from: day),
+                isDone: app.data.dailyPractice[key] != nil,
+                isToday: calendar.isDate(day, inSameDayAs: today)
+            )
         }
     }
 
     var successRateText: String {
         guard let score = todayScore else { return "—" }
-        return "%\(Int((Double(score) / Double(dailyTotal) * 100).rounded()))"
+        return L10n.percent(Int((Double(score) / Double(dailyTotal) * 100).rounded()))
     }
 
     func startDaily() {

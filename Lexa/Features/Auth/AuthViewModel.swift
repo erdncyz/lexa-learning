@@ -46,17 +46,17 @@ final class AuthViewModel {
         guard touched.contains(field) else { return nil }
         switch field {
         case .name:
-            if cleanName.isEmpty { return "Adını ve soyadını yaz." }
-            return Self.hasFullName(cleanName) ? nil : "Soyadını da yaz."
+            if cleanName.isEmpty { return L10n.text("Adını ve soyadını yaz.") }
+            return Self.hasFullName(cleanName) ? nil : L10n.text("Soyadını da yaz.")
         case .email:
-            if trimmedEmail.isEmpty { return "E-posta adresini yaz." }
-            return Self.isValidEmail(trimmedEmail) ? nil : "Geçerli bir e-posta adresi yaz."
+            if trimmedEmail.isEmpty { return L10n.text("E-posta adresini yaz.") }
+            return Self.isValidEmail(trimmedEmail) ? nil : L10n.text("Geçerli bir e-posta adresi yaz.")
         case .password:
-            if password.isEmpty { return "Şifreni yaz." }
-            if case .signup = screen, password.count < 6 { return "Şifre en az 6 karakter olmalı." }
+            if password.isEmpty { return L10n.text("Şifreni yaz.") }
+            if case .signup = screen, password.count < 6 { return L10n.text("Şifre en az 6 karakter olmalı.") }
             return nil
         case .password2:
-            return password2 == password ? nil : "Şifreler eşleşmiyor."
+            return password2 == password ? nil : L10n.text("Şifreler eşleşmiyor.")
         }
     }
 
@@ -82,10 +82,10 @@ final class AuthViewModel {
         case .failure(let error):
             // Kullanıcı Apple penceresini kapattıysa hata gösterme.
             if (error as? ASAuthorizationError)?.code == .canceled { return }
-            errorMessage = "Apple ile giriş yapılamadı. Lütfen tekrar dene."
+            errorMessage = L10n.text("Apple ile giriş yapılamadı. Lütfen tekrar dene.")
         case .success(let authorization):
             guard let credential = AppleCredential(authorization: authorization, rawNonce: nonce.raw) else {
-                errorMessage = "Apple ile giriş yapılamadı. Lütfen tekrar dene."
+                errorMessage = L10n.text("Apple ile giriş yapılamadı. Lütfen tekrar dene.")
                 return
             }
             await completeSocialSignIn { try await self.app.auth.signInWithApple(credential) }
@@ -156,7 +156,7 @@ final class AuthViewModel {
                 onSuccess()
             case .reset:
                 try await app.auth.sendPasswordReset(email: trimmedEmail)
-                infoMessage = "Sıfırlama bağlantısını \(trimmedEmail) adresine gönderdik. Gelen kutunu kontrol et."
+                infoMessage = L10n.text("Sıfırlama bağlantısını %@ adresine gönderdik. Gelen kutunu kontrol et.", trimmedEmail)
             }
         } catch {
             errorMessage = error.localizedDescription

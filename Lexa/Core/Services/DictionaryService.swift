@@ -17,8 +17,8 @@ enum DictionaryError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .notFound: "Bu kelime için sonuç bulunamadı."
-        case .network: "Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene."
+        case .notFound: L10n.text("Bu kelime için sonuç bulunamadı.")
+        case .network: L10n.text("Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.")
         }
     }
 }

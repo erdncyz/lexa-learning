@@ -35,6 +35,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
 struct LexaApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     @State private var app: AppState?
+    @AppStorage(AppLanguage.storageKey, store: AppLanguage.store) private var language: AppLanguage = .system
     @AppStorage(AppAppearance.storageKey) private var appearance: AppAppearance = .system
 
     var body: some Scene {
@@ -42,6 +43,9 @@ struct LexaApp: App {
             Group {
                 if let app {
                     RootView(app: app)
+                        .environment(\.locale, language.locale)
+                        .id(language.code)
+                        .onChange(of: language.code) { _, _ in app.publishWidget() }
                 } else {
                     PastelBackground()
                 }

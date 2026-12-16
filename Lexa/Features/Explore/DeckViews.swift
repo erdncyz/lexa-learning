@@ -10,12 +10,14 @@ struct CollectionView: View {
         let words = viewModel.words(in: kind)
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                PageHeader(title: kind.title, subtitle: kind.subtitle)
-                Text("\(words.count) kelime").font(LexaFont.ui(14, weight: .semibold)).foregroundStyle(LexaColor.ink2)
+                PageHeader(title: kind.title, subtitle: kind == .known && !words.isEmpty
+                           ? L10n.text("Listeden çıkardığın kelimeler tekrar karşına çıkabilir.")
+                           : kind.subtitle)
+                Text(L10n.wordCount(words.count)).font(LexaFont.ui(14, weight: .semibold)).foregroundStyle(LexaColor.ink2)
                 if words.isEmpty {
-                    EmptyStateCard(title: "Henüz kelime yok", message: kind.emptyMessage)
+                    EmptyStateCard(title: L10n.text("Henüz kelime yok"), message: kind.emptyMessage)
                 } else {
-                    VStack(spacing: LexaSpacing.s) {
+                    LazyVStack(spacing: LexaSpacing.s) {
                         ForEach(words) { word in
                             HStack {
                                 VStack(alignment: .leading, spacing: 2) {
@@ -25,7 +27,7 @@ struct CollectionView: View {
                                 Spacer()
                                 CircleIconButton(
                                     symbol: kind == .saved ? "bookmark" : "minus.circle",
-                                    label: kind == .saved ? "\(word.term) kelimesini Kelimelerim’den çıkar" : "\(word.term) kelimesini Öğreneceklerim’den çıkar",
+                                    label: kind.removalLabel(for: word),
                                     isOn: kind == .saved
                                 ) {
                                     withAnimation(LexaMotion.base) { viewModel.remove(word, from: kind) }
@@ -53,14 +55,14 @@ struct NewDeckView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.xl) {
-                PageHeader(title: "Yeni Deste Oluştur", subtitle: "Bir konu belirle ve kelime kartlarını bir araya getir.")
-                FormField(label: "Deste adı", required: true) {
-                    TextField("Örn. Fiiller", text: $name)
+                PageHeader(title: L10n.text("Yeni Deste Oluştur"), subtitle: L10n.text("Bir konu belirle ve kelime kartlarını bir araya getir."))
+                FormField(label: L10n.text("Deste adı"), required: true) {
+                    TextField(L10n.text("Örn. Fiiller"), text: $name)
                         .focused($focused)
                         .submitLabel(.done)
                         .onChange(of: name) { _, new in if new.count > 40 { name = String(new.prefix(40)) } }
                 }
-                Button("Desteyi Oluştur", action: save)
+                Button(L10n.text("Desteyi Oluştur"), action: save)
                     .buttonStyle(.lexaPrimary)
                     .disabled(name.trimmingCharacters(in: .whitespaces).isEmpty)
             }
@@ -90,16 +92,16 @@ struct DeckDetailView: View {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
                 if let deck = viewModel.deck(deckId) {
                     let cards = viewModel.cards(of: deck)
-                    PageHeader(title: deck.name, subtitle: "\(cards.count) kelime kartı")
+                    PageHeader(title: deck.name, subtitle: cards.count == 1 ? L10n.text("flashcard.singular") : L10n.text("%@ kelime kartı", "\(cards.count)"))
                     if cards.isEmpty {
-                        Text("Henüz kelime kartın yok")
+                        Text(L10n.text("Henüz kelime kartın yok"))
                             .font(LexaFont.ui(16)).foregroundStyle(LexaColor.ink2)
                             .frame(maxWidth: .infinity).padding(.vertical, 24)
-                        NavigationLink("+ Kelime Kartı Ekle", value: ExploreRoute.deckCard(deckId)).buttonStyle(.lexaPrimary)
+                        NavigationLink(L10n.text("+ Kelime Kartı Ekle"), value: ExploreRoute.deckCard(deckId)).buttonStyle(.lexaPrimary)
                     } else {
                         VStack(spacing: LexaSpacing.s) {
-                            NavigationLink("Kartlarla Çalış", value: ExploreRoute.deckStudy(deckId)).buttonStyle(.lexaPrimary)
-                            NavigationLink("+ Kelime Kartı Ekle", value: ExploreRoute.deckCard(deckId)).buttonStyle(.lexaQuiet)
+                            NavigationLink(L10n.text("Kartlarla Çalış"), value: ExploreRoute.deckStudy(deckId)).buttonStyle(.lexaPrimary)
+                            NavigationLink(L10n.text("+ Kelime Kartı Ekle"), value: ExploreRoute.deckCard(deckId)).buttonStyle(.lexaQuiet)
                         }
                         VStack(spacing: LexaSpacing.s) {
                             ForEach(cards) { word in
@@ -112,21 +114,21 @@ struct DeckDetailView: View {
                             }
                         }
                     }
-                    Button("Desteyi Sil", role: .destructive) { confirmDelete = true }
+                    Button(L10n.text("Desteyi Sil"), role: .destructive) { confirmDelete = true }
                         .font(LexaFont.ui(15, weight: .semibold))
                         .foregroundStyle(LexaColor.danger)
                         .frame(maxWidth: .infinity)
                         .padding(.top, LexaSpacing.l)
                 } else {
-                    PageHeader(title: "Deste", subtitle: "Bu deste artık yok.")
+                    PageHeader(title: L10n.text("Deste"), subtitle: L10n.text("Bu deste artık yok."))
                 }
             }
             .padding(.horizontal, LexaSpacing.gutter)
             .padding(.vertical, LexaSpacing.s)
         }
         .lexaScreenBackground()
-        .confirmationDialog("Bu deste silinsin mi?", isPresented: $confirmDelete, titleVisibility: .visible) {
-            Button("Sil", role: .destructive) {
+        .confirmationDialog(L10n.text("Bu deste silinsin mi?"), isPresented: $confirmDelete, titleVisibility: .visible) {
+            Button(L10n.text("Sil"), role: .destructive) {
                 viewModel.deleteDeck(deckId)
                 viewModel.path.removeLast()
             }
@@ -145,31 +147,31 @@ struct DeckCardFormView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                PageHeader(title: "Kelime Kartı Ekle", subtitle: "\(viewModel.deck(deckId)?.name ?? "") destesine ekleniyor.")
-                FormField(label: "Kelime", required: true) {
-                    TextField("Örn. run", text: $draft.word)
+                PageHeader(title: L10n.text("Kelime Kartı Ekle"), subtitle: L10n.text("%@ destesine ekleniyor.", viewModel.deck(deckId)?.name ?? ""))
+                FormField(label: L10n.text("Kelime"), required: true) {
+                    TextField(L10n.text("Örn. run"), text: $draft.word)
                         .textInputAutocapitalization(.never).autocorrectionDisabled()
                 }
-                FormField(label: "Türkçe anlamı", required: true) {
-                    TextField("Örn. koşmak", text: $draft.meaning)
+                FormField(label: L10n.text("Türkçe anlamı"), required: true) {
+                    TextField(L10n.text("Örn. koşmak"), text: $draft.meaning)
                 }
-                FormField(label: "Kelime türü", required: false) {
-                    Picker("Kelime türü", selection: $draft.pos) {
-                        Text("Seçilmedi").tag("")
-                        ForEach(CardDraft.partsOfSpeech, id: \.self) { Text($0).tag($0) }
+                FormField(label: L10n.text("Kelime türü"), required: false) {
+                    Picker(L10n.text("Kelime türü"), selection: $draft.pos) {
+                        Text(L10n.text("Seçilmedi")).tag("")
+                        ForEach(CardDraft.partsOfSpeech, id: \.self) { Text(L10n.text($0)).tag($0) }
                     }
                     .pickerStyle(.menu)
                     .tint(LexaColor.ink)
                     .frame(maxWidth: .infinity, alignment: .leading)
                 }
-                FormField(label: "Örnek cümle", required: false) {
-                    TextField("Kelimeyi bir cümlede kullan", text: $draft.example, axis: .vertical).lineLimit(2...4)
+                FormField(label: L10n.text("Örnek cümle"), required: false) {
+                    TextField(L10n.text("Kelimeyi bir cümlede kullan"), text: $draft.example, axis: .vertical).lineLimit(2...4)
                 }
-                FormField(label: "Cümlenin Türkçesi", required: false) {
-                    TextField("Cümlenin Türkçe karşılığı", text: $draft.exampleTr, axis: .vertical).lineLimit(2...4)
+                FormField(label: L10n.text("Cümlenin Türkçesi"), required: false) {
+                    TextField(L10n.text("Cümlenin Türkçe karşılığı"), text: $draft.exampleTr, axis: .vertical).lineLimit(2...4)
                 }
                 CardPreview(draft: draft)
-                Button("Kartı Kaydet") {
+                Button(L10n.text("Kartı Kaydet")) {
                     viewModel.addCard(to: deckId, draft: draft)
                     dismiss()
                 }
@@ -194,7 +196,7 @@ struct FormField<Content: View>: View {
             HStack {
                 Text(label).font(LexaFont.ui(15, weight: .semibold)).foregroundStyle(LexaColor.ink)
                 Spacer()
-                Text(required ? "Zorunlu" : "İsteğe bağlı").font(LexaFont.ui(12)).foregroundStyle(LexaColor.ink2)
+                Text(required ? L10n.text("Zorunlu") : L10n.text("İsteğe bağlı")).font(LexaFont.ui(12)).foregroundStyle(LexaColor.ink2)
             }
             content
                 .font(LexaFont.ui(16))
@@ -212,15 +214,15 @@ private struct CardPreview: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.s) {
-            SectionTitle("Kart ön izlemesi")
+            SectionTitle(L10n.text("Kart ön izlemesi"))
             VStack(alignment: .leading, spacing: 4) {
                 if !draft.pos.isEmpty {
-                    Text(draft.pos.lowercased(with: Locale(identifier: "tr"))).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+                    Text(L10n.text(draft.pos.lowercased(with: Locale(identifier: "tr")))).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
                 }
-                Text(draft.word.isEmpty ? "Kelime" : draft.word)
+                Text(draft.word.isEmpty ? L10n.text("Kelime") : draft.word)
                     .font(LexaFont.display(32))
                     .foregroundStyle(draft.word.isEmpty ? LexaColor.ink2.opacity(0.6) : LexaColor.ink)
-                Text(draft.meaning.isEmpty ? "Türkçe anlamı" : draft.meaning)
+                Text(draft.meaning.isEmpty ? L10n.text("Türkçe anlamı") : draft.meaning)
                     .font(LexaFont.ui(17, weight: .semibold))
                     .foregroundStyle(draft.meaning.isEmpty ? LexaColor.ink2.opacity(0.6) : LexaColor.ink)
                 if !draft.example.isEmpty {
@@ -248,17 +250,17 @@ struct DeckStudyView: View {
     var body: some View {
         let cards = viewModel.deck(deckId).map(viewModel.cards(of:)) ?? []
         VStack(alignment: .leading, spacing: LexaSpacing.l) {
-            PageHeader(title: viewModel.deck(deckId)?.name ?? "Kartlarla Çalış", subtitle: cards.isEmpty ? "0 kelime kartı" : "\(index + 1) / \(cards.count)")
+            PageHeader(title: viewModel.deck(deckId)?.name ?? L10n.text("Kartlarla Çalış"), subtitle: cards.isEmpty ? L10n.text("0 kelime kartı") : "\(index + 1) / \(cards.count)")
             if cards.indices.contains(index) {
                 FlipCard(word: cards[index], showBack: showBack)
                     .onTapGesture {
                         withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) { showBack.toggle() }
                     }
                     .accessibilityAddTraits(.isButton)
-                    .accessibilityHint("Çevirmek için dokun")
+                    .accessibilityHint(L10n.text("Çevirmek için dokun"))
                 HStack(spacing: LexaSpacing.m) {
-                    Button("Önceki") { step(-1) }.buttonStyle(.lexaSecondary).disabled(index == 0)
-                    Button("Sonraki") { step(1) }.buttonStyle(.lexaPrimary).disabled(index >= cards.count - 1)
+                    Button(L10n.text("Önceki")) { step(-1) }.buttonStyle(.lexaSecondary).disabled(index == 0)
+                    Button(L10n.text("Sonraki")) { step(1) }.buttonStyle(.lexaPrimary).disabled(index >= cards.count - 1)
                 }
             }
             Spacer()
@@ -282,9 +284,9 @@ struct FlipCard: View {
         ZStack {
             face {
                 VStack(spacing: LexaSpacing.m) {
-                    if let pos = word.pos { Text(pos).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2) }
+                    if let pos = word.pos { Text(L10n.text(pos)).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2) }
                     Text(word.term).font(LexaFont.display(44)).foregroundStyle(LexaColor.ink).multilineTextAlignment(.center)
-                    Label("Çevirmek için dokun", systemImage: "arrow.triangle.2.circlepath")
+                    Label(L10n.text("Çevirmek için dokun"), systemImage: "arrow.triangle.2.circlepath")
                         .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
                 }
             }

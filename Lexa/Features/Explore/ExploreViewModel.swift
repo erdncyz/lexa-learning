@@ -10,14 +10,38 @@ enum ExploreRoute: Hashable {
 }
 
 enum CollectionKind: Hashable {
-    case saved, toLearn
+    case saved, toLearn, known
 
-    var title: String { self == .saved ? "Kelimelerim" : "Öğreneceklerim" }
-    var subtitle: String { self == .saved ? "Kaydettiğin kelimeler" : "Öğrenmek istediğin kelimeler" }
+    var title: String {
+        switch self {
+        case .saved: L10n.text("Kelimelerim")
+        case .toLearn: L10n.text("Öğreneceklerim")
+        case .known: L10n.text("Bildiklerim")
+        }
+    }
+
+    var subtitle: String {
+        switch self {
+        case .saved: L10n.text("Kaydettiğin kelimeler")
+        case .toLearn: L10n.text("Öğrenmek istediğin kelimeler")
+        case .known: L10n.text("“Biliyorum” dediğin kelimeler")
+        }
+    }
+
     var emptyMessage: String {
-        self == .saved
-            ? "Aramada veya Bugün kartında kaydettiğin kelimeler burada birikir."
-            : "Bugün ekranında “Öğreneceğim” dediğin kelimeler burada birikir."
+        switch self {
+        case .saved: L10n.text("Aramada veya Bugün kartında kaydettiğin kelimeler burada birikir.")
+        case .toLearn: L10n.text("Bugün ekranında “Öğreneceğim” dediğin kelimeler burada birikir.")
+        case .known: L10n.text("Bugün veya Pratik’te “Biliyorum” dediğin kelimeler burada görünür.")
+        }
+    }
+
+    func removalLabel(for word: Word) -> String {
+        switch self {
+        case .saved: L10n.text("%@ kelimesini Kelimelerim’den çıkar", word.term)
+        case .toLearn: L10n.text("%@ kelimesini Öğreneceklerim’den çıkar", word.term)
+        case .known: L10n.text("%@ kelimesini Bildiklerim’den çıkar", word.term)
+        }
     }
 }
 
@@ -110,7 +134,12 @@ final class ExploreViewModel {
     // MARK: Koleksiyonlar
 
     func words(in kind: CollectionKind) -> [Word] {
-        let ids = kind == .saved ? app.data.saved : app.data.learning
+        let ids: [String]
+        switch kind {
+        case .saved: ids = app.data.saved
+        case .toLearn: ids = app.data.learning
+        case .known: ids = app.data.known.reversed()
+        }
         var seen = Set<String>()
         return ids.compactMap { id in
             guard seen.insert(id).inserted else { return nil }
@@ -120,7 +149,11 @@ final class ExploreViewModel {
 
     func remove(_ word: Word, from kind: CollectionKind) {
         app.update { data in
-            if kind == .saved { data.saved.removeAll { $0 == word.id } } else { data.learning.removeAll { $0 == word.id } }
+            switch kind {
+            case .saved: data.saved.removeAll { $0 == word.id }
+            case .toLearn: data.learning.removeAll { $0 == word.id }
+            case .known: data.known.removeAll { $0 == word.id }
+            }
         }
     }
 
@@ -137,7 +170,7 @@ final class ExploreViewModel {
         guard !clean.isEmpty else { return nil }
         let deck = Deck(name: String(clean.prefix(40)))
         app.update { $0.decks.append(deck) }
-        app.showToast(ToastMessage(title: "“\(deck.name)” destesi oluşturuldu", symbol: "square.stack"))
+        app.showToast(ToastMessage(title: L10n.text("“%@” destesi oluşturuldu", deck.name), symbol: "square.stack"))
         return deck.id
     }
 
@@ -158,7 +191,7 @@ final class ExploreViewModel {
                 data.decks[i].wordIds.append(word.id)
             }
         }
-        app.showToast(ToastMessage(title: "Kelime kartı kaydedildi", detail: word.term, symbol: "checkmark"))
+        app.showToast(ToastMessage(title: L10n.text("Kelime kartı kaydedildi"), detail: word.term, symbol: "checkmark"))
     }
 
     func deleteDeck(_ id: String) {

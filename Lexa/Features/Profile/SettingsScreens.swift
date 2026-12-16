@@ -25,9 +25,9 @@ enum LegalPage: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .privacy: "Gizlilik"
-        case .terms: "Kullanım Şartları"
-        case .support: "Destek"
+        case .privacy: L10n.text("Gizlilik")
+        case .terms: L10n.text("Kullanım Şartları")
+        case .support: L10n.text("Destek")
         }
     }
 
@@ -116,12 +116,12 @@ struct NotificationsView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                PageHeader(title: "Bildirimler")
+                PageHeader(title: L10n.text("Bildirimler"))
                 VStack(alignment: .leading, spacing: LexaSpacing.s) {
                     Toggle(isOn: Binding(get: { viewModel.isOn }, set: { on in Task { await viewModel.setOn(on) } })) {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("Günün Kelimesi").font(LexaFont.ui(17, weight: .semibold)).foregroundStyle(LexaColor.ink)
-                            Text("Her gün seçtiğin saatte yeni bir kelimeyle tanış.").font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+                            Text(L10n.text("Günün Kelimesi")).font(LexaFont.ui(17, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                            Text(L10n.text("Her gün seçtiğin saatte yeni bir kelimeyle tanış.")).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
                         }
                     }
                     .tint(LexaColor.accent)
@@ -129,9 +129,9 @@ struct NotificationsView: View {
 
                     if viewModel.permissionDenied && !viewModel.isOn {
                         HStack(alignment: .firstTextBaseline) {
-                            Text("Bildirim izni kapalı. Günün kelimesi gönderilemez.")
+                            Text(L10n.text("Bildirim izni kapalı. Günün kelimesi gönderilemez."))
                                 .font(LexaFont.ui(14)).foregroundStyle(LexaColor.dangerInk)
-                            Button("Ayarları Aç") {
+                            Button(L10n.text("Ayarları Aç")) {
                                 if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
                             }
                             .font(LexaFont.ui(14, weight: .semibold))
@@ -141,14 +141,14 @@ struct NotificationsView: View {
                 .lexaCard(padding: 18)
 
                 DatePicker(selection: Binding(get: { viewModel.time }, set: { viewModel.setTime($0) }), displayedComponents: .hourAndMinute) {
-                    Text("Bildirim Saati").font(LexaFont.ui(17, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                    Text(L10n.text("Bildirim Saati")).font(LexaFont.ui(17, weight: .semibold)).foregroundStyle(LexaColor.ink)
                 }
-                .environment(\.locale, Locale(identifier: "tr_TR"))
+                .environment(\.locale, AppLanguage.current.locale)
                 .disabled(!viewModel.isOn)
                 .opacity(viewModel.isOn ? 1 : 0.55)
                 .lexaCard(padding: 18)
 
-                Text("Günün kelimesi bildirimi, seçtiğin öğrenme diline göre her gün belirlediğin saatte gönderilir.")
+                Text(L10n.text("Günün kelimesi bildirimi, seçtiğin öğrenme diline göre her gün belirlediğin saatte gönderilir."))
                     .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
             }
             .padding(.horizontal, LexaSpacing.gutter)
@@ -169,12 +169,12 @@ struct HelpView: View {
     }
 
     private let items: [FAQ] = [
-        FAQ(id: "how", question: "LEXA nasıl çalışır?", answer: "Her gün bir kelimeyle karşılaşırsın. Keşfet’te kelime kaydedip kendi desteni oluşturabilir, Pratik’te günlük test ve alıştırmalarla tekrar edebilirsin. Widget, seçtiğin kelimeyi kilit veya ana ekranda da gösterir."),
-        FAQ(id: "widget", question: "Widget’ı nasıl ekleyebilirim?", answer: "Widget’lar sekmesinde Nasıl Eklenir? adımlarını izle. Kilit ekranı ve ana ekran için ayrı adımlar vardır. iOS yenilemeyi pil ve sistem yüküne göre erteleyebilir; seçtiğin süre bir hedeftir, kelime her zaman tam o dakikada değişmeyebilir."),
-        FAQ(id: "refresh", question: "Kelimeler ne sıklıkla değişir?", answer: "Sıklığı Widget Ayarları’ndan seçersin: 30 dakika, 1 saat, 3 saat veya 1 gün. iOS bu yenilemeyi sınırlayabildiği için kelime, seçtiğin aralıktan biraz geç de değişebilir."),
-        FAQ(id: "lang", question: "Öğrenme dilimi değiştirebilir miyim?", answer: "Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin. İngilizce, Almanca ve İspanyolca, Widget’lar ekranıyla aynı kaydı kullanır. Almanca veya İspanyolcaya geçince sınav amacı taşınmaz."),
-        FAQ(id: "saved", question: "Kaydettiğim kelimeleri nerede bulabilirim?", answer: "Kaydettiğin kelimeler Keşfet’teki Kelimelerim bölümündedir. Kendi oluşturduğun desteler Destelerim altında durur."),
-        FAQ(id: "notify", question: "Günün kelimesi bildirimlerini nasıl açabilirim?", answer: "Profil’den Bildirimler’e girip Günün Kelimesi anahtarını aç. Saati Bildirim Saati kartından seçersin. Telefonun bildirim izni kapalıysa anahtar açık görünmez.")
+        FAQ(id: "how", question: L10n.text("LEXA nasıl çalışır?"), answer: L10n.text("Her gün bir kelimeyle karşılaşırsın. Keşfet’te kelime kaydedip kendi desteni oluşturabilir, Pratik’te günlük test ve alıştırmalarla tekrar edebilirsin. Widget, seçtiğin kelimeyi kilit veya ana ekranda da gösterir.")),
+        FAQ(id: "widget", question: L10n.text("Widget’ı nasıl ekleyebilirim?"), answer: L10n.text("Widget’lar sekmesinde Nasıl Eklenir? adımlarını izle. Kilit ekranı ve ana ekran için ayrı adımlar vardır. iOS yenilemeyi pil ve sistem yüküne göre erteleyebilir; seçtiğin süre bir hedeftir, kelime her zaman tam o dakikada değişmeyebilir.")),
+        FAQ(id: "refresh", question: L10n.text("Kelimeler ne sıklıkla değişir?"), answer: L10n.text("Sıklığı Widget Ayarları’ndan seçersin: 30 dakika, 1 saat, 3 saat veya 1 gün. iOS bu yenilemeyi sınırlayabildiği için kelime, seçtiğin aralıktan biraz geç de değişebilir.")),
+        FAQ(id: "lang", question: L10n.text("Öğrenme dilimi değiştirebilir miyim?"), answer: L10n.text("Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin. İngilizce, Almanca ve İspanyolca, Widget’lar ekranıyla aynı kaydı kullanır. Almanca veya İspanyolcaya geçince sınav amacı taşınmaz.")),
+        FAQ(id: "saved", question: L10n.text("Kaydettiğim kelimeleri nerede bulabilirim?"), answer: L10n.text("Kaydettiğin kelimeler Keşfet’teki Kelimelerim bölümündedir. Kendi oluşturduğun desteler Destelerim altında durur.")),
+        FAQ(id: "notify", question: L10n.text("Günün kelimesi bildirimlerini nasıl açabilirim?"), answer: L10n.text("Profil’den Bildirimler’e girip Günün Kelimesi anahtarını aç. Saati Bildirim Saati kartından seçersin. Telefonun bildirim izni kapalıysa anahtar açık görünmez."))
     ]
 
     @State private var open: Set<String> = []
@@ -182,9 +182,9 @@ struct HelpView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                PageHeader(title: "Yardım ve Destek", subtitle: "LEXA hakkında merak ettiklerinin cevapları burada.")
+                PageHeader(title: L10n.text("Yardım ve Destek"), subtitle: L10n.text("LEXA hakkında merak ettiklerinin cevapları burada."))
                 VStack(alignment: .leading, spacing: 0) {
-                    SectionTitle("Sık Sorulan Sorular").padding(.bottom, LexaSpacing.s)
+                    SectionTitle(L10n.text("Sık Sorulan Sorular")).padding(.bottom, LexaSpacing.s)
                     ForEach(items) { item in
                         DisclosureGroup(isExpanded: Binding(
                             get: { open.contains(item.id) },
@@ -205,10 +205,10 @@ struct HelpView: View {
                 .lexaCard(padding: 18)
 
                 VStack(alignment: .leading, spacing: LexaSpacing.s) {
-                    SectionTitle("Yardıma mı ihtiyacın var?")
-                    Text("Yanıtını bulamadığın bir konu varsa bizimle iletişime geçebilirsin.")
+                    SectionTitle(L10n.text("Yardıma mı ihtiyacın var?"))
+                    Text(L10n.text("Yanıtını bulamadığın bir konu varsa bizimle iletişime geçebilirsin."))
                         .font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
-                    Link("Bize Ulaş", destination: LexaWeb.mail)
+                    Link(L10n.text("Bize Ulaş"), destination: LexaWeb.mail)
                         .buttonStyle(.lexaPrimary)
                         .padding(.top, 4)
                 }
@@ -227,32 +227,32 @@ struct AboutView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                PageHeader(title: "Hakkında")
+                PageHeader(title: L10n.text("Hakkında"))
                 VStack(spacing: 6) {
                     Image("LexaLogo")
                         .resizable()
                         .scaledToFit()
                         .frame(width: 130, height: 130)
-                        .accessibilityLabel("LEXA logosu")
+                        .accessibilityLabel(L10n.text("LEXA logosu"))
                     Text("LEXA").font(LexaFont.ui(24, weight: .bold)).foregroundStyle(LexaColor.ink)
-                    Text("Kelimelerle her gün biraz daha ileri.").font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+                    Text(L10n.text("Kelimelerle her gün biraz daha ileri.")).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
                 }
                 .frame(maxWidth: .infinity)
 
                 VStack(spacing: 0) {
-                    fact("Uygulama Adı", "LEXA")
+                    fact(L10n.text("Uygulama Adı"), "LEXA")
                     Divider().overlay(LexaColor.line.opacity(0.5))
-                    fact("Sürüm", Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0")
+                    fact(L10n.text("Sürüm"), Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0")
                     Divider().overlay(LexaColor.line.opacity(0.5))
                     fact("Platform", "iOS")
                 }
                 .lexaCard(padding: 18)
 
-                Text("LEXA; yeni kelimeler keşfetmeni, öğrendiklerini tekrar etmeni ve kelimeleri iPhone widget'ların aracılığıyla günlük hayatına taşımanı sağlayan bir kelime öğrenme uygulamasıdır.")
+                Text(L10n.text("LEXA; yeni kelimeler keşfetmeni, öğrendiklerini tekrar etmeni ve kelimeleri iPhone widget'ların aracılığıyla günlük hayatına taşımanı sağlayan bir kelime öğrenme uygulamasıdır."))
                     .font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
                     .lexaCard(padding: 18)
 
-                Text("Kelime seviyeleri: CEFR-J Wordlist (Tono Laboratory, TUFS) ve Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0). Akademik kelimeler: New Academic Word List — Browne, Culligan ve Phillips (CC BY-SA 4.0). Sözlük verileri: Free Dictionary API, MyMemory. Yazı tipleri: Newsreader, IBM Plex Sans (SIL OFL).")
+                Text(L10n.text("Kelime seviyeleri: CEFR-J Wordlist (Tono Laboratory, TUFS) ve Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0). Akademik kelimeler: New Academic Word List — Browne, Culligan ve Phillips (CC BY-SA 4.0). Sözlük verileri: Free Dictionary API, MyMemory. Yazı tipleri: Newsreader, IBM Plex Sans (SIL OFL)."))
                     .font(LexaFont.ui(12)).foregroundStyle(LexaColor.ink2)
             }
             .padding(.horizontal, LexaSpacing.gutter)

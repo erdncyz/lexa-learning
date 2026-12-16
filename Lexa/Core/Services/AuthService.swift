@@ -29,16 +29,16 @@ enum GoogleSignInFlow {
     @MainActor
     static func run() async throws -> GoogleCredential {
         guard let clientID = FirebaseApp.app()?.options.clientID else {
-            throw AuthFailure.message("Google ile giriş yapılandırılmamış.")
+            throw AuthFailure.message(L10n.text("Google ile giriş yapılandırılmamış."))
         }
         guard let presenter = topViewController() else {
-            throw AuthFailure.message("Google ile giriş açılamadı. Lütfen tekrar dene.")
+            throw AuthFailure.message(L10n.text("Google ile giriş açılamadı. Lütfen tekrar dene."))
         }
         GIDSignIn.sharedInstance.configuration = GIDConfiguration(clientID: clientID)
         do {
             let result = try await GIDSignIn.sharedInstance.signIn(withPresenting: presenter)
             guard let idToken = result.user.idToken?.tokenString else {
-                throw AuthFailure.message("Google ile giriş yapılamadı. Lütfen tekrar dene.")
+                throw AuthFailure.message(L10n.text("Google ile giriş yapılamadı. Lütfen tekrar dene."))
             }
             return GoogleCredential(idToken: idToken, accessToken: result.user.accessToken.tokenString)
         } catch let error as NSError where error.domain == kGIDSignInErrorDomain && error.code == GIDSignInError.canceled.rawValue {
@@ -46,7 +46,7 @@ enum GoogleSignInFlow {
         } catch let failure as AuthFailure {
             throw failure
         } catch {
-            throw AuthFailure.message("Google ile giriş yapılamadı. Lütfen tekrar dene.")
+            throw AuthFailure.message(L10n.text("Google ile giriş yapılamadı. Lütfen tekrar dene."))
         }
     }
 
@@ -179,7 +179,7 @@ final class FirebaseAuthService: AuthServicing {
 
     func sendPasswordReset(email: String) async throws {
         do {
-            Auth.auth().languageCode = "tr"
+            Auth.auth().languageCode = AppLanguage.current.code
             try await Auth.auth().sendPasswordReset(withEmail: email)
         } catch {
             throw AuthFailure(error)
@@ -193,13 +193,13 @@ final class FirebaseAuthService: AuthServicing {
 
     func reauthenticate(_ method: ReauthMethod) async throws {
         guard let user = Auth.auth().currentUser else {
-            throw AuthFailure.message("Oturum bulunamadı. Lütfen tekrar giriş yap.")
+            throw AuthFailure.message(L10n.text("Oturum bulunamadı. Lütfen tekrar giriş yap."))
         }
         let credential: AuthCredential
         switch method {
         case .password(let password):
             guard let email = user.email else {
-                throw AuthFailure.message("Oturum bulunamadı. Lütfen tekrar giriş yap.")
+                throw AuthFailure.message(L10n.text("Oturum bulunamadı. Lütfen tekrar giriş yap."))
             }
             credential = EmailAuthProvider.credential(withEmail: email, password: password)
         case .apple(let apple):
@@ -253,17 +253,17 @@ struct AuthFailure: LocalizedError {
     init(_ error: Error) {
         let code = AuthErrorCode(rawValue: (error as NSError).code)
         switch code {
-        case .invalidEmail: message = "Geçerli bir e-posta adresi yaz."
-        case .emailAlreadyInUse: message = "Bu e-posta ile kayıtlı bir hesap zaten var."
-        case .weakPassword: message = "Şifre en az 6 karakter olmalı."
-        case .wrongPassword, .invalidCredential, .userNotFound: message = "E-posta veya şifre hatalı."
-        case .requiresRecentLogin: message = "Güvenliğin için şifreni tekrar girmen gerekiyor."
-        case .tooManyRequests: message = "Çok fazla deneme yapıldı. Biraz sonra tekrar dene."
-        case .networkError: message = "Bağlantı kurulamadı. İnternetini kontrol et."
-        case .operationNotAllowed: message = "Bu giriş yöntemi şu an kapalı."
+        case .invalidEmail: message = L10n.text("Geçerli bir e-posta adresi yaz.")
+        case .emailAlreadyInUse: message = L10n.text("Bu e-posta ile kayıtlı bir hesap zaten var.")
+        case .weakPassword: message = L10n.text("Şifre en az 6 karakter olmalı.")
+        case .wrongPassword, .invalidCredential, .userNotFound: message = L10n.text("E-posta veya şifre hatalı.")
+        case .requiresRecentLogin: message = L10n.text("Güvenliğin için şifreni tekrar girmen gerekiyor.")
+        case .tooManyRequests: message = L10n.text("Çok fazla deneme yapıldı. Biraz sonra tekrar dene.")
+        case .networkError: message = L10n.text("Bağlantı kurulamadı. İnternetini kontrol et.")
+        case .operationNotAllowed: message = L10n.text("Bu giriş yöntemi şu an kapalı.")
         case .credentialAlreadyInUse, .accountExistsWithDifferentCredential:
-            message = "Bu e-posta başka bir giriş yöntemiyle kayıtlı. O yöntemle giriş yap."
-        default: message = "Bir sorun oluştu. Lütfen tekrar dene."
+            message = L10n.text("Bu e-posta başka bir giriş yöntemiyle kayıtlı. O yöntemle giriş yap.")
+        default: message = L10n.text("Bir sorun oluştu. Lütfen tekrar dene.")
         }
     }
 

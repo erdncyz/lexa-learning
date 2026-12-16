@@ -29,7 +29,7 @@ struct PageHeader: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.m) {
-            CircleIconButton(symbol: "chevron.left", label: "Geri") { dismiss() }
+            CircleIconButton(symbol: "chevron.left", label: L10n.text("Geri")) { dismiss() }
             VStack(alignment: .leading, spacing: 4) {
                 Text(title)
                     .font(LexaFont.ui(30, weight: .bold, relativeTo: .largeTitle))
@@ -80,7 +80,7 @@ struct LevelTag: View {
     var body: some View {
         HStack(spacing: 5) {
             Circle().fill(LexaColor.level(level?.rawValue ?? "")).frame(width: 6, height: 6)
-            Text(level?.rawValue ?? "Özel")
+            Text(level?.rawValue ?? L10n.text("Özel"))
                 .font(LexaFont.ui(12, weight: .semibold))
                 .foregroundStyle(LexaColor.ink)
         }
@@ -95,7 +95,7 @@ struct StreakBadge: View {
     let days: Int
 
     var body: some View {
-        Label("\(days) günlük seri", systemImage: "flame")
+        Label(L10n.text("%@ günlük seri", "\(days)"), systemImage: "flame")
             .font(LexaFont.ui(14, weight: .semibold))
             .foregroundStyle(LexaColor.ink)
             .padding(.horizontal, 12)

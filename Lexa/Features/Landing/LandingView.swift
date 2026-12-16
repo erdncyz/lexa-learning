@@ -16,20 +16,20 @@ struct LandingView: View {
             VStack(spacing: 0) {
                 header
                 TabView(selection: $page) {
-                    slide(title: "Kilit ekranında yeni bir kelime.",
-                          lead: "Seçtiğin dilde yeni kelimeler keşfet, öğrenmeyi günlük hayatının bir parçası haline getir.") {
+                    slide(title: L10n.text("Kilit ekranında yeni bir kelime."),
+                          lead: L10n.text("Seçtiğin dilde yeni kelimeler keşfet, öğrenmeyi günlük hayatının bir parçası haline getir.")) {
                         LockScreenSample(word: app.words.word(id: "en:thrive") ?? .preview)
                     }.tag(0)
-                    slide(title: "Kelimeler hep ana ekranında.",
-                          lead: "Widget'ını ana ekranına ekle, seçtiğin dilde yeni kelimeler gün boyu seninle olsun.") {
+                    slide(title: L10n.text("Kelimeler hep ana ekranında."),
+                          lead: L10n.text("Widget'ını ana ekranına ekle, seçtiğin dilde yeni kelimeler gün boyu seninle olsun.")) {
                         HomeScreenSample()
                     }.tag(1)
-                    slide(title: "Keşfet, öğren, kaydet.",
-                          lead: "Merak ettiğin kelimeleri ara, anlamlarını öğren ve kendi kelime kartlarını oluştur.") {
+                    slide(title: L10n.text("Keşfet, öğren, kaydet."),
+                          lead: L10n.text("Merak ettiğin kelimeleri ara, anlamlarını öğren ve kendi kelime kartlarını oluştur.")) {
                         DictionarySample()
                     }.tag(2)
-                    slide(title: "Öğrendiklerini pekiştir.",
-                          lead: "Kısa testlerle kelimelerini tekrar et, öğrendiklerini kalıcı hale getir.") {
+                    slide(title: L10n.text("Öğrendiklerini pekiştir."),
+                          lead: L10n.text("Kısa testlerle kelimelerini tekrar et, öğrendiklerini kalıcı hale getir.")) {
                         QuizSample()
                     }.tag(3)
                     authOptions.tag(4)
@@ -68,7 +68,7 @@ struct LandingView: View {
             Text("LEXA").font(LexaFont.ui(14, weight: .bold)).tracking(2)
             Spacer()
             if page < slideCount {
-                Button("Atla") { withAnimation(LexaMotion.base) { page = slideCount } }
+                Button(L10n.text("Atla")) { withAnimation(LexaMotion.base) { page = slideCount } }
                     .font(LexaFont.ui(15, weight: .semibold))
             }
         }
@@ -78,7 +78,7 @@ struct LandingView: View {
     }
 
     private var continueButton: some View {
-        Button("Devam et") { withAnimation(LexaMotion.base) { page += 1 } }
+        Button(L10n.text("Devam et")) { withAnimation(LexaMotion.base) { page += 1 } }
             .buttonStyle(LandingButtonStyle(prominent: true))
     }
 
@@ -108,17 +108,17 @@ struct LandingView: View {
         VStack(alignment: .leading, spacing: LexaSpacing.l) {
             Spacer()
             VStack(alignment: .leading, spacing: 10) {
-                Text("Hazır mısın?").font(LexaFont.ui(34, weight: .bold))
-                Text("Hesabınla giriş yap ya da yeni bir hesap oluştur.").font(LexaFont.ui(16)).foregroundStyle(LexaColor.ink.opacity(0.75))
+                Text(L10n.text("Hazır mısın?")).font(LexaFont.ui(34, weight: .bold))
+                Text(L10n.text("Hesabınla giriş yap ya da yeni bir hesap oluştur.")).font(LexaFont.ui(16)).foregroundStyle(LexaColor.ink.opacity(0.75))
             }
             .foregroundStyle(LexaColor.ink)
             Spacer()
             VStack(spacing: LexaSpacing.m) {
-                Button { authScreen = .login } label: { Label("Giriş yap", systemImage: "person") }
+                Button { authScreen = .login } label: { Label(L10n.text("Giriş yap"), systemImage: "person") }
                     .buttonStyle(LandingButtonStyle(prominent: true))
-                Button("Hesap oluştur") { authScreen = .signup(keepProgress: false) }
+                Button(L10n.text("Hesap oluştur")) { authScreen = .signup(keepProgress: false) }
                     .buttonStyle(LandingButtonStyle(prominent: false))
-                Button("Misafir olarak devam et") { app.continueAsGuest() }
+                Button(L10n.text("Misafir olarak devam et")) { app.continueAsGuest() }
                     .font(LexaFont.ui(16, weight: .semibold))
                     .foregroundStyle(LexaColor.ink.opacity(0.85))
                     .frame(minHeight: 44)
@@ -255,7 +255,7 @@ private struct WordWidgetCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
-            Text("GÜNÜN KELİMESİ")
+            Text(L10n.text("GÜNÜN KELİMESİ"))
                 .font(LexaFont.ui(10, weight: .bold)).tracking(1.4)
                 .foregroundStyle(LexaColor.accent)
             Text(term)
@@ -291,7 +291,7 @@ private struct LockScreenSample: View {
     var body: some View {
         PhoneMockup { _ in
             VStack(spacing: 0) {
-                Text(Date.now, format: .dateTime.day().month(.wide).weekday(.wide).locale(Locale(identifier: "tr_TR")))
+                Text(Date.now, format: .dateTime.day().month(.wide).weekday(.wide).locale(AppLanguage.current.locale))
                     .font(LexaFont.ui(14, weight: .semibold))
                     .foregroundStyle(.white.opacity(0.9))
                 Text("9:41")
@@ -303,7 +303,7 @@ private struct LockScreenSample: View {
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Kilit ekranı kelime widget örneği: \(word.term), \(word.meaning)")
+        .accessibilityLabel(L10n.text("Kilit ekranı kelime widget örneği: %@, %@", word.term, word.meaning))
     }
 }
 
@@ -323,7 +323,7 @@ private struct HomeScreenSample: View {
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Ana ekran kelime widget örneği: serendipity, mutlu tesadüf")
+        .accessibilityLabel(L10n.text("Ana ekran kelime widget örneği: serendipity, mutlu tesadüf"))
     }
 }
 
@@ -413,7 +413,7 @@ private struct DictionarySample: View {
                 HStack {
                     Text("explore").font(LexaFont.display(32))
                     Spacer()
-                    Label("Kaydet", systemImage: "bookmark").font(LexaFont.ui(13, weight: .semibold))
+                    Label(L10n.text("Kaydet"), systemImage: "bookmark").font(LexaFont.ui(13, weight: .semibold))
                 }
                 Text("/ɪkˈsplɔːr/").font(LexaFont.ui(13)).opacity(0.7)
                 Text("keşfetmek, araştırmak").font(LexaFont.ui(16, weight: .semibold))
@@ -441,13 +441,15 @@ private struct QuizSample: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
-                Text("Kelime Alıştırması").font(LexaFont.ui(13, weight: .semibold)).opacity(0.75)
+                Text(L10n.text("Kelime Alıştırması")).font(LexaFont.ui(13, weight: .semibold)).opacity(0.75)
                 Spacer()
                 Text("3 / 5").font(LexaFont.ui(13, weight: .semibold))
             }
             Capsule().fill(.primary.opacity(0.12)).frame(height: 4)
                 .overlay(alignment: .leading) { Capsule().fill(LexaColor.accent).frame(width: 160, height: 4) }
-            (Text("Thrive").font(LexaFont.display(24)) + Text(" ne anlama gelir?").font(LexaFont.ui(17)))
+            (Text(L10n.text("quiz.question.prefix")).font(LexaFont.ui(17))
+                + Text("Thrive").font(LexaFont.display(24))
+                + Text(L10n.text(" ne anlama gelir?")).font(LexaFont.ui(17)))
             ForEach(Array(["Unutmak", "Gelişmek, başarılı olmak", "Beklemek", "Araştırmak"].enumerated()), id: \.offset) { i, text in
                 HStack {
                     Text(["A", "B", "C", "D"][i]).font(LexaFont.ui(13, weight: .bold)).frame(width: 24)
@@ -479,7 +481,7 @@ private struct PageDots: View {
         }
         .animation(LexaMotion.base, value: current)
         .accessibilityElement()
-        .accessibilityLabel("Tanıtım, \(count) adımdan \(current + 1).")
+        .accessibilityLabel(L10n.text("Tanıtım, %@ adımdan %@.", "\(count)", "\(current + 1)"))
     }
 }
 

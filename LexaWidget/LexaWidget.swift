@@ -60,41 +60,23 @@ struct LexaWidgetView: View {
             Text("\(entry.word.word) · \(entry.word.meaning)")
         case .systemMedium:
             HStack(alignment: .top) {
-                wordStack(size: 34)
+                homeWord(size: 34)
                 Spacer()
                 if let level = entry.word.level {
                     Text(level)
                         .font(.custom("IBM Plex Sans", size: 12).weight(.semibold))
                         .padding(.horizontal, 8).padding(.vertical, 3)
-                        .background(Capsule().fill(Color.white.opacity(0.6)))
+                        .foregroundStyle(LexaColor.widgetText)
+                        .background(Capsule().fill(LexaColor.widgetText.opacity(0.14)))
                 }
             }
         default:
-            wordStack(size: 26)
+            homeWord(size: 26)
         }
     }
 
-    private func wordStack(size: CGFloat) -> some View {
-        VStack(alignment: .leading, spacing: 3) {
-            Text("GÜNÜN KELİMESİ")
-                .font(.custom("IBM Plex Sans", size: 10).weight(.bold))
-                .tracking(1)
-                .foregroundStyle(LexaColor.accent)
-            Text(entry.word.word)
-                .font(.custom("Newsreader", size: size).weight(.semibold))
-                .foregroundStyle(LexaColor.ink)
-                .minimumScaleFactor(0.5)
-                .lineLimit(1)
-            if let ipa = entry.word.ipa {
-                Text(ipa).font(.custom("IBM Plex Sans", size: 12)).foregroundStyle(LexaColor.ink2)
-            }
-            Spacer(minLength: 0)
-            Text(entry.word.meaning)
-                .font(.custom("IBM Plex Sans", size: 14).weight(.semibold))
-                .foregroundStyle(LexaColor.ink)
-                .lineLimit(2)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
+    private func homeWord(size: CGFloat) -> some View {
+        HomeWidgetWord(term: entry.word.word, ipa: entry.word.ipa, meaning: entry.word.meaning, size: size)
     }
 }
 
@@ -103,12 +85,11 @@ struct LexaWordWidget: Widget {
         StaticConfiguration(kind: "LexaWordWidget", provider: WordProvider()) { entry in
             LexaWidgetView(entry: entry)
                 .containerBackground(for: .widget) {
-                    LinearGradient(colors: [Color(hex: 0xF3E1E8), Color(hex: 0xF4EEDF), Color(hex: 0xDCEEE9)],
-                                   startPoint: .topLeading, endPoint: .bottomTrailing)
+                    LexaColor.widgetBackground
                 }
         }
-        .configurationDisplayName("Günün Kelimesi")
-        .description("Seçtiğin sıklıkta yeni bir kelime göster.")
+        .configurationDisplayName(L10n.text("Günün Kelimesi"))
+        .description(L10n.text("Seçtiğin sıklıkta yeni bir kelime göster."))
         .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryInline])
     }
 }

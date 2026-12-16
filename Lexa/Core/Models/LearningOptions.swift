@@ -7,9 +7,9 @@ enum LearningLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
 
     var name: String {
         switch self {
-        case .en: "İngilizce"
-        case .de: "Almanca"
-        case .es: "İspanyolca"
+        case .en: L10n.text("İngilizce")
+        case .de: L10n.text("Almanca")
+        case .es: L10n.text("İspanyolca")
         }
     }
 
@@ -54,12 +54,12 @@ enum Level: String, Codable, CaseIterable, Identifiable, Comparable, Sendable {
 
     var name: String {
         switch self {
-        case .a1: "Başlangıç"
-        case .a2: "Temel"
-        case .b1: "Orta"
-        case .b2: "Orta Üstü"
-        case .c1: "İleri"
-        case .c2: "Yetkin"
+        case .a1: L10n.text("Başlangıç")
+        case .a2: L10n.text("Temel")
+        case .b1: L10n.text("Orta")
+        case .b2: L10n.text("Orta Üstü")
+        case .c1: L10n.text("İleri")
+        case .c2: L10n.text("Yetkin")
         }
     }
 
@@ -88,17 +88,17 @@ enum LearningGoal: String, Codable, CaseIterable, Identifiable, Sendable {
 
     var name: String {
         switch self {
-        case .exam: "Sınava hazırlanıyorum"
-        case .dailyConversation: "Günlük konuşma"
-        case .vocabularyGrowth: "Kelime dağarcığımı geliştirmek"
+        case .exam: L10n.text("Sınava hazırlanıyorum")
+        case .dailyConversation: L10n.text("Günlük konuşma")
+        case .vocabularyGrowth: L10n.text("Kelime dağarcığımı geliştirmek")
         }
     }
 
     var subtitle: String {
         switch self {
-        case .exam: "IELTS veya TOEFL için kelime öğren."
-        case .dailyConversation: "Günlük hayatta kullanabileceğin kelimeleri keşfet."
-        case .vocabularyGrowth: "Seviyene uygun yeni kelimeler öğren."
+        case .exam: L10n.text("IELTS veya TOEFL için kelime öğren.")
+        case .dailyConversation: L10n.text("Günlük hayatta kullanabileceğin kelimeleri keşfet.")
+        case .vocabularyGrowth: L10n.text("Seviyene uygun yeni kelimeler öğren.")
         }
     }
 
@@ -138,28 +138,28 @@ enum RefreshOption: Int, Codable, CaseIterable, Identifiable, Sendable {
 
     var name: String {
         switch self {
-        case .halfHour: "30 dakikada bir"
-        case .hourly: "Saatte bir"
-        case .threeHours: "3 saatte bir"
-        case .daily: "Günde bir"
+        case .halfHour: L10n.text("30 dakikada bir")
+        case .hourly: L10n.text("Saatte bir")
+        case .threeHours: L10n.text("3 saatte bir")
+        case .daily: L10n.text("Günde bir")
         }
     }
 
     var shortName: String {
         switch self {
-        case .halfHour: "30 dk"
-        case .hourly: "1 saat"
-        case .threeHours: "3 saat"
-        case .daily: "1 gün"
+        case .halfHour: L10n.text("30 dk")
+        case .hourly: L10n.text("1 saat")
+        case .threeHours: L10n.text("3 saat")
+        case .daily: L10n.text("1 gün")
         }
     }
 
     var subtitle: String {
         switch self {
-        case .halfHour: "Sık sık yeni kelimeler keşfet."
-        case .hourly: "Gün boyunca düzenli öğren."
-        case .threeHours: "Kelimelere daha fazla zaman ayır."
-        case .daily: "Her gün yeni bir kelimeyle tanış."
+        case .halfHour: L10n.text("Sık sık yeni kelimeler keşfet.")
+        case .hourly: L10n.text("Gün boyunca düzenli öğren.")
+        case .threeHours: L10n.text("Kelimelere daha fazla zaman ayır.")
+        case .daily: L10n.text("Her gün yeni bir kelimeyle tanış.")
         }
     }
 

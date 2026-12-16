@@ -12,8 +12,8 @@ struct PracticeView: View {
         ScrollViewReader { proxy in
             ScrollView {
                 VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                    ScreenTitle(title: "Pratik", lead: "Her gün biraz daha ilerle.")
-                    SegmentedTabs(options: [(.daily, "Günlük Pratik"), (.drills, "Alıştırmalar")], selection: $viewModel.pane)
+                    ScreenTitle(title: L10n.text("Pratik"), lead: L10n.text("Her gün biraz daha ilerle."))
+                    SegmentedTabs(options: [(.daily, L10n.text("Günlük Pratik")), (.drills, L10n.text("Alıştırmalar"))], selection: $viewModel.pane)
 
                     switch viewModel.pane {
                     case .daily: DailyPracticePane(viewModel: viewModel)
@@ -50,31 +50,33 @@ extension QuizSessionViewModel: Identifiable {
 // MARK: - Günlük pratik
 
 private struct DailyPracticePane: View {
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var today = Date()
     let viewModel: PracticeViewModel
 
     var body: some View {
         VStack(spacing: LexaSpacing.l) {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
                 HStack {
-                    Text("Günlük Pratik")
+                    Text(L10n.text("Günlük Pratik"))
                         .font(LexaFont.ui(19, weight: .semibold))
                         .foregroundStyle(LexaColor.ink)
                     Spacer()
                     StreakBadge(days: viewModel.streak)
                 }
-                WeekStrip(days: viewModel.week)
+                WeekStrip(days: viewModel.week(for: today))
 
                 if viewModel.isDoneToday {
-                    Label("Bugünkü Pratik Tamamlandı", systemImage: "checkmark")
+                    Label(L10n.text("Bugünkü Pratik Tamamlandı"), systemImage: "checkmark")
                         .font(LexaFont.ui(16, weight: .semibold))
                         .foregroundStyle(LexaColor.accent)
                         .frame(maxWidth: .infinity, minHeight: 52)
                         .background(Capsule().fill(LexaColor.accentSoft.opacity(0.7)))
                 } else {
-                    Text(viewModel.streak > 0 ? "Serini korumak için bugünkü pratiği tamamla." : "Bugünkü pratiğini tamamla, serini başlat.")
+                    Text(viewModel.streak > 0 ? L10n.text("Serini korumak için bugünkü pratiği tamamla.") : L10n.text("Bugünkü pratiğini tamamla, serini başlat."))
                         .font(LexaFont.ui(15))
                         .foregroundStyle(LexaColor.ink2)
-                    Button("Günlük Pratiğe Başla") { viewModel.startDaily() }
+                    Button(L10n.text("Günlük Pratiğe Başla")) { viewModel.startDaily() }
                         .buttonStyle(.lexaPrimary)
                 }
             }
@@ -83,23 +85,23 @@ private struct DailyPracticePane: View {
             if viewModel.isDoneToday {
                 VStack(alignment: .leading, spacing: LexaSpacing.m) {
                     HStack {
-                        Text("Bugünkü Sonucun").font(LexaFont.ui(18, weight: .semibold))
+                        Text(L10n.text("Bugünkü Sonucun")).font(LexaFont.ui(18, weight: .semibold))
                         Spacer()
                         Image(systemName: "chart.bar").foregroundStyle(LexaColor.accent)
                     }
                     HStack(spacing: LexaSpacing.m) {
-                        StatBox(value: "\(viewModel.todayScore ?? 0)/\(viewModel.dailyTotal)", caption: "Doğru cevap", tint: LexaColor.mint)
-                        StatBox(value: viewModel.successRateText, caption: "Başarı oranı", tint: LexaColor.lavender)
+                        StatBox(value: "\(viewModel.todayScore ?? 0)/\(viewModel.dailyTotal)", caption: L10n.text("Doğru cevap"), tint: LexaColor.mint)
+                        StatBox(value: viewModel.successRateText, caption: L10n.text("Başarı oranı"), tint: LexaColor.lavender)
                     }
                 }
                 .foregroundStyle(LexaColor.ink)
                 .lexaCard(padding: 18)
 
                 VStack(alignment: .leading, spacing: 6) {
-                    Label("Yarın görüşürüz!", systemImage: "sparkle")
+                    Label(L10n.text("Yarın görüşürüz!"), systemImage: "sparkle")
                         .font(LexaFont.ui(17, weight: .semibold))
                         .foregroundStyle(LexaColor.ink)
-                    Text("Yarın da pratiğini tamamlayarak serini devam ettirebilirsin.")
+                    Text(L10n.text("Yarın da pratiğini tamamlayarak serini devam ettirebilirsin."))
                         .font(LexaFont.ui(15))
                         .foregroundStyle(LexaColor.ink2)
                 }
@@ -109,6 +111,12 @@ private struct DailyPracticePane: View {
 
             DailyWordSection(viewModel: viewModel)
         }
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            if phase == .active { today = Date() }
+        }
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.significantTimeChangeNotification)) { _ in
+            today = Date()
+        }
     }
 }
 
@@ -117,13 +125,19 @@ private struct DailyWordSection: View {
     static let anchor = "daily-word"
     let viewModel: PracticeViewModel
 
+    private func decide(_ decision: TodayViewModel.Decision) {
+        withAnimation(LexaMotion.base) { viewModel.decideDaily(decision) }
+    }
+
     var body: some View {
         if let word = viewModel.dailyWord {
             VStack(spacing: LexaSpacing.m) {
-                WordCard(word: word, label: "GÜNÜN KELİMESİ", isSaved: viewModel.isDailySaved, status: viewModel.dailyStatus,
+                WordCard(word: word, label: L10n.text("GÜNÜN KELİMESİ"), isSaved: viewModel.isDailySaved, status: viewModel.dailyStatus,
                          onSave: viewModel.toggleDailySave, onSpeak: viewModel.speakDaily,
-                         onSwipe: { viewModel.decideDaily($0) })
-                DecisionButtons(status: viewModel.dailyStatus) { viewModel.decideDaily($0) }
+                         onSwipe: decide)
+                    .id(word.id)
+                    .transition(.opacity)
+                DecisionButtons(status: viewModel.dailyStatus, decide: decide)
             }
             .id(Self.anchor)
         }
@@ -142,10 +156,16 @@ struct WeekStrip: View {
                         if day.isToday && !day.isDone {
                             Circle().strokeBorder(LexaColor.accent, lineWidth: 2)
                         }
+                        Text(String(day.dayNumber))
+                            .font(LexaFont.ui(14, weight: day.isToday ? .bold : .semibold))
+                            .foregroundStyle(day.isDone ? LexaColor.onAccent : day.isToday ? LexaColor.accent : LexaColor.ink)
+                    }
+                    .overlay(alignment: .bottomTrailing) {
                         if day.isDone {
-                            Image(systemName: "checkmark")
-                                .font(.system(size: 12, weight: .bold))
-                                .foregroundStyle(LexaColor.onAccent)
+                            Image(systemName: "checkmark.circle.fill")
+                                .font(.system(size: 13, weight: .bold))
+                                .foregroundStyle(LexaColor.accent, LexaColor.onAccent)
+                                .offset(x: 2, y: 2)
                         }
                     }
                     .frame(width: 32, height: 32)
@@ -155,7 +175,7 @@ struct WeekStrip: View {
                 }
                 .frame(maxWidth: .infinity)
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(day.short), \(day.isDone ? "pratik tamam" : day.isToday ? "bugün" : "boş")")
+                .accessibilityLabel("\(day.short) \(day.dayNumber), " + (day.isDone ? L10n.text("pratik tamam") : day.isToday ? L10n.text("bugün") : L10n.text("boş")))
             }
         }
     }
@@ -187,16 +207,16 @@ private struct JourneyPane: View {
     var body: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.s) {
             HStack {
-                Text("Alıştırmalar").font(LexaFont.ui(19, weight: .semibold))
+                Text(L10n.text("Alıştırmalar")).font(LexaFont.ui(19, weight: .semibold))
                 Spacer()
-                Text("\(viewModel.journeyDone) / \(viewModel.journeyCount) tamamlandı")
+                Text(L10n.text("%@ / %@ tamamlandı", "\(viewModel.journeyDone)", "\(viewModel.journeyCount)"))
                     .font(LexaFont.ui(13, weight: .semibold))
                     .foregroundStyle(LexaColor.accent)
                     .padding(.horizontal, 10).padding(.vertical, 4)
                     .background(Capsule().fill(LexaColor.accentSoft.opacity(0.8)))
             }
             .foregroundStyle(LexaColor.ink)
-            Text("Kendi hızında ilerle, her adımda yeni kelimeler öğren.")
+            Text(L10n.text("Kendi hızında ilerle, her adımda yeni kelimeler öğren."))
                 .font(LexaFont.ui(15))
                 .foregroundStyle(LexaColor.ink2)
 
@@ -262,7 +282,7 @@ private struct JourneyNode: View {
         }
         .buttonStyle(PressableStyle())
         .disabled(status == .locked)
-        .accessibilityLabel("Adım \(number), \(status == .done ? "tamamlandı" : status == .active ? "açık adım" : "kilitli")")
+        .accessibilityLabel(L10n.text("Adım %@, %@", "\(number)", status == .done ? L10n.text("tamamlandı") : status == .active ? L10n.text("açık adım") : L10n.text("kilitli")))
     }
 }
 

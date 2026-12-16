@@ -51,8 +51,8 @@ final class QuizSessionViewModel {
     }
 
     var nextLabel: String {
-        if case .match = current, kind == .daily { return "Devam Et" }
-        return isLast ? "Sonuçları Gör" : "Sonraki Soru"
+        if case .match = current, kind == .daily { return L10n.text("Devam Et") }
+        return isLast ? L10n.text("Sonuçları Gör") : L10n.text("Sonraki Soru")
     }
 
     // MARK: Çoktan seçmeli
@@ -92,9 +92,9 @@ final class QuizSessionViewModel {
 
     var matchHint: String? {
         guard case .match(let q) = current else { return nil }
-        if flash != nil { return "Bu eşleşme değil. Yeniden dene." }
-        if matched.count == q.pairs.count { return "Eşleşmeler tamam." }
-        return wordPick == nil ? nil : "Şimdi anlamı seç."
+        if flash != nil { return L10n.text("Bu eşleşme değil. Yeniden dene.") }
+        if matched.count == q.pairs.count { return L10n.text("Eşleşmeler tamam.") }
+        return wordPick == nil ? nil : L10n.text("Şimdi anlamı seç.")
     }
 
     // MARK: Akış

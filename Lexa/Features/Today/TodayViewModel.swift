@@ -15,9 +15,9 @@ final class TodayViewModel {
 
     var dateText: String {
         let f = DateFormatter()
-        f.locale = Locale(identifier: "tr_TR")
-        f.dateFormat = "d MMMM EEEE"
-        return f.string(from: Date()).uppercased(with: Locale(identifier: "tr_TR"))
+        f.locale = AppLanguage.current.locale
+        f.setLocalizedDateFormatFromTemplate("d MMMM EEEE")
+        return f.string(from: Date()).uppercased(with: AppLanguage.current.locale)
     }
 
     var chipText: String { "\(app.data.effectiveLang.name) · \(app.data.effectiveLevel.rawValue)" }
@@ -40,6 +40,7 @@ final class TodayViewModel {
     func decide(_ decision: Decision) {
         guard let word else { return }
         app.setDecision(decision, for: word)
+        if decision == .known { refresh() }
     }
 
     func toggleSave() {

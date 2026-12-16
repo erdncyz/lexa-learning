@@ -100,7 +100,14 @@ Hepsi ücretsizdir ve API anahtarı gerektirmez.
 | [MyMemory](https://mymemory.translated.net/) | Keşfet araması (EN/DE/ES → TR) | Anonim kota günde ~5.000 karakter |
 | [Kaikki.org](https://kaikki.org/) | — | Gerçek zamanlı API değil; ileride `words.json`'ı büyütmek için |
 
-**Kelime ekleme / düzeltme (App Store güncellemesi gerekmez):** `hosting/words/v1.json` dosyasını düzenle, sonra `firebase deploy --only hosting` çalıştır. Kullanıcılar yeni seti bir sonraki açılışta alır. Dosyanın yapısı değişirse `v2.json` olarak yayınla; eski uygulama sürümleri `v1.json`'ı okumaya devam eder.
+**Kelime ekleme ve düzeltme**
+
+1. Yeni kelimeleri [örnek dosyadaki](tools/words/batches/en-daily-01.json) gibi ayrı bir JSON dosyasına yaz. Her kartta seviyeyi belirt.
+2. Örneğin yeni bir İngilizce dosyası için `python3 tools/words/merge.py tools/words/batches/en-daily-02.json --lang en` çalıştır. Araç zorunlu alanları ve tekrarları kontrol eder, ardından kartlara kimlik verip onları `hosting/words/v1.json` dosyasına ekler. Mevcut kartı düzeltirken bu dosyada kimliğini koruyarak düzenle.
+3. Çevrimdışı yedeği güncellemek için `cp hosting/words/v1.json Lexa/Resources/words.json` çalıştır.
+4. Yayına almak için `firebase deploy --only hosting` çalıştır. Kullanıcılar yeni seti bir sonraki çevrim içi açılışta alır. Uygulama içindeki yedek ise yeni sürümle dağıtılır.
+
+Dosyanın yapısı değişirse `v2.json` olarak yayınla; eski uygulama sürümleri `v1.json`'ı okumaya devam eder.
 
 Arama önce yerel listeye bakar; tam eşleşme yoksa 400 ms sonra iki API'ye paralel istek atar ve sonucu önbelleğe alır.
 

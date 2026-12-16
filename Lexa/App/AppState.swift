@@ -159,7 +159,7 @@ final class AppState {
         do {
             try await repository.delete(uid: uid)
         } catch {
-            throw AuthFailure.message("Verilerin silinemedi. İnternetini kontrol edip tekrar dene.")
+            throw AuthFailure.message(L10n.text("Verilerin silinemedi. İnternetini kontrol edip tekrar dene."))
         }
         var appleCode: String?
         if case .apple(let credential) = method { appleCode = credential.authorizationCode }
@@ -167,7 +167,7 @@ final class AppState {
         LocalStore.remove(key: uid)
         notifications.cancel()
         resetSession()
-        showToast(ToastMessage(title: "Hesabın silindi", detail: "Tüm verilerin kaldırıldı.", symbol: "trash"))
+        showToast(ToastMessage(title: L10n.text("Hesabın silindi"), detail: L10n.text("Tüm verilerin kaldırıldı."), symbol: "trash"))
     }
 
     private func resetSession() {
@@ -204,10 +204,15 @@ final class AppState {
     @discardableResult
     func syncTodayWord(now: Date = Date()) -> Word? {
         guard let schedule = todaySchedule(now: now),
-              let current = schedule.current(at: now),
-              let id = current.entry.id,
-              let word = word(id: id) else { return nil }
+              let current = schedule.current(at: now) else { return nil }
         WidgetBridge.publish(schedule)
+        guard let id = current.entry.id, let word = word(id: id) else {
+            update {
+                $0.todayWordId = nil
+                $0.todayWordShownAt = nil
+            }
+            return nil
+        }
         if data.todayWordId != id || data.todayWordShownAt != current.start {
             update {
                 $0.todayWordId = id
@@ -227,11 +232,15 @@ final class AppState {
     /// - Sıradaki kelimeler ayarlara ve başlangıç anına göre deterministik karıştırılır; “Biliyorum”
     ///   denen kelimeler çıkarılır. Aynı girdiler hep aynı takvimi üretir (widget gereksiz yenilenmez).
     func todaySchedule(now: Date = Date()) -> WidgetSnapshot? {
-        let pool = words.todayPool(lang: data.effectiveLang, level: data.effectiveLevel, exam: data.effectiveExam)
-        guard !pool.isEmpty else { return nil }
+        let pool = remainingWords()
         let key = scheduleKey
         let interval = TimeInterval(max(data.effectiveRefresh.rawValue, 15) * 60)
-        let known = Set(data.known)
+        guard !pool.isEmpty else {
+            let done = WidgetSnapshot.Entry(word: L10n.text("Tebrikler!"), ipa: nil,
+                                            meaning: L10n.text("Tüm kelimeleri biliyorsun."), level: nil)
+            return WidgetSnapshot(entries: [done], refreshMinutes: data.effectiveRefresh.rawValue,
+                                  languageName: data.effectiveLang.name, scheduleKey: key)
+        }
 
         var current: Word
         var start: Date
@@ -246,13 +255,11 @@ final class AppState {
             current = word
             start = shownAt
         } else {
-            let candidates = pool.filter { !known.contains($0.id) }
-            current = (candidates.isEmpty ? pool : candidates).randomElement()!
+            current = pool.randomElement()!
             start = now
         }
 
-        var upcoming = pool.filter { $0.id != current.id && !known.contains($0.id) }
-        if upcoming.isEmpty { upcoming = pool.filter { $0.id != current.id } }
+        var upcoming = pool.filter { $0.id != current.id }
         var generator = SeededGenerator(seed: Self.stableHash("\(key)|\(Int(start.timeIntervalSince1970))"))
         upcoming.shuffle(using: &generator)
 
@@ -299,7 +306,7 @@ final class AppState {
                   let fireDate = calendar.date(bySettingHour: data.notifyHour, minute: data.notifyMinute, second: 0, of: day),
                   fireDate > now else { continue }
             let word = dailyWord(on: day)
-            let body = word.map { "Günün kelimesi: \($0.term) — \($0.meaning)" } ?? "Bugünün kelimesi seni bekliyor."
+            let body = word.map { L10n.text("Günün kelimesi: %@ — %@", $0.term, $0.meaning) } ?? L10n.text("Bugünün kelimesi seni bekliyor.")
             plan.append(.init(
                 date: calendar.dateComponents([.year, .month, .day, .hour, .minute], from: fireDate),
                 wordId: word?.id,
@@ -309,25 +316,26 @@ final class AppState {
         notifications.scheduleDaily(plan)
     }
 
-    /// Günün kelimesi: tarihe göre belirlenir, günde bir değişir; widget takviminden bağımsızdır.
-    /// Dil/seviye/sınav aynı kaldıkça aynı sırayla ilerler; “Biliyorum” denen kelimeler atlanır.
-    /// Bugünün kelimesi cihazda sabitlenir: gün içinde “Biliyorum” denince değişmez ve bildirimle aynı kalır.
+    private func remainingWords() -> [Word] {
+        let known = Set(data.known)
+        return words.todayPool(lang: data.effectiveLang, level: data.effectiveLevel, exam: data.effectiveExam)
+            .filter { !known.contains($0.id) }
+    }
+
+    /// Günün kelimesi, kullanıcı “Biliyorum” diyene kadar bildirimle aynı kalır.
     func dailyWord(on date: Date) -> Word? {
-        let pool = words.todayPool(lang: data.effectiveLang, level: data.effectiveLevel, exam: data.effectiveExam)
+        var candidates = remainingWords()
+        guard !candidates.isEmpty else { return nil }
         let key = [data.effectiveLang.rawValue, data.effectiveLevel.rawValue, data.effectiveExam?.rawValue ?? "-"].joined(separator: "|")
         let day = DateKey.string(date)
         let isToday = Calendar.current.isDateInToday(date)
         if isToday,
            let pin = UserDefaults.standard.dictionary(forKey: Self.dailyPinKey) as? [String: String],
            pin["day"] == day, pin["key"] == key,
-           let word = pool.first(where: { $0.id == pin["id"] }) {
+           let word = candidates.first(where: { $0.id == pin["id"] }) {
             return word
         }
 
-        let known = Set(data.known)
-        var candidates = pool.filter { !known.contains($0.id) }
-        if candidates.isEmpty { candidates = pool }
-        guard !candidates.isEmpty else { return nil }
         var generator = SeededGenerator(seed: Self.stableHash("daily|\(key)"))
         candidates.shuffle(using: &generator)
         let dayNumber = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
@@ -354,7 +362,7 @@ final class AppState {
             }
         }
         showToast(ToastMessage(
-            title: decision == .known ? "Biliyorum olarak işaretlendi" : "Öğreneceklerim'e eklendi",
+            title: decision == .known ? L10n.text("Biliyorum olarak işaretlendi") : L10n.text("Öğreneceklerim'e eklendi"),
             detail: word.term,
             symbol: decision == .known ? "checkmark.circle" : "book",
             tone: decision == .known ? .mint : .lilac
@@ -367,7 +375,7 @@ final class AppState {
             if wasSaved { data.saved.removeAll { $0 == word.id } } else { data.saved.append(word.id) }
         }
         showToast(ToastMessage(
-            title: wasSaved ? "“\(word.term)” Kelimelerim destesinden çıkarıldı" : "“\(word.term)” Kelimelerim destesine eklendi",
+            title: wasSaved ? L10n.text("“%@” Kelimelerim destesinden çıkarıldı", word.term) : L10n.text("“%@” Kelimelerim destesine eklendi", word.term),
             symbol: "bookmark"
         ))
     }
@@ -384,11 +392,11 @@ enum MainTab: Hashable, CaseIterable {
 
     var title: String {
         switch self {
-        case .today: "Bugün"
-        case .explore: "Keşfet"
-        case .practice: "Pratik"
-        case .widgets: "Widget’lar"
-        case .profile: "Profil"
+        case .today: L10n.text("Bugün")
+        case .explore: L10n.text("Keşfet")
+        case .practice: L10n.text("Pratik")
+        case .widgets: L10n.text("Widget’lar")
+        case .profile: L10n.text("Profil")
         }
     }
 

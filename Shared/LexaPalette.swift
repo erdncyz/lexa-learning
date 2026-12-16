@@ -92,3 +92,52 @@ extension UIColor {
         )
     }
 }
+
+extension LexaColor {
+    static let widgetBackground = LinearGradient(
+        colors: [
+            dynamic(light: 0xFFFFFF, dark: 0x38383A),
+            dynamic(light: 0xEDF3F0, dark: 0x252527)
+        ],
+        startPoint: .top, endPoint: .bottom
+    )
+    static let widgetTerm = dynamic(light: 0x096038, dark: 0x43E475)
+    static let widgetText = dynamic(light: 0x14171C, dark: 0xFFFFFF)
+    static let widgetDetail = dynamic(light: 0x454B53, dark: 0xD1D1D6)
+}
+
+/// Ana ekran widget’ı ve uygulama içindeki önizlemesi.
+struct HomeWidgetWord: View {
+    let term: String
+    let ipa: String?
+    let meaning: String
+    let size: CGFloat
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Text(L10n.text("Günün kelimesi"))
+                .font(.system(size: 12, weight: .medium))
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+            Spacer(minLength: 0)
+            Text(term)
+                .font(.system(size: size, weight: .bold))
+                .foregroundStyle(LexaColor.widgetTerm)
+                .minimumScaleFactor(0.5)
+                .lineLimit(1)
+            if let ipa, !ipa.isEmpty {
+                Text(ipa)
+                    .font(.system(size: 12))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
+            }
+            Text(meaning)
+                .font(.system(size: 14, weight: .medium))
+                .foregroundStyle(LexaColor.widgetText)
+                .lineLimit(2)
+                .minimumScaleFactor(0.8)
+        }
+        .foregroundStyle(LexaColor.widgetDetail)
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}

@@ -43,7 +43,7 @@ private struct AuthFormView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                CircleIconButton(symbol: "chevron.left", label: "Geri", action: onBack)
+                CircleIconButton(symbol: "chevron.left", label: L10n.text("Geri"), action: onBack)
 
                 Image("LexaLogo")
                     .resizable()
@@ -102,25 +102,25 @@ private struct AuthFormView: View {
 
     private var title: String {
         switch screen {
-        case .login: "Tekrar hoş geldin"
-        case .signup(let keep): keep ? "Öğrendiklerini kaybetme" : "LEXA'ya katıl"
-        case .reset: "Şifreni sıfırla"
+        case .login: L10n.text("Tekrar hoş geldin")
+        case .signup(let keep): keep ? L10n.text("Öğrendiklerini kaybetme") : L10n.text("LEXA'ya katıl")
+        case .reset: L10n.text("Şifreni sıfırla")
         }
     }
 
     private var lead: String {
         switch screen {
-        case .login: "Kaldığın yerden öğrenmeye devam et."
-        case .signup(let keep): keep ? "Hesap oluşturarak öğrenme ilerlemeni koru." : "Kelimelerle öğrenme yolculuğuna başla."
-        case .reset: "Hesabının e-posta adresini yaz."
+        case .login: L10n.text("Kaldığın yerden öğrenmeye devam et.")
+        case .signup(let keep): keep ? L10n.text("Hesap oluşturarak öğrenme ilerlemeni koru.") : L10n.text("Kelimelerle öğrenme yolculuğuna başla.")
+        case .reset: L10n.text("Hesabının e-posta adresini yaz.")
         }
     }
 
     private var submitTitle: String {
         switch screen {
-        case .login: "Giriş Yap"
-        case .signup: "Hesap Oluştur"
-        case .reset: "Sıfırlama Bağlantısı Gönder"
+        case .login: L10n.text("Giriş Yap")
+        case .signup: L10n.text("Hesap Oluştur")
+        case .reset: L10n.text("Sıfırlama Bağlantısı Gönder")
         }
     }
 
@@ -128,21 +128,21 @@ private struct AuthFormView: View {
     private var fields: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.m) {
             if case .signup = screen {
-                AuthTextField(label: "Ad Soyad", text: $viewModel.name, error: viewModel.error(for: .name, screen: screen),
+                AuthTextField(label: L10n.text("Ad Soyad"), text: $viewModel.name, error: viewModel.error(for: .name, screen: screen),
                               content: .name, focus: $focus, field: .name) { viewModel.touched.insert(.name) }
             }
-            AuthTextField(label: "E-posta adresi", text: $viewModel.email, error: viewModel.error(for: .email, screen: screen),
+            AuthTextField(label: L10n.text("E-posta adresi"), text: $viewModel.email, error: viewModel.error(for: .email, screen: screen),
                           content: .emailAddress, keyboard: .emailAddress, focus: $focus, field: .email) { viewModel.touched.insert(.email) }
             if screen != .reset {
-                AuthTextField(label: "Şifre", text: $viewModel.password, error: viewModel.error(for: .password, screen: screen),
+                AuthTextField(label: L10n.text("Şifre"), text: $viewModel.password, error: viewModel.error(for: .password, screen: screen),
                               content: screen == .login ? .password : .newPassword, secure: true, focus: $focus, field: .password) { viewModel.touched.insert(.password) }
             }
             if case .signup = screen {
-                AuthTextField(label: "Şifre tekrar", text: $viewModel.password2, error: viewModel.error(for: .password2, screen: screen),
+                AuthTextField(label: L10n.text("Şifre tekrar"), text: $viewModel.password2, error: viewModel.error(for: .password2, screen: screen),
                               content: .newPassword, secure: true, focus: $focus, field: .password2) { viewModel.touched.insert(.password2) }
             }
             if screen == .login {
-                Button("Şifremi Unuttum") { navigate(.reset) }
+                Button(L10n.text("Şifremi Unuttum")) { navigate(.reset) }
                     .font(LexaFont.ui(15, weight: .semibold))
                     .foregroundStyle(LexaColor.ink)
                     .frame(maxWidth: .infinity, alignment: .trailing)
@@ -153,7 +153,7 @@ private struct AuthFormView: View {
     private var orDivider: some View {
         HStack(spacing: LexaSpacing.s) {
             Rectangle().fill(LexaColor.line.opacity(0.6)).frame(height: 1)
-            Text("veya").font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+            Text(L10n.text("veya")).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
             Rectangle().fill(LexaColor.line.opacity(0.6)).frame(height: 1)
         }
         .accessibilityHidden(true)
@@ -164,15 +164,15 @@ private struct AuthFormView: View {
         switch screen {
         case .login:
             HStack(spacing: 4) {
-                Text("Hesabın yok mu?").foregroundStyle(LexaColor.ink2)
-                Button("Hesap Oluştur") { navigate(.signup(keepProgress: false)) }.fontWeight(.semibold).foregroundStyle(LexaColor.accent)
+                Text(L10n.text("Hesabın yok mu?")).foregroundStyle(LexaColor.ink2)
+                Button(L10n.text("Hesap Oluştur")) { navigate(.signup(keepProgress: false)) }.fontWeight(.semibold).foregroundStyle(LexaColor.accent)
             }
             .font(LexaFont.ui(15))
             .frame(maxWidth: .infinity)
         case .signup:
             HStack(spacing: 4) {
-                Text("Zaten hesabın var mı?").foregroundStyle(LexaColor.ink2)
-                Button("Giriş Yap") { navigate(.login) }.fontWeight(.semibold).foregroundStyle(LexaColor.accent)
+                Text(L10n.text("Zaten hesabın var mı?")).foregroundStyle(LexaColor.ink2)
+                Button(L10n.text("Giriş Yap")) { navigate(.login) }.fontWeight(.semibold).foregroundStyle(LexaColor.accent)
             }
             .font(LexaFont.ui(15))
             .frame(maxWidth: .infinity)
@@ -229,7 +229,7 @@ struct AuthTextField: View {
                     Button { reveal.toggle() } label: {
                         Image(systemName: reveal ? "eye.slash" : "eye").foregroundStyle(LexaColor.ink2)
                     }
-                    .accessibilityLabel(reveal ? "Şifreyi gizle" : "Şifreyi göster")
+                    .accessibilityLabel(reveal ? L10n.text("Şifreyi gizle") : L10n.text("Şifreyi göster"))
                 }
             }
             .padding(.horizontal, 14)
@@ -267,7 +267,7 @@ struct SocialButtonStyle: ButtonStyle {
 
 /// "Apple ile devam et" — uygulama tasarımında; her istekte yeni nonce üretir.
 struct AppleSignInButton: View {
-    var title = "Apple ile devam et"
+    var title = L10n.text("Apple ile devam et")
     var isDisabled = false
     let onCompletion: (Result<ASAuthorization, Error>, AppleNonce) -> Void
 
@@ -295,7 +295,7 @@ struct AppleSignInButton: View {
 
 /// "Google ile devam et" — uygulama tasarımında, resmi renkli G logosuyla.
 struct GoogleButton: View {
-    var title = "Google ile devam et"
+    var title = L10n.text("Google ile devam et")
     var isDisabled = false
     let action: () -> Void
 

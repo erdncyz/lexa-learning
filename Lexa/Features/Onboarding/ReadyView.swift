@@ -9,7 +9,7 @@ struct ReadyView: View {
     var body: some View {
         VStack(spacing: LexaSpacing.l) {
             HStack {
-                CircleIconButton(symbol: "chevron.left", label: "Geri") { app.startOnboarding() }
+                CircleIconButton(symbol: "chevron.left", label: L10n.text("Geri")) { app.startOnboarding() }
                 Spacer()
             }
             Spacer()
@@ -21,20 +21,20 @@ struct ReadyView: View {
                 .scaleEffect(appeared ? 1 : 0.6)
                 .opacity(appeared ? 1 : 0)
             VStack(spacing: 8) {
-                Text("LEXA hazır!").font(LexaFont.ui(32, weight: .bold)).foregroundStyle(LexaColor.ink)
-                Text("Öğrenme yolculuğun başlıyor. Yeni kelimeler keşfetmeye hazırsın!")
+                Text(L10n.text("LEXA hazır!")).font(LexaFont.ui(32, weight: .bold)).foregroundStyle(LexaColor.ink)
+                Text(L10n.text("Öğrenme yolculuğun başlıyor. Yeni kelimeler keşfetmeye hazırsın!"))
                     .font(LexaFont.ui(16)).foregroundStyle(LexaColor.ink2)
                     .multilineTextAlignment(.center)
             }
             Spacer()
             VStack(spacing: LexaSpacing.s) {
-                Button("Hesap Oluştur") { authScreen = .signup(keepProgress: true) }
+                Button(L10n.text("Hesap Oluştur")) { authScreen = .signup(keepProgress: true) }
                     .buttonStyle(.lexaPrimary)
-                Button("Misafir Olarak Devam Et") { app.completeOnboarding() }
+                Button(L10n.text("Misafir Olarak Devam Et")) { app.completeOnboarding() }
                     .buttonStyle(LexaButtonStyle(kind: .ghost))
                 HStack(spacing: 4) {
-                    Text("Zaten hesabın var mı?").foregroundStyle(LexaColor.ink2)
-                    Button("Giriş Yap") { authScreen = .login }.fontWeight(.semibold).foregroundStyle(LexaColor.accent)
+                    Text(L10n.text("Zaten hesabın var mı?")).foregroundStyle(LexaColor.ink2)
+                    Button(L10n.text("Giriş Yap")) { authScreen = .login }.fontWeight(.semibold).foregroundStyle(LexaColor.accent)
                 }
                 .font(LexaFont.ui(14))
             }

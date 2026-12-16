@@ -31,10 +31,10 @@ struct PreferenceSheet: View {
 
     private var title: String {
         switch sheet {
-        case .language: "Öğrenme Dili"
-        case .level: "Kelime Seviyesi"
-        case .frequency: "Kelime Değişim Sıklığı"
-        case .goal: "Öğrenme Amacı"
+        case .language: L10n.text("Öğrenme Dili")
+        case .level: L10n.text("Kelime Seviyesi")
+        case .frequency: L10n.text("Kelime Değişim Sıklığı")
+        case .goal: L10n.text("Öğrenme Amacı")
         }
     }
 
@@ -53,11 +53,11 @@ struct PreferenceSheet: View {
                 ChoiceCard(title: option.name, subtitle: option.subtitle, symbol: option.symbol, iconTint: option.tint,
                            isSelected: viewModel.refresh == option) { viewModel.setRefresh(option) }
             }
-            Label("iOS, pil durumuna göre widget yenilemesini biraz geciktirebilir.", systemImage: "info.circle")
+            Label(L10n.text("iOS, pil durumuna göre widget yenilemesini biraz geciktirebilir."), systemImage: "info.circle")
                 .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
         case .goal:
             GoalPicker(language: viewModel.language, goal: $goalDraft, exam: $examDraft)
-            Button("Kaydet") {
+            Button(L10n.text("Kaydet")) {
                 if let goalDraft { viewModel.setGoal(goalDraft, exam: examDraft) }
             }
             .buttonStyle(.lexaPrimary)
@@ -121,9 +121,9 @@ struct GoalPicker: View {
 
     private var examPanel: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.s) {
-            Text("Hangi sınava hazırlanıyorsun?").font(LexaFont.ui(15, weight: .semibold)).foregroundStyle(LexaColor.ink)
+            Text(L10n.text("Hangi sınava hazırlanıyorsun?")).font(LexaFont.ui(15, weight: .semibold)).foregroundStyle(LexaColor.ink)
             if exam == nil {
-                Text("Devam etmek için bir sınav seç.").font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
+                Text(L10n.text("Devam etmek için bir sınav seç.")).font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
             }
             // Alt alta: “YDS / YÖKDİL” gibi uzun adlar dar sütunlara sığmaz.
             VStack(spacing: LexaSpacing.s) {

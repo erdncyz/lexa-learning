@@ -8,6 +8,10 @@ struct TodayView: View {
         _viewModel = State(initialValue: TodayViewModel(app: app))
     }
 
+    private func decide(_ decision: TodayViewModel.Decision) {
+        withAnimation(LexaMotion.base) { viewModel.decide(decision) }
+    }
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
@@ -15,12 +19,14 @@ struct TodayView: View {
                 if let word = viewModel.word {
                     WordCard(word: word, isSaved: viewModel.isSaved, status: viewModel.status,
                              onSave: viewModel.toggleSave, onSpeak: viewModel.speak,
-                             onSwipe: { viewModel.decide($0) })
-                    DecisionButtons(status: viewModel.status) { viewModel.decide($0) }
+                             onSwipe: decide)
+                        .id(word.id)
+                        .transition(.opacity)
+                    DecisionButtons(status: viewModel.status, decide: decide)
                 } else {
                     EmptyStateCard(
-                        title: "Bugünlük kelimeler bitti",
-                        message: "Seviyendeki tüm kelimelere karar verdin. Seviyeni Profil’den değiştirebilirsin."
+                        title: L10n.text("Tüm kelimeleri biliyorsun."),
+                        message: L10n.text("Tekrar etmek için Bildiklerim’den kelime çıkarabilir veya Profil’den seviyeni değiştirebilirsin.")
                     )
                 }
                 WidgetSetupLink(action: viewModel.openWidgets)
@@ -53,7 +59,7 @@ struct TodayView: View {
                 .padding(.horizontal, 12).padding(.vertical, 6)
                 .background(Capsule().fill(LexaColor.glass.opacity(0.65)))
             }
-            ScreenTitle(title: "Bugün")
+            ScreenTitle(title: L10n.text("Bugün"))
         }
     }
 }
@@ -62,7 +68,7 @@ struct TodayView: View {
 struct WordCard: View {
     let word: Word
     /// Kartın üst etiketi: Bugün'de widget kelimesi, Pratik'te günün kelimesi.
-    var label = "WIDGET KELİMEN"
+    var label = L10n.text("WIDGET KELİMEN")
     let isSaved: Bool
     let status: TodayViewModel.Decision?
     let onSave: () -> Void
@@ -79,10 +85,10 @@ struct WordCard: View {
                     .tracking(1.2)
                     .foregroundStyle(LexaColor.accent)
                 Spacer()
-                CircleIconButton(symbol: "bookmark", label: isSaved ? "Kelimelerim destesinden çıkar" : "Kelimelerim destesine kaydet", isOn: isSaved, action: onSave)
+                CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("Kelimelerim destesinden çıkar") : L10n.text("Kelimelerim destesine kaydet"), isOn: isSaved, action: onSave)
             }
             if let pos = word.pos {
-                Text(pos).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+                Text(L10n.text(pos)).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
             }
             Button(action: onSpeak) {
                 HStack(alignment: .firstTextBaseline, spacing: 10) {
@@ -97,7 +103,7 @@ struct WordCard: View {
                 }
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("\(word.term), dinle")
+            .accessibilityLabel(L10n.text("%@, dinle", word.term))
 
             if let ipa = word.ipa {
                 Text(ipa).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
@@ -132,14 +138,14 @@ struct WordCard: View {
                 }
         )
         .accessibilityElement(children: .contain)
-        .accessibilityAction(named: "Biliyorum") { onSwipe(.known) }
-        .accessibilityAction(named: "Öğreneceğim") { onSwipe(.learn) }
+        .accessibilityAction(named: L10n.text("Biliyorum")) { onSwipe(.known) }
+        .accessibilityAction(named: L10n.text("Öğreneceğim")) { onSwipe(.learn) }
     }
 
     @ViewBuilder
     private var stamp: some View {
         if abs(drag) > 40 {
-            Text(drag > 0 ? "Biliyorum" : "Öğreneceğim")
+            Text(drag > 0 ? L10n.text("Biliyorum") : L10n.text("Öğreneceğim"))
                 .font(LexaFont.ui(15, weight: .bold))
                 .foregroundStyle(LexaColor.accent)
                 .padding(.horizontal, 14).padding(.vertical, 6)
@@ -156,8 +162,8 @@ struct DecisionButtons: View {
 
     var body: some View {
         HStack(spacing: LexaSpacing.m) {
-            button(.learn, title: "Öğreneceğim", symbol: "book", tint: LexaColor.lavender)
-            button(.known, title: "Biliyorum", symbol: "checkmark.circle", tint: LexaColor.mint)
+            button(.learn, title: L10n.text("Öğreneceğim"), symbol: "book", tint: LexaColor.lavender)
+            button(.known, title: L10n.text("Biliyorum"), symbol: "checkmark.circle", tint: LexaColor.mint)
         }
     }
 
@@ -191,8 +197,8 @@ struct WidgetSetupLink: View {
                     .frame(width: 40, height: 40)
                     .background(RoundedRectangle(cornerRadius: 12).fill(LexaColor.glass.opacity(0.7)))
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Widget'ını kur").font(LexaFont.ui(16, weight: .semibold)).foregroundStyle(LexaColor.ink)
-                    Text("Kelimeleri kilit ekranında ve ana ekranda gör.").font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+                    Text(L10n.text("Widget'ını kur")).font(LexaFont.ui(16, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                    Text(L10n.text("Kelimeleri kilit ekranında ve ana ekranda gör.")).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
                 }
                 .multilineTextAlignment(.leading)
                 Spacer(minLength: 0)

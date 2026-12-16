@@ -1,0 +1,5 @@
+/* Diğer metinlerde Türkçe anahtar doğrudan gösterilir. */
+"Bildirim açık" = "Açık";
+"quiz.question.prefix" = "";
+"word.singular" = "1 kelime";
+"flashcard.singular" = "1 kelime kartı";

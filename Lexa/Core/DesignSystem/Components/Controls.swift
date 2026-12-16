@@ -165,8 +165,8 @@ struct StepProgressBar: View {
         .frame(height: 5)
         .animation(LexaMotion.base, value: value)
         .accessibilityElement()
-        .accessibilityLabel("İlerleme")
-        .accessibilityValue("Yüzde \(Int(value * 100))")
+        .accessibilityLabel(L10n.text("İlerleme"))
+        .accessibilityValue(L10n.text("Yüzde %@", "\(Int(value * 100))"))
     }
 }
 

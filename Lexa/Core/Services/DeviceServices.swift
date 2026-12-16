@@ -10,6 +10,16 @@ final class SpeechService {
 
     func speak(_ text: String, lang: LearningLanguage, rate: Float = 0.45) {
         synthesizer.stopSpeaking(at: .immediate)
+        // Sessiz modda da telaffuzu çal, arka plandaki müziği kesme.
+        let session = AVAudioSession.sharedInstance()
+        do {
+            try session.setCategory(.playback, options: .mixWithOthers)
+            try session.setActive(true)
+        } catch {
+            // Oturum ayarlanamazsa mevcut ses ayarlarıyla yine de dene.
+            NSLog("Seslendirme oturumu ayarlanamadı: %@", error.localizedDescription)
+        }
+
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: lang.speechCode)
         utterance.rate = rate

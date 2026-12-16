@@ -24,9 +24,9 @@ final class PreferencesViewModel {
     var exam: Exam? { app.data.exam }
 
     var goalLabel: String {
-        guard let goal else { return "Seçilmedi" }
+        guard let goal else { return L10n.text("Seçilmedi") }
         if goal == .exam, let exam { return exam.name }
-        return goal == .dailyConversation ? "Günlük konuşma" : goal == .vocabularyGrowth ? "Kelime dağarcığı" : goal.name
+        return goal == .dailyConversation ? L10n.text("Günlük konuşma") : goal == .vocabularyGrowth ? L10n.text("Kelime dağarcığı") : goal.name
     }
 
     func setLanguage(_ lang: LearningLanguage) {

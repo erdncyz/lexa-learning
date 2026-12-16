@@ -29,27 +29,27 @@ struct QuizSessionView: View {
         .animation(LexaMotion.base, value: session.index)
         .animation(LexaMotion.base, value: session.finished)
         .confirmationDialog(leaveTitle, isPresented: $confirmLeave, titleVisibility: .visible) {
-            Button("Çık", role: .destructive) { dismiss() }
-            Button("Devam et", role: .cancel) {}
+            Button(L10n.text("Çık"), role: .destructive) { dismiss() }
+            Button(L10n.text("Devam et"), role: .cancel) {}
         } message: {
-            Text("İlerlemen kaydedilmeyecek.")
+            Text(L10n.text("İlerlemen kaydedilmeyecek."))
         }
     }
 
     private var title: String {
         switch session.kind {
-        case .daily: "Günlük Pratik"
-        case .drill(let step): "Alıştırma \(step + 1)"
+        case .daily: L10n.text("Günlük Pratik")
+        case .drill(let step): L10n.text("Alıştırma %@", "\(step + 1)")
         }
     }
 
     private var leaveTitle: String {
-        session.kind == .daily ? "Pratikten çıkmak istiyor musun?" : "Alıştırmadan çıkmak istiyor musun?"
+        session.kind == .daily ? L10n.text("Pratikten çıkmak istiyor musun?") : L10n.text("Alıştırmadan çıkmak istiyor musun?")
     }
 
     private var header: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.m) {
-            CircleIconButton(symbol: "chevron.left", label: "Geri") {
+            CircleIconButton(symbol: "chevron.left", label: L10n.text("Geri")) {
                 if session.finished || (session.index == 0 && !session.canAdvance) {
                     dismiss()
                 } else {
@@ -95,11 +95,11 @@ struct QuizSessionView: View {
     private var resultButtons: some View {
         switch session.kind {
         case .daily:
-            Button("Pratik Sayfasına Dön") { dismiss() }.buttonStyle(.lexaPrimary)
+            Button(L10n.text("Pratik Sayfasına Dön")) { dismiss() }.buttonStyle(.lexaPrimary)
         case .drill(let step):
             if session.passed {
                 if practice.canContinue(after: step) {
-                    Button("\(step + 2). Adıma Geç") {
+                    Button(L10n.text("%@. Adıma Geç", "\(step + 2)")) {
                         dismiss()
                         Task { @MainActor in
                             try? await Task.sleep(for: .milliseconds(450))
@@ -107,12 +107,12 @@ struct QuizSessionView: View {
                         }
                     }
                     .buttonStyle(.lexaPrimary)
-                    Button("Alıştırmalara Dön") { dismiss() }.buttonStyle(.lexaSecondary)
+                    Button(L10n.text("Alıştırmalara Dön")) { dismiss() }.buttonStyle(.lexaSecondary)
                 } else {
-                    Button("Alıştırmalara Dön") { dismiss() }.buttonStyle(.lexaPrimary)
+                    Button(L10n.text("Alıştırmalara Dön")) { dismiss() }.buttonStyle(.lexaPrimary)
                 }
             } else {
-                Button("Tekrar Dene") {
+                Button(L10n.text("Tekrar Dene")) {
                     dismiss()
                     Task { @MainActor in
                         try? await Task.sleep(for: .milliseconds(450))
@@ -120,7 +120,7 @@ struct QuizSessionView: View {
                     }
                 }
                 .buttonStyle(.lexaPrimary)
-                Button("Alıştırmalara Dön") { dismiss() }.buttonStyle(.lexaSecondary)
+                Button(L10n.text("Alıştırmalara Dön")) { dismiss() }.buttonStyle(.lexaSecondary)
             }
         }
     }
@@ -135,7 +135,7 @@ private struct QuizProgress: View {
     var body: some View {
         VStack(spacing: LexaSpacing.s) {
             HStack {
-                Text("Soru \(session.index + 1) / \(session.total)")
+                Text(L10n.text("Soru %@ / %@", "\(session.index + 1)", "\(session.total)"))
                     .font(LexaFont.ui(15, weight: .semibold))
                     .foregroundStyle(LexaColor.ink)
                 Spacer()
@@ -172,7 +172,7 @@ private struct MultipleChoiceView: View {
             }
             .buttonStyle(.plain)
             .disabled(!question.speakable)
-            .accessibilityLabel("\(question.prompt)\(question.speakable ? ", dinlemek için dokun" : "")")
+            .accessibilityLabel(question.prompt + (question.speakable ? L10n.text(", dinlemek için dokun") : ""))
 
             ForEach(Array(question.options.enumerated()), id: \.element) { index, option in
                 QuizOptionButton(label: option, state: optionState(index: index, option: option)) {
@@ -182,7 +182,7 @@ private struct MultipleChoiceView: View {
 
             if session.picked != nil {
                 let ok = session.isPickedCorrect()
-                Label(ok ? "Harika, doğru cevap!" : "Bir dahaki sefere!", systemImage: ok ? "checkmark" : "xmark")
+                Label(ok ? L10n.text("Harika, doğru cevap!") : L10n.text("Bir dahaki sefere!"), systemImage: ok ? "checkmark" : "xmark")
                     .font(LexaFont.ui(15, weight: .semibold))
                     .foregroundStyle(ok ? LexaColor.accent : LexaColor.danger)
                     .frame(maxWidth: .infinity)
@@ -234,7 +234,7 @@ struct QuizOptionButton: View {
         .buttonStyle(PressableStyle())
         .disabled(state != .idle)
         .opacity(state == .dimmed ? 0.6 : 1)
-        .accessibilityValue(state == .correct ? "doğru cevap" : state == .wrong ? "yanlış" : "")
+        .accessibilityValue(state == .correct ? L10n.text("doğru cevap") : state == .wrong ? L10n.text("yanlış") : "")
     }
 
     private var fill: Color {
@@ -269,15 +269,15 @@ private struct MatchView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.l) {
             VStack(alignment: .leading, spacing: 4) {
-                Text("Kelimeyi anlamıyla eşleştir")
+                Text(L10n.text("Kelimeyi anlamıyla eşleştir"))
                     .font(LexaFont.ui(19, weight: .semibold))
                     .foregroundStyle(LexaColor.ink)
-                Text("Önce kelimeyi, sonra anlamı seç.")
+                Text(L10n.text("Önce kelimeyi, sonra anlamı seç."))
                     .font(LexaFont.ui(15))
                     .foregroundStyle(LexaColor.ink2)
             }
             HStack(alignment: .top, spacing: LexaSpacing.m) {
-                column(title: "Kelime") {
+                column(title: L10n.text("Kelime")) {
                     ForEach(question.pairs.indices, id: \.self) { i in
                         MatchChip(
                             label: question.pairs[i].0,
@@ -288,7 +288,7 @@ private struct MatchView: View {
                         ) { session.selectWord(i) }
                     }
                 }
-                column(title: "Anlam") {
+                column(title: L10n.text("Anlam")) {
                     ForEach(question.meaningOrder.indices, id: \.self) { position in
                         let pairIndex = question.meaningOrder[position]
                         MatchChip(
@@ -387,20 +387,20 @@ private struct QuizResultView: View {
                 .foregroundStyle(LexaColor.ink)
 
             if session.kind == .daily {
-                Text("Bugün de kelimelerini pekiştirdin.")
+                Text(L10n.text("Bugün de kelimelerini pekiştirdin."))
                     .font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
                 HStack(spacing: LexaSpacing.m) {
-                    StatBox(value: "\(session.total)", caption: "soru tamamlandı", tint: LexaColor.mint)
-                    StatBox(value: "\(session.correct)", caption: "doğru cevap", tint: LexaColor.lavender)
+                    StatBox(value: "\(session.total)", caption: L10n.text("soru tamamlandı"), tint: LexaColor.mint)
+                    StatBox(value: "\(session.correct)", caption: L10n.text("doğru cevap"), tint: LexaColor.lavender)
                 }
                 StreakBadge(days: streak)
             } else {
                 let wrong = session.total - session.correct
                 let rate = session.total == 0 ? 0 : Int((Double(session.correct) / Double(session.total) * 100).rounded())
                 HStack(spacing: LexaSpacing.s) {
-                    StatBox(value: "\(session.correct)", caption: "doğru cevap", tint: LexaColor.mint)
-                    StatBox(value: "\(wrong)", caption: "yanlış cevap", tint: LexaColor.pink)
-                    StatBox(value: "%\(rate)", caption: "başarı oranı", tint: LexaColor.lavender)
+                    StatBox(value: "\(session.correct)", caption: L10n.text("doğru cevap"), tint: LexaColor.mint)
+                    StatBox(value: "\(wrong)", caption: L10n.text("yanlış cevap"), tint: LexaColor.pink)
+                    StatBox(value: L10n.percent(rate), caption: L10n.text("başarı oranı"), tint: LexaColor.lavender)
                 }
                 Text(cheer)
                     .font(LexaFont.ui(15, weight: .medium))
@@ -413,14 +413,14 @@ private struct QuizResultView: View {
 
     private var title: String {
         switch session.kind {
-        case .daily: "Günlük pratiğini tamamladın!"
-        case .drill(let step): session.passed ? "Alıştırma \(step + 1) Tamamlandı!" : "Çok Yaklaştın!"
+        case .daily: L10n.text("Günlük pratiğini tamamladın!")
+        case .drill(let step): session.passed ? L10n.text("Alıştırma %@ Tamamlandı!", "\(step + 1)") : L10n.text("Çok Yaklaştın!")
         }
     }
 
     private var cheer: String {
-        if session.passed { return "Harika! Bir sonraki adımın kilidi açıldı." }
+        if session.passed { return L10n.text("Harika! Bir sonraki adımın kilidi açıldı.") }
         let need = QuizSessionViewModel.drillPassMark - session.correct
-        return "Geçmek için \(need) doğru daha gerekiyor. Tekrar dene!"
+        return L10n.text("Geçmek için %@ doğru daha gerekiyor. Tekrar dene!", "\(need)")
     }
 }
