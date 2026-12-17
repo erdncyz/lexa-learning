@@ -1,0 +1,802 @@
+[
+  {
+    "term": "a base de",
+    "meaning": "ile, sayesinde, -den yapılmış",
+    "pos": "ifade",
+    "ipa": "/a ˈbase ðe/",
+    "example": "Aprobó el examen a base de estudiar muchas horas cada día.",
+    "exampleTr": "Her gün saatlerce çalışarak sınavı geçti.",
+    "usage": "Tekrarlanan çabayla elde edilen bir sonucu veya bir ürünün ana malzemesini belirtmek için mastar ya da isimle kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "a costa de",
+    "meaning": "pahasına, sırtından",
+    "pos": "ifade",
+    "ipa": "/a ˈkosta ðe/",
+    "example": "Consiguió el ascenso a costa de su vida personal.",
+    "exampleTr": "Terfiyi özel hayatı pahasına elde etti.",
+    "usage": "Bir kazanımın başka bir şeyden fedakârlık edilerek ya da birinin zararına elde edildiğini anlatır.",
+    "topics": ["is", "gunluk"]
+  },
+  {
+    "term": "a efectos de",
+    "meaning": "amacıyla, bakımından",
+    "pos": "ifade",
+    "ipa": "/a eˈfektos ðe/",
+    "example": "A efectos fiscales, este dinero se considera un ingreso.",
+    "exampleTr": "Vergi bakımından bu para bir gelir olarak kabul edilir.",
+    "usage": "Resmî, hukuki ve idari metinlerde bir kuralın hangi amaç veya kapsamda geçerli olduğunu belirtir.",
+    "topics": ["is", "akademik"]
+  },
+  {
+    "term": "a fin de cuentas",
+    "meaning": "sonuç olarak, nihayetinde",
+    "pos": "ifade",
+    "ipa": "/a ˈfin de ˈkwentas/",
+    "example": "A fin de cuentas, lo importante es que todos estamos bien.",
+    "exampleTr": "Nihayetinde önemli olan hepimizin iyi olması.",
+    "usage": "Bir tartışmayı veya düşünceyi özetleyip temel sonuca bağlamak için cümle başında ya da ortasında kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "a fin de que",
+    "meaning": "-mesi için, -sin diye",
+    "pos": "ifade",
+    "ipa": "/a ˈfin de ke/",
+    "example": "Hablaré despacio a fin de que todos me entiendan.",
+    "exampleTr": "Herkes beni anlasın diye yavaş konuşacağım.",
+    "usage": "Amaç bildiren resmî bir bağlaçtır ve kendisinden sonra her zaman dilek kipi (subjuntivo) alır.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "a juicio de",
+    "meaning": "-e göre, -in kanaatince",
+    "pos": "ifade",
+    "ipa": "/a ˈxwiθjo ðe/",
+    "example": "A juicio de los expertos, la medida llega demasiado tarde.",
+    "exampleTr": "Uzmanlara göre önlem çok geç geliyor.",
+    "usage": "Bir kişinin veya grubun değerlendirmesini aktarmak için özellikle yazılı ve akademik dilde kullanılır.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "a la larga",
+    "meaning": "uzun vadede, eninde sonunda",
+    "pos": "ifade",
+    "ipa": "/a la ˈlaɾɣa/",
+    "example": "Invertir en formación siempre resulta rentable a la larga.",
+    "exampleTr": "Eğitime yatırım yapmak uzun vadede her zaman kârlı olur.",
+    "usage": "Bir durumun hemen değil, zaman içinde ortaya çıkacak sonucunu vurgulamak için kullanılır.",
+    "topics": ["zaman", "is"]
+  },
+  {
+    "term": "a la par",
+    "meaning": "aynı anda, eşit şekilde",
+    "pos": "ifade",
+    "ipa": "/a la ˈpaɾ/",
+    "example": "La tecnología avanza a la par que las necesidades de la sociedad.",
+    "exampleTr": "Teknoloji toplumun ihtiyaçlarıyla aynı hızda ilerliyor.",
+    "usage": "İki sürecin paralel ve eş zamanlı ilerlediğini belirtmek için genellikle “a la par que” biçiminde kullanılır.",
+    "topics": ["akademik", "zaman"]
+  },
+  {
+    "term": "a menos que",
+    "meaning": "-medikçe, -mediği takdirde",
+    "pos": "ifade",
+    "ipa": "/a ˈmenos ke/",
+    "example": "No lo sabrás a menos que se lo preguntes directamente.",
+    "exampleTr": "Ona doğrudan sormadıkça bunu öğrenemezsin.",
+    "usage": "Olumsuz koşul bildiren bir bağlaçtır ve ardından mutlaka dilek kipi (subjuntivo) gerektirir.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "a mi juicio",
+    "meaning": "bence, kanaatimce",
+    "pos": "ifade",
+    "ipa": "/a mi ˈxwiθjo/",
+    "example": "A mi juicio, la propuesta tiene más ventajas que inconvenientes.",
+    "exampleTr": "Kanaatimce önerinin dezavantajlarından çok avantajı var.",
+    "usage": "Kişisel görüşü ölçülü ve resmî bir tonda ifade etmek için cümle başında sıkça kullanılır.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "a mi modo de ver",
+    "meaning": "benim görüşüme göre",
+    "pos": "ifade",
+    "ipa": "/a mi ˈmoðo ðe ˈβeɾ/",
+    "example": "A mi modo de ver, el problema es la falta de comunicación.",
+    "exampleTr": "Benim görüşüme göre sorun iletişim eksikliği.",
+    "usage": "Bir konudaki kişisel bakış açısını nazik ve açıklayıcı bir biçimde sunmak için kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "a su vez",
+    "meaning": "kendi payına, bu da, aynı zamanda",
+    "pos": "ifade",
+    "ipa": "/a su ˈβeθ/",
+    "example": "La crisis provocó despidos, que a su vez redujeron el consumo.",
+    "exampleTr": "Kriz işten çıkarmalara yol açtı, bu da tüketimi azalttı.",
+    "usage": "Zincirleme bir etkiyi veya bir öğenin karşılık olarak yaptığı eylemi bağlamak için kullanılır.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "a toda costa",
+    "meaning": "ne pahasına olursa olsun",
+    "pos": "ifade",
+    "ipa": "/a ˈtoða ˈkosta/",
+    "example": "El equipo quiere evitar el descenso a toda costa.",
+    "exampleTr": "Takım ne pahasına olursa olsun küme düşmeyi önlemek istiyor.",
+    "usage": "Bir hedefe ulaşma ya da bir şeyden kaçınma konusundaki kesin kararlılığı vurgular.",
+    "topics": ["gunluk", "spor"]
+  },
+  {
+    "term": "acaso",
+    "meaning": "yoksa, belki",
+    "pos": "zarf",
+    "ipa": "/aˈkaso/",
+    "example": "¿Acaso crees que no me he dado cuenta de lo que pasa?",
+    "exampleTr": "Yoksa neler olduğunu fark etmediğimi mi sanıyorsun?",
+    "usage": "Soru cümlelerinde şaşkınlık veya sitem içeren retorik sorular kurmak için, düz cümlelerde ise “belki” anlamında kullanılır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "la administración pública",
+    "meaning": "kamu yönetimi",
+    "pos": "isim",
+    "ipa": "/la aðministɾaˈθjon ˈpuβlika/",
+    "example": "La administración pública está modernizando sus servicios digitales.",
+    "exampleTr": "Kamu yönetimi dijital hizmetlerini modernleştiriyor.",
+    "usage": "Dişil bir isim tamlamasıdır; devlet kurumlarının yürüttüğü idari hizmetleri ifade eder.",
+    "topics": ["is", "akademik"]
+  },
+  {
+    "term": "ahora bien",
+    "meaning": "ancak, bununla birlikte",
+    "pos": "ifade",
+    "ipa": "/aˈoɾa ˈβjen/",
+    "example": "Puedes salir esta noche; ahora bien, vuelve antes de las doce.",
+    "exampleTr": "Bu akşam dışarı çıkabilirsin; ancak saat on ikiden önce dön.",
+    "usage": "Önceki ifadeyi kabul edip ardından önemli bir şart veya karşıtlık eklemek için kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "al fin y al cabo",
+    "meaning": "sonuçta, ne de olsa",
+    "pos": "ifade",
+    "ipa": "/al ˈfin j al ˈkaβo/",
+    "example": "No te enfades con él; al fin y al cabo, es tu hermano.",
+    "exampleTr": "Ona kızma; ne de olsa o senin kardeşin.",
+    "usage": "Konuşmada belirleyici bir gerekçeyi hatırlatmak veya konuyu özetlemek için sıkça kullanılır.",
+    "topics": ["gunluk", "aile"]
+  },
+  {
+    "term": "el asesinato",
+    "meaning": "cinayet, suikast",
+    "pos": "isim",
+    "ipa": "/el asesiˈnato/",
+    "example": "La policía todavía no ha resuelto el asesinato del empresario.",
+    "exampleTr": "Polis iş insanının öldürülmesini hâlâ çözemedi.",
+    "usage": "Eril bir isimdir; çoğulu “los asesinatos” biçimindedir ve haber dilinde sıkça geçer.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "así pues",
+    "meaning": "böylece, bu durumda",
+    "pos": "ifade",
+    "ipa": "/aˈsi ˈpwes/",
+    "example": "Todos estamos de acuerdo; así pues, podemos empezar.",
+    "exampleTr": "Hepimiz hemfikiriz; bu durumda başlayabiliriz.",
+    "usage": "Önceki yargıdan mantıksal bir sonuç çıkarmak için kullanılan resmî bir geçiş ifadesidir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "asimismo",
+    "meaning": "aynı şekilde, ayrıca",
+    "pos": "zarf",
+    "ipa": "/asiˈmizmo/",
+    "example": "El alcalde inauguró el parque; asimismo, anunció nuevas zonas verdes.",
+    "exampleTr": "Belediye başkanı parkı açtı; ayrıca yeni yeşil alanlar yapılacağını duyurdu.",
+    "usage": "Resmî ve akademik metinlerde ek bilgi sunmak için “también” yerine tercih edilir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "aun cuando",
+    "meaning": "-se bile, -diği halde",
+    "pos": "ifade",
+    "ipa": "/aˈun ˈkwando/",
+    "example": "Aun cuando lo sepa, no te lo dirá nunca.",
+    "exampleTr": "Bilse bile sana asla söylemeyecek.",
+    "usage": "Karşıtlık bildirir; varsayımsal durumlarda dilek kipi (subjuntivo), gerçekleşmiş durumlarda bildirme kipi alır.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "la calidad de vida",
+    "meaning": "yaşam kalitesi",
+    "pos": "isim",
+    "ipa": "/la kaliˈðað ðe ˈβiða/",
+    "example": "Muchas personas se mudan al campo buscando mejor calidad de vida.",
+    "exampleTr": "Birçok kişi daha iyi bir yaşam kalitesi arayarak kırsala taşınıyor.",
+    "usage": "Dişil bir isim tamlamasıdır; sağlık, refah ve çevre koşullarının bütününü anlatmak için kullanılır.",
+    "topics": ["gunluk", "saglik"]
+  },
+  {
+    "term": "la clase media",
+    "meaning": "orta sınıf",
+    "pos": "isim",
+    "ipa": "/la ˈklase ˈmeðja/",
+    "example": "La crisis golpeó especialmente a la clase media.",
+    "exampleTr": "Kriz özellikle orta sınıfı vurdu.",
+    "usage": "Dişil bir isim tamlamasıdır; sosyoloji ve ekonomi bağlamlarında orta gelir grubunu belirtir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "como mínimo",
+    "meaning": "en az, asgari",
+    "pos": "ifade",
+    "ipa": "/ˈkomo ˈminimo/",
+    "example": "Para este puesto se requieren como mínimo tres años de experiencia.",
+    "exampleTr": "Bu pozisyon için en az üç yıllık deneyim gerekiyor.",
+    "usage": "Bir sayı, süre veya koşul için gereken en düşük sınırı belirtmek amacıyla kullanılır.",
+    "topics": ["is", "gunluk"]
+  },
+  {
+    "term": "como si",
+    "meaning": "-mış gibi",
+    "pos": "ifade",
+    "ipa": "/ˈkomo si/",
+    "example": "Me habló como si no me conociera de nada.",
+    "exampleTr": "Benimle beni hiç tanımıyormuş gibi konuştu.",
+    "usage": "Gerçek dışı benzetmeler kurar ve kendisinden sonra her zaman geçmiş zaman dilek kipi (imperfecto veya pluscuamperfecto de subjuntivo) alır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "con el fin de",
+    "meaning": "amacıyla, için",
+    "pos": "ifade",
+    "ipa": "/kon el ˈfin de/",
+    "example": "Se reunieron con el fin de buscar una solución al conflicto.",
+    "exampleTr": "Çatışmaya bir çözüm bulmak amacıyla bir araya geldiler.",
+    "usage": "Mastar fiillerden önce gelerek “para” edatının daha resmî bir karşılığı olarak amaç bildirir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "con motivo de",
+    "meaning": "vesilesiyle, nedeniyle",
+    "pos": "ifade",
+    "ipa": "/kon moˈtiβo ðe/",
+    "example": "Con motivo del aniversario, el museo abrirá gratis el domingo.",
+    "exampleTr": "Yıl dönümü vesilesiyle müze pazar günü ücretsiz açık olacak.",
+    "usage": "Bir etkinlik, kutlama veya özel bir durumun gerekçesini bildirmek için isimlerle kullanılır.",
+    "topics": ["gunluk", "zaman"]
+  },
+  {
+    "term": "con todo",
+    "meaning": "yine de, her şeye rağmen",
+    "pos": "ifade",
+    "ipa": "/kon ˈtoðo/",
+    "example": "El viaje fue agotador; con todo, mereció la pena.",
+    "exampleTr": "Yolculuk yorucuydu; yine de buna değdi.",
+    "usage": "Önceki olumsuz veya kısıtlayıcı ifadeye rağmen geçerli olan bir sonucu vurgulamak için kullanılır.",
+    "topics": ["gunluk", "seyahat"]
+  },
+  {
+    "term": "el congreso",
+    "meaning": "kongre, meclis",
+    "pos": "isim",
+    "ipa": "/el koŋˈɡɾeso/",
+    "example": "Más de mil investigadores asistieron al congreso internacional.",
+    "exampleTr": "Uluslararası kongreye binden fazla araştırmacı katıldı.",
+    "usage": "Eril bir isimdir; çoğulu “los congresos” olur ve hem akademik toplantıları hem de parlamentoyu ifade edebilir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "la corriente",
+    "meaning": "akım, akıntı",
+    "pos": "isim",
+    "ipa": "/la koˈrjente/",
+    "example": "El surrealismo fue una corriente artística muy influyente.",
+    "exampleTr": "Gerçeküstücülük çok etkili bir sanat akımıydı.",
+    "usage": "Dişil bir isimdir; çoğulu “las corrientes” olup sanat, düşünce, su veya elektrik akımı için kullanılır.",
+    "topics": ["akademik", "doga"]
+  },
+  {
+    "term": "la culpa",
+    "meaning": "suçluluk duygusu, kabahat",
+    "pos": "isim",
+    "ipa": "/la ˈkulpa/",
+    "example": "Sintió culpa por no haber llamado a su madre ese día.",
+    "exampleTr": "O gün annesini aramadığı için suçluluk duydu.",
+    "usage": "Dişil bir isimdir; “tener la culpa” (suçlu olmak) ve “sentir culpa” (suçluluk duymak) kalıplarında sık geçer.",
+    "topics": ["duygular", "gunluk"]
+  },
+  {
+    "term": "de ahí que",
+    "meaning": "bu yüzden, bundan dolayı",
+    "pos": "ifade",
+    "ipa": "/de aˈi ke/",
+    "example": "Trabaja demasiado; de ahí que siempre esté tan cansado.",
+    "exampleTr": "Çok fazla çalışıyor; bu yüzden hep bu kadar yorgun.",
+    "usage": "Sonuç bildiren bu ifade, her zaman dilek kipi (subjuntivo) ile kullanılır.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "de buenas a primeras",
+    "meaning": "birdenbire, hiç yoktan",
+    "pos": "ifade",
+    "ipa": "/de ˈβwenas a pɾiˈmeɾas/",
+    "example": "De buenas a primeras, decidió dejar su trabajo y viajar por el mundo.",
+    "exampleTr": "Birdenbire işini bırakıp dünyayı gezmeye karar verdi.",
+    "usage": "Beklenmedik ve önceden belirti vermeden gerçekleşen ani karar veya olayları anlatır.",
+    "topics": ["gunluk", "zaman"]
+  },
+  {
+    "term": "de cara a",
+    "meaning": "-e yönelik, -e hazırlık olarak",
+    "pos": "ifade",
+    "ipa": "/de ˈkaɾa a/",
+    "example": "Estamos preparando la oficina de cara a la visita del cliente.",
+    "exampleTr": "Müşterinin ziyareti için ofisi hazırlıyoruz.",
+    "usage": "Gelecekteki bir olay veya hedef düşünülerek yapılan hazırlıkları belirtmek için kullanılır.",
+    "topics": ["is", "gunluk"]
+  },
+  {
+    "term": "de golpe",
+    "meaning": "birdenbire, bir anda",
+    "pos": "ifade",
+    "ipa": "/de ˈɣolpe/",
+    "example": "Las luces se apagaron de golpe en mitad del concierto.",
+    "exampleTr": "Konserin ortasında ışıklar birdenbire söndü.",
+    "usage": "Bir eylemin tek seferde, hızla ve beklenmedik biçimde gerçekleştiğini ifade eder.",
+    "topics": ["gunluk", "zaman"]
+  },
+  {
+    "term": "de lleno",
+    "meaning": "tamamen, bütünüyle",
+    "pos": "ifade",
+    "ipa": "/de ˈʎeno/",
+    "example": "Tras jubilarse, se dedicó de lleno a la pintura.",
+    "exampleTr": "Emekli olduktan sonra kendini tamamen resme adadı.",
+    "usage": "Bir işe tüm enerjisiyle yönelmeyi veya bir etkinin tam isabetle hissedilmesini anlatır.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "dicho sea de paso",
+    "meaning": "bu arada, laf aramızda",
+    "pos": "ifade",
+    "ipa": "/ˈditʃo ˈsea ðe ˈpaso/",
+    "example": "Ayer vi a Laura, que, dicho sea de paso, está muy cambiada.",
+    "exampleTr": "Dün Laura'yı gördüm, bu arada kendisi çok değişmiş.",
+    "usage": "Ana konudan kısaca saparak ek bir yorum veya gözlem eklemek için virgüller arasında kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "la disposición",
+    "meaning": "(birinin) emrinde olma, hüküm (yasa maddesi), yatkınlık",
+    "pos": "isim",
+    "ipa": "/la disposiˈθjon/",
+    "example": "Estoy a tu disposición para cualquier cosa que necesites.",
+    "exampleTr": "İhtiyacın olan her şey için emrindeyim.",
+    "usage": "Dişil bir isimdir; çoğulu “las disposiciones” olup “a tu disposición” kalıbıyla nezaket ifadesi olarak sık kullanılır.",
+    "topics": ["is", "gunluk"]
+  },
+  {
+    "term": "la distribución",
+    "meaning": "dağıtım, dağılım",
+    "pos": "isim",
+    "ipa": "/la distɾiβuˈθjon/",
+    "example": "La distribución de la riqueza es cada vez más desigual.",
+    "exampleTr": "Servet dağılımı giderek daha eşitsiz hâle geliyor.",
+    "usage": "Dişil bir isimdir; çoğulu “las distribuciones” olup ekonomi, lojistik ve istatistik bağlamlarında kullanılır.",
+    "topics": ["is", "akademik"]
+  },
+  {
+    "term": "el editorial",
+    "meaning": "başyazı",
+    "pos": "isim",
+    "ipa": "/el eðitoˈɾjal/",
+    "example": "El editorial de hoy critica duramente la política de vivienda.",
+    "exampleTr": "Bugünkü başyazı konut politikasını sert bir dille eleştiriyor.",
+    "usage": "Eril artikelle “el editorial” başyazı anlamına gelir; dişil “la editorial” ise yayınevi demektir.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "en adelante",
+    "meaning": "bundan böyle, bundan sonra",
+    "pos": "ifade",
+    "ipa": "/en aðeˈlante/",
+    "example": "De ahora en adelante, las reuniones serán los lunes por la mañana.",
+    "exampleTr": "Bundan böyle toplantılar pazartesi sabahları yapılacak.",
+    "usage": "Belirli bir andan itibaren geçerli olacak durumları belirtmek için genellikle “de ahora en adelante” kalıbında kullanılır.",
+    "topics": ["zaman", "is"]
+  },
+  {
+    "term": "en calidad de",
+    "meaning": "sıfatıyla, olarak",
+    "pos": "ifade",
+    "ipa": "/eŋ kaliˈðað ðe/",
+    "example": "Asistió a la reunión en calidad de observador.",
+    "exampleTr": "Toplantıya gözlemci sıfatıyla katıldı.",
+    "usage": "Bir kişinin resmî rolünü veya unvanını belirtmek için doğrudan artikelsiz isimle kullanılır.",
+    "topics": ["is", "akademik"]
+  },
+  {
+    "term": "en cierto modo",
+    "meaning": "bir bakıma, bir ölçüde",
+    "pos": "ifade",
+    "ipa": "/en ˈθjeɾto ˈmoðo/",
+    "example": "En cierto modo, entiendo por qué tomó esa decisión.",
+    "exampleTr": "Bir bakıma o kararı neden aldığını anlıyorum.",
+    "usage": "Bir yargıyı yumuşatmak veya kesinlik derecesini sınırlamak için kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "en efecto",
+    "meaning": "gerçekten de, nitekim",
+    "pos": "ifade",
+    "ipa": "/en eˈfekto/",
+    "example": "Dijeron que iba a llover y, en efecto, llovió toda la tarde.",
+    "exampleTr": "Yağmur yağacağını söylemişlerdi ve gerçekten de bütün öğleden sonra yağdı.",
+    "usage": "Daha önce söylenen veya tahmin edilen bir bilginin doğru çıktığını onaylamak için kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "en el fondo",
+    "meaning": "aslında, özünde",
+    "pos": "ifade",
+    "ipa": "/en el ˈfondo/",
+    "example": "Parece muy serio, pero en el fondo es una persona muy tierna.",
+    "exampleTr": "Çok ciddi görünüyor ama özünde çok şefkatli biri.",
+    "usage": "Dış görünüşün ardındaki gerçek niteliği veya asıl düşünceyi vurgulamak için kullanılır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "en función de",
+    "meaning": "-e bağlı olarak, -e göre",
+    "pos": "ifade",
+    "ipa": "/eɱ funˈθjon de/",
+    "example": "El precio del billete varía en función de la temporada.",
+    "exampleTr": "Bilet fiyatı sezona göre değişiyor.",
+    "usage": "Bir değişkenin veya sonucun başka bir etkene bağlı olarak değiştiğini belirtir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "en todo caso",
+    "meaning": "her halükârda, en azından",
+    "pos": "ifade",
+    "ipa": "/en ˈtoðo ˈkaso/",
+    "example": "No sé si podré ir; en todo caso, te aviso mañana.",
+    "exampleTr": "Gelebilir miyim bilmiyorum; her halükârda yarın sana haber veririm.",
+    "usage": "Koşullar ne olursa olsun geçerli kalacak bir kararı veya seçeneği ifade eder.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "en torno a",
+    "meaning": "etrafında, yaklaşık, hakkında",
+    "pos": "ifade",
+    "ipa": "/en ˈtoɾno a/",
+    "example": "El debate giró en torno a la educación pública.",
+    "exampleTr": "Tartışma devlet eğitimi etrafında döndü.",
+    "usage": "Hem bir konunun eksenini belirtmek hem de sayılardan önce “yaklaşık” anlamı katmak için kullanılır.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "en vista de que",
+    "meaning": "-diğine göre, -diği göz önüne alınırsa",
+    "pos": "ifade",
+    "ipa": "/em ˈbista ðe ke/",
+    "example": "En vista de que nadie se ofrece, lo haré yo mismo.",
+    "exampleTr": "Kimse gönüllü olmadığına göre bunu ben kendim yapacağım.",
+    "usage": "Mevcut bir duruma dayanarak alınan kararı açıklamak için bildirme kipi (indicativo) ile kullanılır.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "es más",
+    "meaning": "hatta, üstelik",
+    "pos": "ifade",
+    "ipa": "/ez ˈmas/",
+    "example": "No me apetece salir; es más, estoy pensando en acostarme ya.",
+    "exampleTr": "Dışarı çıkmak içimden gelmiyor; hatta şimdiden yatmayı düşünüyorum.",
+    "usage": "Önceki argümanı güçlendiren daha ileri bir bilgi eklemek için kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "la esperanza de vida",
+    "meaning": "ortalama yaşam süresi",
+    "pos": "isim",
+    "ipa": "/la espeˈɾanθa ðe ˈβiða/",
+    "example": "España tiene una de las esperanzas de vida más altas del mundo.",
+    "exampleTr": "İspanya dünyanın en yüksek ortalama yaşam sürelerinden birine sahip.",
+    "usage": "Dişil bir isim tamlamasıdır; demografi ve sağlık istatistiklerinde ortalama ömrü ifade eder.",
+    "topics": ["saglik", "akademik"]
+  },
+  {
+    "term": "esto es",
+    "meaning": "yani, başka bir deyişle",
+    "pos": "ifade",
+    "ipa": "/ˈesto ˈes/",
+    "example": "El plazo termina a fin de mes, esto es, el día treinta.",
+    "exampleTr": "Süre ay sonunda, yani ayın otuzunda bitiyor.",
+    "usage": "Önceki ifadeyi daha açık veya kesin biçimde yeniden tanımlamak için virgüller arasında kullanılır.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "la formación profesional",
+    "meaning": "mesleki eğitim",
+    "pos": "isim",
+    "ipa": "/la foɾmaˈθjon pɾofesjoˈnal/",
+    "example": "Cada vez más jóvenes eligen la formación profesional tras el bachillerato.",
+    "exampleTr": "Giderek daha fazla genç liseden sonra mesleki eğitimi seçiyor.",
+    "usage": "Dişil bir isim tamlamasıdır; İspanya'da uygulamalı meslek eğitimi için kısaca “FP” olarak da anılır.",
+    "topics": ["okul", "is"]
+  },
+  {
+    "term": "la gestión",
+    "meaning": "yönetim, işlem",
+    "pos": "isim",
+    "ipa": "/la xesˈtjon/",
+    "example": "Una buena gestión del tiempo reduce el estrés laboral.",
+    "exampleTr": "İyi bir zaman yönetimi iş stresini azaltır.",
+    "usage": "Dişil bir isimdir; çoğulu “las gestiones” olup idari işlemler veya kaynak yönetimi için kullanılır.",
+    "topics": ["is", "akademik"]
+  },
+  {
+    "term": "hasta cierto punto",
+    "meaning": "bir noktaya kadar, belli ölçüde",
+    "pos": "ifade",
+    "ipa": "/ˈasta ˈθjeɾto ˈpunto/",
+    "example": "Tienes razón hasta cierto punto, pero no del todo.",
+    "exampleTr": "Bir noktaya kadar haklısın ama tamamen değil.",
+    "usage": "Bir ifadeye kısmen katıldığını veya bir etkinin sınırlı olduğunu belirtmek için kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "hoy por hoy",
+    "meaning": "şu an için, günümüzde",
+    "pos": "ifade",
+    "ipa": "/ˈoj poɾ ˈoj/",
+    "example": "Hoy por hoy, no tenemos intención de vender la empresa.",
+    "exampleTr": "Şu an için şirketi satma niyetimiz yok.",
+    "usage": "Mevcut koşullara göre geçerli olan ama gelecekte değişebilecek bir durumu vurgular.",
+    "topics": ["zaman", "is"]
+  },
+  {
+    "term": "la lista de espera",
+    "meaning": "bekleme listesi",
+    "pos": "isim",
+    "ipa": "/la ˈlista ðe esˈpeɾa/",
+    "example": "Lleva seis meses en lista de espera para operarse de la rodilla.",
+    "exampleTr": "Diz ameliyatı için altı aydır bekleme listesinde.",
+    "usage": "Dişil bir isim tamlamasıdır; sağlık, eğitim veya rezervasyon sırası için “estar en lista de espera” kalıbıyla sık kullanılır.",
+    "topics": ["saglik", "gunluk"]
+  },
+  {
+    "term": "la mano de obra",
+    "meaning": "iş gücü",
+    "pos": "isim",
+    "ipa": "/la ˈmano ðe ˈoβɾa/",
+    "example": "Falta mano de obra cualificada en el sector tecnológico.",
+    "exampleTr": "Teknoloji sektöründe nitelikli iş gücü eksikliği var.",
+    "usage": "Dişil bir isim tamlamasıdır; üretim ve hizmet sektöründeki çalışan emeğini veya işçilik maliyetini ifade eder.",
+    "topics": ["is"]
+  },
+  {
+    "term": "más bien",
+    "meaning": "daha çok, aksine",
+    "pos": "ifade",
+    "ipa": "/ˈmaz ˈβjen/",
+    "example": "No es que sea antipático, más bien es muy tímido.",
+    "exampleTr": "Soğuk biri olduğundan değil, daha ziyade çok utangaç.",
+    "usage": "Önceki bir nitelemeyi düzeltip daha doğru bir değerlendirme sunmak için kullanılır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "mejor dicho",
+    "meaning": "daha doğrusu",
+    "pos": "ifade",
+    "ipa": "/meˈxoɾ ˈðitʃo/",
+    "example": "Llegaré el lunes, mejor dicho, el martes por la mañana.",
+    "exampleTr": "Pazartesi, daha doğrusu salı sabahı varacağım.",
+    "usage": "Az önce söylenen bir sözü anında düzeltmek veya netleştirmek için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "la muestra",
+    "meaning": "örnek, numune",
+    "pos": "isim",
+    "ipa": "/la ˈmwestɾa/",
+    "example": "Tomaron una muestra de sangre para analizarla en el laboratorio.",
+    "exampleTr": "Laboratuvarda incelemek için bir kan örneği aldılar.",
+    "usage": "Dişil bir isimdir; çoğulu “las muestras” olup tıbbi numune, istatistik örneklemi veya duygu göstergesi için kullanılır.",
+    "topics": ["saglik", "akademik"]
+  },
+  {
+    "term": "el permiso de trabajo",
+    "meaning": "çalışma izni",
+    "pos": "isim",
+    "ipa": "/el peɾˈmiso ðe tɾaˈβaxo/",
+    "example": "Sin permiso de trabajo no podía firmar ningún contrato.",
+    "exampleTr": "Çalışma izni olmadan hiçbir sözleşme imzalayamıyordu.",
+    "usage": "Eril bir isim tamlamasıdır; yabancı uyrukluların yasal olarak çalışabilmesi için gereken resmî belgeyi belirtir.",
+    "topics": ["is", "seyahat"]
+  },
+  {
+    "term": "el poder judicial",
+    "meaning": "yargı erki",
+    "pos": "isim",
+    "ipa": "/el poˈðeɾ xuðiˈθjal/",
+    "example": "La independencia del poder judicial es esencial en un Estado de derecho.",
+    "exampleTr": "Yargının bağımsızlığı bir hukuk devletinde vazgeçilmezdir.",
+    "usage": "Eril bir isim tamlamasıdır; mahkemeleri ve adalet sistemini kapsayan devlet gücünü ifade eder.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "por lo visto",
+    "meaning": "görünüşe göre, anlaşılan",
+    "pos": "ifade",
+    "ipa": "/poɾ lo ˈβisto/",
+    "example": "Por lo visto, el concierto se ha cancelado por el mal tiempo.",
+    "exampleTr": "Görünüşe göre konser kötü hava nedeniyle iptal edilmiş.",
+    "usage": "Doğrudan kesin olmayan, duyuma veya dış işaretlere dayalı bir çıkarımı aktarmak için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "por más que",
+    "meaning": "ne kadar -se de",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈmas ke/",
+    "example": "Por más que lo intento, no consigo recordar su nombre.",
+    "exampleTr": "Ne kadar uğraşsam da adını hatırlayamıyorum.",
+    "usage": "Sonuçsuz kalan yoğun bir çabayı anlatır; gerçekleşen eylemlerde bildirme kipi, varsayımlarda dilek kipi alır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "por mucho que",
+    "meaning": "ne kadar -se de",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈmutʃo ke/",
+    "example": "Por mucho que insistas, no voy a cambiar de opinión.",
+    "exampleTr": "Ne kadar ısrar etsen de fikrimi değiştirmeyeceğim.",
+    "usage": "Ölçüsüz çabaya rağmen sonucun değişmeyeceğini vurgular ve gelecek ya da varsayım anlamında dilek kipiyle kullanılır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "la prisión",
+    "meaning": "hapishane, hapis cezası",
+    "pos": "isim",
+    "ipa": "/la pɾiˈsjon/",
+    "example": "Fue condenado a cinco años de prisión por blanqueo de capitales.",
+    "exampleTr": "Kara para aklamaktan beş yıl hapis cezasına çarptırıldı.",
+    "usage": "Dişil bir isimdir; çoğulu “las prisiones” olup “cárcel” sözcüğüne göre daha resmî ve hukuki bir tona sahiptir.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "el programa electoral",
+    "meaning": "seçim programı",
+    "pos": "isim",
+    "ipa": "/el pɾoˈɣɾama elektoˈɾal/",
+    "example": "Esa promesa no aparecía en su programa electoral.",
+    "exampleTr": "O vaat seçim programında yer almıyordu.",
+    "usage": "Eril bir isim tamlamasıdır; siyasi partilerin seçim öncesinde açıkladığı vaat ve hedefler bütününü belirtir.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "sea como sea",
+    "meaning": "ne olursa olsun, her halükârda",
+    "pos": "ifade",
+    "ipa": "/ˈsea ˈkomo ˈsea/",
+    "example": "Sea como sea, tenemos que terminar el trabajo hoy.",
+    "exampleTr": "Ne olursa olsun işi bugün bitirmemiz gerekiyor.",
+    "usage": "Koşullar veya ayrıntılar nasıl gelişirse gelişsin sonucun değişmeyeceğini vurgulayan kalıplaşmış bir ifadedir.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "si bien",
+    "meaning": "her ne kadar, gerçi",
+    "pos": "ifade",
+    "ipa": "/si ˈβjen/",
+    "example": "Si bien el hotel era caro, el servicio fue excelente.",
+    "exampleTr": "Otel her ne kadar pahalı olsa da hizmet mükemmeldi.",
+    "usage": "Resmî ve yazılı dilde karşıtlık bildiren bir bağlaçtır ve daima bildirme kipi (indicativo) ile kullanılır.",
+    "topics": ["akademik", "seyahat"]
+  },
+  {
+    "term": "siempre y cuando",
+    "meaning": "-mek şartıyla, yeter ki",
+    "pos": "ifade",
+    "ipa": "/ˈsjempɾe j ˈkwando/",
+    "example": "Te dejo el libro siempre y cuando lo cuides bien.",
+    "exampleTr": "Ona iyi bakman şartıyla kitabı sana veriyorum.",
+    "usage": "Zorunlu bir koşulu vurgulayan bu bağlaç kendisinden sonra her zaman dilek kipi (subjuntivo) alır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "el supuesto",
+    "meaning": "varsayım, durum",
+    "pos": "isim",
+    "ipa": "/el suˈpwesto/",
+    "example": "En el supuesto de que no llegues a tiempo, avísanos.",
+    "exampleTr": "Zamanında yetişemeyecek olursan bize haber ver.",
+    "usage": "Eril bir isimdir; özellikle “en el supuesto de que + subjuntivo” (olması hâlinde) kalıbıyla resmî dilde sık kullanılır.",
+    "topics": ["akademik", "is"]
+  },
+  {
+    "term": "la tasa",
+    "meaning": "oran, harç",
+    "pos": "isim",
+    "ipa": "/la ˈtasa/",
+    "example": "La tasa de abandono escolar ha disminuido ligeramente este año.",
+    "exampleTr": "Okulu bırakma oranı bu yıl hafifçe düştü.",
+    "usage": "Dişil bir isimdir; çoğulu “las tasas” olup istatistiksel oranları veya resmî hizmet harçlarını ifade eder.",
+    "topics": ["akademik", "okul"]
+  },
+  {
+    "term": "el titular",
+    "meaning": "manşet, başlık",
+    "pos": "isim",
+    "ipa": "/el tituˈlaɾ/",
+    "example": "Muchos lectores solo leen el titular y no la noticia completa.",
+    "exampleTr": "Birçok okur haberin tamamını değil, sadece başlığını okuyor.",
+    "usage": "Eril bir isimdir; çoğulu “los titulares” olup gazete ve haber başlıklarını, ayrıca hesap sahibini de ifade edebilir.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "tras",
+    "meaning": "-den sonra, arkasında",
+    "pos": "edat",
+    "ipa": "/tɾas/",
+    "example": "Tras varios meses de negociaciones, llegaron a un acuerdo.",
+    "exampleTr": "Aylarca süren müzakerelerden sonra bir anlaşmaya vardılar.",
+    "usage": "Yazılı ve haber dilinde “después de” yerine sıkça tercih edilen, zaman veya mekân bildiren bir edattır.",
+    "topics": ["zaman", "akademik"]
+  },
+  {
+    "term": "la trata de personas",
+    "meaning": "insan ticareti",
+    "pos": "isim",
+    "ipa": "/la ˈtɾata ðe peɾˈsonas/",
+    "example": "La policía desarticuló una red dedicada a la trata de personas.",
+    "exampleTr": "Polis insan ticareti yapan bir şebekeyi çökertti.",
+    "usage": "Dişil bir isim tamlamasıdır; hukuk, insan hakları ve haber metinlerinde kullanılan resmî bir terimdir.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "una vez que",
+    "meaning": "-dikten sonra, -ince",
+    "pos": "ifade",
+    "ipa": "/ˈuna ˈβeθ ke/",
+    "example": "Una vez que termines el formulario, entrégalo en recepción.",
+    "exampleTr": "Formu doldurduktan sonra resepsiyona teslim et.",
+    "usage": "Bir eylemin tamamlanmasının ardından diğerinin başladığını belirtir; geleceğe yönelikse dilek kipi (subjuntivo) alır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "la violencia de género",
+    "meaning": "kadına yönelik şiddet",
+    "pos": "isim",
+    "ipa": "/la βjoˈlenθja ðe ˈxeneɾo/",
+    "example": "Se han reforzado las medidas de protección contra la violencia de género.",
+    "exampleTr": "Kadına yönelik şiddete karşı koruma önlemleri güçlendirildi.",
+    "usage": "Dişil bir isim tamlamasıdır; İspanya'da özellikle hukuki ve toplumsal bağlamda toplumsal cinsiyet temelli şiddeti ifade eder.",
+    "topics": ["akademik", "gunluk"]
+  },
+  {
+    "term": "la voluntad",
+    "meaning": "irade, istek",
+    "pos": "isim",
+    "ipa": "/la βolunˈtað/",
+    "example": "Se fue del país en contra de su voluntad.",
+    "exampleTr": "Ülkeden kendi isteği dışında ayrıldı.",
+    "usage": "Dişil bir isimdir; “tener buena voluntad” (iyi niyetli olmak) ve “en contra de su voluntad” kalıplarında sık geçer.",
+    "topics": ["duygular", "gunluk"]
+  },
+  {
+    "term": "ya sea",
+    "meaning": "ister ... ister, ya ... ya",
+    "pos": "ifade",
+    "ipa": "/ˈʝa ˈsea/",
+    "example": "Puedes pagar como prefieras, ya sea en efectivo o con tarjeta.",
+    "exampleTr": "İster nakit ister kartla, nasıl istersen ödeyebilirsin.",
+    "usage": "İki veya daha fazla seçeneği eşit olasılıkla sunmak için genellikle “ya sea ... o ...” yapısında kullanılır.",
+    "topics": ["gunluk", "alisveris"]
+  }
+]

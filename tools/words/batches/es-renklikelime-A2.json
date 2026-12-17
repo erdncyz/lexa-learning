@@ -1,0 +1,772 @@
+[
+  {
+    "term": "a lo mejor",
+    "meaning": "belki, olabilir ki",
+    "pos": "ifade",
+    "ipa": "/a lo meˈxoɾ/",
+    "example": "A lo mejor voy a verte este verano.",
+    "exampleTr": "Belki bu yaz seni görmeye gelirim.",
+    "usage": "Günlük konuşmada çok yaygındır ve her zaman bildirme kipi (indicativo) ile kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "a partir de",
+    "meaning": "-den itibaren",
+    "pos": "ifade",
+    "ipa": "/a paɾˈtiɾ ðe/",
+    "example": "A partir de mañana voy a correr cada día.",
+    "exampleTr": "Yarından itibaren her gün koşacağım.",
+    "usage": "Bir zamanın, tarihin ya da miktarın başlangıç noktasını belirtmek için kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "a tiempo",
+    "meaning": "zamanında",
+    "pos": "ifade",
+    "ipa": "/a ˈtjempo/",
+    "example": "Llegamos a tiempo para ver la película.",
+    "exampleTr": "Filmi izlemek için zamanında vardık.",
+    "usage": "Genellikle “llegar a tiempo” (zamanında varmak) kalıbıyla geç kalmadan yetişmeyi anlatır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "a través de",
+    "meaning": "aracılığıyla, içinden",
+    "pos": "ifade",
+    "ipa": "/a tɾaˈβes ðe/",
+    "example": "Nos conocimos a través de un amigo común.",
+    "exampleTr": "Ortak bir arkadaş aracılığıyla tanıştık.",
+    "usage": "Hem bir araç/yöntem (“a través de internet”) hem de bir yerin içinden geçiş bildirir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "además",
+    "meaning": "ayrıca, üstelik",
+    "pos": "zarf",
+    "ipa": "/aðeˈmas/",
+    "example": "El piso es bonito y además es barato.",
+    "exampleTr": "Daire güzel, üstelik ucuz da.",
+    "usage": "Önceki ifadeye ek bilgi veya güçlü bir gerekçe eklemek için cümle başında ya da ortasında kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "además de",
+    "meaning": "-in yanı sıra",
+    "pos": "ifade",
+    "ipa": "/aðeˈmas ðe/",
+    "example": "Además de inglés, habla alemán y chino.",
+    "exampleTr": "İngilizcenin yanı sıra Almanca ve Çince konuşuyor.",
+    "usage": "Arkasından bir isim ya da mastar fiil gelir (“además de estudiar”).",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "ahora mismo",
+    "meaning": "hemen şimdi, şu anda",
+    "pos": "ifade",
+    "ipa": "/aˈoɾa ˈmizmo/",
+    "example": "Ahora mismo no puedo hablar, estoy conduciendo.",
+    "exampleTr": "Şu anda konuşamam, araba kullanıyorum.",
+    "usage": "“Ahora” zarfını pekiştirerek tam içinde bulunulan anı ya da aciliyeti vurgular.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "al final",
+    "meaning": "sonunda, en sonunda",
+    "pos": "ifade",
+    "ipa": "/al fiˈnal/",
+    "example": "Al final no fuimos a la fiesta.",
+    "exampleTr": "Sonunda partiye gitmedik.",
+    "usage": "Bir sürecin sonucunu bildirir; bir yerin sonunu anlatırken “al final de” şeklinde kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "alguna vez",
+    "meaning": "hiç (soruda), bir kez",
+    "pos": "ifade",
+    "ipa": "/alˈɣuna ˈβeθ/",
+    "example": "¿Has estado alguna vez en México?",
+    "exampleTr": "Hiç Meksika'da bulundun mu?",
+    "usage": "Deneyim sorarken özellikle “pretérito perfecto” zamanıyla sık kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "ambos",
+    "meaning": "her ikisi",
+    "pos": "zamir",
+    "ipa": "/ˈambos/",
+    "example": "Tengo dos hermanos y ambos viven en Londres.",
+    "exampleTr": "İki kardeşim var ve ikisi de Londra'da yaşıyor.",
+    "usage": "Dişil biçimi “ambas”tır ve günlük dilde “los dos / las dos” yerine daha resmî bir seçenektir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "así que",
+    "meaning": "bu yüzden, o hâlde",
+    "pos": "ifade",
+    "ipa": "/aˈsi ke/",
+    "example": "Estaba cansada, así que me fui a dormir.",
+    "exampleTr": "Yorgundum, bu yüzden yatmaya gittim.",
+    "usage": "Önceki cümlenin doğal sonucunu bağlamak için konuşma dilinde sıkça kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "aunque",
+    "meaning": "-e rağmen, gerçi",
+    "pos": "bağlaç",
+    "ipa": "/ˈauŋke/",
+    "example": "Aunque llueve, vamos a salir a pasear.",
+    "exampleTr": "Yağmur yağmasına rağmen yürüyüşe çıkacağız.",
+    "usage": "Gerçek bir durumu anlatırken bildirme kipiyle, olasılık ya da varsayım bildirirken istek kipiyle kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "cada vez más",
+    "meaning": "gittikçe daha",
+    "pos": "ifade",
+    "ipa": "/ˈkaða ˈβeθ ˈmas/",
+    "example": "Cada vez más gente trabaja desde casa.",
+    "exampleTr": "Gittikçe daha fazla insan evden çalışıyor.",
+    "usage": "Zamanla artan bir eğilimi anlatır; zıddı “cada vez menos” (gittikçe daha az) şeklindedir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "casi nunca",
+    "meaning": "hemen hemen hiç",
+    "pos": "ifade",
+    "ipa": "/ˈkasi ˈnuŋka/",
+    "example": "Casi nunca veo la televisión por la noche.",
+    "exampleTr": "Akşamları neredeyse hiç televizyon izlemem.",
+    "usage": "Fiilden önce geldiğinde “no” kullanılmaz; fiilden sonra gelirse “no ... casi nunca” biçimi gerekir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "cierto",
+    "meaning": "doğru, gerçek",
+    "pos": "sıfat",
+    "ipa": "/ˈθjeɾto/",
+    "example": "¿Es cierto que te vas a vivir a Chile?",
+    "exampleTr": "Şili'ye taşınacağın doğru mu?",
+    "usage": "İsimden önce geldiğinde “belirli, bazı” (“cierto día”), “ser” fiiliyle kullanıldığında “doğru” anlamına gelir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "como",
+    "meaning": "-dığı için, madem",
+    "pos": "bağlaç",
+    "ipa": "/ˈkomo/",
+    "example": "Como hacía frío, nos quedamos en casa.",
+    "exampleTr": "Hava soğuk olduğu için evde kaldık.",
+    "usage": "Sebep bildirirken her zaman cümlenin başında yer alır ve “porque” gibi ortada kullanılmaz.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "contra",
+    "meaning": "-e karşı",
+    "pos": "edat",
+    "ipa": "/ˈkontɾa/",
+    "example": "Mañana el Real Madrid juega contra el Barça.",
+    "exampleTr": "Yarın Real Madrid Barça'ya karşı oynuyor.",
+    "usage": "Karşıtlık, rekabet veya fiziksel temas (“contra la pared”) ifade eder.",
+    "topics": ["gunluk", "spor"]
+  },
+  {
+    "term": "dar igual",
+    "meaning": "fark etmemek, umurunda olmamak",
+    "pos": "ifade",
+    "ipa": "/ˈdaɾ iˈɣwal/",
+    "example": "Me da igual ir al cine o al teatro.",
+    "exampleTr": "Sinemaya ya da tiyatroya gitmek benim için fark etmez.",
+    "usage": "“Gustar” fiili gibi dolaylı nesne zamirleriyle (“me, te, le...”) çekimlenir.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "de momento",
+    "meaning": "şimdilik",
+    "pos": "ifade",
+    "ipa": "/de moˈmento/",
+    "example": "De momento vivo en casa de un amigo.",
+    "exampleTr": "Şimdilik bir arkadaşımın evinde kalıyorum.",
+    "usage": "İleride değişebilecek geçici bir durumu belirtmek için kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "de nuevo",
+    "meaning": "yeniden, tekrar",
+    "pos": "ifade",
+    "ipa": "/de ˈnweβo/",
+    "example": "Mañana lo intentamos de nuevo.",
+    "exampleTr": "Yarın yeniden deneriz.",
+    "usage": "“Otra vez” ile eş anlamlıdır ve genellikle cümle sonunda yer alır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "de quién",
+    "meaning": "kimin",
+    "pos": "ifade",
+    "ipa": "/de ˈkjen/",
+    "example": "¿De quién es esta mochila azul?",
+    "exampleTr": "Bu mavi sırt çantası kimin?",
+    "usage": "Sahiplik sorarken “ser” fiiliyle birlikte kullanılır; çoğul sorularda “de quiénes” olur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "de verdad",
+    "meaning": "gerçekten, sahiden",
+    "pos": "ifade",
+    "ipa": "/de βeɾˈðað/",
+    "example": "¿De verdad vas a dejar tu trabajo?",
+    "exampleTr": "Gerçekten işini bırakacak mısın?",
+    "usage": "Şaşkınlık veya samimiyet vurgular; tek başına “¿De verdad?” (Cidden mi?) şeklinde de kullanılır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "de vez en cuando",
+    "meaning": "ara sıra, arada bir",
+    "pos": "ifade",
+    "ipa": "/de ˈβeθ eŋ ˈkwando/",
+    "example": "De vez en cuando comemos en un restaurante japonés.",
+    "exampleTr": "Arada bir Japon restoranında yemek yeriz.",
+    "usage": "Düzenli olmayan ama zaman zaman tekrarlanan alışkanlıkları anlatır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "demás",
+    "meaning": "diğerleri, geri kalanlar",
+    "pos": "zamir",
+    "ipa": "/deˈmas/",
+    "example": "Tú te quedas aquí y los demás vienen conmigo.",
+    "exampleTr": "Sen burada kal, diğerleri benimle geliyor.",
+    "usage": "Çoğunlukla “los demás”, “las demás” veya “lo demás” şeklinde belirli artikelle kullanılır ve biçimi değişmez.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "dentro de poco",
+    "meaning": "yakında, birazdan",
+    "pos": "ifade",
+    "ipa": "/ˈdentɾo ðe ˈpoko/",
+    "example": "Dentro de poco empiezan las rebajas de verano.",
+    "exampleTr": "Yakında yaz indirimleri başlıyor.",
+    "usage": "Yakın gelecekte olacak olaylar için şimdiki zaman veya gelecek zamanla birlikte kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "desde luego",
+    "meaning": "kesinlikle, elbette",
+    "pos": "ifade",
+    "ipa": "/ˈdezðe ˈlweɣo/",
+    "example": "Desde luego, este es el mejor café de Madrid.",
+    "exampleTr": "Kesinlikle, bu Madrid'in en iyi kahvesi.",
+    "usage": "Bir görüşe güçlü bir şekilde katıldığını veya kesinlik bildirdiğini göstermek için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "desde que",
+    "meaning": "-den beri",
+    "pos": "ifade",
+    "ipa": "/ˈdezðe ke/",
+    "example": "Desde que vivo en Madrid, hablo mejor español.",
+    "exampleTr": "Madrid'de yaşadığımdan beri daha iyi İspanyolca konuşuyorum.",
+    "usage": "Bir eylemin başladığı zamandan bu yana süren durumları bağlar ve ardından çekimli fiil gelir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "durante",
+    "meaning": "boyunca, sırasında",
+    "pos": "edat",
+    "ipa": "/duˈɾante/",
+    "example": "Durante el verano trabajo en un hotel.",
+    "exampleTr": "Yaz boyunca bir otelde çalışıyorum.",
+    "usage": "Süre belirten isimlerin önünde kullanılır (“durante la clase”, “durante dos horas”).",
+    "topics": ["zaman"]
+  },
+  {
+    "term": "en cambio",
+    "meaning": "buna karşılık, oysa",
+    "pos": "ifade",
+    "ipa": "/eŋ ˈkambjo/",
+    "example": "Mi hermano es alto; yo, en cambio, soy bajo.",
+    "exampleTr": "Kardeşim uzun boylu, bense kısayım.",
+    "usage": "İki kişi, durum ya da fikir arasındaki karşıtlığı vurgulamak için virgüller arasında kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "en punto",
+    "meaning": "tam (saat)",
+    "pos": "ifade",
+    "ipa": "/em ˈpunto/",
+    "example": "La reunión empieza a las diez en punto.",
+    "exampleTr": "Toplantı saat tam onda başlıyor.",
+    "usage": "Saatlerden hemen sonra gelerek dakiklik ve kesin saat belirtir.",
+    "topics": ["zaman"]
+  },
+  {
+    "term": "en vez de",
+    "meaning": "yerine",
+    "pos": "ifade",
+    "ipa": "/em ˈbeθ ðe/",
+    "example": "¿Por qué no tomas té en vez de café?",
+    "exampleTr": "Neden kahve yerine çay içmiyorsun?",
+    "usage": "“En lugar de” ile eş anlamlıdır; isimlerin veya mastar fiillerin önüne gelir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "es decir",
+    "meaning": "yani, başka bir deyişle",
+    "pos": "ifade",
+    "ipa": "/es deˈθiɾ/",
+    "example": "Nos vemos en Nochevieja, es decir, el 31 de diciembre.",
+    "exampleTr": "Yılbaşı gecesi, yani 31 Aralık'ta görüşürüz.",
+    "usage": "Az önce söylenen şeyi açıklamak veya netleştirmek için hem yazılı hem sözlü dilde kullanılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "especial",
+    "meaning": "özel",
+    "pos": "sıfat",
+    "ipa": "/espeˈθjal/",
+    "example": "Hoy es un día muy especial para nosotros.",
+    "exampleTr": "Bugün bizim için çok özel bir gün.",
+    "usage": "Eril ve dişil isimlerle aynı biçimde kullanılır; çoğulu “especiales”tir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "estar de acuerdo",
+    "meaning": "aynı fikirde olmak, katılmak",
+    "pos": "ifade",
+    "ipa": "/esˈtaɾ ðe aˈkweɾðo/",
+    "example": "No estoy de acuerdo con tu opinión.",
+    "exampleTr": "Senin görüşüne katılmıyorum.",
+    "usage": "Kime veya neye katılındığını belirtmek için “con” edatıyla birlikte kullanılır.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "gracias a",
+    "meaning": "sayesinde",
+    "pos": "ifade",
+    "ipa": "/ˈɡɾaθjas a/",
+    "example": "Aprobé el examen gracias a tu ayuda.",
+    "exampleTr": "Senin yardımın sayesinde sınavı geçtim.",
+    "usage": "Olumlu bir sonucun sebebini göstermek için kullanılır; olumsuz sebepler için “por culpa de” tercih edilir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "hace poco",
+    "meaning": "kısa süre önce",
+    "pos": "ifade",
+    "ipa": "/ˈaθe ˈpoko/",
+    "example": "Hace poco me cambié de casa.",
+    "exampleTr": "Kısa süre önce ev değiştirdim.",
+    "usage": "Yakın geçmişte gerçekleşen olayları anlatır; “hace poco tiempo” şeklinde de duyulur.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "hacer falta",
+    "meaning": "gerekmek, lazım olmak",
+    "pos": "ifade",
+    "ipa": "/aˈθeɾ ˈfalta/",
+    "example": "No hace falta llevar paraguas hoy.",
+    "exampleTr": "Bugün şemsiye götürmeye gerek yok.",
+    "usage": "Genel gereklilikte “hace falta + mastar”, kişiye özel ihtiyaçta “me hace falta + isim” kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "hacia",
+    "meaning": "-e doğru",
+    "pos": "edat",
+    "ipa": "/ˈaθja/",
+    "example": "Caminamos hacia el centro de la ciudad.",
+    "exampleTr": "Şehir merkezine doğru yürüdük.",
+    "usage": "Yön bildirir; saatlerden önce geldiğinde yaklaşık zaman (“hacia las ocho”) anlatır.",
+    "topics": ["seyahat", "gunluk"]
+  },
+  {
+    "term": "hasta que",
+    "meaning": "-e kadar, -ene dek",
+    "pos": "ifade",
+    "ipa": "/ˈasta ke/",
+    "example": "Esperé en la estación hasta que llegó el tren.",
+    "exampleTr": "Tren gelene kadar istasyonda bekledim.",
+    "usage": "Geçmiş olaylarda bildirme kipiyle, gelecek zamanlı cümlelerde istek kipiyle (“hasta que llegue”) kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "hoy en día",
+    "meaning": "günümüzde",
+    "pos": "ifade",
+    "ipa": "/ˈoj en ˈdia/",
+    "example": "Hoy en día casi todo el mundo tiene móvil.",
+    "exampleTr": "Günümüzde neredeyse herkesin cep telefonu var.",
+    "usage": "Şimdiki çağın koşullarını geçmişle karşılaştırırken sıkça cümle başında kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "el juego",
+    "meaning": "oyun",
+    "pos": "isim",
+    "ipa": "/el ˈxweɣo/",
+    "example": "A mis hijos les gustan los juegos de mesa.",
+    "exampleTr": "Çocuklarım masa oyunlarını seviyor.",
+    "usage": "Belirsiz artikelle “un juego” denir; ayrıca “takım, set” (“un juego de llaves”) anlamında da kullanılır.",
+    "topics": ["gunluk", "spor"]
+  },
+  {
+    "term": "junto",
+    "meaning": "birlikte, bir arada",
+    "pos": "sıfat",
+    "ipa": "/ˈxunto/",
+    "example": "Siempre comemos juntos los domingos.",
+    "exampleTr": "Pazar günleri hep birlikte yemek yeriz.",
+    "usage": "Cinsiyet ve sayıya göre “junto, junta, juntos, juntas” biçimlerinde uyum sağlar.",
+    "topics": ["gunluk", "aile"]
+  },
+  {
+    "term": "junto a",
+    "meaning": "yanında, bitişiğinde",
+    "pos": "ifade",
+    "ipa": "/ˈxunto a/",
+    "example": "El hotel está junto a la playa.",
+    "exampleTr": "Otel sahilin hemen yanında.",
+    "usage": "“Al lado de” ile çok yakın anlamlıdır ve bu edat öbeğinde “junto” biçimi değişmez.",
+    "topics": ["gunluk", "seyahat"]
+  },
+  {
+    "term": "lo que",
+    "meaning": "-dığı şey",
+    "pos": "ifade",
+    "ipa": "/lo ke/",
+    "example": "No entiendo lo que dices.",
+    "exampleTr": "Ne dediğini anlamıyorum.",
+    "usage": "Belirli bir isme değil, soyut bir fikre veya genel bir duruma gönderme yapan ilgi zamiridir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "más o menos",
+    "meaning": "aşağı yukarı, az çok",
+    "pos": "ifade",
+    "ipa": "/ˈmas o ˈmenos/",
+    "example": "El viaje dura más o menos tres horas.",
+    "exampleTr": "Yolculuk aşağı yukarı üç saat sürüyor.",
+    "usage": "Yaklaşık miktar belirtir; “¿Qué tal?” sorusuna “idare eder” anlamında yanıt olarak da kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "menos mal",
+    "meaning": "iyi ki, neyse ki",
+    "pos": "ifade",
+    "ipa": "/ˈmenos ˈmal/",
+    "example": "¡Menos mal que llevaba paraguas!",
+    "exampleTr": "İyi ki yanımda şemsiye vardı!",
+    "usage": "Rahatlama ifade eder; devamında bir cümle gelirse “menos mal que...” biçiminde bağlanır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "el miedo",
+    "meaning": "korku",
+    "pos": "isim",
+    "ipa": "/el ˈmjeðo/",
+    "example": "Mi hermana tiene miedo a los perros grandes.",
+    "exampleTr": "Kız kardeşim büyük köpeklerden korkuyor.",
+    "usage": "“Tener miedo a / de” kalıbıyla bir şeyden korkmayı, “dar miedo” ile korkutmayı anlatır.",
+    "topics": ["duygular"]
+  },
+  {
+    "term": "mientras",
+    "meaning": "-iken, sırasında",
+    "pos": "bağlaç",
+    "ipa": "/ˈmjentɾas/",
+    "example": "Siempre escucho música mientras preparo la cena.",
+    "exampleTr": "Akşam yemeğini hazırlarken hep müzik dinlerim.",
+    "usage": "Aynı anda gerçekleşen iki eylemi birbirine bağlar.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "mientras tanto",
+    "meaning": "bu arada, o sırada",
+    "pos": "ifade",
+    "ipa": "/ˈmjentɾas ˈtanto/",
+    "example": "Yo preparo la cena y, mientras tanto, tú pones la mesa.",
+    "exampleTr": "Ben akşam yemeğini hazırlıyorum, sen de bu arada sofrayı kuruyorsun.",
+    "usage": "Başka bir iş sürerken eş zamanlı yapılan ikinci bir eylemi göstermek için kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "la muerte",
+    "meaning": "ölüm",
+    "pos": "isim",
+    "ipa": "/la ˈmweɾte/",
+    "example": "La muerte de su abuelo le afectó mucho.",
+    "exampleTr": "Dedesinin ölümü onu çok etkiledi.",
+    "usage": "Dişil bir isimdir; günlük dilde “de muerte” ifadesi “harika, şahane” anlamında da kullanılır.",
+    "topics": ["duygular", "saglik"]
+  },
+  {
+    "term": "ni",
+    "meaning": "ne ... ne de, bile",
+    "pos": "bağlaç",
+    "ipa": "/ni/",
+    "example": "No tengo tiempo ni dinero para viajar.",
+    "exampleTr": "Seyahat etmek için ne zamanım ne de param var.",
+    "usage": "Olumsuz öğeleri bağlar; “ni siquiera” kalıbı “bile” anlamıyla vurguyu güçlendirir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "el nivel",
+    "meaning": "seviye, düzey",
+    "pos": "isim",
+    "ipa": "/el niˈβel/",
+    "example": "Ahora tengo un nivel intermedio de español.",
+    "exampleTr": "İspanyolcam şu an orta seviyede.",
+    "usage": "Dil yeterliliği, eğitim veya yükseklik (“el nivel del mar”) düzeylerini belirtirken kullanılır.",
+    "topics": ["okul", "akademik"]
+  },
+  {
+    "term": "nuestro",
+    "meaning": "bizimki, bizim",
+    "pos": "zamir",
+    "ipa": "/ˈnwestɾo/",
+    "example": "Vuestra casa es más grande que la nuestra.",
+    "exampleTr": "Sizin eviniz bizimkinden daha büyük.",
+    "usage": "Sahip olunan ismin cinsiyet ve sayısına göre “nuestro, nuestra, nuestros, nuestras” biçimini alır.",
+    "topics": ["gunluk", "aile"]
+  },
+  {
+    "term": "nunca más",
+    "meaning": "bir daha asla",
+    "pos": "ifade",
+    "ipa": "/ˈnuŋka ˈmas/",
+    "example": "No voy a llegar tarde nunca más.",
+    "exampleTr": "Bir daha asla geç kalmayacağım.",
+    "usage": "“Nunca” sözcüğünü pekiştirir; fiilden sonra geldiğinde cümle başında “no” kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "o sea",
+    "meaning": "yani",
+    "pos": "ifade",
+    "ipa": "/o ˈsea/",
+    "example": "Vuelvo el lunes, o sea, dentro de tres días.",
+    "exampleTr": "Pazartesi dönüyorum, yani üç gün sonra.",
+    "usage": "Günlük konuşmada açıklama yapmak veya sözü özetlemek için “es decir” yerine sık kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "para qué",
+    "meaning": "ne için, niçin",
+    "pos": "ifade",
+    "ipa": "/ˈpaɾa ˈke/",
+    "example": "¿Para qué necesitas tanto dinero?",
+    "exampleTr": "Bu kadar paraya ne için ihtiyacın var?",
+    "usage": "“¿Por qué?” sebep sorarken, “¿Para qué?” bir eylemin amacını veya hedefini sorar.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "pasado",
+    "meaning": "geçen, geçmiş",
+    "pos": "sıfat",
+    "ipa": "/paˈsaðo/",
+    "example": "El verano pasado estuvimos en Grecia.",
+    "exampleTr": "Geçen yaz Yunanistan'daydık.",
+    "usage": "Zaman bildiren isimlerden sonra gelir (“la semana pasada”, “el año pasado”).",
+    "topics": ["zaman"]
+  },
+  {
+    "term": "por dónde",
+    "meaning": "nereden, ne taraftan",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈdonde/",
+    "example": "¿Por dónde se va al museo del Prado?",
+    "exampleTr": "Prado Müzesi'ne nereden gidilir?",
+    "usage": "Yol tarifi isterken veya bir yerin hangi güzergâh/bölgeden geçildiğini sorarken kullanılır.",
+    "topics": ["seyahat", "gunluk"]
+  },
+  {
+    "term": "por eso",
+    "meaning": "bu yüzden",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈeso/",
+    "example": "Estaba muy cansado, por eso me acosté pronto.",
+    "exampleTr": "Çok yorgundum, bu yüzden erken yattım.",
+    "usage": "Önceki ifadede belirtilen nedene dayanarak sonucu açıklar.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "por fin",
+    "meaning": "nihayet, sonunda",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈfin/",
+    "example": "¡Por fin llegan las vacaciones de verano!",
+    "exampleTr": "Nihayet yaz tatili geliyor!",
+    "usage": "Uzun bir bekleyişin ardından gerçekleşen olumlu veya rahatlatıcı durumlar için kullanılır.",
+    "topics": ["zaman", "duygular"]
+  },
+  {
+    "term": "por lo menos",
+    "meaning": "en azından, en az",
+    "pos": "ifade",
+    "ipa": "/poɾ lo ˈmenos/",
+    "example": "Bebe por lo menos dos litros de agua al día.",
+    "exampleTr": "Günde en az iki litre su iç.",
+    "usage": "“Al menos” ile eş anlamlıdır; hem asgari miktarı hem de teselli anlamını verir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "por último",
+    "meaning": "son olarak",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈultimo/",
+    "example": "Por último, añade el queso y sirve.",
+    "exampleTr": "Son olarak peyniri ekle ve servis yap.",
+    "usage": "Adımları veya maddeleri sıralarken en son öğeyi tanıtmak için kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "posible",
+    "meaning": "mümkün, olası",
+    "pos": "sıfat",
+    "ipa": "/poˈsiβle/",
+    "example": "¿Es posible cambiar la fecha del vuelo?",
+    "exampleTr": "Uçuşun tarihini değiştirmek mümkün mü?",
+    "usage": "“Es posible + mastar” genel olasılık, “es posible que + subjuntivo” ise belirli bir özneye ait olasılık bildirir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "el presidente",
+    "meaning": "cumhurbaşkanı, başkan",
+    "pos": "isim",
+    "ipa": "/el pɾesiˈðente/",
+    "example": "El presidente dio un discurso por televisión.",
+    "exampleTr": "Cumhurbaşkanı televizyonda bir konuşma yaptı.",
+    "usage": "Kadın başkanlar için dişil biçimi “la presidenta” şeklinde kullanılır.",
+    "topics": ["is"]
+  },
+  {
+    "term": "el puesto",
+    "meaning": "pozisyon, kadro, tezgâh",
+    "pos": "isim",
+    "ipa": "/el ˈpwesto/",
+    "example": "Busca un puesto de recepcionista en un hotel.",
+    "exampleTr": "Bir otelde resepsiyonistlik pozisyonu arıyor.",
+    "usage": "İş hayatında “puesto de trabajo” görev/pozisyon, pazarda ise “puesto de fruta” tezgâh anlamına gelir.",
+    "topics": ["is", "alisveris"]
+  },
+  {
+    "term": "qué va",
+    "meaning": "ne gezer, hiç de değil",
+    "pos": "ifade",
+    "ipa": "/ˈke ˈβa/",
+    "example": "¿Estás cansado? ¡Qué va, estoy perfectamente!",
+    "exampleTr": "Yorgun musun? Ne gezer, gayet iyiyim!",
+    "usage": "Günlük konuşmada bir tahmini veya iddiayı samimi biçimde reddetmek için ünlem olarak kullanılır.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "realmente",
+    "meaning": "gerçekten",
+    "pos": "zarf",
+    "ipa": "/realˈmente/",
+    "example": "La película es realmente buena.",
+    "exampleTr": "Film gerçekten iyi.",
+    "usage": "Bir sıfatı veya fiili güçlendirmek için kullanılır; konuşma dilinde “de verdad” yerine geçebilir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "siguiente",
+    "meaning": "sonraki, ertesi",
+    "pos": "sıfat",
+    "ipa": "/siˈɣjente/",
+    "example": "Al día siguiente fuimos a la playa.",
+    "exampleTr": "Ertesi gün plaja gittik.",
+    "usage": "Eril ve dişil isimlerle aynı kalır; “al día siguiente” (ertesi gün) kalıbı çok yaygındır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "sin embargo",
+    "meaning": "bununla birlikte, yine de",
+    "pos": "ifade",
+    "ipa": "/sin emˈbaɾɣo/",
+    "example": "Es un coche caro; sin embargo, se vende mucho.",
+    "exampleTr": "Pahalı bir araba, yine de çok satılıyor.",
+    "usage": "“Pero” bağlacından biraz daha vurgulu bir karşıtlık kurar ve genellikle virgülle ayrılır.",
+    "topics": ["gunluk", "akademik"]
+  },
+  {
+    "term": "sino",
+    "meaning": "bilakis, (değil) ... -dir",
+    "pos": "bağlaç",
+    "ipa": "/ˈsino/",
+    "example": "No es mi hermano, sino mi primo.",
+    "exampleTr": "O benim kardeşim değil, kuzenim.",
+    "usage": "Olumsuz bir yargıyı düzeltip yerine doğrusunu koymak için kullanılır; ardından çekimli fiil gelirse “sino que” olur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "sobre todo",
+    "meaning": "özellikle, her şeyden önce",
+    "pos": "ifade",
+    "ipa": "/ˈsoβɾe ˈtoðo/",
+    "example": "Me gusta la fruta, sobre todo las fresas.",
+    "exampleTr": "Meyveyi severim, özellikle çilekleri.",
+    "usage": "Ayrı yazılır; bitişik yazılan “sobretodo” sözcüğü “palto” anlamına gelen bir isimdir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "tal vez",
+    "meaning": "belki",
+    "pos": "ifade",
+    "ipa": "/ˈtal ˈβeθ/",
+    "example": "Tal vez te llamo mañana por la tarde.",
+    "exampleTr": "Belki yarın öğleden sonra seni ararım.",
+    "usage": "“Quizás” ile eş anlamlıdır; kesinlik derecesine göre bildirme veya istek kipiyle kullanılabilir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "tanto",
+    "meaning": "o kadar çok",
+    "pos": "zarf",
+    "ipa": "/ˈtanto/",
+    "example": "No trabajes tanto, necesitas descansar.",
+    "exampleTr": "Bu kadar çok çalışma, dinlenmen gerekiyor.",
+    "usage": "Fiilden sonra zarf olarak değişmeden kalır; isimlerden önce sıfat olarak “tanta, tantos, tantas” biçimini alır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "tener razón",
+    "meaning": "haklı olmak",
+    "pos": "ifade",
+    "ipa": "/teˈneɾ raˈθon/",
+    "example": "Tienes razón, es mejor salir temprano.",
+    "exampleTr": "Haklısın, erken çıkmak daha iyi.",
+    "usage": "İspanyolcada “haklı olmak” için “ser/estar” değil, her zaman “tener” fiili kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "la vista",
+    "meaning": "manzara, görüş, görme",
+    "pos": "isim",
+    "ipa": "/la ˈβista/",
+    "example": "La habitación tenía unas vistas preciosas al mar.",
+    "exampleTr": "Odanın harika bir deniz manzarası vardı.",
+    "usage": "“Manzara” anlamında çoğu zaman çoğul olarak “las vistas” şeklinde kullanılır.",
+    "topics": ["seyahat", "saglik"]
+  },
+  {
+    "term": "ya no",
+    "meaning": "artık ... değil",
+    "pos": "ifade",
+    "ipa": "/ˈʝa ˈno/",
+    "example": "Ya no vivo en Madrid, ahora vivo en Sevilla.",
+    "exampleTr": "Artık Madrid'de yaşamıyorum, şimdi Sevilla'da yaşıyorum.",
+    "usage": "Geçmişte geçerli olan bir durumun sona erdiğini belirtir ve her zaman fiilin önüne gelir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "ya que",
+    "meaning": "-dığı için, madem",
+    "pos": "ifade",
+    "ipa": "/ˈʝa ke/",
+    "example": "Ya que estás aquí, ayúdame con esto.",
+    "exampleTr": "Madem buradasın, bana bunda yardım et.",
+    "usage": "Dinleyicinin zaten bildiği bir durumu gerekçe göstererek öneri ya da sonuç bağlar.",
+    "topics": ["gunluk", "akademik"]
+  }
+]

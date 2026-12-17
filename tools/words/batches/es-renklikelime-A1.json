@@ -1,0 +1,792 @@
+[
+  {
+    "term": "a",
+    "meaning": "-e, -a (yönelme)",
+    "pos": "edat",
+    "ipa": "/a/",
+    "example": "Voy a Barcelona en tren.",
+    "exampleTr": "Barselona'ya trenle gidiyorum.",
+    "usage": "Eril tekil “el” artikeliyle birleşerek “al” olur.",
+    "topics": ["gunluk", "seyahat"]
+  },
+  {
+    "term": "a veces",
+    "meaning": "bazen",
+    "pos": "ifade",
+    "ipa": "/a ˈβeθes/",
+    "example": "A veces voy al trabajo en bicicleta.",
+    "exampleTr": "Bazen işe bisikletle giderim.",
+    "usage": "Cümle başında veya sonunda sıklık bildirmek için kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "ahora",
+    "meaning": "şimdi",
+    "pos": "zarf",
+    "ipa": "/aˈoɾa/",
+    "example": "Ahora no puedo hablar, estoy en clase.",
+    "exampleTr": "Şimdi konuşamam, dersteyim.",
+    "usage": "Ortadaki “h” okunmaz; “ahora mismo” hemen şimdi demektir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "algo",
+    "meaning": "bir şey",
+    "pos": "zamir",
+    "ipa": "/ˈalɣo/",
+    "example": "¿Quieres algo de comer?",
+    "exampleTr": "Yiyecek bir şey ister misin?",
+    "usage": "Olumlu cümlelerde ve sorularda “bir şey” anlamında kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "alguien",
+    "meaning": "birisi, biri",
+    "pos": "zamir",
+    "ipa": "/ˈalɣjen/",
+    "example": "¿Hay alguien en casa?",
+    "exampleTr": "Evde kimse var mı?",
+    "usage": "Yalnızca kişiler için kullanılır; olumsuzu “nadie”dir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "antes",
+    "meaning": "önce, daha önce",
+    "pos": "zarf",
+    "ipa": "/ˈantes/",
+    "example": "Siempre desayuno antes de ir al trabajo.",
+    "exampleTr": "İşe gitmeden önce hep kahvaltı yaparım.",
+    "usage": "Bir isim veya mastardan önce “antes de” kalıbıyla kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "así",
+    "meaning": "böyle, bu şekilde",
+    "pos": "zarf",
+    "ipa": "/aˈsi/",
+    "example": "Se escribe así, con hache.",
+    "exampleTr": "Böyle yazılır, h harfiyle.",
+    "usage": "Bir işin nasıl yapıldığını göstermek veya “böylece” demek için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "bajo",
+    "meaning": "kısa (boylu), alçak",
+    "pos": "sıfat",
+    "ipa": "/ˈbaxo/",
+    "example": "Mi abuela es baja y delgada.",
+    "exampleTr": "Büyükannem kısa boylu ve zayıf.",
+    "usage": "Dişil biçimi “baja”dır; boy ve yükseklik için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "bien",
+    "meaning": "iyi",
+    "pos": "zarf",
+    "ipa": "/bjen/",
+    "example": "Hablas español muy bien.",
+    "exampleTr": "Çok iyi İspanyolca konuşuyorsun.",
+    "usage": "Fiilleri ve sıfatları niteler; “estar bien” iyi olmak demektir.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "bueno",
+    "meaning": "iyi",
+    "pos": "sıfat",
+    "ipa": "/ˈbweno/",
+    "example": "Este restaurante es muy bueno.",
+    "exampleTr": "Bu restoran çok iyi.",
+    "usage": "Dişil biçimi “buena”dır; eril tekil isimlerden önce “buen” olur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "casi",
+    "meaning": "neredeyse, hemen hemen",
+    "pos": "zarf",
+    "ipa": "/ˈkasi/",
+    "example": "Son casi las tres.",
+    "exampleTr": "Saat neredeyse üç.",
+    "usage": "Sayı, zaman veya sıfatların önüne gelerek yaklaşıklık bildirir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "con",
+    "meaning": "ile",
+    "pos": "edat",
+    "ipa": "/kon/",
+    "example": "Vivo con mi novio en Madrid.",
+    "exampleTr": "Erkek arkadaşımla Madrid'de yaşıyorum.",
+    "usage": "Birliktelik bildirir; “mí” ve “ti” ile “conmigo” ve “contigo” olur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "la cuenta",
+    "meaning": "hesap",
+    "pos": "isim",
+    "ipa": "/la ˈkwenta/",
+    "example": "¿Nos trae la cuenta, por favor?",
+    "exampleTr": "Hesabı getirir misiniz lütfen?",
+    "usage": "Restoranda hesap isterken ve banka hesabı için kullanılır.",
+    "topics": ["yemek", "alisveris"]
+  },
+  {
+    "term": "de",
+    "meaning": "-den, -in (aitlik)",
+    "pos": "edat",
+    "ipa": "/de/",
+    "example": "Soy de Turquía, de Ankara.",
+    "exampleTr": "Türkiye'denim, Ankara'dan.",
+    "usage": "Eril tekil “el” artikeliyle birleşerek “del” olur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "desde",
+    "meaning": "-den beri, -den itibaren",
+    "pos": "edat",
+    "ipa": "/ˈdesðe/",
+    "example": "Estudio español desde enero.",
+    "exampleTr": "Ocaktan beri İspanyolca çalışıyorum.",
+    "usage": "Zaman veya yer başlangıcını belirtmek için kullanılır.",
+    "topics": ["zaman", "seyahat"]
+  },
+  {
+    "term": "dos",
+    "meaning": "iki",
+    "pos": "sıfat",
+    "ipa": "/dos/",
+    "example": "Quiero dos billetes para Toledo.",
+    "exampleTr": "Toledo için iki bilet istiyorum.",
+    "usage": "Cinsiyete göre değişmez; hem eril hem dişil isimlerle aynı kalır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "él",
+    "meaning": "o (erkek)",
+    "pos": "zamir",
+    "ipa": "/el/",
+    "example": "Él es mi hermano mayor.",
+    "exampleTr": "O benim ağabeyim.",
+    "usage": "Belirli artikel “el” ile karışmaması için vurgu işaretiyle yazılır.",
+    "topics": ["gunluk", "aile"]
+  },
+  {
+    "term": "en",
+    "meaning": "-de, -da, içinde",
+    "pos": "edat",
+    "ipa": "/en/",
+    "example": "Mis llaves están en el bolso.",
+    "exampleTr": "Anahtarlarım çantada.",
+    "usage": "Yer, zaman ve ulaşım aracı belirtirken kullanılır.",
+    "topics": ["gunluk", "seyahat"]
+  },
+  {
+    "term": "entonces",
+    "meaning": "o zaman, öyleyse",
+    "pos": "zarf",
+    "ipa": "/enˈtonθes/",
+    "example": "Entonces, ¿quedamos a las ocho?",
+    "exampleTr": "O zaman saat sekizde buluşalım mı?",
+    "usage": "Konuşmada sonuç çıkarmak veya “o sırada” demek için kullanılır.",
+    "topics": ["gunluk", "zaman"]
+  },
+  {
+    "term": "entre",
+    "meaning": "arasında",
+    "pos": "edat",
+    "ipa": "/ˈentɾe/",
+    "example": "El banco está entre la farmacia y el bar.",
+    "exampleTr": "Banka eczane ile bar arasında.",
+    "usage": "İki yer, kişi veya zaman dilimi arasındaki konumu belirtir.",
+    "topics": ["gunluk", "seyahat"]
+  },
+  {
+    "term": "ese",
+    "meaning": "şu, o",
+    "pos": "sıfat",
+    "ipa": "/ˈese/",
+    "example": "¿Quieres este libro o ese?",
+    "exampleTr": "Bu kitabı mı istiyorsun, yoksa şunu mu?",
+    "usage": "Dinleyiciye yakın nesneleri gösterir; dişil biçimi “esa”dır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "estar",
+    "meaning": "olmak (durum, yer), bulunmak",
+    "pos": "fiil",
+    "ipa": "/esˈtaɾ/",
+    "example": "Madrid está en el centro de España.",
+    "exampleTr": "Madrid İspanya'nın merkezindedir.",
+    "usage": "Konum, geçici durum ve duygular için kullanılır; “ser” ile karıştırılmamalıdır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "este",
+    "meaning": "bu",
+    "pos": "sıfat",
+    "ipa": "/ˈeste/",
+    "example": "Este es mi amigo Juan.",
+    "exampleTr": "Bu, arkadaşım Juan.",
+    "usage": "Konuşana yakın nesneleri gösterir; dişil biçimi “esta”dır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "esto",
+    "meaning": "bu (şey)",
+    "pos": "zamir",
+    "ipa": "/ˈesto/",
+    "example": "¿Cómo se llama esto en español?",
+    "exampleTr": "Bunun İspanyolcası ne?",
+    "usage": "Cinsiyeti belirsiz bir nesneye veya duruma işaret eden nötr zamirdir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "fuera",
+    "meaning": "dışarıda, dışarı",
+    "pos": "zarf",
+    "ipa": "/ˈfweɾa/",
+    "example": "Los niños juegan fuera.",
+    "exampleTr": "Çocuklar dışarıda oynuyor.",
+    "usage": "“Fuera de” kalıbıyla “-nın dışında” anlamında da kullanılır.",
+    "topics": ["ev", "gunluk"]
+  },
+  {
+    "term": "la gente",
+    "meaning": "insanlar, halk",
+    "pos": "isim",
+    "ipa": "/la ˈxente/",
+    "example": "La gente de mi barrio es muy simpática.",
+    "exampleTr": "Mahallemin insanları çok cana yakın.",
+    "usage": "Anlamı çoğul olsa da dilbilgisinde tekil fiille çekilir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "gracias",
+    "meaning": "teşekkürler, sağ ol",
+    "pos": "ünlem",
+    "ipa": "/ˈɡɾaθjas/",
+    "example": "Muchas gracias por tu ayuda.",
+    "exampleTr": "Yardımın için çok teşekkürler.",
+    "usage": "“Muchas gracias” çok teşekkürler, “gracias por...” ise -için teşekkürler demektir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "haber",
+    "meaning": "var olmak, (hay) var",
+    "pos": "fiil",
+    "ipa": "/aˈβeɾ/",
+    "example": "Hay un supermercado cerca de mi casa.",
+    "exampleTr": "Evimin yakınında bir süpermarket var.",
+    "usage": "Baştaki “h” okunmaz; “hay” biçimi tekil ve çoğul için “var” anlamında kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "hasta",
+    "meaning": "-e kadar",
+    "pos": "edat",
+    "ipa": "/ˈasta/",
+    "example": "La tienda abre hasta las nueve.",
+    "exampleTr": "Mağaza saat dokuza kadar açık.",
+    "usage": "Baştaki “h” okunmaz; “hasta luego” görüşürüz demektir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "hay que",
+    "meaning": "-mek gerekir",
+    "pos": "ifade",
+    "ipa": "/aj ke/",
+    "example": "Hay que llegar pronto al aeropuerto.",
+    "exampleTr": "Havalimanına erken varmak gerekiyor.",
+    "usage": "Genel zorunluluk bildirir ve her zaman mastar fiille kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "hoy",
+    "meaning": "bugün",
+    "pos": "zarf",
+    "ipa": "/oj/",
+    "example": "Hoy es mi cumpleaños.",
+    "exampleTr": "Bugün benim doğum günüm.",
+    "usage": "Baştaki “h” okunmaz; “hoy en día” günümüzde demektir.",
+    "topics": ["zaman"]
+  },
+  {
+    "term": "mal",
+    "meaning": "kötü",
+    "pos": "zarf",
+    "ipa": "/mal/",
+    "example": "Hoy me siento mal.",
+    "exampleTr": "Bugün kendimi kötü hissediyorum.",
+    "usage": "Fiilleri niteler; “estar mal” veya “sentirse mal” kötü hissetmek demektir.",
+    "topics": ["gunluk", "duygular"]
+  },
+  {
+    "term": "más",
+    "meaning": "daha, daha fazla",
+    "pos": "zarf",
+    "ipa": "/mas/",
+    "example": "Madrid es más grande que Sevilla.",
+    "exampleTr": "Madrid, Sevilla'dan daha büyüktür.",
+    "usage": "Karşılaştırmada “más ... que” kalıbıyla kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "mayor",
+    "meaning": "(yaşça) büyük, yaşlı",
+    "pos": "sıfat",
+    "ipa": "/maˈʝoɾ/",
+    "example": "Tengo una hermana mayor.",
+    "exampleTr": "Bir ablam var.",
+    "usage": "Eril ve dişil için aynıdır; çoğulu “mayores” şeklindedir.",
+    "topics": ["aile", "gunluk"]
+  },
+  {
+    "term": "mejor",
+    "meaning": "daha iyi, en iyi",
+    "pos": "sıfat",
+    "ipa": "/meˈxoɾ/",
+    "example": "Eres mi mejor amiga.",
+    "exampleTr": "Sen benim en iyi arkadaşımsın.",
+    "usage": "“Bueno” ve “bien” sözcüklerinin karşılaştırma biçimidir; cinsiyete göre değişmez.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "menos",
+    "meaning": "daha az",
+    "pos": "zarf",
+    "ipa": "/ˈmenos/",
+    "example": "Hoy hace menos calor que ayer.",
+    "exampleTr": "Bugün hava dünden daha az sıcak.",
+    "usage": "Karşılaştırmada “menos ... que” kalıbıyla ve saat söylerken kullanılır.",
+    "topics": ["gunluk", "zaman"]
+  },
+  {
+    "term": "mi",
+    "meaning": "benim",
+    "pos": "sıfat",
+    "ipa": "/mi/",
+    "example": "Mi casa está cerca de la playa.",
+    "exampleTr": "Evim sahile yakın.",
+    "usage": "İsimden önce gelir; çoğul isimlerle “mis” olur.",
+    "topics": ["gunluk", "aile"]
+  },
+  {
+    "term": "mismo",
+    "meaning": "aynı",
+    "pos": "sıfat",
+    "ipa": "/ˈmizmo/",
+    "example": "Vivimos en el mismo barrio.",
+    "exampleTr": "Aynı mahallede oturuyoruz.",
+    "usage": "Genellikle belirli artikelle kullanılır; dişil biçimi “misma”dır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "el momento",
+    "meaning": "an",
+    "pos": "isim",
+    "ipa": "/el moˈmento/",
+    "example": "Un momento, por favor.",
+    "exampleTr": "Bir dakika, lütfen.",
+    "usage": "“En este momento” şu anda, “un momento” ise bir dakika demektir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "mucho",
+    "meaning": "çok",
+    "pos": "zarf",
+    "ipa": "/ˈmutʃo/",
+    "example": "Trabajo mucho durante la semana.",
+    "exampleTr": "Hafta içi çok çalışırım.",
+    "usage": "Zarf olarak değişmez; sıfat olarak isimle uyum sağlar (mucha, muchos, muchas).",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "muy",
+    "meaning": "çok",
+    "pos": "zarf",
+    "ipa": "/mwi/",
+    "example": "La película es muy buena.",
+    "exampleTr": "Film çok iyi.",
+    "usage": "Yalnızca sıfat ve zarflardan önce gelir; tek başına kullanılmaz.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "nada",
+    "meaning": "hiçbir şey",
+    "pos": "zamir",
+    "ipa": "/ˈnaða/",
+    "example": "No tengo nada en la nevera.",
+    "exampleTr": "Buzdolabımda hiçbir şey yok.",
+    "usage": "Fiilden sonra geldiğinde fiilin önünde “no” gerekir; “de nada” rica ederim demektir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "nadie",
+    "meaning": "hiç kimse",
+    "pos": "zamir",
+    "ipa": "/ˈnaðje/",
+    "example": "No hay nadie en la oficina.",
+    "exampleTr": "Ofiste kimse yok.",
+    "usage": "Yalnızca kişiler için kullanılır; fiilden sonra geldiğinde “no” ile birlikte kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "no",
+    "meaning": "hayır, değil",
+    "pos": "zarf",
+    "ipa": "/no/",
+    "example": "No, no tengo coche.",
+    "exampleTr": "Hayır, arabam yok.",
+    "usage": "Cümleyi olumsuz yapmak için çekimli fiilin hemen önüne konur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "el nombre",
+    "meaning": "ad, isim",
+    "pos": "isim",
+    "ipa": "/el ˈnombɾe/",
+    "example": "Mi nombre es Ahmet.",
+    "exampleTr": "Benim adım Ahmet.",
+    "usage": "Adı ifade eder; soyadı için “el apellido” kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "nunca",
+    "meaning": "asla, hiç",
+    "pos": "zarf",
+    "ipa": "/ˈnuŋka/",
+    "example": "Mi hermano nunca come carne.",
+    "exampleTr": "Kardeşim hiç et yemez.",
+    "usage": "Fiilden önce tek başına, fiilden sonra ise “no” ile birlikte kullanılır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "o",
+    "meaning": "veya, ya da",
+    "pos": "bağlaç",
+    "ipa": "/o/",
+    "example": "¿Quieres té o café?",
+    "exampleTr": "Çay mı istersin, kahve mi?",
+    "usage": "“o” veya “ho” ile başlayan sözcüklerden önce “u” biçimini alır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "otra vez",
+    "meaning": "tekrar, bir daha",
+    "pos": "ifade",
+    "ipa": "/ˈotɾa βeθ/",
+    "example": "¿Puedes explicarlo otra vez?",
+    "exampleTr": "Bunu tekrar açıklayabilir misin?",
+    "usage": "Bir eylemin yeniden yapıldığını anlatır; “de nuevo” ile eş anlamlıdır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "otro",
+    "meaning": "başka, diğer",
+    "pos": "sıfat",
+    "ipa": "/ˈotɾo/",
+    "example": "¿Quieres otro café con leche?",
+    "exampleTr": "Bir sütlü kahve daha ister misin?",
+    "usage": "Önüne “un/una” belirsiz artikeli almaz; dişil biçimi “otra”dır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "el país",
+    "meaning": "ülke",
+    "pos": "isim",
+    "ipa": "/el paˈis/",
+    "example": "España es un país muy bonito.",
+    "exampleTr": "İspanya çok güzel bir ülke.",
+    "usage": "Belirsiz artikelle “un país” denir; çoğulu “los países”dir.",
+    "topics": ["seyahat", "gunluk"]
+  },
+  {
+    "term": "para",
+    "meaning": "için",
+    "pos": "edat",
+    "ipa": "/ˈpaɾa/",
+    "example": "Este regalo es para ti.",
+    "exampleTr": "Bu hediye senin için.",
+    "usage": "Amaç, alıcı, yön ve son tarih bildirmek için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "pero",
+    "meaning": "ama, fakat",
+    "pos": "bağlaç",
+    "ipa": "/ˈpeɾo/",
+    "example": "Es caro, pero es muy bonito.",
+    "exampleTr": "Pahalı ama çok güzel.",
+    "usage": "İki zıt veya sınırlayıcı düşünceyi bağlamak için kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "poco",
+    "meaning": "az, biraz",
+    "pos": "zarf",
+    "ipa": "/ˈpoko/",
+    "example": "Mi hijo come muy poco.",
+    "exampleTr": "Oğlum çok az yer.",
+    "usage": "Zarf olarak değişmez; “un poco de” biraz demektir.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "poder",
+    "meaning": "-ebilmek, yapabilmek",
+    "pos": "fiil",
+    "ipa": "/poˈðeɾ/",
+    "example": "¿Puedo abrir la ventana?",
+    "exampleTr": "Pencereyi açabilir miyim?",
+    "usage": "Yetenek ve izin bildirir; geniş zamanda kökü “o → ue” değişir (puedo).",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "por",
+    "meaning": "için, yüzünden, -den (geçerek)",
+    "pos": "edat",
+    "ipa": "/poɾ/",
+    "example": "Paseo por el parque cada tarde.",
+    "exampleTr": "Her öğleden sonra parkta yürüyüş yaparım.",
+    "usage": "Sebep, geçiş yeri, süre ve araç belirtmek için kullanılır.",
+    "topics": ["gunluk", "seyahat"]
+  },
+  {
+    "term": "por qué",
+    "meaning": "neden, niçin",
+    "pos": "ifade",
+    "ipa": "/poɾ ˈke/",
+    "example": "¿Por qué estudias español?",
+    "exampleTr": "Neden İspanyolca öğreniyorsun?",
+    "usage": "Soru cümlelerinde ayrı ve vurgulu yazılır; cevapta “porque” kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "porque",
+    "meaning": "çünkü",
+    "pos": "bağlaç",
+    "ipa": "/ˈpoɾke/",
+    "example": "Estudio español porque me gusta.",
+    "exampleTr": "İspanyolca çalışıyorum çünkü hoşuma gidiyor.",
+    "usage": "Bitişik ve vurgusuz yazılır; neden bildiren yan cümle kurar.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "que",
+    "meaning": "ki, -dığını",
+    "pos": "bağlaç",
+    "ipa": "/ke/",
+    "example": "Creo que tienes razón.",
+    "exampleTr": "Bence haklısın.",
+    "usage": "Yan cümleleri ve ilgi cümleciklerini bağlar; soru sözcüğü “qué”den farklı olarak vurgusuzdur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "qué",
+    "meaning": "ne, hangi",
+    "pos": "zamir",
+    "ipa": "/ke/",
+    "example": "¿Qué quieres para cenar?",
+    "exampleTr": "Akşam yemeğinde ne istersin?",
+    "usage": "Soru ve ünlem cümlelerinde her zaman vurgu işaretiyle yazılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "sí",
+    "meaning": "evet",
+    "pos": "zarf",
+    "ipa": "/si/",
+    "example": "Sí, soy de Turquía.",
+    "exampleTr": "Evet, Türkiye'denim.",
+    "usage": "Koşul bağlacı “si” ile karışmaması için vurgu işaretiyle yazılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "si",
+    "meaning": "eğer, -se, -sa",
+    "pos": "bağlaç",
+    "ipa": "/si/",
+    "example": "Si llueve, nos quedamos en casa.",
+    "exampleTr": "Yağmur yağarsa evde kalırız.",
+    "usage": "Vurgusuz yazılır; koşul cümlesi kurar.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "sin",
+    "meaning": "-sız, -siz, olmadan",
+    "pos": "edat",
+    "ipa": "/sin/",
+    "example": "Quiero un café sin azúcar.",
+    "exampleTr": "Şekersiz bir kahve istiyorum.",
+    "usage": "Yokluk bildirir; mastar fiille “-madan, -meden” anlamı verir.",
+    "topics": ["gunluk", "yemek"]
+  },
+  {
+    "term": "sobre",
+    "meaning": "üzerinde, hakkında",
+    "pos": "edat",
+    "ipa": "/ˈsoβɾe/",
+    "example": "El libro está sobre la mesa.",
+    "exampleTr": "Kitap masanın üzerinde.",
+    "usage": "Fiziksel olarak “üzerinde”, konu belirtirken “hakkında” anlamında kullanılır.",
+    "topics": ["gunluk", "ev"]
+  },
+  {
+    "term": "su",
+    "meaning": "onun, sizin",
+    "pos": "sıfat",
+    "ipa": "/su/",
+    "example": "Su marido es médico.",
+    "exampleTr": "Kocası doktor.",
+    "usage": "Onun, onların veya resmî sizin anlamını verir; çoğul isimlerle “sus” olur.",
+    "topics": ["gunluk", "aile"]
+  },
+  {
+    "term": "también",
+    "meaning": "de, da, dahi",
+    "pos": "zarf",
+    "ipa": "/tamˈbjen/",
+    "example": "Yo también hablo inglés.",
+    "exampleTr": "Ben de İngilizce konuşuyorum.",
+    "usage": "Olumlu cümlelerde katılmayı belirtir; olumsuz karşılığı “tampoco”dur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "tener que",
+    "meaning": "-mek zorunda olmak, -meli",
+    "pos": "ifade",
+    "ipa": "/teˈneɾ ke/",
+    "example": "Tengo que trabajar el sábado.",
+    "exampleTr": "Cumartesi çalışmak zorundayım.",
+    "usage": "Kişisel zorunluluk bildirir; “tener” özneye göre çekilir ve ardından mastar gelir.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "todo",
+    "meaning": "her şey, hepsi",
+    "pos": "zamir",
+    "ipa": "/ˈtoðo/",
+    "example": "Todo está muy rico, gracias.",
+    "exampleTr": "Her şey çok lezzetli, teşekkürler.",
+    "usage": "Zamir olarak “her şey” demektir; sıfat olarak isimle cinsiyet ve sayı uyumu sağlar.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "todos los días",
+    "meaning": "her gün",
+    "pos": "ifade",
+    "ipa": "/ˈtoðos los ˈðias/",
+    "example": "Estudio español todos los días.",
+    "exampleTr": "Her gün İspanyolca çalışıyorum.",
+    "usage": "Düzenli alışkanlıkları anlatmak için kullanılır; “cada día” ile eş anlamlıdır.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "tres",
+    "meaning": "üç",
+    "pos": "sıfat",
+    "ipa": "/tɾes/",
+    "example": "Mi hijo tiene tres años.",
+    "exampleTr": "Oğlum üç yaşında.",
+    "usage": "Cinsiyete göre değişmez; hem eril hem dişil isimlerle aynı kalır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "tu",
+    "meaning": "senin",
+    "pos": "sıfat",
+    "ipa": "/tu/",
+    "example": "¿Cuál es tu número de teléfono?",
+    "exampleTr": "Telefon numaran ne?",
+    "usage": "Kişi zamiri “tú” ile karışmaması için vurgusuz yazılır; çoğulu “tus”tur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "uno",
+    "meaning": "bir",
+    "pos": "sıfat",
+    "ipa": "/ˈuno/",
+    "example": "Uno más uno son dos.",
+    "exampleTr": "Bir artı bir iki eder.",
+    "usage": "Sayı sayarken “uno” denir; eril isimden önce “un”, dişil isimden önce “una” olur.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "la vez",
+    "meaning": "kez, sefer",
+    "pos": "isim",
+    "ipa": "/la βeθ/",
+    "example": "Es la primera vez que visito Madrid.",
+    "exampleTr": "Madrid'i ilk kez ziyaret ediyorum.",
+    "usage": "Çoğulu “las veces” şeklindedir; “una vez” bir kez demektir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "y",
+    "meaning": "ve",
+    "pos": "bağlaç",
+    "ipa": "/i/",
+    "example": "Tengo un perro y dos gatos.",
+    "exampleTr": "Bir köpeğim ve iki kedim var.",
+    "usage": "“i” veya “hi” ile başlayan sözcüklerden önce “e” biçimini alır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "ya",
+    "meaning": "artık, zaten, çoktan",
+    "pos": "zarf",
+    "ipa": "/ʝa/",
+    "example": "Ya son las diez, me voy.",
+    "exampleTr": "Saat on oldu bile, ben gidiyorum.",
+    "usage": "Olumlu cümlede “artık/çoktan”, “ya no” kalıbıyla “artık değil” anlamı verir.",
+    "topics": ["zaman", "gunluk"]
+  },
+  {
+    "term": "yo",
+    "meaning": "ben",
+    "pos": "zamir",
+    "ipa": "/ʝo/",
+    "example": "Yo soy estudiante de español.",
+    "exampleTr": "Ben İspanyolca öğrencisiyim.",
+    "usage": "Fiil çekimi özneyi belli ettiği için İspanyolcada genellikle yalnızca vurgu amacıyla kullanılır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "terminar",
+    "meaning": "bitirmek, bitmek",
+    "pos": "fiil",
+    "ipa": "/teɾmiˈnaɾ/",
+    "example": "Termino de trabajar a las cinco.",
+    "exampleTr": "Saat beşte işi bitiririm.",
+    "usage": "Düzenli “-ar” fiilidir; “terminar de + mastar” bir işi bitirmek demektir.",
+    "topics": ["gunluk", "is"]
+  },
+  {
+    "term": "español",
+    "meaning": "İspanyol, İspanyolca",
+    "pos": "sıfat",
+    "ipa": "/espaˈɲol/",
+    "example": "Me gusta mucho la música española.",
+    "exampleTr": "İspanyol müziğini çok severim.",
+    "usage": "Dişil biçimi “española”dır; dil adı olarak küçük harfle yazılır.",
+    "topics": ["okul", "seyahat"]
+  },
+  {
+    "term": "pobre",
+    "meaning": "fakir, yoksul, zavallı",
+    "pos": "sıfat",
+    "ipa": "/ˈpoβɾe/",
+    "example": "Es un barrio pobre de la ciudad.",
+    "exampleTr": "Burası şehrin yoksul bir mahallesi.",
+    "usage": "İsimden sonra “yoksul”, isimden önce geldiğinde “zavallı” anlamı taşır.",
+    "topics": ["gunluk"]
+  },
+  {
+    "term": "demasiado",
+    "meaning": "fazla, aşırı",
+    "pos": "zarf",
+    "ipa": "/demaˈsjaðo/",
+    "example": "Perdona, hablas demasiado rápido para mí.",
+    "exampleTr": "Pardon, benim için fazla hızlı konuşuyorsun.",
+    "usage": "Zarf olarak değişmez; sıfat olarak isimle cinsiyet ve sayı uyumu sağlar.",
+    "topics": ["gunluk"]
+  }
+]
