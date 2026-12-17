@@ -26,7 +26,7 @@ def main():
     live = json.loads(LIVE.read_text(encoding="utf-8"))
     batch = json.loads(pathlib.Path(a.batch).read_text(encoding="utf-8"))
     for w in batch:
-        entry = dict(w, id=f"{a.lang}:{w['term'].lower()}", lang=a.lang, level=w.get("level", a.level))
+        entry = dict(w, id=w.get("id", f"{a.lang}:{w['term'].lower()}"), lang=a.lang, level=w.get("level", a.level))
         live.append({k: entry[k] for k in ORDER if k in entry})
     LIVE.write_text(json.dumps(live, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 

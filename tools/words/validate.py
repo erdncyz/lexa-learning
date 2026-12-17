@@ -25,7 +25,9 @@ def main():
     a = ap.parse_args()
 
     batch = json.loads(pathlib.Path(a.batch).read_text(encoding="utf-8"))
-    live = {w["id"] for w in json.loads(LIVE.read_text(encoding="utf-8"))}
+    live = set()
+    for entry in json.loads(LIVE.read_text(encoding="utf-8")):
+        live.update((entry["id"], f"{entry['lang']}:{entry['term'].lower()}"))
     errors, warnings, seen = [], [], set()
 
     for i, w in enumerate(batch, 1):
@@ -45,11 +47,17 @@ def main():
         if not re.fullmatch(r"/[^/\s][^/]*/", ipa) or re.search(r"[ɹ͡.]", ipa):
             errors.append(f"{tag}: okunuş biçimi '{ipa}' (sözlük yazımı bekleniyor, ör. /ˈbrekfəst/)")
         wid = f"{a.lang}:{w.get('term', '').lower()}"
-        if wid in seen:
+        # Artikeli düzeltilen kartların eski kimliği kullanıcı ilerlemesini korur.
+        stable_id = w.get("id", wid)
+        if not isinstance(stable_id, str) or not stable_id.startswith(a.lang + ":") or not stable_id.split(":", 1)[1].strip():
+            errors.append(f"{tag}: geçersiz kart kimliği")
+            continue
+        keys = {wid, stable_id}
+        if keys & seen:
             errors.append(f"{tag}: partide iki kez var")
-        if wid in live:
+        if keys & live:
             errors.append(f"{tag}: yayındaki sette zaten var")
-        seen.add(wid)
+        seen.update(keys)
         stem = w.get("term", "").lower()[:4]
         if stem and stem not in w.get("example", "").lower():
             warnings.append(f"{tag}: örnek cümlede kelime görünmüyor")

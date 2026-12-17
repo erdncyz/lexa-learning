@@ -48,5 +48,5 @@
   {"term":"discuss","meaning":"tartışmak, görüşmek","pos":"fiil","ipa":"/dɪˈskʌs/","example":"Let's discuss this at the meeting.","exampleTr":"Bunu toplantıda görüşelim.","usage":"Doğrudan nesne alır: “discuss the problem”; “discuss about” yanlıştır.","synonyms":["talk about","debate"],"topics":["is"]},
   {"term":"dish","meaning":"yemek; tabak","pos":"isim","ipa":"/dɪʃ/","example":"Kebab is a famous Turkish dish.","exampleTr":"Kebap meşhur bir Türk yemeğidir.","usage":"“do the dishes” bulaşık yıkamak demektir.","synonyms":["meal","plate"],"topics":["yemek"]},
   {"term":"dollar","meaning":"dolar","pos":"isim","ipa":"/ˈdɑːlər/","example":"The book costs fifteen dollars.","exampleTr":"Kitap on beş dolar.","usage":"Sembolü “$” sayıdan önce yazılır: $15.","synonyms":[],"topics":["alisveris"]},
-  {"term":"down","meaning":"aşağı","pos":"zarf","ipa":"/daʊn/","example":"Please sit down.","exampleTr":"Lütfen oturun.","usage":"Birçok öbek fiilde geçer: “sit down” (oturmak), “slow down” (yavaşlamak).","synonyms":["downward","below"],"topics":["gunluk"]}
+  {"term":"down","meaning":"aşağı","pos":"zarf","ipa":"/daʊn/","example":"Please walk down the stairs slowly.","exampleTr":"Lütfen merdivenlerden yavaşça inin.","usage":"Birçok öbek fiilde geçer: “sit down” (oturmak), “slow down” (yavaşlamak).","synonyms":["downward","below"],"topics":["gunluk"]}
 ]

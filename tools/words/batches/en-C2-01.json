@@ -576,12 +576,12 @@
  },
  {
   "term": "exude",
-  "meaning": "(his, nitelik) yaymak, saçmak",
+  "meaning": "dışa vurmak, yaymak",
   "pos": "fiil",
   "ipa": "/ɪɡˈzjuːd/",
   "example": "She exudes confidence on stage.",
-  "exampleTr": "Sahnede özgüven saçıyor.",
-  "usage": "Mecazi olarak bir niteliği açıkça göstermek için kullanılır.",
+  "exampleTr": "Sahnede özgüvenini her hâliyle belli ediyor.",
+  "usage": "“Exude confidence” birinin kendine güveninin dışarıdan belli olduğunu anlatır.",
   "synonyms": [
    "radiate",
    "emanate"

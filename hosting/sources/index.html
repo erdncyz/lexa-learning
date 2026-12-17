@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelime kaynakları ve katkıda bulunanlar — LEXA</title>
+  <link rel="stylesheet" href="/site.css">
+  <style>
+    input,select {color:inherit;background:var(--card);font:inherit;padding:10px;border:1px solid var(--accent);border-radius:8px;max-width:100%}
+    li {margin-bottom:14px} label {display:block;margin:14px 0 5px}
+  </style>
+</head>
+<body>
+  <header class="nav"><a class="brand" href="/"><img src="/assets/logo.png" alt="">LEXA</a><a href="/terms/">Kullanım şartları</a></header>
+  <main class="wrap prose">
+    <h1>Kelime kaynakları</h1>
+    <p>16 Aralık 2026 tarihli Almanca ve İspanyolca ek paketlerinde kullanılan sözlük maddelerini ve örnek cümlelerin yazarlarını aşağıda arayabilirsiniz. Listede yalnızca dış kaynaklardan yararlanılan kartlar yer alır.</p>
+    <h2>Sözlük ve okunuşlar</h2>
+    <p>Türkçe anlamlar, sözcük türleri ve bazı Almanca okunuşlar için Karl Bartel’in <a href="https://www.wikdict.com/">WikDict</a> sözlüklerinden yararlandık. Almanca için <a href="https://download.wikdict.com/dictionaries/tei/recommended/deu-tur.tei">Almanca–Türkçe</a> (26 Kasım 2026), İspanyolca için <a href="https://download.freedict.org/dictionaries/spa-tur/2026.12.07/freedict-spa-tur-2026.12.07.src.tar.xz">FreeDict İspanyolca–Türkçe</a> (7 Aralık 2026) sürümünü kullandık.</p>
+    <p>© 2002–2026 <a href="https://www.wiktionary.org/">Wiktionary</a> katkıda bulunanları ve © 2014–2026 Karl Bartel. Sözlük verileri <a href="https://kaiko.getalp.org/about-dbnary/">DBnary</a> aracılığıyla derlendi. İspanyolca isimlerin cinsiyeti ve çoğul biçimleri için <a href="https://kaikki.org/dictionary/Spanish/">Kaikki.org / Wiktextract</a> üzerinden İngilizce Wiktionary verilerini kullandık.</p>
+    <p>Maddeleri seçtik, bazı anlamları düzenledik, artikelleri, kullanım notlarını ve örnekleri ekledik. Listelenen uyarlanmış sözlük verileri <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> lisansıyla paylaşılır. Okunuşların bir bölümünü <a href="https://github.com/espeak-ng/espeak-ng">eSpeak NG</a> ile ürettik. Düzeyler <a href="https://github.com/rspeer/wordfreq">wordfreq</a> kullanım sıklıkları ve içerik türüyle yaklaşık olarak belirlendi.</p>
+    <h2>Örnek cümleler</h2>
+    <p><a href="https://tatoeba.org/en/downloads">Tatoeba</a> katkıda bulunanlarının cümleleri <a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a> kapsamında kullanıldı. “Düzenlendi” işareti, örnek cümlenin veya çevirisinin değiştirildiğini gösterir. Bağlantılar özgün metinlere gider. Dolaylı eşleşmelerde iki cümle aynı İngilizce cümleye bağlıdır. Kaynak ve çeviri arasında anlam farkları olabilir. Diğer örnekler LEXA için hazırlandı.</p>
+    <p lang="en">The adapted dictionary entries listed here are shared under CC BY-SA 4.0. Tatoeba sentences retain their own attribution and CC BY 2.0 FR license. “Adapted” indicates edits to the sentence or its translation. Links point to the originals. Indirect matches share an English translation. Search below or download the <a href="./credits.json">attribution data</a>.</p>
+    <h2>Katkıda bulunanlar</h2>
+    <label for="lang">Dil / Language</label>
+    <select id="lang"><option value="de">Almanca / German</option><option value="es">İspanyolca / Spanish</option></select>
+    <label for="query">Kelime veya yazar / Word or contributor</label>
+    <input type="search" id="query" autocomplete="off">
+    <p role="status" id="status">Yükleniyor…</p>
+    <ul id="list"></ul>
+    <button type="button" hidden id="more">Devamını göster / Show more</button>
+  </main>
+  <script>
+    const byId = id => document.getElementById(id);
+    const query = byId('query'), language = byId('lang'), list = byId('list'), more = byId('more');
+    let entries = [], limit = 40;
+    function draw() {
+      const q = query.value.trim().toLowerCase();
+      const rows = entries.filter(x => x.lang === language.value &&
+        [x.term, x.example?.[1], x.translation?.[1]].some(t => t?.toLowerCase().includes(q)));
+      list.replaceChildren();
+      for (const row of rows.slice(0, limit)) {
+        const item = document.createElement('li');
+        item.textContent = row.term + ' · WikDict';
+        if (row.example) {
+          for (const [id, name] of [row.example, row.translation]) {
+            const link = document.createElement('a');
+            link.href = 'https://tatoeba.org/en/sentences/show/' + id;
+            link.textContent = name + ' (#' + id + ')';
+            item.append(' · ', link);
+          }
+          if (!row.direct) item.append(' · Dolaylı / Indirect');
+          if (row.adapted) item.append(' · Düzenlendi / Adapted');
+        }
+        list.append(item);
+      }
+      byId('status').textContent = Math.min(limit, rows.length) + ' / ' + rows.length;
+      more.hidden = rows.length <= limit;
+    }
+    more.onclick = () => { limit += 40; draw(); };
+    query.oninput = language.onchange = () => { limit = 40; draw(); };
+    fetch('/sources/credits.json').then(r => r.json()).then(data => { entries = data; draw(); })
+      .catch(() => { byId('status').textContent = 'Liste yüklenemedi. Lütfen sayfayı yenileyin.'; });
+  </script>
+</body>
+</html>
