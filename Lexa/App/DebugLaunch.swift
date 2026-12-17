@@ -11,6 +11,8 @@ import Foundation
 /// `-lexaOnboarding <adım>`: kurulum akışını açar (0–4).
 /// `-lexaExam ielts|toefl|yds` (+ `-lexaDemo`): öğrenme amacını o sınav yapar.
 /// `-lexaDailyWord YES` (+ `-lexaDemo`): günün kelimesi bildirimine basılmış gibi açar.
+/// `-lexaJourneyDone <n>` (+ `-lexaDemo`): alıştırma yolunda tamamlanan adım sayısı (varsayılan 2).
+/// `-lexaRate YES` (+ `-lexaDemo`): uygulama puanlama penceresini hemen gösterir.
 /// `-lexaAuth login|signup` (+ `-lexa.session ""`): giriş / kayıt ekranını açar (LandingView).
 /// `-lexaSlide <0–4>` (+ `-lexa.session ""`): tanıtım slaytını açar (LandingView).
 /// `-lexaCollection saved|toLearn|known` (+ `-lexaDemo`): Keşfet'te o listeyi açar
@@ -37,14 +39,18 @@ extension AppState {
                 if tab == "done" {
                     $0.dailyPractice[DateKey.string(Date())] = 4
                 }
-                $0.journeyDone = 2
+                $0.setJourneyDone(defaults.object(forKey: "lexaJourneyDone") != nil ? defaults.integer(forKey: "lexaJourneyDone") : 2)
                 $0.decks = [Deck(name: "Seyahat", wordIds: ["en:ticket", "en:luggage", "en:itinerary"])]
                 if let raw = defaults.string(forKey: "lexaExam"), let exam = Exam(rawValue: raw) {
                     $0.goal = .exam
                     $0.exam = exam
                 }
             }
+            AppRatingPrompt.shared.suppressAutomatic = true
             completeOnboarding()
+            if defaults.bool(forKey: "lexaRate") {
+                AppRatingPrompt.shared.presentForDebug()
+            }
             if defaults.bool(forKey: "lexaDailyWord") { AppRouter.shared.showDailyWord = true }
             switch tab {
             case "explore": selectedTab = .explore

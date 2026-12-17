@@ -176,6 +176,8 @@ struct EmptyStateCard: View {
     let message: String
     var actionTitle: String?
     var action: (() -> Void)?
+    var secondaryActionTitle: String?
+    var secondaryAction: (() -> Void)?
 
     var body: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.s) {
@@ -189,6 +191,10 @@ struct EmptyStateCard: View {
                 Button(actionTitle, action: action)
                     .buttonStyle(.lexaPrimary)
                     .padding(.top, LexaSpacing.s)
+            }
+            if let secondaryActionTitle, let secondaryAction {
+                Button(secondaryActionTitle, action: secondaryAction)
+                    .buttonStyle(.lexaSecondary)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)

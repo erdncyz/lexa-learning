@@ -60,32 +60,37 @@ struct SafariSheet: UIViewControllerRepresentable {
 @Observable
 final class NotificationsViewModel {
     private let app: AppState
-    private(set) var permissionDenied = false
+    private(set) var authorizationStatus: UNAuthorizationStatus = .notDetermined
     private(set) var isRequesting = false
 
     init(app: AppState) {
         self.app = app
     }
 
-    var isOn: Bool { app.data.notifyOn }
+    var permissionDenied: Bool { authorizationStatus == .denied }
+    var permissionGranted: Bool {
+        authorizationStatus == .authorized || authorizationStatus == .provisional || authorizationStatus == .ephemeral
+    }
+    /// Hesap tercihi açık ama bu cihazda izin henüz sorulmamışsa bilgilendir.
+    var needsDevicePermission: Bool { app.data.notifyOn && authorizationStatus == .notDetermined }
+    /// Bu cihazdaki etkin bildirim durumu: hesap tercihi + cihaz izni birlikte.
+    var isOn: Bool { app.data.notifyOn && permissionGranted }
 
     var time: Date {
         Calendar.current.date(from: DateComponents(hour: app.data.notifyHour, minute: app.data.notifyMinute)) ?? .now
     }
 
+    /// Cihaz iznini yalnızca yerel olarak okur; bu cihazda izin kapalı diye başka cihazların hesap tercihini kapatmaz.
     func refreshPermission() async {
-        let status = await app.notifications.authorizationStatus()
-        permissionDenied = status == .denied
-        if permissionDenied, app.data.notifyOn {
-            app.update { $0.notifyOn = false }
-        }
+        authorizationStatus = await app.notifications.authorizationStatus()
+        app.rescheduleNotification()
     }
 
     func requestPermission() async -> Bool {
         isRequesting = true
         defer { isRequesting = false }
         let granted = await app.notifications.requestPermission()
-        permissionDenied = !granted
+        authorizationStatus = await app.notifications.authorizationStatus()
         return granted
     }
 
@@ -96,7 +101,10 @@ final class NotificationsViewModel {
             return
         }
         let granted = await requestPermission()
-        app.update { $0.notifyOn = granted }
+        // İzin reddedilirse başka cihazlardaki açık hesap tercihini bozma.
+        if granted {
+            app.update { $0.notifyOn = true }
+        }
         app.rescheduleNotification()
     }
 
@@ -143,6 +151,9 @@ struct NotificationsView: View {
                             }
                             .font(LexaFont.ui(14, weight: .semibold))
                         }
+                    } else if viewModel.needsDevicePermission {
+                        Text(L10n.text("Bildirimler hesabında açık, ancak bu cihazda henüz izin verilmedi. Açmak için anahtara dokun."))
+                            .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
                     }
                 }
                 .lexaCard(padding: 18)

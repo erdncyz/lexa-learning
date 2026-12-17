@@ -20,6 +20,7 @@ final class PreviewAuthService: AuthServicing {
 struct PreviewUserRepository: UserRepositing {
     func load(uid: String) async throws -> UserData? { nil }
     func save(_ data: UserData, uid: String) async throws {}
+    func apply(_ patch: UserDataPatch, base: UserData, uid: String) async throws -> UserData { base }
     func delete(uid: String) async throws {}
 }
 

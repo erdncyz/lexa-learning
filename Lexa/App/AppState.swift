@@ -19,6 +19,10 @@ final class AppState {
     private(set) var data = UserData()
     private(set) var user: AuthUser?
     private(set) var isGuest = false
+    private(set) var wordsVersion = 0
+    private(set) var syncError: String?
+    private(set) var syncBlocked = false
+    private(set) var isSyncing = false
     var selectedTab: MainTab = .today
     var toast: ToastMessage?
 
@@ -28,8 +32,15 @@ final class AppState {
     let dictionary: DictionaryServicing
     let speech: SpeechService
     let notifications: NotificationService
+    private let saveDebounce: Duration
 
+    @ObservationIgnored private var sessionId = UUID()
+    @ObservationIgnored private var loadTask: Task<Void, Never>?
     @ObservationIgnored private var remoteSaveTask: Task<Void, Never>?
+    @ObservationIgnored private var pendingPatch = UserDataPatch()
+    @ObservationIgnored private var inFlightPatch: UserDataPatch?
+    @ObservationIgnored private var isDeletingAccount = false
+    @ObservationIgnored private var lastSyncErrorToastAt: Date?
 
     init(
         words: WordRepository = WordRepository(),
@@ -37,7 +48,8 @@ final class AppState {
         repository: UserRepositing,
         dictionary: DictionaryServicing,
         speech: SpeechService? = nil,
-        notifications: NotificationService? = nil
+        notifications: NotificationService? = nil,
+        saveDebounce: Duration = .milliseconds(1500)
     ) {
         self.words = words
         self.auth = auth
@@ -45,6 +57,7 @@ final class AppState {
         self.dictionary = dictionary
         self.speech = speech ?? .shared
         self.notifications = notifications ?? NotificationService()
+        self.saveDebounce = saveDebounce
     }
 
     var adAudience: AdAudience? {
@@ -53,71 +66,288 @@ final class AppState {
     }
 
     var isSignedIn: Bool { user != nil }
+    var hasPendingSync: Bool { !pendingPatch.isEmpty || inFlightPatch != nil }
     private var storeKey: String { user?.uid ?? "guest" }
+
+    @discardableResult
+    private func beginSession() -> UUID {
+        loadTask?.cancel()
+        loadTask = nil
+        remoteSaveTask?.cancel()
+        remoteSaveTask = nil
+        let sid = UUID()
+        sessionId = sid
+        return sid
+    }
 
     // MARK: - Açılış
 
     func bootstrap() async {
+        let sid = beginSession()
+        syncError = nil
+        syncBlocked = false
+        pendingPatch = UserDataPatch()
+        inFlightPatch = nil
+
         if let current = auth.currentUser {
             user = current
+            isGuest = false
             data = LocalStore.load(key: current.uid) ?? UserData()
+            pendingPatch = LocalStore.loadPending(uid: current.uid) ?? UserDataPatch()
             phase = data.onboarded ? .main : .onboarding
-            if let remote = try? await repository.load(uid: current.uid) {
-                data = remote
-                LocalStore.save(remote, key: current.uid)
-                phase = remote.onboarded ? .main : .onboarding
+
+            if LocalStore.pendingDeletionUid == current.uid {
+                // Yarıda kalan silme işlemi tamamlanana kadar bulut yazmalarını durdur.
+                syncBlocked = true
+                syncError = L10n.text("Hesap silme işlemi tamamlanmamış. Profil › Hesabı Sil üzerinden tamamlayabilirsin.")
+                publishWidget()
+                return
             }
+
+            publishWidget()
+            let task = Task<Void, Never> { [weak self] in
+                guard let self else { return }
+                await self.loadRemoteProfile(uid: current.uid, session: sid)
+            }
+            loadTask = task
+            await task.value
         } else if LocalStore.lastSessionKey == "guest", let local = LocalStore.load(key: "guest") {
             isGuest = true
+            user = nil
             data = local
             phase = local.onboarded ? .main : .onboarding
+            publishWidget()
         } else {
+            user = nil
+            isGuest = false
             phase = .landing
         }
-        publishWidget()
+    }
+
+    private func loadRemoteProfile(uid: String, session sid: UUID) async {
+        isSyncing = true
+        defer {
+            if sessionId == sid { isSyncing = false }
+        }
+        do {
+            let remote = try await repository.load(uid: uid)
+            guard !Task.isCancelled, sessionId == sid, user?.uid == uid else { return }
+            syncBlocked = false
+            syncError = nil
+            if let remote {
+                let pending = combinedPendingPatch()
+                let merged = pending.isEmpty ? remote : pending.apply(to: remote)
+                data = merged
+                LocalStore.save(merged, key: uid)
+                phase = merged.onboarded ? .main : .onboarding
+                publishWidget()
+                if !pending.isEmpty {
+                    await flushPendingSync()
+                }
+            } else if data.onboarded {
+                // Sunucuda belge gerçekten yok ama yerel profil tamamlanmış: güvenle yükle.
+                pendingPatch.fullReplace = true
+                LocalStore.savePending(combinedPendingPatch(), uid: uid)
+                await flushPendingSync()
+            }
+        } catch {
+            guard !Task.isCancelled, sessionId == sid, user?.uid == uid else { return }
+            // Uzak profil okunamadı: yerel veriyi koru, boş/eski veriyle bulutu ezme.
+            if !data.onboarded {
+                syncBlocked = true
+            }
+            syncError = L10n.text("Bulut verisi yüklenemedi. İnternetini kontrol edip tekrar dene.")
+        }
     }
 
     /// Firebase Hosting'deki kelime setinde değişiklik varsa indirip uygular.
     func refreshWords() async {
         guard let fresh = await WordSync.refresh() else { return }
         words = WordRepository(words: fresh)
+        wordsVersion += 1
         publishWidget()
+    }
+
+    /// Uygulama öne geldiğinde bildirim penceresini tazeler ve bekleyen bulut eşitlemesini dener.
+    func handleForeground() {
+        guard phase == .main else { return }
+        rescheduleNotification()
+        if isSignedIn, (syncBlocked || hasPendingSync || syncError != nil) {
+            Task { await retrySync(silent: true) }
+        }
+    }
+
+    /// Başarısız veya bekleyen bulut eşitlemesini yeniden dener.
+    func retrySync(silent: Bool = false) async {
+        guard let uid = user?.uid, !isDeletingAccount else { return }
+        guard LocalStore.pendingDeletionUid != uid else { return }
+        let sid = sessionId
+        if syncBlocked {
+            await loadRemoteProfile(uid: uid, session: sid)
+        } else if hasPendingSync {
+            await flushPendingSync()
+        } else {
+            syncError = nil
+        }
+        if !silent, sessionId == sid, user?.uid == uid {
+            if syncError == nil {
+                showToast(ToastMessage(title: L10n.text("Verilerin eşitlendi"), symbol: "checkmark.icloud", tone: .mint))
+            } else {
+                showToast(ToastMessage(title: L10n.text("Eşitleme başarısız"), detail: syncError, symbol: "exclamationmark.icloud"))
+            }
+        }
     }
 
     // MARK: - Veri güncelleme
 
     func update(_ change: (inout UserData) -> Void) {
+        let old = data
         var copy = data
         change(&copy)
-        guard copy != data else { return }
+        guard copy != old else { return }
         copy.updatedAt = Date()
         data = copy
-        persist()
+        persist(diffFrom: old)
     }
 
-    private func persist() {
+    /// Yalnızca cihaza özgü geçici alanları (ör. aktif widget kelimesi işaretçisi) günceller;
+    /// Firestore yazması tetiklemez, başka cihazlardaki desteleri/ilerlemeyi etkilemez.
+    private func updateLocalOnly(_ change: (inout UserData) -> Void) {
+        let old = data
+        var copy = data
+        change(&copy)
+        guard copy != old else { return }
+        data = copy
+        guard isSignedIn || isGuest else { return }
         LocalStore.save(data, key: storeKey)
-        LocalStore.lastSessionKey = storeKey
-        publishWidget()
-        guard let uid = user?.uid else { return }
-        // Art arda gelen değişiklikleri tek Firestore yazmasında birleştir.
-        remoteSaveTask?.cancel()
-        let snapshot = data
-        remoteSaveTask = Task { [repository] in
-            try? await Task.sleep(for: .milliseconds(1500))
-            guard !Task.isCancelled else { return }
-            try? await repository.save(snapshot, uid: uid)
+    }
+
+    private func combinedPendingPatch() -> UserDataPatch {
+        if let inFlight = inFlightPatch {
+            return inFlight.merged(with: pendingPatch)
         }
+        return pendingPatch
+    }
+
+    private func persist(diffFrom old: UserData) {
+        // Oturum kapalıyken (landing fazında) misafir dosyasına yanlışlıkla yazma.
+        if isSignedIn || isGuest || phase == .onboarding || phase == .ready {
+            LocalStore.save(data, key: storeKey)
+            LocalStore.lastSessionKey = storeKey
+        }
+        publishWidget()
+        guard let uid = user?.uid, !isDeletingAccount, LocalStore.pendingDeletionUid != uid else { return }
+
+        pendingPatch.recordDiff(from: old, to: data)
+        LocalStore.savePending(combinedPendingPatch(), uid: uid)
+
+        // Uzak okuma başarısız olduysa (syncBlocked) yerel farklar diskte birikir ama
+        // başarılı bir okuma olmadan buluta yazılmaz.
+        guard !syncBlocked else { return }
+        scheduleRemoteFlush(for: uid)
+    }
+
+    private func scheduleRemoteFlush(for uid: String) {
+        remoteSaveTask?.cancel()
+        let sid = sessionId
+        let delay = saveDebounce
+        remoteSaveTask = Task { [weak self] in
+            if delay > .zero {
+                try? await Task.sleep(for: delay)
+            }
+            guard let self, !Task.isCancelled, self.sessionId == sid, self.user?.uid == uid else { return }
+            await self.flushPendingSync()
+        }
+    }
+
+    /// Bekleyen tüm farkları atomik olarak buluta gönderir.
+    func flushPendingSync() async {
+        guard let uid = user?.uid, !syncBlocked, !isDeletingAccount, LocalStore.pendingDeletionUid != uid else { return }
+        guard inFlightPatch == nil else { return }
+        guard !pendingPatch.isEmpty else {
+            LocalStore.removePending(uid: uid)
+            syncError = nil
+            return
+        }
+
+        let sid = sessionId
+        let patchToSend = pendingPatch
+        inFlightPatch = patchToSend
+        pendingPatch = UserDataPatch()
+        // Gönderim başarısız olursa hiçbir değişiklik kaybolmasın diye diskte tut.
+        LocalStore.savePending(patchToSend, uid: uid)
+        isSyncing = true
+
+        let snapshot = data
+        do {
+            let merged = try await repository.apply(patchToSend, base: snapshot, uid: uid)
+            guard sessionId == sid, user?.uid == uid else {
+                // Oturum değiştiyse bile gönderilen parça sunucuya ulaştı; eski uid'in disk kaydını temizle.
+                if inFlightPatch == patchToSend { inFlightPatch = nil }
+                LocalStore.removePending(uid: uid)
+                return
+            }
+            inFlightPatch = nil
+            isSyncing = false
+            syncError = nil
+            if pendingPatch.isEmpty {
+                LocalStore.removePending(uid: uid)
+                if merged != data {
+                    data = merged
+                    LocalStore.save(merged, key: uid)
+                    publishWidget()
+                }
+            } else {
+                // Gönderim sırasında yeni yerel değişiklik yapıldı: birleştirilmiş uzak verinin üstüne uygula ve tekrar gönder.
+                let nextLocal = pendingPatch.apply(to: merged)
+                data = nextLocal
+                LocalStore.save(nextLocal, key: uid)
+                LocalStore.savePending(pendingPatch, uid: uid)
+                publishWidget()
+                scheduleRemoteFlush(for: uid)
+            }
+        } catch {
+            // Hata: gönderilemeyen yamayı yeni yerel değişikliklerin önüne geri koy ve diskte koru.
+            let restored = patchToSend.merged(with: pendingPatch)
+            LocalStore.savePending(restored, uid: uid)
+            guard sessionId == sid, user?.uid == uid else {
+                if inFlightPatch == patchToSend { inFlightPatch = nil }
+                return
+            }
+            inFlightPatch = nil
+            pendingPatch = restored
+            isSyncing = false
+            syncError = L10n.text("Değişikliklerin buluta kaydedilemedi. Bağlantı kurulunca tekrar denenecek.")
+            notifySyncFailureIfNeeded()
+        }
+    }
+
+    private func notifySyncFailureIfNeeded() {
+        let now = Date()
+        if let last = lastSyncErrorToastAt, now.timeIntervalSince(last) < 15 { return }
+        lastSyncErrorToastAt = now
+        showToast(ToastMessage(
+            title: L10n.text("Bulut kaydı bekliyor"),
+            detail: L10n.text("Değişikliklerin cihazda güvende; internet gelince eşitlenecek."),
+            symbol: "icloud.slash",
+            duration: 3
+        ))
     }
 
     // MARK: - Oturum
 
     func continueAsGuest() {
+        _ = beginSession()
         isGuest = true
         user = nil
+        syncError = nil
+        syncBlocked = false
+        pendingPatch = UserDataPatch()
+        inFlightPatch = nil
         LocalStore.lastSessionKey = "guest"
         data = LocalStore.load(key: "guest") ?? UserData()
         phase = data.onboarded ? .main : .onboarding
+        publishWidget()
     }
 
     func startOnboarding() {
@@ -125,63 +355,212 @@ final class AppState {
     }
 
     /// Giriş / kayıt sonrası: buluttaki veri varsa onu kullan, yoksa misafir ilerlemesini taşı.
+    /// Okuma hatası durumunda mevcut hesap verisinin üstüne asla boş profil yazılmaz.
     func didAuthenticate(_ authUser: AuthUser, isNewAccount: Bool) async {
         var guestData = data
         // "LEXA hazır!" ekranından gelindiyse kurulum tamamlanmış sayılır.
         if phase == .ready { guestData.onboarded = true }
+
+        let sid = beginSession()
         user = authUser
         isGuest = false
-        var resolved: UserData
-        if !isNewAccount, let remote = try? await repository.load(uid: authUser.uid), remote.onboarded || !guestData.onboarded {
-            resolved = remote
-        } else {
-            resolved = guestData
-            if resolved.displayName == nil { resolved.displayName = authUser.displayName }
-            try? await repository.save(resolved, uid: authUser.uid)
+        syncError = nil
+        syncBlocked = false
+        inFlightPatch = nil
+
+        if LocalStore.pendingDeletionUid == authUser.uid {
+            data = LocalStore.load(key: authUser.uid) ?? UserData()
+            pendingPatch = UserDataPatch()
+            syncBlocked = true
+            syncError = L10n.text("Hesap silme işlemi tamamlanmamış. Profil › Hesabı Sil üzerinden tamamlayabilirsin.")
+            phase = data.onboarded ? .main : .onboarding
+            publishWidget()
+            return
         }
-        data = resolved
-        LocalStore.save(resolved, key: authUser.uid)
-        LocalStore.lastSessionKey = authUser.uid
-        if isNewAccount { LocalStore.remove(key: "guest") }
-        phase = resolved.onboarded ? .main : .onboarding
-        publishWidget()
+
+        let savedPending = LocalStore.loadPending(uid: authUser.uid) ?? UserDataPatch()
+
+        if isNewAccount {
+            var resolved = guestData
+            if resolved.displayName == nil { resolved.displayName = authUser.displayName }
+            data = resolved
+            LocalStore.save(resolved, key: authUser.uid)
+            LocalStore.lastSessionKey = authUser.uid
+            phase = resolved.onboarded ? .main : .onboarding
+            publishWidget()
+
+            do {
+                try await repository.save(resolved, uid: authUser.uid)
+                guard sessionId == sid, user?.uid == authUser.uid else { return }
+                // Misafir kopyasını yalnızca buluta yazma başarıyla tamamlandıktan sonra sil.
+                LocalStore.remove(key: "guest")
+                LocalStore.removePending(uid: authUser.uid)
+                pendingPatch = UserDataPatch()
+            } catch {
+                guard sessionId == sid, user?.uid == authUser.uid else { return }
+                let initialPatch = UserDataPatch.full(from: resolved)
+                pendingPatch = initialPatch
+                LocalStore.savePending(initialPatch, uid: authUser.uid)
+                syncError = L10n.text("Değişikliklerin buluta kaydedilemedi. Bağlantı kurulunca tekrar denenecek.")
+                notifySyncFailureIfNeeded()
+            }
+            return
+        }
+
+        // Mevcut hesaba giriş: okuma hatasını, doğrulanmış eksik belgeden ayır.
+        do {
+            let remote = try await repository.load(uid: authUser.uid)
+            guard sessionId == sid, user?.uid == authUser.uid else { return }
+
+            if let remote {
+                if remote.onboarded || !guestData.onboarded {
+                    let resolved = savedPending.isEmpty ? remote : savedPending.apply(to: remote)
+                    data = resolved
+                    pendingPatch = savedPending
+                    LocalStore.save(resolved, key: authUser.uid)
+                    LocalStore.lastSessionKey = authUser.uid
+                    phase = resolved.onboarded ? .main : .onboarding
+                    publishWidget()
+                    if !savedPending.isEmpty {
+                        await flushPendingSync()
+                    }
+                } else {
+                    // Bulutta belge var ama kurulum tamamlanmamış; misafir kurulumunu üzerine birleştir.
+                    var guestPatch = UserDataPatch()
+                    guestPatch.recordDiff(from: remote, to: guestData)
+                    let combined = savedPending.merged(with: guestPatch)
+                    var resolved = combined.apply(to: remote)
+                    if resolved.displayName == nil { resolved.displayName = authUser.displayName }
+                    data = resolved
+                    pendingPatch = combined
+                    LocalStore.save(resolved, key: authUser.uid)
+                    LocalStore.savePending(combined, uid: authUser.uid)
+                    LocalStore.lastSessionKey = authUser.uid
+                    phase = resolved.onboarded ? .main : .onboarding
+                    publishWidget()
+                    await flushPendingSync()
+                }
+            } else {
+                // Sunucuda bu UID için belge gerçekten yok (doğrulanmış eksik belge).
+                let localCached = LocalStore.load(key: authUser.uid)
+                var resolved = (localCached?.onboarded == true ? localCached! : guestData)
+                if !savedPending.isEmpty {
+                    resolved = savedPending.apply(to: resolved)
+                }
+                if resolved.displayName == nil { resolved.displayName = authUser.displayName }
+                data = resolved
+                LocalStore.save(resolved, key: authUser.uid)
+                LocalStore.lastSessionKey = authUser.uid
+                phase = resolved.onboarded ? .main : .onboarding
+                publishWidget()
+
+                do {
+                    try await repository.save(resolved, uid: authUser.uid)
+                    guard sessionId == sid, user?.uid == authUser.uid else { return }
+                    LocalStore.removePending(uid: authUser.uid)
+                    pendingPatch = UserDataPatch()
+                } catch {
+                    guard sessionId == sid, user?.uid == authUser.uid else { return }
+                    let fullPatch = UserDataPatch.full(from: resolved)
+                    pendingPatch = fullPatch
+                    LocalStore.savePending(fullPatch, uid: authUser.uid)
+                    syncError = L10n.text("Değişikliklerin buluta kaydedilemedi. Bağlantı kurulunca tekrar denenecek.")
+                    notifySyncFailureIfNeeded()
+                }
+            }
+        } catch {
+            guard sessionId == sid, user?.uid == authUser.uid else { return }
+            // Okuma hatası: mevcut hesap verisi üstüne ASLA yazma! Yerel kopyayı koru ve bulut kaydını durdur.
+            let localCached = LocalStore.load(key: authUser.uid)
+            let base = localCached ?? guestData
+            let resolved = savedPending.isEmpty ? base : savedPending.apply(to: base)
+            data = resolved
+            pendingPatch = savedPending
+            syncBlocked = true
+            syncError = L10n.text("Profilin buluttan okunamadı. Verilerini korumak için bulut kaydı duraklatıldı.")
+            LocalStore.lastSessionKey = authUser.uid
+            phase = resolved.onboarded ? .main : .onboarding
+            publishWidget()
+            showToast(ToastMessage(
+                title: L10n.text("Profil buluttan okunamadı"),
+                detail: L10n.text("İnternetini kontrol edip Profil’den tekrar dene."),
+                symbol: "exclamationmark.icloud",
+                duration: 3.5
+            ))
+        }
     }
 
-    func signOut() {
-        try? auth.signOut()
+    /// Bekleyen değişiklikleri göndermeyi dener (başarısız olursa cihazda saklar) ve oturumu temizce kapatır.
+    func signOut() async {
         remoteSaveTask?.cancel()
+        remoteSaveTask = nil
+        if let uid = user?.uid, !syncBlocked, !isDeletingAccount, LocalStore.pendingDeletionUid != uid, !pendingPatch.isEmpty {
+            await flushPendingSync()
+        }
+        try? auth.signOut()
         resetSession()
     }
 
-    /// Hesabı kalıcı olarak siler: önce şifre ya da Apple ile yeniden doğrular, sonra
-    /// Firestore verisini, Firebase Auth hesabını ve cihazdaki kopyayı temizler.
+    /// Hesabı kalıcı olarak siler: adımlar yarıda kalırsa güvenli biçimde devam edebilir
+    /// ve bu sırada profil yazmaları durdurulur.
     func deleteAccount(reauth method: ReauthMethod) async throws {
         guard let uid = user?.uid else { return }
-        try await auth.reauthenticate(method)
-        // Bekleyen kayıt, silinen dokümanı yeniden oluşturmasın.
+        loadTask?.cancel()
+        loadTask = nil
         remoteSaveTask?.cancel()
         remoteSaveTask = nil
+        isDeletingAccount = true
+        defer { isDeletingAccount = false }
+
+        try await auth.reauthenticate(method)
+
+        // Silme başlamadan önce işaretle: yarıda kalırsa uygulama buluta geri yazmasın.
+        LocalStore.pendingDeletionUid = uid
+        syncBlocked = true
+
         do {
             try await repository.delete(uid: uid)
         } catch {
             throw AuthFailure.message(L10n.text("Verilerin silinemedi. İnternetini kontrol edip tekrar dene."))
         }
+
         var appleCode: String?
         if case .apple(let credential) = method { appleCode = credential.authorizationCode }
-        try await auth.deleteCurrentUser(appleAuthorizationCode: appleCode)
+        do {
+            try await auth.deleteCurrentUser(appleAuthorizationCode: appleCode)
+        } catch {
+            syncError = L10n.text("Bulut verilerin silindi ancak hesap kapatılamadı. Tekrar deneyerek işlemi tamamla.")
+            throw AuthFailure.message(L10n.text("Bulut verilerin silindi ancak hesap kapatılamadı. Tekrar deneyerek işlemi tamamla."))
+        }
+
+        LocalStore.pendingDeletionUid = nil
         LocalStore.remove(key: uid)
-        notifications.cancel()
+        LocalStore.removePending(uid: uid)
         resetSession()
         showToast(ToastMessage(title: L10n.text("Hesabın silindi"), detail: L10n.text("Tüm verilerin kaldırıldı."), symbol: "trash"))
     }
 
     private func resetSession() {
+        _ = beginSession()
         user = nil
         isGuest = false
         data = UserData()
+        pendingPatch = UserDataPatch()
+        inFlightPatch = nil
+        syncError = nil
+        syncBlocked = false
+        isSyncing = false
         LocalStore.lastSessionKey = nil
+        clearDeviceSessionState()
         selectedTab = .today
         phase = .landing
+    }
+
+    /// Hesaptan çıkınca veya hesap silinince cihaza özgü bildirim, günlük seçim ve widget içeriğini temizler.
+    private func clearDeviceSessionState() {
+        notifications.cancel()
+        UserDefaults.standard.removeObject(forKey: Self.dailyPinKey)
+        WidgetBridge.reset()
     }
 
     func finishOnboardingSteps() {
@@ -212,19 +591,28 @@ final class AppState {
               let current = schedule.current(at: now) else { return nil }
         WidgetBridge.publish(schedule)
         guard let id = current.entry.id, let word = word(id: id) else {
-            update {
+            updateLocalOnly {
                 $0.todayWordId = nil
                 $0.todayWordShownAt = nil
             }
             return nil
         }
         if data.todayWordId != id || data.todayWordShownAt != current.start {
-            update {
+            updateLocalOnly {
                 $0.todayWordId = id
                 $0.todayWordShownAt = current.start
             }
         }
         return word
+    }
+
+    /// Bugün ekranının bir sonraki kelime değişim zamanı (ekran açıkken otomatik yenileme için).
+    func nextTodayRefreshDate(now: Date = Date()) -> Date? {
+        guard let schedule = todaySchedule(now: now),
+              let current = schedule.current(at: now),
+              current.entry.id != nil else { return nil }
+        let nextDate = current.start.addingTimeInterval(schedule.interval)
+        return nextDate > now ? nextDate : now.addingTimeInterval(schedule.interval)
     }
 
     private var scheduleKey: String {
@@ -241,8 +629,13 @@ final class AppState {
         let key = scheduleKey
         let interval = TimeInterval(max(data.effectiveRefresh.rawValue, 15) * 60)
         guard !pool.isEmpty else {
-            let done = WidgetSnapshot.Entry(word: L10n.text("Tebrikler!"), ipa: nil,
-                                            meaning: L10n.text("Tüm kelimeleri biliyorsun."), level: nil)
+            let meaning: String
+            if let exam = data.effectiveExam {
+                meaning = L10n.text("%@ (%@) paketi tamamlandı.", exam.name, data.effectiveLevel.rawValue)
+            } else {
+                meaning = L10n.text("Tüm kelimeleri biliyorsun.")
+            }
+            let done = WidgetSnapshot.Entry(word: L10n.text("Tebrikler!"), ipa: nil, meaning: meaning, level: nil)
             return WidgetSnapshot(entries: [done], refreshMinutes: data.effectiveRefresh.rawValue,
                                   languageName: data.effectiveLang.name, scheduleKey: key)
         }
@@ -297,8 +690,10 @@ final class AppState {
     // MARK: - Bildirim
 
     /// Günün kelimesi bildirimi — widget kelimesinden bağımsız.
-    /// Önümüzdeki 14 gün için, her güne kendi kelimesiyle, seçilen saatte birer bildirim kurulur.
+    /// iOS'un 64 bekleyen bildirim sınırına uyarak önümüzdeki 60 gün için her güne kendi kelimesiyle kurulur.
+    /// Uygulama her öne geldiğinde pencere otomatik tamamlanır.
     func rescheduleNotification(now: Date = Date()) {
+        guard data.onboarded || phase == .main else { return }
         guard data.notifyOn else {
             notifications.cancel()
             return
@@ -306,7 +701,8 @@ final class AppState {
         _ = dailyWord(on: now)   // bugünün kelimesini sabitle (bildirimle aynı kalsın)
         let calendar = Calendar.current
         var plan: [NotificationService.DailyItem] = []
-        for offset in 0..<14 {
+        let horizonDays = 60
+        for offset in 0..<horizonDays {
             guard let day = calendar.date(byAdding: .day, value: offset, to: now),
                   let fireDate = calendar.date(bySettingHour: data.notifyHour, minute: data.notifyMinute, second: 0, of: day),
                   fireDate > now else { continue }
@@ -322,9 +718,67 @@ final class AppState {
     }
 
     private func remainingWords() -> [Word] {
-        let known = Set(data.known)
-        return words.todayPool(lang: data.effectiveLang, level: data.effectiveLevel, exam: data.effectiveExam)
+        remainingWords(in: data, level: data.effectiveLevel)
+    }
+
+    private func remainingWords(in source: UserData, level: Level) -> [Word] {
+        let known = Set(source.known)
+        return words.todayPool(lang: source.effectiveLang, level: level, exam: source.effectiveExam)
             .filter { !known.contains($0.id) }
+    }
+
+    /// Verilen seviyeden yukarıda, henüz “Biliyorum” denmemiş kelimesi bulunan ilk seviye.
+    func nextAvailableLevel(after level: Level? = nil, in userData: UserData? = nil) -> Level? {
+        let source = userData ?? data
+        let current = level ?? source.effectiveLevel
+        return Level.allCases.first { candidate in
+            candidate > current && !remainingWords(in: source, level: candidate).isEmpty
+        }
+    }
+
+    func advanceLevel(to next: Level) {
+        let previous = data.effectiveLevel
+        guard next != previous else { return }
+        let exam = data.effectiveExam
+        update { data in
+            data.migrateLegacyJourneyIfNeeded()
+            data.level = next
+            data.syncLegacyJourneyDone()
+            data.todayWordId = nil
+            data.todayWordShownAt = nil
+        }
+        if let exam {
+            showToast(ToastMessage(
+                title: L10n.text("%@ · %@ paketine geçtin", exam.name, next.rawValue),
+                detail: L10n.text("%@ · Yeni kelimeler hazır.", next.name),
+                symbol: "sparkles",
+                tone: .mint,
+                duration: 3.5
+            ))
+        } else {
+            showLevelUpToast(from: previous, to: next)
+        }
+    }
+
+    /// Sınav paketi bitince aynı seviyede genel kelime havuzuna geçer.
+    func switchToGeneralPool() {
+        guard data.effectiveExam != nil else { return }
+        let level = data.effectiveLevel
+        update { data in
+            data.migrateLegacyJourneyIfNeeded()
+            data.goal = .vocabularyGrowth
+            data.exam = nil
+            data.syncLegacyJourneyDone()
+            data.todayWordId = nil
+            data.todayWordShownAt = nil
+        }
+        showToast(ToastMessage(
+            title: L10n.text("%@ genel kelimelerine geçtin", level.rawValue),
+            detail: L10n.text("%@ · Yeni kelimeler hazır.", level.name),
+            symbol: "book",
+            tone: .mint,
+            duration: 3
+        ))
     }
 
     /// Günün kelimesi, kullanıcı “Biliyorum” diyene kadar bildirimle aynı kalır.
@@ -358,19 +812,64 @@ final class AppState {
     func setDecision(_ decision: TodayViewModel.Decision, for word: Word) {
         let current: TodayViewModel.Decision? = data.known.contains(word.id) ? .known : data.learning.contains(word.id) ? .learn : nil
         guard current != decision else { return }
+        var promoted: (from: Level, to: Level)?
+        var completedExamPack: (exam: Exam, level: Level)?
         update { data in
             data.known.removeAll { $0 == word.id }
             data.learning.removeAll { $0 == word.id }
             switch decision {
-            case .known: data.known.append(word.id)
-            case .learn: data.learning.append(word.id)
+            case .known:
+                let currentLevel = data.effectiveLevel
+                let activeExam = data.effectiveExam
+                let pool = words.todayPool(lang: data.effectiveLang, level: currentLevel, exam: activeExam)
+                let knownBefore = Set(data.known)
+                let hadRemaining = pool.contains { !knownBefore.contains($0.id) }
+                data.known.append(word.id)
+                let isExhausted = hadRemaining && !pool.contains(where: { $0.id != word.id && !knownBefore.contains($0.id) })
+                if isExhausted {
+                    if let activeExam {
+                        // Sınav paketi bitişi genel dil seviyesini otomatik yükseltmez; kullanıcıya seçenek sunulur.
+                        completedExamPack = (activeExam, currentLevel)
+                    } else if let next = nextAvailableLevel(after: currentLevel, in: data) {
+                        data.migrateLegacyJourneyIfNeeded()
+                        data.level = next
+                        data.syncLegacyJourneyDone()
+                        data.todayWordId = nil
+                        data.todayWordShownAt = nil
+                        promoted = (currentLevel, next)
+                    }
+                }
+            case .learn:
+                data.learning.append(word.id)
             }
         }
+        if let promoted {
+            showLevelUpToast(from: promoted.from, to: promoted.to)
+        } else if let completedExamPack {
+            showToast(ToastMessage(
+                title: L10n.text("%@ (%@) paketi tamamlandı!", completedExamPack.exam.name, completedExamPack.level.rawValue),
+                detail: L10n.text("Genel kelimelere dönebilir veya bir sonraki seviyeye geçebilirsin."),
+                symbol: "sparkles",
+                tone: .mint,
+                duration: 3.5
+            ))
+        } else {
+            showToast(ToastMessage(
+                title: decision == .known ? L10n.text("Biliyorum olarak işaretlendi") : L10n.text("Öğreneceklerim'e eklendi"),
+                detail: word.term,
+                symbol: decision == .known ? "checkmark.circle" : "book",
+                tone: decision == .known ? .mint : .lilac
+            ))
+        }
+    }
+
+    private func showLevelUpToast(from previous: Level, to next: Level) {
         showToast(ToastMessage(
-            title: decision == .known ? L10n.text("Biliyorum olarak işaretlendi") : L10n.text("Öğreneceklerim'e eklendi"),
-            detail: word.term,
-            symbol: decision == .known ? "checkmark.circle" : "book",
-            tone: decision == .known ? .mint : .lilac
+            title: L10n.text("%@ tamamlandı! %@ seviyesine geçtin", previous.rawValue, next.rawValue),
+            detail: L10n.text("%@ · Yeni kelimeler hazır.", next.name),
+            symbol: "sparkles",
+            tone: .mint,
+            duration: 3.5
         ))
     }
 
@@ -423,4 +922,5 @@ struct ToastMessage: Identifiable, Equatable {
     var detail: String?
     var symbol: String = "checkmark"
     var tone: Tone = .neutral
+    var duration: TimeInterval = 2
 }

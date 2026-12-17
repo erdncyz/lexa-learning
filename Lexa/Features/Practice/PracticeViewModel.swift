@@ -29,8 +29,20 @@ final class PracticeViewModel {
 
     var pane: Pane = .daily
     var activeSession: QuizSessionViewModel?
+    private(set) var notifiedDailyWordId: String?
+    private(set) var dailyWordNotice: String?
 
     private let app: AppState
+
+    private struct PoolKey: Equatable {
+        let wordsVersion: Int
+        let lang: LearningLanguage
+        let level: Level
+        let exam: Exam?
+    }
+
+    @ObservationIgnored private var cachedPoolKey: PoolKey?
+    @ObservationIgnored private var cachedDrillPool: [Word] = []
 
     init(app: AppState) {
         self.app = app
@@ -52,20 +64,21 @@ final class PracticeViewModel {
     // MARK: Günlük pratik
 
     var todayKey: String { DateKey.string(Date()) }
-    var todayScore: Int? { app.data.dailyPractice[todayKey] }
+    var todayScore: Int? { app.data.dailyScore(for: app.data.effectiveLang, day: todayKey) }
     var isDoneToday: Bool { todayScore != nil }
     var dailyTotal: Int { 5 }
 
     var streak: Int {
-        let days = app.data.dailyPractice
+        let limit = app.data.dailyPractice.count
+        guard limit > 0 else { return 0 }
         let calendar = Calendar.current
         var cursor = Date()
-        if days[DateKey.string(cursor)] == nil {
+        if !app.data.hasAnyDailyPractice(on: DateKey.string(cursor)) {
             cursor = calendar.date(byAdding: .day, value: -1, to: cursor)!
-            if days[DateKey.string(cursor)] == nil { return 0 }
+            if !app.data.hasAnyDailyPractice(on: DateKey.string(cursor)) { return 0 }
         }
         var count = 0
-        while days[DateKey.string(cursor)] != nil, count < 400 {
+        while app.data.hasAnyDailyPractice(on: DateKey.string(cursor)), count < limit {
             count += 1
             cursor = calendar.date(byAdding: .day, value: -1, to: cursor)!
         }
@@ -82,7 +95,7 @@ final class PracticeViewModel {
             let key = DateKey.string(day)
             return WeekDay(
                 id: key, short: label, dayNumber: calendar.component(.day, from: day),
-                isDone: app.data.dailyPractice[key] != nil,
+                isDone: app.data.hasAnyDailyPractice(on: key),
                 isToday: calendar.isDate(day, inSameDayAs: today)
             )
         }
@@ -95,19 +108,40 @@ final class PracticeViewModel {
 
     func startDaily() {
         guard !isDoneToday else { return }
-        // Alıştırmalarla aynı kural: seçilen seviye, az ise en yakın seviyeler.
-        let pool = app.words.levelPool(lang: app.data.effectiveLang, level: app.data.effectiveLevel, exam: app.data.effectiveExam)
+        let pool = drillPool
         let questions = QuizBuilder.daily(pool: pool)
         guard !questions.isEmpty else { return }
         let key = todayKey
+        let lang = app.data.effectiveLang
         activeSession = QuizSessionViewModel(kind: .daily, questions: questions) { [weak app] correct, _ in
-            app?.update { $0.dailyPractice[key] = correct }
+            app?.update { $0.recordDailyPractice(score: correct, lang: lang, day: key) }
         }
     }
 
     // MARK: Günün kelimesi (bildirimle gelen; widget kelimesinden ayrı)
 
-    var dailyWord: Word? { app.dailyWord(on: Date()) }
+    func openNotifiedDailyWord(id: String?) {
+        guard let id, !id.isEmpty else {
+            notifiedDailyWordId = nil
+            dailyWordNotice = nil
+            return
+        }
+        if app.word(id: id) != nil {
+            notifiedDailyWordId = id
+            dailyWordNotice = nil
+        } else {
+            notifiedDailyWordId = nil
+            dailyWordNotice = L10n.text("Bildirimdeki kelime artık listede yok, bugünün kelimesi gösteriliyor.")
+        }
+    }
+
+    var dailyWord: Word? {
+        if let id = notifiedDailyWordId, let word = app.word(id: id) {
+            return word
+        }
+        return app.dailyWord(on: Date())
+    }
+
     var isDailySaved: Bool { dailyWord.map { app.data.saved.contains($0.id) } ?? false }
     var dailyStatus: TodayViewModel.Decision? {
         guard let id = dailyWord?.id else { return nil }
@@ -119,6 +153,10 @@ final class PracticeViewModel {
     func decideDaily(_ decision: TodayViewModel.Decision) {
         guard let word = dailyWord else { return }
         app.setDecision(decision, for: word)
+        if decision == .known, notifiedDailyWordId == word.id {
+            notifiedDailyWordId = nil
+            dailyWordNotice = nil
+        }
     }
 
     func toggleDailySave() {
@@ -133,12 +171,22 @@ final class PracticeViewModel {
 
     // MARK: Alıştırmalar
 
-    var journeyDone: Int { min(app.data.journeyDone, journeyCount) }
-
-    /// Alıştırma kelimeleri (seçilen seviye; az ise en yakın seviyeler).
+    /// Havuz yalnız dil, seviye, sınav veya kelime sürümü değiştiğinde bir kez hesaplanır.
     private var drillPool: [Word] {
-        app.words.levelPool(lang: app.data.effectiveLang, level: app.data.effectiveLevel, exam: app.data.effectiveExam)
+        let key = PoolKey(
+            wordsVersion: app.wordsVersion,
+            lang: app.data.effectiveLang,
+            level: app.data.effectiveLevel,
+            exam: app.data.effectiveExam
+        )
+        if cachedPoolKey == key { return cachedDrillPool }
+        let pool = app.words.levelPool(lang: key.lang, level: key.level, exam: key.exam)
+        cachedPoolKey = key
+        cachedDrillPool = pool
+        return pool
     }
+
+    var journeyDone: Int { min(app.data.currentJourneyDone, journeyCount) }
 
     /// Adım sayısı kelime miktarına göre: her adımda 5 yeni kelime, en az 10 adım.
     var journeyCount: Int {
@@ -149,22 +197,39 @@ final class PracticeViewModel {
     enum StepStatus { case done, active, locked }
 
     func status(of step: Int) -> StepStatus {
-        step < journeyDone ? .done : step == journeyDone ? .active : .locked
+        Self.status(of: step, done: journeyDone)
+    }
+
+    static func status(of step: Int, done: Int) -> StepStatus {
+        step < done ? .done : step == done ? .active : .locked
     }
 
     func startDrill(step: Int) {
         let count = journeyCount
         guard step <= journeyDone, step < count else { return }
+        let key = app.data.currentJourneyKey
         let questions = QuizBuilder.drill(pool: drillPool, step: step, wordsPerStep: Self.wordsPerStep)
         guard !questions.isEmpty else { return }
-        activeSession = QuizSessionViewModel(kind: .drill(step: step), questions: questions) { [weak app] correct, _ in
-            guard correct >= QuizSessionViewModel.drillPassMark else { return }
-            app?.update { data in
-                if step == data.journeyDone, data.journeyDone < count {
-                    data.journeyDone += 1
+        var sessionRef: QuizSessionViewModel?
+        let session = QuizSessionViewModel(kind: .drill(step: step), questions: questions) { [weak app] correct, _ in
+            guard correct >= QuizSessionViewModel.drillPassMark else {
+                sessionRef?.drillOutcome = .failed
+                return
+            }
+            guard let app else { return }
+            let doneBefore = app.data.journeyDone(for: key)
+            if step == doneBefore, doneBefore < count {
+                let doneAfter = doneBefore + 1
+                app.update { data in
+                    data.setJourneyDone(doneAfter, for: key)
                 }
+                sessionRef?.drillOutcome = doneAfter >= count ? .completedJourney : .unlockedNext
+            } else {
+                sessionRef?.drillOutcome = .replayed
             }
         }
+        sessionRef = session
+        activeSession = session
     }
 
     func canContinue(after step: Int) -> Bool {

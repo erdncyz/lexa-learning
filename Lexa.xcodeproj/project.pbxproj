@@ -37,6 +37,7 @@
 		6380FC9A3641A319515B0A5A /* WidgetSpeech.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F7444C638792C1F49F9E5F /* WidgetSpeech.swift */; };
 		640820284824AD3EBEF6C9C9 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AF7FD885D6339321ED31A7 /* AppState.swift */; };
 		6462101A1230D15521A469A9 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B70665190C17141070C2DD7 /* TodayView.swift */; };
+		70167CDB3274C50A4EFD0DBB /* AppRatingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A12A917E23499BDE5966780B /* AppRatingService.swift */; };
 		7BEDE1A1E1B4B61E3E4C7153 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC208A9515B3E059B70054F9 /* AuthViewModel.swift */; };
 		86C5364C28CC72B4538ED27D /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 661FF7A8B2F23A6C4EEA6E3D /* AppLanguage.swift */; };
 		88A266E8CE4E91DC4890C267 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 151AA99F7A00759D51621199 /* FirebaseAuth */; };
@@ -54,6 +55,7 @@
 		A0C582DD2F98B3DC8B64E5B3 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 989BF5271B32C72064ABFBEF /* AuthService.swift */; };
 		A59BC602995C43682CDEC953 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4DC451428559F7747491FF7B /* PrivacyInfo.xcprivacy */; };
 		A721775B936E927F2865940A /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 983DAF444962DE3894BCC31C /* RootView.swift */; };
+		B2763D389107BB189C1B54DA /* LexaTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A20A553D4BB57C25818FB51 /* LexaTip.swift */; };
 		B8522A6301411CDC28497397 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942CAEE484C326FA0D26E5F5 /* WidgetSnapshot.swift */; };
 		B9F4B01D4765084F6A43480B /* IBMPlexSans.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DC6AA72B7BE24C4C000BADB3 /* IBMPlexSans.ttf */; };
 		BC460A5DEEA33A34979FC757 /* UserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8393EB3411020BCD2FCE76B /* UserRepository.swift */; };
@@ -77,6 +79,7 @@
 		F2995B88EA75DFDF63C8AE04 /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B5483328B13AFB2051F3B5 /* Controls.swift */; };
 		FA9381FC83E0A20934D95C89 /* OFL-IBMPlexSans.txt in Resources */ = {isa = PBXBuildFile; fileRef = F8CABE52E965551A367B9506 /* OFL-IBMPlexSans.txt */; };
 		FDC0BAE7848B52E6E16384A5 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0D862186B276A43B54883B /* OnboardingViewModel.swift */; };
+		FF4C2BB91C84E1C69034AD1C /* RatingPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4316C413475D2EB26C55A385 /* RatingPopupView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -108,6 +111,7 @@
 		05A50F4860D6AE41BA95D429 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		0E440554B3398C8CAB947F50 /* DebugLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugLaunch.swift; sourceTree = "<group>"; };
 		163C478B3A3D168A55DE02DC /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		1A20A553D4BB57C25818FB51 /* LexaTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LexaTip.swift; sourceTree = "<group>"; };
 		1AD4E3D257D011343B052338 /* WidgetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetsView.swift; sourceTree = "<group>"; };
 		1B3858654AF81F2519E2ED7B /* OFL-Newsreader.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Newsreader.txt"; sourceTree = "<group>"; };
 		1DB36519D0525035C97B8C5C /* UserData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserData.swift; sourceTree = "<group>"; };
@@ -125,10 +129,11 @@
 		38638E451E0661D9D9DC34B7 /* DeviceServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceServices.swift; sourceTree = "<group>"; };
 		39A518FF56E311E042F6454C /* PreferencesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesViewModel.swift; sourceTree = "<group>"; };
 		3F38BA78473249B6CFA365A0 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		4316C413475D2EB26C55A385 /* RatingPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingPopupView.swift; sourceTree = "<group>"; };
 		45CD4FCAED381CFA160AA964 /* words.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = words.json; sourceTree = "<group>"; };
 		47F7444C638792C1F49F9E5F /* WidgetSpeech.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSpeech.swift; sourceTree = "<group>"; };
-		4DC451428559F7747491FF7B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		53A11CD83F68AEEAE48541F2 /* LexaWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LexaWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC451428559F7747491FF7B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		53A11CD83F68AEEAE48541F2 /* LexaWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LexaWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		551BAFDAD7A490062023E593 /* PreferenceSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceSheets.swift; sourceTree = "<group>"; };
 		5B70665190C17141070C2DD7 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
 		661FF7A8B2F23A6C4EEA6E3D /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLanguage.swift; sourceTree = "<group>"; };
@@ -145,8 +150,9 @@
 		942CAEE484C326FA0D26E5F5 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
 		983DAF444962DE3894BCC31C /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		989BF5271B32C72064ABFBEF /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
-		9C0FB104E5B9602A62217344 /* Lexa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lexa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C0FB104E5B9602A62217344 /* Lexa.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Lexa.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9C8F572784CA6C8E4A6B735E /* QuizSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSessionView.swift; sourceTree = "<group>"; };
+		A12A917E23499BDE5966780B /* AppRatingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRatingService.swift; sourceTree = "<group>"; };
 		A197A2F9B722CA6365F96D86 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Interface.strings; sourceTree = "<group>"; };
 		A1C75258891D89C83A0E8F8D /* SettingsScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreens.swift; sourceTree = "<group>"; };
 		A8393EB3411020BCD2FCE76B /* UserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepository.swift; sourceTree = "<group>"; };
@@ -262,6 +268,7 @@
 				C0B5483328B13AFB2051F3B5 /* Controls.swift */,
 				257D6320319866378CD15EAA /* Headers.swift */,
 				6CBDCD5141E11CBF550CB47B /* LexaButtonStyle.swift */,
+				4316C413475D2EB26C55A385 /* RatingPopupView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -318,6 +325,7 @@
 		839B055D1D89106A56DF9C72 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				A12A917E23499BDE5966780B /* AppRatingService.swift */,
 				989BF5271B32C72064ABFBEF /* AuthService.swift */,
 				38638E451E0661D9D9DC34B7 /* DeviceServices.swift */,
 				66BB01D3997C75DAF8536DB9 /* DictionaryService.swift */,
@@ -355,6 +363,7 @@
 				33AF7FD885D6339321ED31A7 /* AppState.swift */,
 				0E440554B3398C8CAB947F50 /* DebugLaunch.swift */,
 				DAD035C0A393B2FF0FD58F49 /* LexaApp.swift */,
+				1A20A553D4BB57C25818FB51 /* LexaTip.swift */,
 				A8DBB17ABC529E9AC82C5B5D /* PreviewSupport.swift */,
 				983DAF444962DE3894BCC31C /* RootView.swift */,
 			);
@@ -472,6 +481,16 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					56295D77BC87351311147D98 = {
+						DevelopmentTeam = H75Z7U427Y;
+						ProvisioningStyle = Manual;
+					};
+					AE36094D05A95AC8FDA36813 = {
+						DevelopmentTeam = H75Z7U427Y;
+						ProvisioningStyle = Manual;
+					};
+				};
 			};
 			buildConfigurationList = 6D9C765EA737C5F4B25E977D /* Build configuration list for PBXProject "Lexa" */;
 			developmentRegion = tr;
@@ -484,8 +503,8 @@
 			mainGroup = 55AF528F50ED75C36779513D;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				641BFA2B78186DBAE49E5ADE /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
 				1390270B5E8A9831F80024CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				641BFA2B78186DBAE49E5ADE /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
 				B6D9EF6CD1D4E98D641F5748 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -538,6 +557,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				86C5364C28CC72B4538ED27D /* AppLanguage.swift in Sources */,
+				70167CDB3274C50A4EFD0DBB /* AppRatingService.swift in Sources */,
 				640820284824AD3EBEF6C9C9 /* AppState.swift in Sources */,
 				D7413AAFEF436C4A0D5BBC15 /* AuthFlowView.swift in Sources */,
 				A0C582DD2F98B3DC8B64E5B3 /* AuthService.swift in Sources */,
@@ -555,6 +575,7 @@
 				8F01F218C8B000B3EB8DBD13 /* LexaApp.swift in Sources */,
 				D277A01F0DF6A2B4BB58EEA5 /* LexaButtonStyle.swift in Sources */,
 				10B9BCED1267576D0DF3AB72 /* LexaPalette.swift in Sources */,
+				B2763D389107BB189C1B54DA /* LexaTip.swift in Sources */,
 				0988C60111FEF2CCE966A277 /* OnboardingView.swift in Sources */,
 				FDC0BAE7848B52E6E16384A5 /* OnboardingViewModel.swift in Sources */,
 				428CA1B4308C2DE46734227F /* PracticeView.swift in Sources */,
@@ -566,6 +587,7 @@
 				940525131ACDB530C59ADDF1 /* QuizQuestion.swift in Sources */,
 				0660BC883191DDA2E5472220 /* QuizSessionView.swift in Sources */,
 				EB23C071BFB8BDBBB7B6FA33 /* QuizSessionViewModel.swift in Sources */,
+				FF4C2BB91C84E1C69034AD1C /* RatingPopupView.swift in Sources */,
 				EDE4505DD9F1FDE3E1280CA1 /* ReadyView.swift in Sources */,
 				1A0634A61C5BD5EE6239C235 /* ResultBanner.swift in Sources */,
 				A721775B936E927F2865940A /* RootView.swift in Sources */,
@@ -623,9 +645,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Lexa/Lexa.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = H75Z7U427Y;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Lexa/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -633,7 +654,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.lexa-learning.app";
-				PROVISIONING_PROFILE_SPECIFIER = "";
+				PROVISIONING_PROFILE_SPECIFIER = "Lexa-Push-App-Store";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -674,7 +695,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = H75Z7U427Y;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -705,9 +726,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Lexa/Lexa.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = H75Z7U427Y;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Lexa/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -715,7 +735,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.lexa-learning.app";
-				PROVISIONING_PROFILE_SPECIFIER = "";
+				PROVISIONING_PROFILE_SPECIFIER = "Lexa-Push-App-Store";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -725,8 +745,8 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LexaWidget/LexaWidget.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = H75Z7U427Y;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = LexaWidget/Info.plist;
@@ -736,7 +756,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.lexa-learning.app.widget";
-				PROVISIONING_PROFILE_SPECIFIER = "";
+				PROVISIONING_PROFILE_SPECIFIER = "Lexa Widget App Store";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -747,8 +767,8 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LexaWidget/LexaWidget.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = H75Z7U427Y;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = LexaWidget/Info.plist;
@@ -758,7 +778,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.lexa-learning.app.widget";
-				PROVISIONING_PROFILE_SPECIFIER = "";
+				PROVISIONING_PROFILE_SPECIFIER = "Lexa Widget App Store";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -800,7 +820,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = H75Z7U427Y;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;

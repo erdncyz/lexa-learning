@@ -11,6 +11,13 @@ final class QuizSessionViewModel {
         case drill(step: Int)
     }
 
+    enum DrillOutcome: Equatable {
+        case unlockedNext
+        case completedJourney
+        case replayed
+        case failed
+    }
+
     struct Flash: Equatable {
         let word: Int
         let meaning: Int
@@ -23,8 +30,10 @@ final class QuizSessionViewModel {
     private(set) var matched: Set<Int> = []
     private(set) var wordPick: Int?
     private(set) var flash: Flash?
+    private(set) var matchHadMistake = false
     private(set) var correct = 0
     private(set) var finished = false
+    var drillOutcome: DrillOutcome = .failed
 
     private let onFinish: (Int, Int) -> Void
 
@@ -43,10 +52,11 @@ final class QuizSessionViewModel {
     var passed: Bool { kind == .daily || correct >= Self.drillPassMark }
 
     var canAdvance: Bool {
+        guard !finished else { return false }
         switch current {
-        case .multipleChoice: picked != nil
-        case .match(let q): matched.count == q.pairs.count
-        case nil: false
+        case .multipleChoice: return picked != nil
+        case .match(let q): return matched.count == q.pairs.count
+        case nil: return false
         }
     }
 
@@ -58,7 +68,7 @@ final class QuizSessionViewModel {
     // MARK: Çoktan seçmeli
 
     func pick(_ option: Int) {
-        guard picked == nil, case .multipleChoice = current else { return }
+        guard !finished, picked == nil, case .multipleChoice = current else { return }
         picked = option
     }
 
@@ -70,17 +80,18 @@ final class QuizSessionViewModel {
     // MARK: Eşleştirme
 
     func selectWord(_ i: Int) {
-        guard flash == nil, !matched.contains(i) else { return }
+        guard !finished, flash == nil, !matched.contains(i) else { return }
         wordPick = wordPick == i ? nil : i
     }
 
     func selectMeaning(at position: Int) {
-        guard flash == nil, let word = wordPick, case .match(let q) = current else { return }
+        guard !finished, flash == nil, let word = wordPick, case .match(let q) = current else { return }
         let pairIndex = q.meaningOrder[position]
         if pairIndex == word {
             matched.insert(word)
             wordPick = nil
         } else {
+            matchHadMistake = true
             flash = Flash(word: word, meaning: position)
             Task { @MainActor in
                 try? await Task.sleep(for: .milliseconds(700))
@@ -93,17 +104,19 @@ final class QuizSessionViewModel {
     var matchHint: String? {
         guard case .match(let q) = current else { return nil }
         if flash != nil { return L10n.text("Bu eşleşme değil. Yeniden dene.") }
-        if matched.count == q.pairs.count { return L10n.text("Eşleşmeler tamam.") }
+        if matched.count == q.pairs.count {
+            return matchHadMistake ? L10n.text("Eşleşmeler tamam.") : L10n.text("Harika, ilk denemede bildin!")
+        }
         return wordPick == nil ? nil : L10n.text("Şimdi anlamı seç.")
     }
 
     // MARK: Akış
 
     func advance() {
-        guard canAdvance else { return }
+        guard !finished, canAdvance else { return }
         switch current {
         case .multipleChoice: if isPickedCorrect() { correct += 1 }
-        case .match: correct += 1
+        case .match: if !matchHadMistake { correct += 1 }
         case nil: break
         }
         if isLast {
@@ -116,6 +129,7 @@ final class QuizSessionViewModel {
         matched = []
         wordPick = nil
         flash = nil
+        matchHadMistake = false
     }
 }
 
@@ -125,61 +139,174 @@ enum QuizBuilder {
     static func daily(pool: [Word]) -> [QuizQuestion] {
         var bag = pool.shuffled()
         guard bag.count >= 9 else { return [] }
-        func take(_ n: Int) -> [Word] {
-            let out = Array(bag.prefix(n))
-            bag.removeFirst(min(n, bag.count))
-            return out
+        func takeOne() -> Word? {
+            guard !bag.isEmpty else { return nil }
+            return bag.removeFirst()
+        }
+        func takeDistinctMatchTriplet() -> [Word]? {
+            var chosen: [Word] = []
+            var usedTerms = Set<String>()
+            var usedTokens = Set<String>()
+            var consumedIndices: [Int] = []
+            for (idx, candidate) in bag.enumerated() {
+                let termKey = normalizedTerm(candidate.term)
+                let tokens = meaningTokens(candidate.meaning)
+                guard !usedTerms.contains(termKey), usedTokens.isDisjoint(with: tokens) else { continue }
+                chosen.append(candidate)
+                usedTerms.insert(termKey)
+                usedTokens.formUnion(tokens)
+                consumedIndices.append(idx)
+                if chosen.count == 3 { break }
+            }
+            if chosen.count == 3 {
+                for idx in consumedIndices.reversed() { bag.remove(at: idx) }
+                return chosen
+            }
+            // Çok dar havuzda katı kural yetmezse havuzun tamamından tamamla.
+            return buildMatchTriplet(anchor: bag.first, from: pool)
         }
         let plan: [Bool] = [true, false, true, false, true]
         return plan.compactMap { isMC in
             if isMC {
-                guard let w = take(1).first else { return nil }
-                return multipleChoice(prompt: w.term, answer: w.meaning, distractors: pool.map(\.meaning), speakable: true)
+                guard let w = takeOne() else { return nil }
+                return forwardChoice(for: w, pool: pool)
             }
-            let words = take(3)
-            guard words.count == 3 else { return nil }
+            guard let words = takeDistinctMatchTriplet(), words.count == 3 else { return nil }
             return match(words)
         }
     }
 
     /// Alıştırma: 15 soru (5 yabancı→TR, 5 TR→yabancı, 5 eşleştirme), karışık sırada.
-    /// Her adım havuzdaki sıradaki `wordsPerStep` yeni kelimeye odaklanır; eşleştirmelerde
-    /// önceki adımların kelimeleri tekrar edilir. Yeni kelime kalmadıysa adım karışık tekrardır.
+    /// Her adım havuzdaki sıradaki `wordsPerStep` yeni kelimeye odaklanır; son adım 5'ten az
+    /// kelime içeriyorsa önceki adımlardan farklı tekrar kelimeleriyle 5'e tamamlanır.
     static func drill(pool: [Word], step: Int, wordsPerStep: Int) -> [QuizQuestion] {
         guard pool.count >= 8 else { return [] }
         var generator = SeededGenerator(seed: UInt64(step * 7919 + Int.random(in: 0...999)))
         let start = step * wordsPerStep
         let fresh = start < pool.count ? Array(pool[start..<min(start + wordsPerStep, pool.count)]) : []
         let review = Array(pool[..<min(start, pool.count)])
-        let focus = fresh.isEmpty ? Array(pool.shuffled(using: &generator).prefix(wordsPerStep)) : fresh
+
+        var focus = fresh
+        if focus.count < wordsPerStep {
+            let freshIds = Set(focus.map(\.id))
+            let fillersSource = review.isEmpty ? pool.filter { !freshIds.contains($0.id) } : review.filter { !freshIds.contains($0.id) }
+            let needed = min(wordsPerStep - focus.count, fillersSource.count)
+            focus.append(contentsOf: fillersSource.shuffled(using: &generator).prefix(needed))
+        }
+        if focus.isEmpty {
+            focus = Array(pool.shuffled(using: &generator).prefix(wordsPerStep))
+        }
         let matchSet = fresh.isEmpty ? pool : (fresh + review)
 
         var items: [QuizQuestion] = []
         let forward = focus.shuffled(using: &generator)
         for i in 0..<5 {
             let w = forward[i % forward.count]
-            items.append(multipleChoice(prompt: w.term, answer: w.meaning, distractors: pool.map(\.meaning), speakable: true))
+            items.append(forwardChoice(for: w, pool: pool))
         }
         let backward = focus.shuffled(using: &generator)
         for i in 0..<5 {
             let w = backward[i % backward.count]
-            items.append(multipleChoice(prompt: w.meaning, answer: w.term, distractors: pool.map(\.term), speakable: false))
+            items.append(backwardChoice(for: w, pool: pool))
         }
         for i in 0..<5 {
-            // Her eşleştirmede bir odak kelime + iki farklı tekrar kelimesi.
             let anchor = focus[i % focus.count]
-            let others = (matchSet.count >= 3 ? matchSet : pool)
-                .filter { $0.id != anchor.id }
-                .shuffled(using: &generator)
-                .prefix(2)
-            items.append(match([anchor] + others))
+            let candidates = (matchSet.count >= 3 ? matchSet : pool).shuffled(using: &generator)
+            let triplet = buildMatchTriplet(anchor: anchor, from: candidates, fallback: pool.shuffled(using: &generator)) ?? [anchor]
+            items.append(match(triplet))
         }
         return items.shuffled(using: &generator)
     }
 
-    private static func multipleChoice(prompt: String, answer: String, distractors: [String], speakable: Bool) -> QuizQuestion {
-        let others = Array(Set(distractors.filter { $0 != answer })).shuffled().prefix(3)
-        return .multipleChoice(.init(prompt: prompt, answer: answer, options: ([answer] + others).shuffled(), speakable: speakable))
+    /// Yabancı kelime → Türkçe anlam: aynı yabancı terimi veya aynı Türkçe anlamı paylaşan
+    /// çeldiriciler elenir, böylece tek doğru yanıt kalır.
+    private static func forwardChoice(for word: Word, pool: [Word]) -> QuizQuestion {
+        let answerTerm = normalizedTerm(word.term)
+        var usedTokens = meaningTokens(word.meaning)
+        var others: [String] = []
+        for candidate in pool.shuffled() {
+            guard normalizedTerm(candidate.term) != answerTerm else { continue }
+            let tokens = meaningTokens(candidate.meaning)
+            guard usedTokens.isDisjoint(with: tokens) else { continue }
+            others.append(candidate.meaning)
+            usedTokens.formUnion(tokens)
+            if others.count == 3 { break }
+        }
+        if others.count < 3 {
+            let seen = Set([word.meaning] + others)
+            let extra = pool.map(\.meaning).filter { !seen.contains($0) }.shuffled().prefix(3 - others.count)
+            others.append(contentsOf: extra)
+        }
+        return .multipleChoice(.init(prompt: word.term, answer: word.meaning, options: ([word.meaning] + others).shuffled(), speakable: true))
+    }
+
+    /// Türkçe anlam → yabancı kelime: aynı Türkçe anlamı paylaşan tüm eş anlamlılar
+    /// (ör. `bike` ve `bicycle` → "bisiklet") yanlış seçeneklerden çıkarılır.
+    private static func backwardChoice(for word: Word, pool: [Word]) -> QuizQuestion {
+        let answerTokens = meaningTokens(word.meaning)
+        var usedTerms: Set<String> = [normalizedTerm(word.term)]
+        var others: [String] = []
+        for candidate in pool.shuffled() {
+            let candTerm = normalizedTerm(candidate.term)
+            guard !usedTerms.contains(candTerm) else { continue }
+            guard answerTokens.isDisjoint(with: meaningTokens(candidate.meaning)) else { continue }
+            others.append(candidate.term)
+            usedTerms.insert(candTerm)
+            if others.count == 3 { break }
+        }
+        if others.count < 3 {
+            let extra = pool.filter { !usedTerms.contains(normalizedTerm($0.term)) }.map(\.term).shuffled().prefix(3 - others.count)
+            others.append(contentsOf: extra)
+        }
+        return .multipleChoice(.init(prompt: word.meaning, answer: word.term, options: ([word.term] + others).shuffled(), speakable: false))
+    }
+
+    /// Eşleştirme üçlüsü: hem yabancı terimler hem Türkçe anlamlar kesin olarak benzersizdir.
+    private static func buildMatchTriplet(anchor: Word?, from primary: [Word], fallback: [Word] = []) -> [Word]? {
+        guard let anchor else { return nil }
+        var chosen: [Word] = [anchor]
+        var usedTerms: Set<String> = [normalizedTerm(anchor.term)]
+        var usedTokens = meaningTokens(anchor.meaning)
+
+        func collect(from source: [Word]) {
+            for candidate in source {
+                guard chosen.count < 3 else { break }
+                guard candidate.id != anchor.id else { continue }
+                let termKey = normalizedTerm(candidate.term)
+                let tokens = meaningTokens(candidate.meaning)
+                guard !usedTerms.contains(termKey), usedTokens.isDisjoint(with: tokens) else { continue }
+                chosen.append(candidate)
+                usedTerms.insert(termKey)
+                usedTokens.formUnion(tokens)
+            }
+        }
+
+        collect(from: primary)
+        if chosen.count < 3, !fallback.isEmpty {
+            collect(from: fallback)
+        }
+        if chosen.count < 3 {
+            let existingIds = Set(chosen.map(\.id))
+            let extra = (primary + fallback).filter { !existingIds.contains($0.id) }.prefix(3 - chosen.count)
+            chosen.append(contentsOf: extra)
+        }
+        return chosen.count == 3 ? chosen : nil
+    }
+
+    static func normalizedTerm(_ text: String) -> String {
+        text.trimmingCharacters(in: .whitespacesAndNewlines).lowercased(with: Locale(identifier: "en_US_POSIX"))
+    }
+
+    static func meaningTokens(_ text: String) -> Set<String> {
+        let tr = Locale(identifier: "tr")
+        let full = text.trimmingCharacters(in: .whitespacesAndNewlines).lowercased(with: tr)
+        var tokens: Set<String> = full.isEmpty ? [] : [full]
+        let parts = full.components(separatedBy: CharacterSet(charactersIn: ",;/"))
+        for part in parts {
+            let clean = part.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !clean.isEmpty { tokens.insert(clean) }
+        }
+        return tokens
     }
 
     private static func match(_ words: [Word]) -> QuizQuestion {

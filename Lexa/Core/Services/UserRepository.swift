@@ -4,6 +4,8 @@ import FirebaseFirestore
 protocol UserRepositing: Sendable {
     func load(uid: String) async throws -> UserData?
     func save(_ data: UserData, uid: String) async throws
+    /// Yalnızca değişen alanları ve koleksiyon farklarını uzak profille birleştirerek yazar.
+    func apply(_ patch: UserDataPatch, base: UserData, uid: String) async throws -> UserData
     func delete(uid: String) async throws
 }
 
@@ -12,6 +14,7 @@ protocol UserRepositing: Sendable {
 /// ücretsiz kotadaki günlük 20.000 yazma limiti rahatça yeter.
 final class FirestoreUserRepository: UserRepositing {
     private var db: Firestore { Firestore.firestore() }
+    private static let nullableScalars = ["displayName", "learnLang", "level", "goal", "exam", "refresh", "todayWordId", "todayWordShownAt"]
 
     func load(uid: String) async throws -> UserData? {
         let snapshot = try await db.collection("users").document(uid).getDocument()
@@ -23,10 +26,56 @@ final class FirestoreUserRepository: UserRepositing {
         // Üst düzey profil alanlarını değiştir, yöneticiye ait adsEnabled alanını koru.
         // Boşaltılan tercihler ve silinen günlük kayıtlar bulutta kalmamalı.
         var fields = try Firestore.Encoder().encode(data)
-        for key in ["displayName", "learnLang", "level", "goal", "exam", "refresh", "todayWordId", "todayWordShownAt"] where fields[key] == nil {
+        for key in Self.nullableScalars where fields[key] == nil {
             fields[key] = NSNull()
         }
         try await db.collection("users").document(uid).setData(fields, mergeFields: Array(fields.keys))
+    }
+
+    func apply(_ patch: UserDataPatch, base: UserData, uid: String) async throws -> UserData {
+        guard !patch.isEmpty else { return base }
+        if patch.fullReplace {
+            try await save(base, uid: uid)
+            return base
+        }
+        let docRef = db.collection("users").document(uid)
+        let dirtyKeys = patch.dirtyFirestoreKeys
+        let result = try await db.runTransaction { transaction, errorPointer -> Any? in
+            do {
+                let snapshot = try transaction.getDocument(docRef)
+                if snapshot.exists, snapshot.data()?["onboarded"] != nil {
+                    let remote = try snapshot.data(as: UserData.self)
+                    var merged = patch.apply(to: remote)
+                    merged.updatedAt = Date()
+                    let encoded = try Firestore.Encoder().encode(merged)
+                    var subset: [String: Any] = [:]
+                    for key in dirtyKeys {
+                        if let value = encoded[key] {
+                            subset[key] = value
+                        } else if Self.nullableScalars.contains(key) {
+                            subset[key] = NSNull()
+                        }
+                    }
+                    if !subset.isEmpty {
+                        transaction.setData(subset, forDocument: docRef, mergeFields: Array(subset.keys))
+                    }
+                    return merged
+                } else {
+                    var full = base
+                    full.updatedAt = Date()
+                    var fields = try Firestore.Encoder().encode(full)
+                    for key in Self.nullableScalars where fields[key] == nil {
+                        fields[key] = NSNull()
+                    }
+                    transaction.setData(fields, forDocument: docRef, mergeFields: Array(fields.keys))
+                    return full
+                }
+            } catch {
+                errorPointer?.pointee = error as NSError
+                return nil
+            }
+        }
+        return (result as? UserData) ?? base
     }
 
     func delete(uid: String) async throws {
@@ -40,6 +89,12 @@ enum LocalStore {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         return dir.appendingPathComponent("lexa-\(key).json")
+    }
+
+    private static func pendingURL(for uid: String) -> URL {
+        let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir.appendingPathComponent("lexa-pending-\(uid).json")
     }
 
     // İlk açılışta, kurulum akışı misafir verisi yazmadan önce belirlenir.
@@ -64,6 +119,30 @@ enum LocalStore {
 
     static func remove(key: String) {
         try? FileManager.default.removeItem(at: url(for: key))
+    }
+
+    static func loadPending(uid: String) -> UserDataPatch? {
+        guard let data = try? Data(contentsOf: pendingURL(for: uid)) else { return nil }
+        return try? JSONDecoder().decode(UserDataPatch.self, from: data)
+    }
+
+    static func savePending(_ patch: UserDataPatch, uid: String) {
+        if patch.isEmpty {
+            removePending(uid: uid)
+            return
+        }
+        guard let data = try? JSONEncoder().encode(patch) else { return }
+        try? data.write(to: pendingURL(for: uid), options: .atomic)
+    }
+
+    static func removePending(uid: String) {
+        try? FileManager.default.removeItem(at: pendingURL(for: uid))
+    }
+
+    /// Yarıda kalan hesap silme işleminin UID'si (tekrar yazmayı engellemek için).
+    static var pendingDeletionUid: String? {
+        get { UserDefaults.standard.string(forKey: "lexa.pendingDeletionUid") }
+        set { UserDefaults.standard.set(newValue, forKey: "lexa.pendingDeletionUid") }
     }
 
     /// Hangi oturumun açık olduğu (misafir / uid)

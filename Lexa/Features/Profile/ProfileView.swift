@@ -10,6 +10,8 @@ struct ProfileView: View {
     @State private var confirmSignOut = false
     @State private var showDeleteAccount = false
     @State private var legalPage: LegalPage?
+    @State private var deviceNotifyAuthorized = false
+    @Environment(\.scenePhase) private var scenePhase
     @AppStorage(AppLanguage.storageKey, store: AppLanguage.store) private var language: AppLanguage = .system
     @AppStorage(AppAppearance.storageKey) private var appearance: AppAppearance = .system
 
@@ -25,6 +27,23 @@ struct ProfileView: View {
                 VStack(alignment: .leading, spacing: LexaSpacing.l) {
                     ScreenTitle(title: L10n.text("Profil"))
                     accountCard
+                    if app.isSignedIn, let syncMessage = app.syncError {
+                        VStack(alignment: .leading, spacing: LexaSpacing.s) {
+                            Label(L10n.text("Bulut eşitleme bekliyor"), systemImage: "exclamationmark.icloud")
+                                .font(LexaFont.ui(16, weight: .semibold))
+                                .foregroundStyle(LexaColor.dangerInk)
+                            Text(syncMessage)
+                                .font(LexaFont.ui(14))
+                                .foregroundStyle(LexaColor.ink2)
+                            Button(app.isSyncing ? L10n.text("Eşitleniyor…") : L10n.text("Tekrar Dene")) {
+                                Task { await app.retrySync() }
+                            }
+                            .buttonStyle(.lexaSecondary)
+                            .disabled(app.isSyncing)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .lexaCard(padding: 16, tint: LexaColor.dangerSoft)
+                    }
                     VStack(alignment: .leading, spacing: 4) {
                         SectionTitle(L10n.text("Öğrenme Tercihlerim")).padding(.bottom, 4)
                         SettingRow(symbol: "globe", label: L10n.text("Öğrenme Dili"), value: preferences.language.name) { preferences.sheet = .language }
@@ -58,7 +77,7 @@ struct ProfileView: View {
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         NavigationLink(value: ProfileRoute.notifications) {
-                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: (app.data.notifyOn || announcements) ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
+                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: ((app.data.notifyOn && deviceNotifyAuthorized) || announcements) ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         NavigationLink(value: ProfileRoute.help) { rowLabel(symbol: "bubble.left", label: L10n.text("Yardım ve Destek")) }
@@ -124,7 +143,18 @@ struct ProfileView: View {
             DeleteAccountSheet(app: app)
         }
         .confirmationDialog(L10n.text("Hesabından çıkmak istiyor musun?"), isPresented: $confirmSignOut, titleVisibility: .visible) {
-            Button(L10n.text("Çıkış Yap"), role: .destructive) { app.signOut() }
+            Button(L10n.text("Çıkış Yap"), role: .destructive) { Task { await app.signOut() } }
+        }
+        .task(id: scenePhase) {
+            guard scenePhase == .active else { return }
+            let status = await app.notifications.authorizationStatus()
+            deviceNotifyAuthorized = status == .authorized || status == .provisional || status == .ephemeral
+        }
+        .onAppear {
+            Task {
+                let status = await app.notifications.authorizationStatus()
+                deviceNotifyAuthorized = status == .authorized || status == .provisional || status == .ephemeral
+            }
         }
         .fullScreenCover(item: $legalPage) { page in
             SafariSheet(url: page.url)

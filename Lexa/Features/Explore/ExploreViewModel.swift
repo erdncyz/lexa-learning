@@ -11,6 +11,41 @@ enum ExploreRoute: Hashable {
     case deckStudy(String)
 }
 
+enum LevelFilter: Hashable, Identifiable {
+    case all
+    case level(Level)
+    case custom
+
+    var id: String {
+        switch self {
+        case .all: "all"
+        case .level(let level): level.rawValue
+        case .custom: "custom"
+        }
+    }
+
+    var title: String {
+        switch self {
+        case .all: L10n.text("Tümü")
+        case .level(let level): level.rawValue
+        case .custom: L10n.text("Özel")
+        }
+    }
+
+    var level: Level? {
+        if case .level(let level) = self { return level }
+        return nil
+    }
+
+    func matches(_ word: Word) -> Bool {
+        switch self {
+        case .all: true
+        case .level(let level): word.level == level
+        case .custom: word.level == nil
+        }
+    }
+}
+
 enum CollectionKind: Hashable {
     case saved, toLearn, known
 
@@ -74,37 +109,57 @@ final class ExploreViewModel {
         #endif
     }
 
-    var isSearching: Bool { !query.trimmingCharacters(in: .whitespaces).isEmpty }
+    var isSearching: Bool { !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
     var lang: LearningLanguage { app.data.effectiveLang }
+    var wordsVersion: Int { app.wordsVersion }
 
     // MARK: Arama
+
+    /// Öğrenme dili veya kelime deposu değiştiğinde açık aramayı tazeler, eski dilin isteklerini iptal eder.
+    func refreshSearch() {
+        searchTask?.cancel()
+        searchTask = nil
+        if isSearching {
+            scheduleSearch()
+        } else {
+            localResults = []
+            remote = .idle
+        }
+    }
 
     /// Yerel sonuçlar anında; tam eşleşme yoksa 400 ms sonra çevrim içi sözlüğe sorulur.
     private func scheduleSearch() {
         searchTask?.cancel()
+        let searchLang = lang
         let term = query.trimmingCharacters(in: .whitespacesAndNewlines)
-        localResults = app.words.search(term, lang: lang, custom: app.data.customWords)
+        localResults = app.words.search(term, lang: searchLang, custom: app.data.customWords)
         guard term.count >= 2 else {
             remote = .idle
             return
         }
-        let exact = localResults.contains { $0.term.lowercased() == term.lowercased() }
+        let loweredQuery = term.lowercased(with: searchLang.locale)
+        let exact = localResults.contains { $0.term.lowercased(with: searchLang.locale) == loweredQuery }
         guard !exact else {
             remote = .idle
             return
         }
         remote = .loading
-        let lang = lang
         searchTask = Task { [weak self, dictionary = app.dictionary] in
             try? await Task.sleep(for: .milliseconds(400))
-            guard !Task.isCancelled else { return }
+            guard !Task.isCancelled, let self,
+                  self.lang == searchLang,
+                  self.query.trimmingCharacters(in: .whitespacesAndNewlines) == term else { return }
             do {
-                let word = try await dictionary.lookup(term, lang: lang)
-                guard !Task.isCancelled else { return }
-                self?.remote = .found(word)
+                let word = try await dictionary.lookup(term, lang: searchLang)
+                guard !Task.isCancelled,
+                      self.lang == searchLang,
+                      self.query.trimmingCharacters(in: .whitespacesAndNewlines) == term else { return }
+                self.remote = .found(word)
             } catch {
-                guard !Task.isCancelled else { return }
-                self?.remote = .failed(error.localizedDescription)
+                guard !Task.isCancelled,
+                      self.lang == searchLang,
+                      self.query.trimmingCharacters(in: .whitespacesAndNewlines) == term else { return }
+                self.remote = .failed(error.localizedDescription)
             }
         }
     }
@@ -117,8 +172,22 @@ final class ExploreViewModel {
 
     func isSaved(_ word: Word) -> Bool { app.data.saved.contains(word.id) }
 
+    private static let maxCustomWords = 2000
+
     func toggleSave(_ word: Word) {
         let wasSaved = isSaved(word)
+        if !wasSaved,
+           app.words.word(id: word.id) == nil,
+           !app.data.customWords.contains(where: { $0.id == word.id }),
+           app.data.customWords.count >= Self.maxCustomWords {
+            app.showToast(ToastMessage(
+                title: L10n.text("Özel kelime sınırına ulaştın"),
+                detail: L10n.text("Yeni kart eklemek için kullanmadığın özel kartları temizleyebilirsin."),
+                symbol: "exclamationmark.circle",
+                duration: 3
+            ))
+            return
+        }
         app.update { data in
             if wasSaved {
                 data.saved.removeAll { $0 == word.id }
@@ -145,11 +214,34 @@ final class ExploreViewModel {
         case .toLearn: ids = app.data.learning
         case .known: ids = app.data.known.reversed()
         }
+        let activeLang = lang
         var seen = Set<String>()
         return ids.compactMap { id in
-            guard seen.insert(id).inserted else { return nil }
-            return app.word(id: id)
+            guard seen.insert(id).inserted,
+                  let word = app.word(id: id),
+                  word.lang == activeLang else { return nil }
+            return word
         }
+    }
+
+    func levelFilters(for words: [Word]) -> [(filter: LevelFilter, count: Int)] {
+        var counts: [Level: Int] = [:]
+        var customCount = 0
+        for word in words {
+            if let level = word.level {
+                counts[level, default: 0] += 1
+            } else {
+                customCount += 1
+            }
+        }
+        var items: [(LevelFilter, Int)] = [(.all, words.count)]
+        for level in Level.allCases {
+            items.append((.level(level), counts[level, default: 0]))
+        }
+        if customCount > 0 {
+            items.append((.custom, customCount))
+        }
+        return items
     }
 
     func remove(_ word: Word, from kind: CollectionKind) {
@@ -194,6 +286,15 @@ final class ExploreViewModel {
     }
 
     func addCard(to deckId: String, draft: CardDraft) {
+        guard app.data.customWords.count < Self.maxCustomWords else {
+            app.showToast(ToastMessage(
+                title: L10n.text("Özel kelime sınırına ulaştın"),
+                detail: L10n.text("Yeni kart eklemek için kullanmadığın özel kartları temizleyebilirsin."),
+                symbol: "exclamationmark.circle",
+                duration: 3
+            ))
+            return
+        }
         let word = Word(
             id: "custom:\(UUID().uuidString)",
             lang: lang,
@@ -214,7 +315,20 @@ final class ExploreViewModel {
     }
 
     func deleteDeck(_ id: String) {
-        app.update { $0.decks.removeAll { $0.id == id } }
+        app.update { data in
+            let removedWordIds = Set(data.decks.first(where: { $0.id == id })?.wordIds ?? [])
+            data.decks.removeAll { $0.id == id }
+            guard !removedWordIds.isEmpty else { return }
+            // Başka destede veya koleksiyonlarda kullanılmayan desteye özel kartları da temizle.
+            var stillReferenced = Set(data.decks.flatMap(\.wordIds))
+            stillReferenced.formUnion(data.saved)
+            stillReferenced.formUnion(data.learning)
+            stillReferenced.formUnion(data.known)
+            data.customWords.removeAll { word in
+                word.isCustom && removedWordIds.contains(word.id) && !stillReferenced.contains(word.id)
+            }
+        }
+        refreshSearch()
     }
 }
 

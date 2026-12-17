@@ -3,6 +3,10 @@ import SwiftUI
 struct RootView: View {
     let app: AppState
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.scenePhase) private var scenePhase
+    private let ratingPrompt = AppRatingPrompt.shared
+    private let openingAds = OpeningAds.shared
+    private let router = AppRouter.shared
 
     var body: some View {
         ZStack {
@@ -13,7 +17,27 @@ struct RootView: View {
         }
         .animation(LexaMotion.base, value: app.phase)
         .tint(LexaColor.accent)
+        .overlay { RatingPopupHost(app: app, prompt: ratingPrompt) }
         .overlay(alignment: .bottom) { ToastHost(app: app) }
+        .onChange(of: app.phase, initial: true) { _, _ in
+            ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase)
+        }
+        .onChange(of: scenePhase, initial: true) { _, newPhase in
+            if newPhase == .active {
+                ratingPrompt.evaluate(appPhase: app.phase, scenePhase: newPhase)
+            } else {
+                ratingPrompt.cancelPending()
+            }
+        }
+        .onChange(of: openingAds.waiting) { _, waiting in
+            if !waiting { ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase) }
+        }
+        .onChange(of: openingAds.isPresenting) { _, presenting in
+            if !presenting { ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase) }
+        }
+        .onChange(of: router.showDailyWord) { _, showing in
+            if !showing { ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase) }
+        }
     }
 
     /// iPad'de içerik okunur genişlikte kalsın; tanıtım yan yana durduğu için daha geniş.
@@ -86,7 +110,7 @@ struct MainTabView: View {
     }
 }
 
-/// Toast'ı 2 sn gösterip kendiliğinden kapatır.
+/// Toast'ı süresi kadar gösterip kendiliğinden kapatır.
 private struct ToastHost: View {
     @Bindable var app: AppState
 
@@ -99,7 +123,7 @@ private struct ToastHost: View {
                     .transition(.move(edge: .bottom).combined(with: .opacity))
                     .id(toast.id)
                     .task(id: toast.id) {
-                        try? await Task.sleep(for: .seconds(2))
+                        try? await Task.sleep(for: .seconds(toast.duration))
                         if app.toast?.id == toast.id { app.toast = nil }
                     }
                     .onTapGesture { app.toast = nil }

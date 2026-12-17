@@ -45,6 +45,9 @@ enum LearningLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
         case .es: "es-ES"
         }
     }
+
+    /// Terim aramalarında büyük/küçük harf kuralı için hedef dilin yerel ayarı (ör. İngilizce "I" → "i").
+    var locale: Locale { Locale(identifier: speechCode) }
 }
 
 enum Level: String, Codable, CaseIterable, Identifiable, Comparable, Sendable {

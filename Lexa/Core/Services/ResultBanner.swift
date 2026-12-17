@@ -455,7 +455,7 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
     private func presentIfReady() {
         defer { cached = nil; finishWaiting() }
         guard due, fresh, let ad = cached, ConsentInformation.shared.canRequestAds,
-              !AppRouter.shared.showDailyWord, !isPresenting,
+              !AppRouter.shared.showDailyWord, !isPresenting, !AppRatingPrompt.shared.isPresented,
               let scene = UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene })
                 .first(where: { $0.activationState == .foregroundActive }),
               let root = scene.keyWindow?.rootViewController, root.presentedViewController == nil,

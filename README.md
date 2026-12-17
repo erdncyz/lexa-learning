@@ -5,7 +5,7 @@
 LEXA, kelimeleri kilit ekranına ve ana ekrana taşıyan bir iOS kelime öğrenme uygulamasıdır. Kullanıcı öğrenmek istediği dili ve seviyesini seçer; uygulama seçilen sıklıkta yeni bir kelime gösterir, kısa pratiklerle tekrar ettirir.
 
 - **Platform:** iOS 17+ (iPhone)
-- **Teknoloji:** SwiftUI, MVVM, WidgetKit, Firebase (Auth + Firestore + Cloud Messaging)
+- **Teknoloji:** SwiftUI, MVVM, WidgetKit, TipKit, Firebase (Auth + Firestore + Cloud Messaging)
 - **Diller:** İngilizce, Almanca, İspanyolca → anlamlar Türkçe
 - **Tasarım kaynağı:** Open Design prototipi (`Figmada-Açma-Talebi`)
 
@@ -28,7 +28,7 @@ LEXA, kelimeleri kilit ekranına ve ana ekrana taşıyan bir iOS kelime öğrenm
 | **Kurulum (5 adım)** | Dil → Seviye (A1–C2) → Amaç (IELTS/TOEFL dahil) → Kelime sıklığı → Hatırlatıcı |
 | **Bugün** | Günün kelimesi kartı; sağa kaydır = *Biliyorum*, sola = *Öğreneceğim*, yer imi, sesli okunuş |
 | **Keşfet** | Kelime arama (yerel + çevrim içi sözlük), Kelimelerim / Öğreneceklerim koleksiyonları, kendi destelerin ve flashcard çalışması |
-| **Pratik** | 5 soruluk *Günlük Pratik* (seri takibi) + 10 adımlı *Alıştırmalar* yolu (15 soru, geçme notu 12) |
+| **Pratik** | 5 soruluk *Günlük Pratik* (seri takibi) + seviye kelime sayısına göre dinamik *Alıştırmalar* yolu (15 soru, geçme notu 12) |
 | **Widget’lar** | Kilit / ana ekran önizlemesi, widget ayarları, kurulum rehberi |
 | **Profil** | Hesap, öğrenme tercihleri, bildirimler, yardım (SSS), hakkında |
 | **Widget eklentisi** | Kilit ekranı (dikdörtgen, satır içi) ve ana ekran (küçük, orta) |
@@ -193,6 +193,10 @@ xcrun simctl launch booted com.lexa-learning.app -lexaOnboarding 0    # kurulum 
 
 `done` → bugünkü pratiği tamamlanmış hâliyle açar.
 
+### TipKit ipuçları
+
+Yeni bir simülatörde Bugün’de kartı kaydır, Keşfet’te aradığın bir kelimeyi kaydet ve Pratik’te günlük testi başlat. Her ipucu kendi ekranında bir kez görünür ve ilgili işlemi yapınca veya çarpıya dokununca kapanır. Uygulamayı yeniden açtığında ve arayüz dilini değiştirdiğinde ipuçlarının tekrarlanmadığını kontrol et. Gösterim geçmişi cihazda tutulur ve demo modu bu geçmişi sıfırlamaz.
+
 ### Elle test edilmesi gerekenler
 
 - [ ] Hesap oluştur → Firestore'da `users/{uid}` dokümanı oluşuyor mu?
@@ -211,7 +215,7 @@ xcrun simctl launch booted com.lexa-learning.app -lexaOnboarding 0    # kurulum 
 ## Açık konular
 
 - **Destek e-postası:** `lexalearning01@gmail.com` (`Lexa/Features/Profile/SettingsScreens.swift` ve Firebase Hosting sayfaları).
-- **Kelime listesi:** 164 kelime başlangıç için; Kaikki verisiyle genişletilebilir.
+- **Kelime listesi:** 22.177 kart (İngilizce 7.908, Almanca 8.567, İspanyolca 5.702); yeni paketler `tools/words/merge.py` ile eklenebilir.
 - **MyMemory kotası:** Kullanıcı sayısı artarsa `de=<e-posta>` parametresiyle günlük kota 50.000 karaktere çıkarılabilir.
 
 ---

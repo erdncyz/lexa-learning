@@ -1,4 +1,5 @@
 import SwiftUI
+import TipKit
 
 struct TodayView: View {
     @State private var viewModel: TodayViewModel
@@ -9,6 +10,7 @@ struct TodayView: View {
     }
 
     private func decide(_ decision: TodayViewModel.Decision) {
+        LexaTip.swipeWord.invalidate(reason: .actionPerformed)
         withAnimation(LexaMotion.base) { viewModel.decide(decision) }
     }
 
@@ -17,16 +19,40 @@ struct TodayView: View {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
                 header
                 if let word = viewModel.word {
+                    TipView(LexaTip.swipeWord, arrowEdge: .bottom)
                     WordCard(word: word, isSaved: viewModel.isSaved, status: viewModel.status,
                              onSave: viewModel.toggleSave, onSpeak: viewModel.speak,
                              onSwipe: decide)
                         .id(word.id)
                         .transition(.opacity)
                     DecisionButtons(status: viewModel.status, decide: decide)
+                } else if let exam = viewModel.exam {
+                    EmptyStateCard(
+                        title: L10n.text("%@ (%@) paketi tamamlandı!", exam.name, viewModel.level.rawValue),
+                        message: L10n.text("Genel kelimelere dönebilir veya bir sonraki seviyeye geçebilirsin."),
+                        actionTitle: viewModel.nextAvailableLevel.map { L10n.text("%@ · %@ paketine geç", exam.name, $0.rawValue) } ?? L10n.text("Genel kelimelere dön"),
+                        action: {
+                            withAnimation(LexaMotion.base) {
+                                if viewModel.nextAvailableLevel != nil {
+                                    viewModel.advanceToNextLevel()
+                                } else {
+                                    viewModel.switchToGeneralPool()
+                                }
+                            }
+                        },
+                        secondaryActionTitle: viewModel.nextAvailableLevel != nil ? L10n.text("Genel kelimelere dön") : nil,
+                        secondaryAction: viewModel.nextAvailableLevel != nil ? {
+                            withAnimation(LexaMotion.base) { viewModel.switchToGeneralPool() }
+                        } : nil
+                    )
                 } else {
                     EmptyStateCard(
                         title: L10n.text("Tüm kelimeleri biliyorsun."),
-                        message: L10n.text("Tekrar etmek için Bildiklerim’den kelime çıkarabilir veya Profil’den seviyeni değiştirebilirsin.")
+                        message: L10n.text("Tekrar etmek için Bildiklerim’den kelime çıkarabilir veya Profil’den seviyeni değiştirebilirsin."),
+                        actionTitle: viewModel.nextAvailableLevel.map { L10n.text("%@ seviyesine geç", $0.rawValue) },
+                        action: viewModel.nextAvailableLevel == nil ? nil : {
+                            withAnimation(LexaMotion.base) { viewModel.advanceToNextLevel() }
+                        }
                     )
                 }
                 WidgetSetupLink(action: viewModel.openWidgets)
@@ -39,8 +65,18 @@ struct TodayView: View {
         .scrollIndicators(.hidden)
         .lexaScreenBackground()
         .onAppear { viewModel.refresh() }
+        .onChange(of: viewModel.syncSignature) { _, _ in viewModel.refresh() }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active { viewModel.refresh() }
+        }
+        .task(id: viewModel.nextRefreshDate) {
+            guard let target = viewModel.nextRefreshDate else { return }
+            let delay = target.timeIntervalSinceNow
+            if delay > 0 {
+                try? await Task.sleep(for: .seconds(delay + 0.2))
+            }
+            guard !Task.isCancelled else { return }
+            viewModel.refresh()
         }
     }
 

@@ -425,8 +425,16 @@ private struct QuizResultView: View {
     }
 
     private var cheer: String {
-        if session.passed { return L10n.text("Harika! Bir sonraki adımın kilidi açıldı.") }
-        let need = QuizSessionViewModel.drillPassMark - session.correct
-        return L10n.text("Geçmek için %@ doğru daha gerekiyor. Tekrar dene!", "\(need)")
+        switch session.drillOutcome {
+        case .unlockedNext:
+            return L10n.text("Harika! Bir sonraki adımın kilidi açıldı.")
+        case .completedJourney:
+            return L10n.text("Tebrikler! Bu seviyedeki tüm alıştırmaları tamamladın.")
+        case .replayed:
+            return L10n.text("Harika tekrar! Bu adımı başarıyla tamamladın.")
+        case .failed:
+            let need = max(1, QuizSessionViewModel.drillPassMark - session.correct)
+            return L10n.text("Geçmek için %@ doğru daha gerekiyor. Tekrar dene!", "\(need)")
+        }
     }
 }

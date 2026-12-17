@@ -1,4 +1,5 @@
 import SwiftUI
+import TipKit
 
 struct PracticeView: View {
     @State private var viewModel: PracticeViewModel
@@ -25,20 +26,38 @@ struct PracticeView: View {
                 .padding(.bottom, 32)
             }
             .scrollIndicators(.hidden)
-            // Günün kelimesi bildirimine basıldıysa: Günlük Pratik'i aç, kartına kaydır.
+            // Günün kelimesi bildirimine basıldıysa: Günlük Pratik'i aç, bildirimin kelimesini göster ve karta kaydır.
             .onChange(of: router.showDailyWord, initial: true) { _, show in
                 guard show else { return }
                 viewModel.pane = .daily
+                viewModel.openNotifiedDailyWord(id: router.dailyWordId)
+                router.dailyWordId = nil
                 Task { @MainActor in
                     try? await Task.sleep(for: .milliseconds(350))
                     withAnimation(LexaMotion.base) { proxy.scrollTo(DailyWordSection.anchor, anchor: .top) }
                     router.showDailyWord = false
                 }
             }
+            .onChange(of: viewModel.pane, initial: true) { _, pane in
+                guard pane == .drills else { return }
+                scrollToActiveStep(proxy)
+            }
+            .onChange(of: viewModel.journeyDone) { _, _ in
+                guard viewModel.pane == .drills else { return }
+                scrollToActiveStep(proxy)
+            }
         }
         .lexaScreenBackground()
         .fullScreenCover(item: $viewModel.activeSession) { session in
             QuizSessionView(session: session, practice: viewModel)
+        }
+    }
+    /// Alıştırma yolunda kalınan (açık) adımı ekranın ortasına getirir.
+    private func scrollToActiveStep(_ proxy: ScrollViewProxy) {
+        guard viewModel.journeyDone > 0 else { return }
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(100))
+            withAnimation(LexaMotion.base) { proxy.scrollTo(JourneyPane.activeAnchor, anchor: .center) }
         }
     }
 }
@@ -76,8 +95,13 @@ private struct DailyPracticePane: View {
                     Text(viewModel.streak > 0 ? L10n.text("Serini korumak için bugünkü pratiği tamamla.") : L10n.text("Bugünkü pratiğini tamamla, serini başlat."))
                         .font(LexaFont.ui(15))
                         .foregroundStyle(LexaColor.ink2)
-                    Button(L10n.text("Günlük Pratiğe Başla")) { viewModel.startDaily() }
-                        .buttonStyle(.lexaPrimary)
+                    Button(L10n.text("Günlük Pratiğe Başla")) {
+                        viewModel.startDaily()
+                        if viewModel.activeSession != nil {
+                            LexaTip.dailyPractice.invalidate(reason: .actionPerformed)
+                        }
+                    }
+                    .buttonStyle(.lexaPrimary)
                 }
             }
             .lexaCard(padding: 18)
@@ -107,6 +131,8 @@ private struct DailyPracticePane: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .lexaCard(padding: 18)
+            } else {
+                TipView(LexaTip.dailyPractice, arrowEdge: .top)
             }
 
             DailyWordSection(viewModel: viewModel)
@@ -126,12 +152,18 @@ private struct DailyWordSection: View {
     let viewModel: PracticeViewModel
 
     private func decide(_ decision: TodayViewModel.Decision) {
+        LexaTip.swipeWord.invalidate(reason: .actionPerformed)
         withAnimation(LexaMotion.base) { viewModel.decideDaily(decision) }
     }
 
     var body: some View {
         if let word = viewModel.dailyWord {
-            VStack(spacing: LexaSpacing.m) {
+            VStack(alignment: .leading, spacing: LexaSpacing.m) {
+                if let notice = viewModel.dailyWordNotice {
+                    Label(notice, systemImage: "info.circle")
+                        .font(LexaFont.ui(13, weight: .medium))
+                        .foregroundStyle(LexaColor.ink2)
+                }
                 WordCard(word: word, label: L10n.text("GÜNÜN KELİMESİ"), isSaved: viewModel.isDailySaved, status: viewModel.dailyStatus,
                          onSave: viewModel.toggleDailySave, onSpeak: viewModel.speakDaily,
                          onSwipe: decide)
@@ -204,12 +236,18 @@ private struct JourneyPane: View {
     private let tints: [Color] = [LexaColor.pink, LexaColor.cream, LexaColor.lavender, LexaColor.mint, LexaColor.blue]
     private let rowHeight: CGFloat = 108
 
+    static let activeAnchor = "journey-active-step"
+
     var body: some View {
+        // Havuz ve adım sayıları ekran çizimi başına yalnızca bir kez hesaplanır.
+        let count = viewModel.journeyCount
+        let done = min(viewModel.journeyDone, count)
+
         VStack(alignment: .leading, spacing: LexaSpacing.s) {
             HStack {
                 Text(L10n.text("Alıştırmalar")).font(LexaFont.ui(19, weight: .semibold))
                 Spacer()
-                Text(L10n.text("%@ / %@ tamamlandı", "\(viewModel.journeyDone)", "\(viewModel.journeyCount)"))
+                Text(L10n.text("%@ / %@ tamamlandı", "\(done)", "\(count)"))
                     .font(LexaFont.ui(13, weight: .semibold))
                     .foregroundStyle(LexaColor.accent)
                     .padding(.horizontal, 10).padding(.vertical, 4)
@@ -224,7 +262,7 @@ private struct JourneyPane: View {
                 let width = geo.size.width
                 ZStack(alignment: .topLeading) {
                     Path { path in
-                        for i in 0..<(viewModel.journeyCount - 1) {
+                        for i in 0..<max(0, count - 1) {
                             let a = point(i, width: width)
                             let b = point(i + 1, width: width)
                             path.move(to: a)
@@ -233,10 +271,10 @@ private struct JourneyPane: View {
                     }
                     .stroke(LexaColor.ink3.opacity(0.45), style: StrokeStyle(lineWidth: 1.5, lineCap: .round))
 
-                    ForEach(0..<viewModel.journeyCount, id: \.self) { step in
+                    ForEach(0..<count, id: \.self) { step in
                         JourneyNode(
                             number: step + 1,
-                            status: viewModel.status(of: step),
+                            status: PracticeViewModel.status(of: step, done: done),
                             tint: tints[step % tints.count]
                         ) {
                             viewModel.startDrill(step: step)
@@ -245,7 +283,17 @@ private struct JourneyPane: View {
                     }
                 }
             }
-            .frame(height: rowHeight * CGFloat(viewModel.journeyCount - 1) + 80)
+            .frame(height: rowHeight * CGFloat(max(0, count - 1)) + 80)
+            // `.position` ile yerleşen düğümlere verilen id'ler tüm yolun çerçevesine çözülüyor;
+            // bu yüzden kaydırma hedefi, açık adımın hizasında normal yerleşimli görünmez bir çapa.
+            .overlay(alignment: .top) {
+                Color.clear
+                    .frame(height: 80)
+                    .id(Self.activeAnchor)
+                    .padding(.top, rowHeight * CGFloat(min(done, max(0, count - 1))))
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true)
+            }
             .padding(.top, LexaSpacing.s)
         }
     }

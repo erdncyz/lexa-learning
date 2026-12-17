@@ -1,4 +1,5 @@
 import SwiftUI
+import TipKit
 
 struct ExploreView: View {
     @State private var viewModel: ExploreViewModel
@@ -14,6 +15,7 @@ struct ExploreView: View {
                 VStack(alignment: .leading, spacing: LexaSpacing.xl) {
                     ScreenTitle(title: L10n.text("Keşfet"), lead: L10n.text("Kelimeleri keşfet, öğrendiklerini biriktir."))
                     SearchField(text: $viewModel.query, isFocused: $searchFocused, onClear: viewModel.clearSearch)
+                    TipView(LexaTip.searchWords, arrowEdge: .top)
 
                     if viewModel.isSearching {
                         SearchResultsSection(viewModel: viewModel)
@@ -35,6 +37,8 @@ struct ExploreView: View {
                 destination(for: route)
                     .toolbar(.hidden, for: .navigationBar)
             }
+            .onChange(of: viewModel.lang) { _, _ in viewModel.refreshSearch() }
+            .onChange(of: viewModel.wordsVersion) { _, _ in viewModel.refreshSearch() }
         }
     }
 
@@ -85,7 +89,7 @@ private struct SearchResultsSection: View {
     let viewModel: ExploreViewModel
 
     var body: some View {
-        VStack(alignment: .leading, spacing: LexaSpacing.m) {
+        LazyVStack(alignment: .leading, spacing: LexaSpacing.m) {
             if !viewModel.localResults.isEmpty || isRemoteFound {
                 SectionTitle(L10n.text("Arama sonuçları"))
             }
@@ -155,7 +159,10 @@ struct SearchHitRow: View {
                 }
             }
             Spacer(minLength: 0)
-            CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("%@ kelimesini Kelimelerim’den çıkar", word.term) : L10n.text("%@ kelimesini Kelimelerim’e kaydet", word.term), isOn: isSaved, action: onSave)
+            CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("%@ kelimesini Kelimelerim’den çıkar", word.term) : L10n.text("%@ kelimesini Kelimelerim’e kaydet", word.term), isOn: isSaved) {
+                if !isSaved { LexaTip.searchWords.invalidate(reason: .actionPerformed) }
+                onSave()
+            }
         }
         .lexaCard(padding: 16, radius: LexaRadius.tile)
     }
@@ -181,7 +188,17 @@ private struct CollectionsSection: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: LexaSpacing.m) {
-            SectionTitle(L10n.text("Koleksiyonlarım"))
+            SectionTitle(L10n.text("Koleksiyonlarım")) {
+                HStack(spacing: 5) {
+                    Text(viewModel.lang.flag)
+                    Text(viewModel.lang.name)
+                        .font(LexaFont.ui(13, weight: .semibold))
+                        .foregroundStyle(LexaColor.ink2)
+                }
+                .padding(.horizontal, 10)
+                .padding(.vertical, 4)
+                .background(Capsule().fill(LexaColor.glass.opacity(0.6)))
+            }
             VStack(spacing: LexaSpacing.s) {
                 CollectionTile(kind: .saved, count: viewModel.words(in: .saved).count, symbol: "bookmark", tint: LexaColor.lavender)
                 CollectionTile(kind: .toLearn, count: viewModel.words(in: .toLearn).count, symbol: "book", tint: LexaColor.peach)

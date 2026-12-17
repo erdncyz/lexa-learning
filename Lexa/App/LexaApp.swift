@@ -2,6 +2,7 @@ import FirebaseCore
 import FirebaseMessaging
 import GoogleSignIn
 import SwiftUI
+import TipKit
 import UserNotifications
 
 /// Uygulama içi yönlendirmeler (bildirime basılınca gidilecek yer).
@@ -12,6 +13,8 @@ final class AppRouter {
     static let shared = AppRouter()
     /// Günün kelimesi bildirimine basıldı → Pratik › Günlük Pratik › günün kelimesi kartı.
     var showDailyWord = false
+    /// Bildirimle gelen belirli kelime kimliği (ör. dünkü bildirime bugün basıldığında doğru kartı açmak için).
+    var dailyWordId: String?
 }
 
 /// Duyuru tercihi bu kuruluma aittir, kullanıcı hesabıyla başka cihaza taşınmaz.
@@ -81,6 +84,11 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         FirebaseApp.configure()
+        do {
+            try Tips.configure()
+        } catch {
+            NSLog("TipKit başlatılamadı: %@", error.localizedDescription)
+        }
         UNUserNotificationCenter.current().delegate = self
         return true
     }
@@ -89,7 +97,11 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         let request = response.notification.request
         guard request.identifier.hasPrefix("lexa-daily-word")
             || request.content.userInfo["route"] as? String == "daily_word" else { return }
-        await MainActor.run { AppRouter.shared.showDailyWord = true }
+        let wordId = request.content.userInfo["wordId"] as? String
+        await MainActor.run {
+            AppRouter.shared.dailyWordId = wordId
+            AppRouter.shared.showDailyWord = true
+        }
     }
 
     /// Uygulama açıkken de bildirim gösterilsin.
@@ -131,7 +143,10 @@ struct LexaApp: App {
                 OpeningAds.shared.sceneChanged(phase, app: app)
             }
             .task(id: scenePhase) {
-                if scenePhase == .active { await delegate.push.refresh() }
+                if scenePhase == .active {
+                    await delegate.push.refresh()
+                    app?.handleForeground()
+                }
             }
             .onChange(of: announcements) { _, _ in
                 Task { await delegate.push.refresh() }

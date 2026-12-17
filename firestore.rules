@@ -18,11 +18,12 @@ service cloud.firestore {
           'notifyOn', 'notifyHour', 'notifyMinute',
           'known', 'learning', 'saved', 'customWords', 'decks',
           'todayWordId', 'todayWordShownAt',
-          'dailyPractice', 'journeyDone', 'widgetMode', 'updatedAt'
+          'dailyPractice', 'journeyDone', 'journeyProgress', 'widgetMode', 'updatedAt'
         ])
-        && request.resource.data.known.size() <= 5000
-        && request.resource.data.saved.size() <= 5000
-        && request.resource.data.customWords.size() <= 2000;
+        && (!('known' in request.resource.data) || request.resource.data.known.size() <= 25000)
+        && (!('learning' in request.resource.data) || request.resource.data.learning.size() <= 25000)
+        && (!('saved' in request.resource.data) || request.resource.data.saved.size() <= 10000)
+        && (!('customWords' in request.resource.data) || request.resource.data.customWords.size() <= 2000);
       }
 
       allow read, delete: if owner();

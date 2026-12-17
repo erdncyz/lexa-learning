@@ -36,7 +36,7 @@ actor DictionaryService: DictionaryServicing {
     }
 
     func lookup(_ rawTerm: String, lang: LearningLanguage) async throws -> Word {
-        let term = rawTerm.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        let term = rawTerm.trimmingCharacters(in: .whitespacesAndNewlines).lowercased(with: lang.locale)
         guard !term.isEmpty else { throw DictionaryError.notFound }
         let key = "\(lang.rawValue):\(term)"
         if let hit = cache[key] { return hit }

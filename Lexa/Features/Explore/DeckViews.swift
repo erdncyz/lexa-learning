@@ -5,17 +5,38 @@ import SwiftUI
 struct CollectionView: View {
     let kind: CollectionKind
     let viewModel: ExploreViewModel
+    @State private var selectedFilter: LevelFilter = .all
 
     var body: some View {
-        let words = viewModel.words(in: kind)
+        let allWords = viewModel.words(in: kind)
+        let filters = viewModel.levelFilters(for: allWords)
+        let hasCustom = filters.contains { $0.filter == .custom }
+        let activeFilter: LevelFilter = (selectedFilter == .custom && !hasCustom) ? .all : selectedFilter
+        let words = activeFilter == .all ? allWords : allWords.filter(activeFilter.matches)
+
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
-                PageHeader(title: kind.title, subtitle: kind == .known && !words.isEmpty
+                PageHeader(title: kind.title, subtitle: kind == .known && !allWords.isEmpty
                            ? L10n.text("Listeden çıkardığın kelimeler tekrar karşına çıkabilir.")
                            : kind.subtitle)
-                Text(L10n.wordCount(words.count)).font(LexaFont.ui(14, weight: .semibold)).foregroundStyle(LexaColor.ink2)
-                if words.isEmpty {
+
+                if !allWords.isEmpty {
+                    LevelFilterBar(filters: filters, selection: $selectedFilter)
+                }
+
+                Text(L10n.wordCount(words.count))
+                    .font(LexaFont.ui(14, weight: .semibold))
+                    .foregroundStyle(LexaColor.ink2)
+
+                if allWords.isEmpty {
                     EmptyStateCard(title: L10n.text("Henüz kelime yok"), message: kind.emptyMessage)
+                } else if words.isEmpty {
+                    EmptyStateCard(
+                        title: L10n.text("%@ seviyesinde henüz kelime yok", activeFilter.title),
+                        message: L10n.text("Diğer seviyelerdeki kelimelerini görmek için Tümü’nü seçebilirsin."),
+                        actionTitle: L10n.text("Tümünü göster"),
+                        action: { withAnimation(LexaMotion.base) { selectedFilter = .all } }
+                    )
                 } else {
                     LazyVStack(spacing: LexaSpacing.s) {
                         ForEach(words) { word in
@@ -30,6 +51,8 @@ struct CollectionView: View {
                                         }
                                         .multilineTextAlignment(.leading)
                                         Spacer(minLength: 0)
+                                        LevelTag(level: word.level)
+                                            .fixedSize()
                                         Image(systemName: "chevron.right")
                                             .font(.system(size: 12, weight: .semibold))
                                             .foregroundStyle(LexaColor.ink2)
@@ -56,6 +79,67 @@ struct CollectionView: View {
             .padding(.vertical, LexaSpacing.s)
         }
         .lexaScreenBackground()
+        .onChange(of: hasCustom) { _, present in
+            if !present, selectedFilter == .custom {
+                selectedFilter = .all
+            }
+        }
+    }
+}
+
+private struct LevelFilterBar: View {
+    let filters: [(filter: LevelFilter, count: Int)]
+    @Binding var selection: LevelFilter
+
+    var body: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: LexaSpacing.s) {
+                ForEach(filters, id: \.filter.id) { item in
+                    let isSelected = item.filter == selection
+                    let isEmpty = item.filter != .all && item.count == 0
+                    Button {
+                        withAnimation(LexaMotion.fast) { selection = item.filter }
+                    } label: {
+                        HStack(spacing: 6) {
+                            if item.filter != .all {
+                                Circle()
+                                    .fill(LexaColor.level(item.filter.level?.rawValue ?? ""))
+                                    .frame(width: 6, height: 6)
+                            }
+                            Text(item.filter.title)
+                                .font(LexaFont.ui(14, weight: isSelected ? .semibold : .medium))
+                                .foregroundStyle(LexaColor.ink)
+                            if item.filter == .all || item.count > 0 {
+                                Text("\(item.count)")
+                                    .font(LexaFont.ui(12, weight: .semibold))
+                                    .foregroundStyle(isSelected ? LexaColor.accentInk : LexaColor.ink2)
+                                    .contentTransition(.numericText())
+                            }
+                        }
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 8)
+                        .background {
+                            Capsule()
+                                .fill(isSelected
+                                      ? (item.filter.level?.tint ?? LexaColor.accentSoft)
+                                      : LexaColor.glass.opacity(0.55))
+                        }
+                        .overlay {
+                            Capsule()
+                                .strokeBorder(isSelected ? LexaColor.accent.opacity(0.65) : LexaColor.glass.opacity(0.85),
+                                              lineWidth: isSelected ? 1.5 : 1)
+                        }
+                        .opacity(!isSelected && isEmpty ? 0.55 : 1)
+                    }
+                    .buttonStyle(PressableStyle())
+                    .accessibilityAddTraits(isSelected ? [.isSelected] : [])
+                    .accessibilityLabel("\(item.filter.title), \(L10n.wordCount(item.count))")
+                }
+            }
+            .padding(.horizontal, LexaSpacing.gutter)
+            .padding(.vertical, 2)
+        }
+        .padding(.horizontal, -LexaSpacing.gutter)
     }
 }
 

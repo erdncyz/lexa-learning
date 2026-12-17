@@ -218,7 +218,11 @@ final class FirebaseAuthService: AuthServicing {
         guard let user = Auth.auth().currentUser else { return }
         if let code = appleAuthorizationCode {
             // Apple, hesap silinirken uygulamanın Apple erişiminin de iptal edilmesini ister.
-            try? await Auth.auth().revokeToken(withAuthorizationCode: code)
+            do {
+                try await Auth.auth().revokeToken(withAuthorizationCode: code)
+            } catch {
+                throw AuthFailure.message(L10n.text("Apple erişimi iptal edilemedi. Lütfen tekrar dene."))
+            }
         }
         do {
             try await user.delete()

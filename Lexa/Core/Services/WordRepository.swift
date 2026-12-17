@@ -87,16 +87,34 @@ final class WordRepository: Sendable {
         return pool
     }
 
-    /// Yerel arama: terim ya da Türkçe anlam içinde geçenler.
+    /// Yerel arama: yabancı terimi kendi dil kuralıyla, Türkçe anlamı Türkçe kuralıyla karşılaştırır.
+    /// Tam eşleşme en üstte, ardından önek eşleşmesi ve diğer eşleşmeler gelir.
     func search(_ query: String, lang: LearningLanguage, custom: [Word]) -> [Word] {
-        let q = query.trimmingCharacters(in: .whitespaces).lowercased(with: Locale(identifier: "tr"))
-        guard !q.isEmpty else { return [] }
-        return (all + custom).filter { word in
-            word.lang == lang && (
-                word.term.lowercased().contains(q) ||
-                word.meaning.lowercased(with: Locale(identifier: "tr")).contains(q)
-            )
+        let trimmed = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { return [] }
+        let termLocale = lang.locale
+        let trLocale = Locale(identifier: "tr")
+        let termQuery = trimmed.lowercased(with: termLocale)
+        let meaningQuery = trimmed.lowercased(with: trLocale)
+
+        var ranked: [(rank: Int, word: Word)] = []
+        for word in all + custom where word.lang == lang {
+            let loweredTerm = word.term.lowercased(with: termLocale)
+            if loweredTerm == termQuery {
+                ranked.append((0, word))
+            } else if loweredTerm.hasPrefix(termQuery) {
+                ranked.append((1, word))
+            } else if loweredTerm.contains(termQuery) {
+                ranked.append((2, word))
+            } else if word.meaning.lowercased(with: trLocale).contains(meaningQuery) {
+                ranked.append((3, word))
+            }
         }
+        ranked.sort { lhs, rhs in
+            if lhs.rank != rhs.rank { return lhs.rank < rhs.rank }
+            return lhs.word.term.count < rhs.word.term.count
+        }
+        return ranked.map(\.word)
     }
 }
 
