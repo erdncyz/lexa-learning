@@ -45,6 +45,7 @@
 "Atla" = "Skip";
 "Ayarları Aç" = "Open Settings";
 "Açık" = "Light";
+"Ayrıntıları görmek için dokun" = "Tap to view details";
 "Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene." = "Couldn’t connect. Check your connection and try again.";
 "Bağlantı kurulamadı. İnternetini kontrol et." = "Couldn’t connect. Check your internet connection.";
 "Başarı oranı" = "Accuracy";
@@ -71,6 +72,7 @@
 "Bu giriş yöntemi şu an kapalı." = "This sign-in method is currently disabled.";
 "Bu işlem geri alınamaz. Hesabınla birlikte şunlar kalıcı olarak silinir:" = "This can’t be undone. Deleting your account permanently removes the following data.";
 "Bu kelime için sonuç bulunamadı." = "No results for this word.";
+"Bu kelime artık yok." = "This word is no longer available.";
 "Bugün" = "Today";
 "Bugün de kelimelerini pekiştirdin." = "You’ve reviewed your words for today.";
 "Bugün ekranında “Öğreneceğim” dediğin kelimeler burada birikir." = "Words you mark “Learn Later” on the Today screen appear here.";
@@ -103,6 +105,7 @@
 "En az iki harf yazarak ara." = "Enter at least two letters to search.";
 "Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin. İngilizce, Almanca ve İspanyolca, Widget’lar ekranıyla aynı kaydı kullanır. Almanca veya İspanyolcaya geçince sınav amacı taşınmaz." = "Yes. Select English, German or Spanish under Learning Preferences in Profile. The Widgets tab uses the same setting. Switching to German or Spanish clears your exam goal.";
 "Eşleşmeler tamam." = "All pairs matched.";
+"Eş anlamlılar" = "Synonyms";
 "Fiil" = "Verb";
 "Geri" = "Back";
 "Geçerli bir e-posta adresi yaz." = "Enter a valid email address.";
@@ -180,6 +183,7 @@
 "Kelime" = "Word";
 "Kelime Alıştırması" = "Vocabulary Quiz";
 "Kelime Değişim Sıklığı" = "Refresh Frequency";
+"Kelime Detayı" = "Word Details";
 "Kelime Kartı Ekle" = "Add Flashcard";
 "Kelime Seviyesi" = "Vocabulary Level";
 "Kelime anlamları Türkçe gösterilir." = "Word meanings are shown in Turkish.";
@@ -219,6 +223,7 @@
 "Koleksiyonlarım" = "My Collections";
 "Koyu" = "Dark";
 "Kullanım Şartları" = "Terms of Use";
+"Kullanım notu" = "Usage note";
 "Kısa testlerle kelimelerini tekrar et, öğrendiklerini kalıcı hale getir." = "Take short quizzes to help you remember new words.";
 "LEXA hakkında merak ettiklerinin cevapları burada." = "Find answers to your questions about LEXA.";
 "LEXA hazır!" = "LEXA is ready!";
@@ -395,3 +400,12 @@
 "word.singular" = "1 word";
 "flashcard.singular" = "1 flashcard";
 "Tekrar etmek için Bildiklerim’den kelime çıkarabilir veya Profil’den seviyeni değiştirebilirsin." = "Remove a word from Words I Know to review it, or change your level in Profile.";
+"Kelimeyi ve cümleyi dinle" = "Listen to the word and sentence";
+"Kelimeyi dinle" = "Listen to the word";
+"LEXA duyuruları" = "LEXA announcements";
+"Bu cihazda yeni içerik ve özelliklerden haberdar ol." = "Get updates about new content and features on this device.";
+"Bildirim izni kapalı. Bildirim almak için Ayarlar’dan izin ver." = "Notifications are off. Allow them in Settings to receive updates.";
+"Reklam" = "Ad";
+"Reklam gizliliği seçenekleri" = "Ad privacy options";
+"Gizlilik seçenekleri açılamadı." = "Couldn’t open privacy options.";
+"Lütfen tekrar dene." = "Please try again.";

@@ -5,6 +5,7 @@ enum ProfileRoute: Hashable { case notifications, help, about }
 
 struct ProfileView: View {
     @State private var preferences: PreferencesViewModel
+    @AppStorage(PushRegistration.preference) private var announcements = false
     @State private var showAuth = false
     @State private var confirmSignOut = false
     @State private var showDeleteAccount = false
@@ -57,7 +58,7 @@ struct ProfileView: View {
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         NavigationLink(value: ProfileRoute.notifications) {
-                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: app.data.notifyOn ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
+                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: (app.data.notifyOn || announcements) ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         NavigationLink(value: ProfileRoute.help) { rowLabel(symbol: "bubble.left", label: L10n.text("Yardım ve Destek")) }
@@ -66,6 +67,20 @@ struct ProfileView: View {
                     }
                     .buttonStyle(.plain)
                     .lexaCard(padding: 18)
+
+                    if LexaAds.shared.needsPrivacyOptions {
+                        Button(L10n.text("Reklam gizliliği seçenekleri")) {
+                            Task {
+                                do {
+                                    try await LexaAds.shared.showPrivacyOptions()
+                                } catch {
+                                    app.showToast(ToastMessage(title: L10n.text("Gizlilik seçenekleri açılamadı."),
+                                                               detail: L10n.text("Lütfen tekrar dene."), symbol: "exclamationmark.circle"))
+                                }
+                            }
+                        }
+                        .buttonStyle(.lexaSecondary)
+                    }
 
                     if app.isSignedIn {
                         Button(L10n.text("Çıkış Yap")) { confirmSignOut = true }

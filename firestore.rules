@@ -3,12 +3,18 @@ rules_version = '2';
 // LEXA — her kullanıcı yalnızca kendi dokümanını okuyup yazabilir.
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Misafirler dahil yalnızca bu tek ayar okunabilir. Yazma Firebase konsolundan yapılır.
+    match /config/ads {
+      allow get: if true;
+    }
+
     match /users/{uid} {
-      allow read, delete: if request.auth != null && request.auth.uid == uid;
-      allow create, update: if request.auth != null
-        && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly([
-          'displayName', 'onboarded', 'learnLang', 'level', 'goal', 'exam', 'refresh',
+      function owner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      function validProfile() {
+        return request.resource.data.keys().hasOnly([
+          'adsEnabled', 'displayName', 'onboarded', 'learnLang', 'level', 'goal', 'exam', 'refresh',
           'notifyOn', 'notifyHour', 'notifyMinute',
           'known', 'learning', 'saved', 'customWords', 'decks',
           'todayWordId', 'todayWordShownAt',
@@ -17,6 +23,17 @@ service cloud.firestore {
         && request.resource.data.known.size() <= 5000
         && request.resource.data.saved.size() <= 5000
         && request.resource.data.customWords.size() <= 2000;
+      }
+
+      allow read, delete: if owner();
+      allow create: if owner() && validProfile() && !('adsEnabled' in request.resource.data);
+      // Eski sürümlerin tüm profili kaydetmesine izin ver. Mevcut değeri
+      // değiştirme yetkisi yalnızca Firebase yöneticisinde kalır.
+      allow update: if owner() && validProfile() && (
+        !('adsEnabled' in request.resource.data) ||
+        (!('adsEnabled' in resource.data) && request.resource.data.adsEnabled is bool) ||
+        request.resource.data.adsEnabled == resource.data.adsEnabled
+      );
     }
 
     // Diğer her şey kapalı.

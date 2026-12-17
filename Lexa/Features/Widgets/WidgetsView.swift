@@ -83,20 +83,10 @@ struct WidgetPreviewStage: View {
                 .padding(.vertical, 16)
                 .background(RoundedRectangle(cornerRadius: 20).fill(LexaColor.glass.opacity(0.75)))
             } else {
-                HStack(alignment: .top, spacing: LexaSpacing.m) {
-                    HomeWidgetWord(term: word.term, ipa: word.ipa, meaning: word.meaning, size: 26)
-                        .padding(14)
-                        .frame(width: 150, height: 150, alignment: .topLeading)
-                        .background(RoundedRectangle(cornerRadius: 24).fill(LexaColor.widgetBackground))
-                    LazyVGrid(columns: Array(repeating: GridItem(.fixed(58), spacing: 14), count: 2), spacing: 14) {
-                        ForEach(["safari", "photo", "message", "note.text"], id: \.self) { symbol in
-                            Image(systemName: symbol)
-                                .foregroundStyle(LexaColor.onAccent)
-                                .frame(width: 58, height: 58)
-                                .background(RoundedRectangle(cornerRadius: 14).fill(LexaColor.accent.opacity(0.75)))
-                        }
-                    }
-                }
+                HomeWidgetWord(word: word.widgetEntry(), compact: false)
+                    .padding(14)
+                    .frame(height: 158)
+                    .background(RoundedRectangle(cornerRadius: 24).fill(LexaColor.widgetBackground))
             }
         }
         .foregroundStyle(LexaColor.ink)
@@ -107,7 +97,7 @@ struct WidgetPreviewStage: View {
                 .fill(LinearGradient(colors: [LexaColor.pink.opacity(0.8), LexaColor.lavender.opacity(0.8), LexaColor.mint.opacity(0.8)], startPoint: .topLeading, endPoint: .bottomTrailing))
         }
         .lexaCard(padding: 10, radius: 30)
-        .accessibilityElement(children: .ignore)
+        .accessibilityElement(children: .contain)
         .accessibilityLabel(mode == .lock ? L10n.text("Kilit ekranı önizlemesi. Kelime %@, anlamı %@.", word.term, word.meaning) : L10n.text("Ana ekran önizlemesi. Kelime %@, anlamı %@.", word.term, word.meaning))
         .animation(LexaMotion.base, value: mode)
     }

@@ -80,7 +80,10 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
 
 extension Word {
     func widgetEntry(start: Date? = nil) -> WidgetSnapshot.Entry {
-        WidgetSnapshot.Entry(word: term, ipa: ipa, meaning: meaning, level: level?.rawValue, id: id, start: start)
+        WidgetSnapshot.Entry(word: term, ipa: ipa, meaning: meaning, level: level?.rawValue, id: id, start: start,
+                             example: example?.trimmingCharacters(in: .whitespacesAndNewlines),
+                             exampleTr: exampleTr?.trimmingCharacters(in: .whitespacesAndNewlines),
+                             speechCode: lang.speechCode)
     }
 
     static let preview = Word(

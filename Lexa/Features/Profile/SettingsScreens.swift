@@ -81,16 +81,21 @@ final class NotificationsViewModel {
         }
     }
 
+    func requestPermission() async -> Bool {
+        isRequesting = true
+        defer { isRequesting = false }
+        let granted = await app.notifications.requestPermission()
+        permissionDenied = !granted
+        return granted
+    }
+
     func setOn(_ on: Bool) async {
         guard on else {
             app.update { $0.notifyOn = false }
             app.rescheduleNotification()
             return
         }
-        isRequesting = true
-        let granted = await app.notifications.requestPermission()
-        isRequesting = false
-        permissionDenied = !granted
+        let granted = await requestPermission()
         app.update { $0.notifyOn = granted }
         app.rescheduleNotification()
     }
@@ -107,6 +112,8 @@ final class NotificationsViewModel {
 
 struct NotificationsView: View {
     @State private var viewModel: NotificationsViewModel
+    @AppStorage(PushRegistration.preference) private var announcements = false
+    @Environment(\.scenePhase) private var scenePhase
     @Environment(\.openURL) private var openURL
 
     init(app: AppState) {
@@ -127,9 +134,9 @@ struct NotificationsView: View {
                     .tint(LexaColor.accent)
                     .disabled(viewModel.isRequesting)
 
-                    if viewModel.permissionDenied && !viewModel.isOn {
+                    if viewModel.permissionDenied {
                         HStack(alignment: .firstTextBaseline) {
-                            Text(L10n.text("Bildirim izni kapalı. Günün kelimesi gönderilemez."))
+                            Text(L10n.text("Bildirim izni kapalı. Bildirim almak için Ayarlar’dan izin ver."))
                                 .font(LexaFont.ui(14)).foregroundStyle(LexaColor.dangerInk)
                             Button(L10n.text("Ayarları Aç")) {
                                 if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
@@ -150,12 +157,33 @@ struct NotificationsView: View {
 
                 Text(L10n.text("Günün kelimesi bildirimi, seçtiğin öğrenme diline göre her gün belirlediğin saatte gönderilir."))
                     .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+
+                Toggle(isOn: Binding(get: { announcements }, set: { enabled in
+                    if enabled {
+                        Task { announcements = await viewModel.requestPermission() }
+                    } else {
+                        announcements = false
+                    }
+                })) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(L10n.text("LEXA duyuruları")).font(LexaFont.ui(17, weight: .semibold))
+                        Text(L10n.text("Bu cihazda yeni içerik ve özelliklerden haberdar ol."))
+                            .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+                    }
+                }
+                .tint(LexaColor.accent)
+                .disabled(viewModel.isRequesting)
+                .lexaCard(padding: 18)
             }
             .padding(.horizontal, LexaSpacing.gutter)
             .padding(.vertical, LexaSpacing.s)
         }
         .lexaScreenBackground()
-        .task { await viewModel.refreshPermission() }
+        .task(id: scenePhase) {
+            guard scenePhase == .active else { return }
+            await viewModel.refreshPermission()
+            if viewModel.permissionDenied { announcements = false }
+        }
     }
 }
 

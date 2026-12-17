@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import WidgetKit
 
 /// Tasarım token'ları — Open Design export'undaki `:root` değişkenlerinden alındı.
 /// Açık / koyu mod değerleri prototiple birebir aynıdır.
@@ -108,36 +109,102 @@ extension LexaColor {
 
 /// Ana ekran widget’ı ve uygulama içindeki önizlemesi.
 struct HomeWidgetWord: View {
-    let term: String
-    let ipa: String?
-    let meaning: String
-    let size: CGFloat
+    let word: WidgetSnapshot.Entry
+    let compact: Bool
+    var usesBrandColors = true
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 3) {
-            Text(L10n.text("Günün kelimesi"))
-                .font(.system(size: 12, weight: .medium))
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
-            Spacer(minLength: 0)
-            Text(term)
-                .font(.system(size: size, weight: .bold))
-                .foregroundStyle(LexaColor.widgetTerm)
-                .minimumScaleFactor(0.5)
-                .lineLimit(1)
-            if let ipa, !ipa.isEmpty {
-                Text(ipa)
-                    .font(.system(size: 12))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.75)
+        ViewThatFits(in: .vertical) {
+            if let example = word.example, !example.isEmpty,
+               let translation = word.exampleTr, !translation.isEmpty {
+                exampleBlock(example, translation, dense: false)
+                exampleBlock(example, translation, dense: true)
             }
-            Text(meaning)
-                .font(.system(size: 14, weight: .medium))
-                .foregroundStyle(LexaColor.widgetText)
-                .lineLimit(2)
-                .minimumScaleFactor(0.8)
+            VStack(alignment: .leading, spacing: 4) {
+                heading
+                if compact, let ipa = word.ipa, !ipa.isEmpty {
+                    Text(ipa).font(.system(size: 12)).lineLimit(1).minimumScaleFactor(0.75)
+                }
+                meaning
+            }
         }
-        .foregroundStyle(LexaColor.widgetDetail)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .foregroundStyle(detailStyle)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+    }
+
+    private func exampleBlock(_ example: String, _ translation: String, dense: Bool) -> some View {
+        let spacing: CGFloat = compact ? (dense ? 1 : 3) : (dense ? 2 : 5)
+        let exampleSize: CGFloat = compact ? (dense ? 11 : 12) : (dense ? 12 : 14)
+        let translationSize: CGFloat = compact ? 11 : (dense ? 12 : 13)
+        return VStack(alignment: .leading, spacing: spacing) {
+            heading
+            meaning
+            Rectangle().fill(detailStyle).opacity(0.25).frame(height: 1)
+            Text(example)
+                .font(.system(size: exampleSize, weight: .medium))
+                .foregroundStyle(textStyle)
+            Text(translation)
+                .font(.system(size: translationSize))
+        }
+        .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var meaning: some View {
+        Text(word.meaning)
+            .font(.system(size: compact ? 14 : 16, weight: .medium))
+            .foregroundStyle(textStyle)
+            .lineLimit(2)
+            .minimumScaleFactor(0.8)
+    }
+
+    private var heading: some View {
+        HStack(spacing: compact ? 4 : 8) {
+            Text(word.word)
+                .font(.system(size: compact ? 24 : 28, weight: .bold))
+                .foregroundStyle(termStyle)
+                .widgetAccentable()
+                .lineLimit(2)
+                .minimumScaleFactor(0.5)
+                .layoutPriority(1)
+            if !compact, let ipa = word.ipa, !ipa.isEmpty {
+                ViewThatFits(in: .horizontal) {
+                    Text(ipa).font(.system(size: 12)).fixedSize()
+                    Color.clear.frame(width: 0, height: 0)
+                }
+            }
+            Spacer(minLength: 0)
+            if !compact, let level = word.level {
+                Text(level)
+                    .font(.system(size: 12, weight: .semibold))
+                    .foregroundStyle(textStyle)
+                    .padding(.horizontal, 8).padding(.vertical, 3)
+                    .background(Capsule().fill(textStyle).opacity(0.14))
+                    .fixedSize()
+            }
+            if let language = word.speechCode {
+                Button(intent: SpeakWidgetWord(term: word.word, example: word.example, language: language)) {
+                    Image(systemName: "speaker.wave.2.fill")
+                        .font(.system(size: compact ? 14 : 16))
+                        .foregroundStyle(termStyle)
+                        .frame(width: compact ? 30 : 34, height: compact ? 30 : 34)
+                        .background(Circle().fill(termStyle).opacity(0.12))
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(L10n.text(word.example?.isEmpty == false ? "Kelimeyi ve cümleyi dinle" : "Kelimeyi dinle"))
+            }
+        }
+    }
+
+    private var termStyle: AnyShapeStyle {
+        usesBrandColors ? AnyShapeStyle(LexaColor.widgetTerm) : AnyShapeStyle(HierarchicalShapeStyle.primary)
+    }
+
+    private var textStyle: AnyShapeStyle {
+        usesBrandColors ? AnyShapeStyle(LexaColor.widgetText) : AnyShapeStyle(HierarchicalShapeStyle.primary)
+    }
+
+    private var detailStyle: AnyShapeStyle {
+        usesBrandColors ? AnyShapeStyle(LexaColor.widgetDetail) : AnyShapeStyle(HierarchicalShapeStyle.secondary)
     }
 }

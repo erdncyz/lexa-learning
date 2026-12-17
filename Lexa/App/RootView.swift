@@ -66,6 +66,20 @@ struct MainTabView: View {
                 .tabItem { Label(MainTab.profile.title, systemImage: MainTab.profile.symbol) }
                 .tag(MainTab.profile)
         }
+        .task(id: LexaAds.shared.isEnabled) {
+            if LexaAds.shared.isEnabled {
+                _ = await LexaAds.shared.refreshConsent()
+            }
+        }
+        .overlay {
+            if OpeningAds.shared.waiting || OpeningAds.shared.isPresenting {
+                ZStack {
+                    PastelBackground()
+                    Image("LexaLogo").resizable().scaledToFit().frame(width: 88, height: 88)
+                }
+                .ignoresSafeArea()
+            }
+        }
         .onChange(of: router.showDailyWord, initial: true) { _, show in
             if show { app.selectedTab = .practice }
         }

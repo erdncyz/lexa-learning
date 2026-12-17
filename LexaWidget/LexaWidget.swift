@@ -41,42 +41,86 @@ struct WordProvider: TimelineProvider {
 struct LexaWidgetView: View {
     let entry: WordEntry
     @Environment(\.widgetFamily) private var family
+    @Environment(\.widgetRenderingMode) private var renderingMode
+    @Environment(\.showsWidgetContainerBackground) private var showsBackground
 
     var body: some View {
+        content
+            .containerBackground(for: .widget) { containerBackground }
+    }
+
+    @ViewBuilder
+    private var content: some View {
         switch family {
         case .accessoryRectangular:
-            VStack(alignment: .leading, spacing: 0) {
-                Text(entry.word.word)
-                    .font(.custom("Newsreader", size: 20).weight(.semibold))
-                    .widgetAccentable()
-                    .minimumScaleFactor(0.7)
-                if let ipa = entry.word.ipa {
-                    Text(ipa).font(.system(size: 11)).opacity(0.8)
-                }
-                Text(entry.word.meaning).font(.system(size: 13, weight: .semibold)).lineLimit(1)
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
+            LockScreenRectangularWord(word: entry.word)
         case .accessoryInline:
+            // Satır içi widget'ın yazı tipini ve rengini sistem belirler (saatle aynı stil).
             Text("\(entry.word.word) · \(entry.word.meaning)")
-        case .systemMedium:
-            HStack(alignment: .top) {
-                homeWord(size: 34)
-                Spacer()
-                if let level = entry.word.level {
-                    Text(level)
-                        .font(.custom("IBM Plex Sans", size: 12).weight(.semibold))
-                        .padding(.horizontal, 8).padding(.vertical, 3)
-                        .foregroundStyle(LexaColor.widgetText)
-                        .background(Capsule().fill(LexaColor.widgetText.opacity(0.14)))
-                }
-            }
         default:
-            homeWord(size: 26)
+            HomeWidgetWord(word: entry.word, compact: family == .systemSmall, usesBrandColors: usesBrandColors)
         }
     }
 
-    private func homeWord(size: CGFloat) -> some View {
-        HomeWidgetWord(term: entry.word.word, ipa: entry.word.ipa, meaning: entry.word.meaning, size: size)
+    /// Ana ekranda opak marka degradesi (açık/koyu moda göre).
+    /// Kilit ekranı ailelerinde kapsayıcı zemin boş bırakılır: iOS kilit ekranında bu zemini
+    /// zaten çizmez; okunabilirlik için gereken buzlu zemin (`AccessoryWidgetBackground`)
+    /// içeriğin kendisinde her bağlamda tek kez çizilir.
+    @ViewBuilder
+    private var containerBackground: some View {
+        switch family {
+        case .accessoryRectangular, .accessoryInline, .accessoryCircular:
+            Color.clear
+        default:
+            LexaColor.widgetBackground
+        }
+    }
+
+    /// Marka renkleri yalnızca tam renkli çizimde ve opak zemin görünürken kullanılır.
+    /// Renkli (tinted) / şeffaf (clear) ana ekran, StandBy ve kilit ekranında zemin
+    /// kaldırıldığı için anlamsal stillere (`.primary` / `.secondary`) geçilir.
+    private var usesBrandColors: Bool {
+        renderingMode == .fullColor && showsBackground
+    }
+}
+
+/// Kilit ekranı dikdörtgen widget'ı.
+/// Kilit ekranı widget'ları "vibrant" modda çizilir: renkler yok sayılır, yalnızca parlaklık
+/// kullanılır. Bu yüzden özel renk / opaklık yerine `.primary` / `.secondary` kullanılır ve
+/// metnin arkasına sistemin buzlu zemini (`AccessoryWidgetBackground`) konur; böylece metin
+/// beyaz, koyu veya karmaşık her duvar kağıdında okunur.
+private struct LockScreenRectangularWord: View {
+    let word: WidgetSnapshot.Entry
+
+    var body: some View {
+        ZStack {
+            // Sistemin standart, duvar kağıdına uyum sağlayan yarı saydam buzlu zemini.
+            AccessoryWidgetBackground()
+                .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+            VStack(alignment: .leading, spacing: 0) {
+                Text(word.word)
+                    .font(.custom("Newsreader", size: 20).weight(.bold))
+                    .foregroundStyle(.primary)
+                    .widgetAccentable()
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                if let ipa = word.ipa, !ipa.isEmpty {
+                    Text(ipa)
+                        .font(.system(size: 12, weight: .medium))
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                }
+                Text(word.meaning)
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(.primary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
+            }
+            .padding(.horizontal, 8)
+            .padding(.vertical, 2)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        }
     }
 }
 
@@ -84,9 +128,6 @@ struct LexaWordWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "LexaWordWidget", provider: WordProvider()) { entry in
             LexaWidgetView(entry: entry)
-                .containerBackground(for: .widget) {
-                    LexaColor.widgetBackground
-                }
         }
         .configurationDisplayName(L10n.text("Günün Kelimesi"))
         .description(L10n.text("Seçtiğin sıklıkta yeni bir kelime göster."))
@@ -102,6 +143,18 @@ struct LexaWidgetBundle: WidgetBundle {
 }
 
 #Preview(as: .systemSmall) {
+    LexaWordWidget()
+} timeline: {
+    WordEntry(date: .now, word: WidgetSnapshot.placeholder.entries[0])
+}
+
+#Preview(as: .systemMedium) {
+    LexaWordWidget()
+} timeline: {
+    WordEntry(date: .now, word: WidgetSnapshot.placeholder.entries[0])
+}
+
+#Preview(as: .accessoryRectangular) {
     LexaWordWidget()
 } timeline: {
     WordEntry(date: .now, word: WidgetSnapshot.placeholder.entries[0])

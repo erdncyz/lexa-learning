@@ -5,7 +5,7 @@
 LEXA, kelimeleri kilit ekranına ve ana ekrana taşıyan bir iOS kelime öğrenme uygulamasıdır. Kullanıcı öğrenmek istediği dili ve seviyesini seçer; uygulama seçilen sıklıkta yeni bir kelime gösterir, kısa pratiklerle tekrar ettirir.
 
 - **Platform:** iOS 17+ (iPhone)
-- **Teknoloji:** SwiftUI, MVVM, WidgetKit, Firebase (Auth + Firestore)
+- **Teknoloji:** SwiftUI, MVVM, WidgetKit, Firebase (Auth + Firestore + Cloud Messaging)
 - **Diller:** İngilizce, Almanca, İspanyolca → anlamlar Türkçe
 - **Tasarım kaynağı:** Open Design prototipi (`Figmada-Açma-Talebi`)
 
@@ -133,6 +133,52 @@ firebase deploy --only firestore,auth --project lexa-learning
 ```
 
 ---
+
+## Firebase Cloud Messaging
+
+Profil → Bildirimler → LEXA duyuruları bu cihaz için isteğe bağlıdır. Günün kelimesi hatırlatıcısı cihazda zamanlanmaya devam eder. Duyurular açılınca iOS bildirim izni ve APNs kaydı alınır. Uygulama Firebase Messaging’e kaydolur ve `lexa_announcements` konusuna abone olur. Kurulum kimliği Firestore’a yazılmaz.
+
+- Apple uygulama kimliği `com.lexa-learning.app` için Push Notifications açık olmalı. [Firebase Cloud Messaging ayarlarında](https://console.firebase.google.com/project/lexa-learning/settings/cloudmessaging) iOS uygulamasının test ve üretim ortamlarına uygun APNs kimlik doğrulama anahtarını kontrol et. Özel anahtarı depoya ekleme.
+- Duyurular için Firebase konsolunda hedef olarak `lexa_announcements` konusunu seç. Konu herkese açıktır. Kişisel veri gönderme.
+- Bildirimde özel veri alanı olarak `route` anahtarına `daily_word` değeri verirsen dokunulduğunda Pratik içindeki günün kelimesi açılır. Diğer bildirimler uygulamayı açar.
+- Teslimatı doğrulamak için önce yalnızca test cihazını hedefle. Simülatörde `simctl push` ile yapılan test, Firebase ve APNs bağlantısını sınamaz.
+
+## AdMob
+
+### Kullanıcıya göre reklamlar
+
+[Firestore → users](https://console.firebase.google.com/project/lexa-learning/firestore/databases/-default-/data/~2Fusers) içinde kullanıcının profilini aç. `displayName` ile adı kontrol et. Aynı isimde birden fazla kişi varsa Authentication ekranındaki UID ile doğrula. Aynı belgedeki `adsEnabled` alanını Boolean olarak değiştir. `false` tüm reklamları kapatır. `true` genel ayarlarda açık olan alanlara izin verir. Sunucudan doğrulanmamış veya geçersiz değer reklam açmaz.
+
+Geçiş sırasında mevcut hesaplara `false` yazıldı. Yeni sürüm profil kaydında bu alanı korur. Yeni hesaplarda profil oluşturulduğunda alan otomatik olarak `true` ile başlatılır. Eski sürüm belgeyi tamamen değiştirirse veya alan silinirse yeni sürüm, geçişten önce açılan hesaplara `false`, sonrakilere `true` yazar.
+
+Misafirin ilk güncellemede cihazda misafir kaydı varsa reklamlar kapalı kalır. Yeni misafirlerde açıktır. Bu değer cihazda saklanır ve uygulama verileri silindiğinde sıfırlanır.
+
+### Genel reklam ayarları
+
+[Firestore → config → ads](https://console.firebase.google.com/project/lexa-learning/firestore/databases/-default-/data/~2Fconfig~2Fads) belgesindeki alanları düzenleyip kaydet. Değişiklikler uygulama açıkken dinlenir. Belge yoksa veya sunucudan doğrulanamazsa reklam gösterilmez.
+
+| Alan | Tür | Başlangıç | Kontrol ettiği alan |
+|---|---|---|---|
+| `enabled` | Boolean | true | Genel izin. Kapalıyken diğer seçimler saklanır ve hiçbir reklam istenmez. |
+| `today_enabled` | Boolean | true | Bugün |
+| `explore_enabled` | Boolean | true | Keşfet |
+| `quiz_enabled` | Boolean | true | Soru ekranı |
+| `result_enabled` | Boolean | true | Günlük pratik ve alıştırma sonuçları |
+| `app_open_enabled` | Boolean | true | Açılış |
+| `app_open_every` | Number | 3 | Kaç açılışta bir reklam deneneceği |
+| `app_open_daily_limit` | Number | 1 | Cihaz başına günlük en fazla açılış reklamı |
+
+Sayı alanlarına pozitif tam sayı gir. Örneğin aralık 3 ve sınır 2 ise uygulama 3. ve 6. açılışlarda reklam göstermeyi dener. Atlanan gösterimler günlük sınırdan düşmez. Eksik veya geçersiz sayı açılış reklamını kapatır. Ayar değişikliği sayacı sıfırlamaz. Açılmış bir tam ekran reklam kendiliğinden kapanmaz.
+
+Misafirler de bu belgeyi okuyabilir. Belgeye özel bilgi ekleme. Uygulama istemcilerinin yazma ve koleksiyonu listeleme izni yoktur.
+
+Bugün ve Keşfet ekranlarının sonunda, soruların altında ve pratik sonuçlarında 320 × 50 banner kullanılır. Arama sırasında Keşfet reklamı gizlenir. Soru geçişlerinde aynı banner korunur. Reklam sığmazsa veya yüklenemezse alan kapatılır.
+
+Sayaç cihazın yerel gününe göre sıfırlanır. Arka plandan dönüş sayılır. İzin penceresi ve sekme değişimi sayılmaz. Uygulama reklamı bir önceki açılışta yüklemeye çalışır. Pratiğe dönerken veya başka bir pencere açıkken reklam atlanır. Soğuk başlangıçta açılış ekranı en fazla 1,5 saniye reklam bekler. AdMob’da açılış reklamının videosu ve sabit sıklık sınırı kapalıdır.
+
+`GADApplicationIdentifier` ve yerleşim kimlikleri `project.yml` ile `Lexa/Info.plist` içinde bulunur. Debug yalnızca Google’ın test birimlerini kullanır. Profil ekranındaki gizlilik seçenekleri Google UMP gerektirdiğinde görünür. App Store geliştirici sitesi kökündeki `hosting/app-ads.txt` dosyasını sonraki dağıtımlarda koru.
+
+Sonuç ekranını Debug derlemesinde açmak için `-lexaDemo practice -lexaResult YES` kullan. Yayın öncesinde AdMob’daki uygulama doğrulamasını, reklam sunumu durumunu, gizlilik politikasını ve App Store Connect veri beyanlarını kontrol et.
 
 ## Test
 

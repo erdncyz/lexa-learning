@@ -16,6 +16,9 @@ struct WidgetSnapshot: Codable, Equatable {
         var id: String? = nil
         /// Bu kelimenin gösterilmeye başladığı an.
         var start: Date? = nil
+        var example: String?
+        var exampleTr: String?
+        var speechCode: String?
     }
 
     var entries: [Entry]
@@ -48,7 +51,9 @@ struct WidgetSnapshot: Codable, Equatable {
     }
 
     static let placeholder = WidgetSnapshot(
-        entries: [Entry(word: "thrive", ipa: "/θraɪv/", meaning: "gelişmek, serpilmek", level: "B2")],
+        entries: [Entry(word: "thrive", ipa: "/θraɪv/", meaning: "gelişmek, serpilmek", level: "B2",
+                        example: "Plants thrive in sunlight.", exampleTr: "Bitkiler güneş ışığında gelişir.",
+                        speechCode: "en-US")],
         refreshMinutes: 60,
         languageName: "İngilizce"
     )

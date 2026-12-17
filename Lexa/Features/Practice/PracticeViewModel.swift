@@ -36,6 +36,16 @@ final class PracticeViewModel {
         self.app = app
         #if DEBUG
         if UserDefaults.standard.string(forKey: "lexaDemo") == "drills" { pane = .drills }
+        if UserDefaults.standard.string(forKey: "lexaDemo") == "practice",
+           UserDefaults.standard.bool(forKey: "lexaResult") {
+            let question = QuizQuestion.multipleChoice(.init(prompt: "cozy", answer: "rahat", options: ["rahat"], speakable: false))
+            let demo = QuizSessionViewModel(kind: .daily, questions: Array(repeating: question, count: 5)) { _, _ in }
+            for _ in 0..<demo.total {
+                demo.pick(0)
+                demo.advance()
+            }
+            activeSession = demo
+        }
         #endif
     }
 

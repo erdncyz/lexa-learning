@@ -24,8 +24,8 @@
     <p class="eyebrow">LEXA</p>
     <h1 class="lang-tr">Gizlilik Politikası</h1>
     <h1 class="lang-en">Privacy Policy</h1>
-    <p class="meta lang-tr">Yürürlük: 23 Kasım 2026 · Uygulama: LEXA (iOS) · Paket: com.lexa-learning.app</p>
-    <p class="meta lang-en">Effective: 23 November 2026 · App: LEXA (iOS) · Bundle ID: com.lexa-learning.app</p>
+    <p class="meta lang-tr">Yürürlük: 17 Aralık 2026 · Uygulama: LEXA (iOS) · Paket: com.lexa-learning.app</p>
+    <p class="meta lang-en">Effective: 17 December 2026 · App: LEXA (iOS) · Bundle ID: com.lexa-learning.app</p>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" id="tr" aria-pressed="true">Türkçe</button>
       <button type="button" id="en" aria-pressed="false">English</button>
@@ -43,15 +43,17 @@
         <li>İlerlemen: bildiğin, öğreneceğin ve kaydettiğin kelimeler; kendi eklediğin kelimeler; destelerin; günlük pratik sonuçların.</li>
       </ul>
       <p>Şifren Firebase Authentication tarafından tutulur. LEXA şifrenin düz metnini saklamaz. Apple ile girişte Apple’ın paylaştığı ad ve e-posta (gizli e-posta adresi olabilir) kullanılır. Google ile girişte Google’ın paylaştığı kimlik jetonu yalnızca oturum açmak için kullanılır.</p>
-      <p>Hesap verisi Google Firebase üzerinde, Cloud Firestore’da <code>eur3</code> (Avrupa) konumunda, <code>users/{uid}</code> adlı tek bir dokümanda durur. Belgeyi yalnızca o hesabın okuyup yazabilir. Başka kullanıcıların destelerini veya kelimelerini gören bir paylaşım özelliği yoktur.</p>
+      <p>Hesap verisi Google Firebase üzerinde, Cloud Firestore’da <code>eur3</code> (Avrupa) konumunda, <code>users/{uid}</code> belgesinde durur. Reklamların hesabın için açık olup olmadığı aynı belgedeki <code>adsEnabled</code> alanında, misafirlerde ise cihazda saklanır. Uygulamada bu belgeye yalnızca kendi hesabınla erişebilirsin. Başka kullanıcıların destelerini veya kelimelerini gören bir paylaşım özelliği yoktur.</p>
       <h2>Bildirimler</h2>
-      <p>Günün kelimesi bildirimi cihazında zamanlanır. Anlık bildirim belirteci (push token) toplanmaz, bildirim içeriği bir sunucudan gönderilmez.</p>
+      <p>Günün kelimesi bildirimi cihazında zamanlanır. LEXA duyuruları isteğe bağlıdır. Açarsan Apple ve Google Firebase Cloud Messaging, bu cihaza duyuru iletmek için bildirim belirtecini ve uygulama kurulum kimliğini işler. Bu kimlikleri hesap profiline kaydetmeyiz. Duyuruları Profil → Bildirimler bölümünden kapatabilirsin.</p>
       <h2>Sözlük araması</h2>
       <p>Keşfet’te yazdığın kelime listede yoksa, o anda şu hizmetlere gönderilir: İngilizce tanım için <a href="https://dictionaryapi.dev/">Free Dictionary API</a>, Türkçe karşılık için <a href="https://mymemory.translated.net/">MyMemory</a>. Arama geçmişin LEXA sunucusunda tutulmaz. Bu istek, reklam profili oluşturmak için kullanılmaz.</p>
+      <h2>Reklamlar</h2>
+      <p>Bugün, Keşfet, soru ve sonuç ekranlarında Google AdMob üzerinden kişiselleştirilmemiş reklamlar gösterilebilir. Uygulama açılırken belirli aralıklarla reklam gösterilebilir. Günlük açılış ve reklam gösterim sayıları cihazda tutulur. LEXA, kelimelerini veya test sonuçlarını reklam isteğine eklemez. Google, reklam sunumu, ölçüm ve sahtekârlığı önleme amacıyla IP adresi, yaklaşık bölge, cihaz kimlikleri, reklam etkileşimleri ve teknik tanılama verilerini işleyebilir.</p>
+      <p>Google’ın izin ekranı bulunduğun bölgede sunuluyorsa tercihlerini Profil → Reklam gizliliği seçenekleri bölümünden değiştirebilirsin. <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın verileri nasıl kullandığını incele</a>.</p>
       <h2>Ne yapmıyoruz</h2>
       <ul>
-        <li>Reklam yok. Veri satışı yok. Çapraz uygulama izleme yok.</li>
-        <li>Analitik veya çökme kayıt SDK’sı yok.</li>
+        <li>Kişisel verilerini satmayız. Reklamları kişiselleştirmek için uygulamalar arası takip izni istemeyiz.</li>
         <li>Konum, rehber, fotoğraf, mikrofon veya kamera istenmez. Sesli okuma cihazın kendi konuşma motoruyla yapılır.</li>
         <li>Uygulama 13 yaş altı çocuklara yönelik değildir. Bilerek çocuklardan veri toplanmaz.</li>
       </ul>
@@ -74,16 +76,18 @@
         <li>Progress: words you know, are learning, or saved; words you added; your decks; daily practice results.</li>
       </ul>
       <p>Your password is held by Firebase Authentication. LEXA does not store the password in plain text. With Apple, LEXA receives the name and email Apple shares (which may be a private relay address). With Google, the identity token is used only to sign in.</p>
-      <p>Account data is stored with Google Firebase, in Cloud Firestore in the <code>eur3</code> (Europe) location, as a single document at <code>users/{uid}</code>. Only that account can read or write it. Decks and words are not shared with other people.</p>
+      <p>Account data is stored with Google Firebase, in Cloud Firestore in the <code>eur3</code> (Europe) location, at <code>users/{uid}</code>. Whether ads are enabled for your account is stored in the <code>adsEnabled</code> field of the same document. For guests this setting stays on the device. Only your account can access this document through the app. Decks and words are not shared with other people.</p>
       <h2>Notifications</h2>
-      <p>The word-of-the-day notification is scheduled on the device. LEXA does not collect a push token and does not send notification content from a server.</p>
+      <p>The word-of-the-day notification is scheduled on the device. LEXA announcements are optional. If you enable them, Apple and Google Firebase Cloud Messaging process a push token and an app installation identifier to deliver announcements to this device. We do not store these identifiers in your account profile. You can turn announcements off under Profile → Notifications.</p>
       <h2>Dictionary lookup</h2>
       <p>If a word you type in Explore is not in the local list, that word is sent at that moment to the <a href="https://dictionaryapi.dev/">Free Dictionary API</a> for an English definition and to <a href="https://mymemory.translated.net/">MyMemory</a> for a Turkish equivalent. LEXA does not keep a search history on its server, and the lookup is not used to build an advertising profile.</p>
+      <h2>Advertising</h2>
+      <p>Today, Explore, questions and results may show non-personalized Google AdMob banners. An ad may appear periodically when you open the app. Daily counts of app openings and app open ads are stored on your device. LEXA does not include your vocabulary or scores in ad requests. Google may process your IP address, approximate region, device identifiers, ad interactions and diagnostic data for ad delivery, measurement and fraud prevention.</p>
+      <p>Where Google offers a consent form, you can review your choices under Profile → Ad privacy options. <a href="https://policies.google.com/technologies/partner-sites?hl=en">Learn how Google uses data</a>.</p>
       <h2>What LEXA does not do</h2>
       <ul>
-        <li>No ads, no sale of data, and no cross-app tracking.</li>
-        <li>No analytics or crash-reporting SDK.</li>
-        <li>No location, contacts, photos, microphone, or camera. Spoken pronunciation uses the device’s own speech engine.</li>
+        <li>LEXA does not sell your data or ask for cross-app tracking permission to personalize ads.</li>
+        <li>LEXA does not request access to location, contacts, photos, microphone or camera. Spoken pronunciation uses the device’s own speech engine.</li>
         <li>The app is not directed at children under 13, and LEXA does not knowingly collect their data.</li>
       </ul>
       <h2>Retention and deletion</h2>

@@ -43,8 +43,13 @@ final class AppState {
         self.auth = auth
         self.repository = repository
         self.dictionary = dictionary
-        self.speech = speech ?? SpeechService()
+        self.speech = speech ?? .shared
         self.notifications = notifications ?? NotificationService()
+    }
+
+    var adAudience: AdAudience? {
+        if let user { return .account(user.uid) }
+        return isGuest ? .guest : nil
     }
 
     var isSignedIn: Bool { user != nil }

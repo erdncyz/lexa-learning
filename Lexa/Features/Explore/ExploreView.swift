@@ -20,6 +20,7 @@ struct ExploreView: View {
                     } else {
                         CollectionsSection(viewModel: viewModel)
                         DecksSection(viewModel: viewModel)
+                        if !searchFocused { LexaBanner(placement: .explore) }
                     }
                 }
                 .padding(.horizontal, LexaSpacing.gutter)
@@ -41,6 +42,7 @@ struct ExploreView: View {
     private func destination(for route: ExploreRoute) -> some View {
         switch route {
         case .collection(let kind): CollectionView(kind: kind, viewModel: viewModel)
+        case .word(let id): WordDetailView(wordId: id, viewModel: viewModel)
         case .newDeck: NewDeckView(viewModel: viewModel)
         case .deck(let id): DeckDetailView(deckId: id, viewModel: viewModel)
         case .deckCard(let id): DeckCardFormView(deckId: id, viewModel: viewModel)

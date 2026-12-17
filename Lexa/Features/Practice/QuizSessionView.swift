@@ -10,20 +10,26 @@ struct QuizSessionView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             header
-            ScrollView {
-                VStack(spacing: LexaSpacing.l) {
-                    if session.finished {
-                        QuizResultView(session: session, streak: practice.streak)
-                    } else {
-                        QuizProgress(session: session, streak: practice.streak)
-                        question
+            ScrollViewReader { proxy in
+                ScrollView {
+                    VStack(spacing: LexaSpacing.l) {
+                        if session.finished {
+                            QuizResultView(session: session, streak: practice.streak)
+                        } else {
+                            QuizProgress(session: session, streak: practice.streak)
+                            question
+                        }
+                        LexaBanner(placement: session.finished ? .result : .quiz)
                     }
+                    .padding(.horizontal, LexaSpacing.gutter)
+                    .padding(.vertical, LexaSpacing.l)
+                    .id("quizContent")
                 }
-                .padding(.horizontal, LexaSpacing.gutter)
-                .padding(.vertical, LexaSpacing.l)
+                .scrollIndicators(.hidden)
+                .onChange(of: session.index) { _, _ in proxy.scrollTo("quizContent", anchor: .top) }
+                .onChange(of: session.finished) { _, _ in proxy.scrollTo("quizContent", anchor: .top) }
             }
-            .scrollIndicators(.hidden)
-            footer
+            footer.padding(.top, LexaSpacing.m)
         }
         .lexaScreenBackground()
         .animation(LexaMotion.base, value: session.index)

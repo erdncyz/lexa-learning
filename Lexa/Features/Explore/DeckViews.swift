@@ -19,12 +19,26 @@ struct CollectionView: View {
                 } else {
                     LazyVStack(spacing: LexaSpacing.s) {
                         ForEach(words) { word in
-                            HStack {
-                                VStack(alignment: .leading, spacing: 2) {
-                                    Text(word.term).font(LexaFont.display(22)).foregroundStyle(LexaColor.ink)
-                                    Text(word.meaning).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+                            HStack(spacing: LexaSpacing.m) {
+                                // Üç listede de aynı: kelimeye dokununca ayrıntı ekranı açılır.
+                                // Kaldır / kaydet butonu bağlantının dışında kalır (iç içe buton yok).
+                                NavigationLink(value: ExploreRoute.word(word.id)) {
+                                    HStack(spacing: LexaSpacing.s) {
+                                        VStack(alignment: .leading, spacing: 2) {
+                                            Text(word.term).font(LexaFont.display(22)).foregroundStyle(LexaColor.ink)
+                                            Text(word.meaning).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+                                        }
+                                        .multilineTextAlignment(.leading)
+                                        Spacer(minLength: 0)
+                                        Image(systemName: "chevron.right")
+                                            .font(.system(size: 12, weight: .semibold))
+                                            .foregroundStyle(LexaColor.ink2)
+                                            .accessibilityHidden(true)
+                                    }
+                                    .contentShape(Rectangle())
                                 }
-                                Spacer()
+                                .buttonStyle(PressableStyle())
+                                .accessibilityHint(L10n.text("Ayrıntıları görmek için dokun"))
                                 CircleIconButton(
                                     symbol: kind == .saved ? "bookmark" : "minus.circle",
                                     label: kind.removalLabel(for: word),
@@ -42,6 +56,131 @@ struct CollectionView: View {
             .padding(.vertical, LexaSpacing.s)
         }
         .lexaScreenBackground()
+    }
+}
+
+// MARK: - Kelime ayrıntısı
+
+/// Kelimelerim / Öğreneceklerim / Bildiklerim listelerinden açılan kelime ayrıntısı.
+/// Widget'ın gösterdiği her şeyi (kelime, telaffuz, anlam, seviye) ve kelime kartındaki
+/// ek bilgileri (tür, örnek cümle, kullanım notu, eş anlamlılar) gösterir.
+struct WordDetailView: View {
+    let wordId: String
+    let viewModel: ExploreViewModel
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: LexaSpacing.l) {
+                if let word = viewModel.word(id: wordId) {
+                    PageHeader(title: L10n.text("Kelime Detayı"))
+                    WordDetailCard(
+                        word: word,
+                        isSaved: viewModel.isSaved(word),
+                        onSave: { viewModel.toggleSave(word) },
+                        onSpeak: { viewModel.speak(word) }
+                    )
+                    DecisionButtons(status: viewModel.decision(for: word)) { decision in
+                        withAnimation(LexaMotion.base) { viewModel.setDecision(decision, for: word) }
+                    }
+                } else {
+                    PageHeader(title: L10n.text("Kelime Detayı"), subtitle: L10n.text("Bu kelime artık yok."))
+                }
+            }
+            .padding(.horizontal, LexaSpacing.gutter)
+            .padding(.top, LexaSpacing.s)
+            .padding(.bottom, 32)
+        }
+        .scrollIndicators(.hidden)
+        .lexaScreenBackground()
+    }
+}
+
+struct WordDetailCard: View {
+    let word: Word
+    let isSaved: Bool
+    let onSave: () -> Void
+    let onSpeak: () -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: LexaSpacing.s) {
+                if word.level != nil || word.isCustom {
+                    LevelTag(level: word.level)
+                }
+                ForEach(word.exams, id: \.self) { exam in
+                    Text(exam.uppercased())
+                        .font(LexaFont.ui(12, weight: .semibold))
+                        .foregroundStyle(LexaColor.ink)
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 4)
+                        .background(Capsule().fill(LexaColor.glass.opacity(0.6)))
+                }
+                Spacer(minLength: 0)
+                CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("Kelimelerim destesinden çıkar") : L10n.text("Kelimelerim destesine kaydet"), isOn: isSaved, action: onSave)
+            }
+            if let pos = word.pos, !pos.isEmpty {
+                Text(L10n.text(pos)).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+            }
+            Button(action: onSpeak) {
+                HStack(alignment: .firstTextBaseline, spacing: 10) {
+                    Text(word.term)
+                        .font(LexaFont.display(word.term.count > 10 ? 40 : 48))
+                        .foregroundStyle(LexaColor.ink)
+                        .multilineTextAlignment(.leading)
+                        .minimumScaleFactor(0.6)
+                        .lineLimit(2)
+                    Image(systemName: "speaker.wave.2")
+                        .font(.system(size: 15))
+                        .foregroundStyle(LexaColor.ink2)
+                }
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(L10n.text("%@, dinle", word.term))
+
+            if let ipa = word.ipa, !ipa.isEmpty {
+                Text(ipa).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+            }
+            Text(word.meaning)
+                .font(LexaFont.ui(20, weight: .semibold))
+                .foregroundStyle(LexaColor.ink)
+
+            if let example = word.example, !example.isEmpty {
+                section(L10n.text("Örnek cümle")) {
+                    Text("“\(example)”")
+                        .font(LexaFont.displayItalic(19))
+                        .foregroundStyle(LexaColor.ink)
+                    if let tr = word.exampleTr, !tr.isEmpty {
+                        Text(tr).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
+                    }
+                }
+            }
+            if let usage = word.usage, !usage.isEmpty {
+                section(L10n.text("Kullanım notu")) {
+                    Text(usage).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink)
+                }
+            }
+            if !word.synonyms.isEmpty {
+                section(L10n.text("Eş anlamlılar")) {
+                    Text(word.synonyms.joined(separator: ", ")).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .lexaCard(padding: 20)
+        .accessibilityElement(children: .contain)
+    }
+
+    private func section<Content: View>(_ title: String, @ViewBuilder content: () -> Content) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(title.uppercased(with: AppLanguage.current.locale))
+                .font(LexaFont.ui(12, weight: .bold))
+                .tracking(1.2)
+                .foregroundStyle(LexaColor.accent)
+                .accessibilityAddTraits(.isHeader)
+            content()
+        }
+        .fixedSize(horizontal: false, vertical: true)
+        .padding(.top, LexaSpacing.m)
     }
 }
 

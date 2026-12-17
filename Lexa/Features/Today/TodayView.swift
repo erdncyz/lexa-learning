@@ -30,6 +30,7 @@ struct TodayView: View {
                     )
                 }
                 WidgetSetupLink(action: viewModel.openWidgets)
+                LexaBanner(placement: .today)
             }
             .padding(.horizontal, LexaSpacing.gutter)
             .padding(.top, LexaSpacing.s)

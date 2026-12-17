@@ -15,12 +15,18 @@ final class FirestoreUserRepository: UserRepositing {
 
     func load(uid: String) async throws -> UserData? {
         let snapshot = try await db.collection("users").document(uid).getDocument()
-        guard snapshot.exists else { return nil }
+        guard snapshot.exists, snapshot.data()?["onboarded"] != nil else { return nil }
         return try snapshot.data(as: UserData.self)
     }
 
     func save(_ data: UserData, uid: String) async throws {
-        try db.collection("users").document(uid).setData(from: data)
+        // Üst düzey profil alanlarını değiştir, yöneticiye ait adsEnabled alanını koru.
+        // Boşaltılan tercihler ve silinen günlük kayıtlar bulutta kalmamalı.
+        var fields = try Firestore.Encoder().encode(data)
+        for key in ["displayName", "learnLang", "level", "goal", "exam", "refresh", "todayWordId", "todayWordShownAt"] where fields[key] == nil {
+            fields[key] = NSNull()
+        }
+        try await db.collection("users").document(uid).setData(fields, mergeFields: Array(fields.keys))
     }
 
     func delete(uid: String) async throws {
@@ -35,6 +41,16 @@ enum LocalStore {
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         return dir.appendingPathComponent("lexa-\(key).json")
     }
+
+    // İlk açılışta, kurulum akışı misafir verisi yazmadan önce belirlenir.
+    static let guestAdsEnabled: Bool = {
+        let defaults = UserDefaults.standard
+        let key = "guestAdsEnabled"
+        if let saved = defaults.object(forKey: key) as? Bool { return saved }
+        let existing = lastSessionKey == "guest" || FileManager.default.fileExists(atPath: url(for: "guest").path)
+        defaults.set(!existing, forKey: key)
+        return !existing
+    }()
 
     static func load(key: String) -> UserData? {
         guard let data = try? Data(contentsOf: url(for: key)) else { return nil }

@@ -3,6 +3,8 @@ import Observation
 
 enum ExploreRoute: Hashable {
     case collection(CollectionKind)
+    /// Listedeki (Kelimelerim / Öğreneceklerim / Bildiklerim) bir kelimenin ayrıntıları.
+    case word(String)
     case newDeck
     case deck(String)
     case deckCard(String)
@@ -67,6 +69,9 @@ final class ExploreViewModel {
 
     init(app: AppState) {
         self.app = app
+        #if DEBUG
+        path = ExploreRoute.debugLaunchPath
+        #endif
     }
 
     var isSearching: Bool { !query.trimmingCharacters(in: .whitespaces).isEmpty }
@@ -155,6 +160,20 @@ final class ExploreViewModel {
             case .known: data.known.removeAll { $0 == word.id }
             }
         }
+    }
+
+    // MARK: Kelime ayrıntısı
+
+    func word(id: String) -> Word? { app.word(id: id) }
+
+    func decision(for word: Word) -> TodayViewModel.Decision? {
+        if app.data.known.contains(word.id) { return .known }
+        if app.data.learning.contains(word.id) { return .learn }
+        return nil
+    }
+
+    func setDecision(_ decision: TodayViewModel.Decision, for word: Word) {
+        app.setDecision(decision, for: word)
     }
 
     // MARK: Desteler

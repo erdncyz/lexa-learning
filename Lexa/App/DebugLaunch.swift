@@ -13,6 +13,10 @@ import Foundation
 /// `-lexaDailyWord YES` (+ `-lexaDemo`): günün kelimesi bildirimine basılmış gibi açar.
 /// `-lexaAuth login|signup` (+ `-lexa.session ""`): giriş / kayıt ekranını açar (LandingView).
 /// `-lexaSlide <0–4>` (+ `-lexa.session ""`): tanıtım slaytını açar (LandingView).
+/// `-lexaCollection saved|toLearn|known` (+ `-lexaDemo`): Keşfet'te o listeyi açar
+/// (Kelimelerim / Öğreneceklerim / Bildiklerim). Bildiklerim için örnek kelimeler eklenir.
+/// `-lexaWord <kimlik>` (+ `-lexaDemo`, isteğe bağlı `-lexaCollection`): listeden o kelimenin
+/// ayrıntı ekranını açar. Örn. `-lexaDemo explore -lexaCollection known -lexaWord en:breakfast`
 extension AppState {
     func applyDebugLaunchArguments() -> Bool {
         let defaults = UserDefaults.standard
@@ -27,6 +31,9 @@ extension AppState {
                 $0.refresh = .hourly
                 $0.saved = ["en:thrive", "en:journey"]
                 $0.learning = ["en:deadline"]
+                if ExploreRoute.debugLaunchPath.isEmpty == false {
+                    $0.known = ["en:breakfast", "en:ticket"]
+                }
                 if tab == "done" {
                     $0.dailyPractice[DateKey.string(Date())] = 4
                 }
@@ -46,6 +53,7 @@ extension AppState {
             case "profile": selectedTab = .profile
             default: selectedTab = .today
             }
+            if !ExploreRoute.debugLaunchPath.isEmpty { selectedTab = .explore }
             return true
         }
         if defaults.object(forKey: "lexaOnboarding") != nil {
@@ -55,6 +63,25 @@ extension AppState {
             return true
         }
         return false
+    }
+}
+
+extension ExploreRoute {
+    /// `-lexaCollection` / `-lexaWord` başlatma parametrelerinden Keşfet'in açılış yolu.
+    static var debugLaunchPath: [ExploreRoute] {
+        let defaults = UserDefaults.standard
+        let wordId = defaults.string(forKey: "lexaWord").flatMap { $0.isEmpty ? nil : $0 }
+        let kind: CollectionKind?
+        switch defaults.string(forKey: "lexaCollection") ?? "" {
+        case "saved": kind = .saved
+        case "toLearn", "learning": kind = .toLearn
+        case "known": kind = .known
+        default: kind = wordId == nil ? nil : .saved
+        }
+        guard let kind else { return [] }
+        var path: [ExploreRoute] = [.collection(kind)]
+        if let wordId { path.append(.word(wordId)) }
+        return path
     }
 }
 #endif
