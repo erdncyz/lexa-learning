@@ -413,7 +413,8 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
                    AdSettings.Schedule(every: every, dailyLimit: limit).matches(counter.count, shown: counter.shown) {
                     waiting = true
                     deadline = Task { [weak self] in
-                        try? await Task.sleep(for: .milliseconds(1500))
+                        // Soğuk başlangıçta ayar doğrulaması, izin ve reklam yüklemesi sırayla tamamlanmalı.
+                        try? await Task.sleep(for: .seconds(4))
                         if !Task.isCancelled { self?.finishWaiting() }
                     }
                 }
