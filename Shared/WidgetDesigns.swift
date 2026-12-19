@@ -579,7 +579,7 @@ struct LockCircularWord: View {
                     .font(LexaFont.widgetUI(9, weight: .bold)).tracking(0.6)
                     .foregroundStyle(.secondary)
                 Text(word.word)
-                    .font(LexaFont.widgetDisplay(17, weight: .bold))
+                    .font(LexaFont.widgetDisplay(15, weight: .bold))
                     .foregroundStyle(.primary)
                     .widgetAccentable()
                     .lineLimit(1)
@@ -589,8 +589,9 @@ struct LockCircularWord: View {
                     .foregroundStyle(.secondary)
                     .padding(.top, 1)
             }
-            .padding(.horizontal, 5)
+            .padding(.horizontal, 8)
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
 }
 

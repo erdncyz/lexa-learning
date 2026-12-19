@@ -472,7 +472,6 @@
 "Vurgulu" = "Bold";
 "Cümleli" = "Sentence";
 "Büyük" = "Large";
-"Yuvarlak" = "Circular";
 "Günün Kelimesi · %@" = "Word of the Day · %@";
 "Yalın, serif yazılı sade görünüm." = "A clean, minimal look in serif type.";
 "Kelime kartı görünümü: kelime, okunuş ve anlam." = "A flashcard look with the word, pronunciation and meaning.";
@@ -482,6 +481,5 @@
 "Kelime ve anlamı kilit ekranında büyük puntoyla." = "The word and its meaning in large type on your Lock Screen.";
 "Kilit Ekranı · Cümleli" = "Lock Screen · Sentence";
 "Kelime, anlamı ve örnek cümle kilit ekranında." = "The word, its meaning and an example sentence on your Lock Screen.";
-"Tasarımlar" = "Designs";
 "Tasarımı, widget eklerken LEXA’nın widget listesini kaydırarak seçersin." = "When adding a widget, swipe through LEXA’s widgets to pick a design.";
 "%@ tasarımı" = "%@ design";
