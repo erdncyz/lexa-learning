@@ -210,13 +210,15 @@ struct WidgetDesignPicker: View {
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
-    /// Kilit ekranı widget'ı koyu duvar kağıdı üstünde, tek renk (beyaz) görünümüyle.
+    /// Kilit ekranı widget'ı, üstteki önizlemeyle aynı pastel duvar kağıdı üstünde (temayı izler).
     private func lockTile<Content: View>(width: CGFloat, @ViewBuilder _ content: () -> Content) -> some View {
         content()
+            .foregroundStyle(LexaColor.ink)
             .frame(width: width, height: 76)
             .padding(8)
-            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(LexaColor.wall))
-            .environment(\.colorScheme, .dark)
+            .background(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                .fill(LinearGradient(colors: [LexaColor.pink.opacity(0.8), LexaColor.lavender.opacity(0.8), LexaColor.mint.opacity(0.8)],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing)))
     }
 }
 
@@ -234,7 +236,7 @@ struct LockClassicPreview: View {
         }
         .padding(.horizontal, 8).padding(.vertical, 2)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(.white.opacity(0.14)))
+        .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(LexaColor.glass.opacity(0.6)))
     }
 }
 
