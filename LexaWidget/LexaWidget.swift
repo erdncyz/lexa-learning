@@ -135,10 +135,113 @@ struct LexaWordWidget: Widget {
     }
 }
 
+// MARK: - Ek tasarımlar
+
+/// Ek ana ekran tasarımları (Sade, Kart, Vurgulu, Cümleli). Aynı takvimi (`WordProvider`) kullanır.
+struct DesignedWidgetView: View {
+    let entry: WordEntry
+    let design: WidgetDesign
+    @Environment(\.widgetFamily) private var family
+    @Environment(\.widgetRenderingMode) private var renderingMode
+    @Environment(\.showsWidgetContainerBackground) private var showsBackground
+
+    var body: some View {
+        WidgetDesignContent(design: design, word: entry.word, size: size,
+                            usesBrandColors: renderingMode == .fullColor && showsBackground)
+            .containerBackground(for: .widget) {
+                WidgetDesignBackground(design: design, word: entry.word)
+            }
+    }
+
+    private var size: WidgetDesignSize {
+        switch family {
+        case .systemSmall: .small
+        case .systemLarge, .systemExtraLarge: .large
+        default: .medium
+        }
+    }
+}
+
+private func designedConfiguration(_ design: WidgetDesign, kind: String,
+                                   families: [WidgetFamily] = [.systemSmall, .systemMedium, .systemLarge]) -> some WidgetConfiguration {
+    StaticConfiguration(kind: kind, provider: WordProvider()) { entry in
+        DesignedWidgetView(entry: entry, design: design)
+    }
+    .configurationDisplayName(design.displayName)
+    .description(design.summary)
+    .supportedFamilies(families)
+}
+
+struct LexaMinimalWidget: Widget {
+    var body: some WidgetConfiguration { designedConfiguration(.minimal, kind: "LexaMinimalWidget") }
+}
+
+struct LexaCardWidget: Widget {
+    var body: some WidgetConfiguration { designedConfiguration(.card, kind: "LexaCardWidget") }
+}
+
+struct LexaBoldWidget: Widget {
+    var body: some WidgetConfiguration { designedConfiguration(.bold, kind: "LexaBoldWidget") }
+}
+
+struct LexaSentenceWidget: Widget {
+    var body: some WidgetConfiguration { designedConfiguration(.sentence, kind: "LexaSentenceWidget") }
+}
+
+/// Kilit ekranı — büyük: dikdörtgen alanı tam dolduran kelime + anlam; yuvarlak ve satır içi de var.
+struct LexaLockBigWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "LexaLockBigWidget", provider: WordProvider()) { entry in
+            LockBigWidgetView(entry: entry)
+        }
+        .configurationDisplayName(L10n.text("Kilit Ekranı · Büyük"))
+        .description(L10n.text("Kelime ve anlamı kilit ekranında büyük puntoyla."))
+        .supportedFamilies([.accessoryRectangular, .accessoryCircular, .accessoryInline])
+    }
+}
+
+private struct LockBigWidgetView: View {
+    let entry: WordEntry
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        Group {
+            switch family {
+            case .accessoryCircular:
+                LockCircularWord(word: entry.word)
+            case .accessoryInline:
+                Label("\(entry.word.word) · \(entry.word.meaning)", systemImage: "character.book.closed.fill")
+            default:
+                LockBigWord(word: entry.word)
+            }
+        }
+        .containerBackground(for: .widget) { Color.clear }
+    }
+}
+
+/// Kilit ekranı — cümleli: kelime, anlam ve örnek cümle.
+struct LexaLockSentenceWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "LexaLockSentenceWidget", provider: WordProvider()) { entry in
+            LockSentenceWord(word: entry.word)
+                .containerBackground(for: .widget) { Color.clear }
+        }
+        .configurationDisplayName(L10n.text("Kilit Ekranı · Cümleli"))
+        .description(L10n.text("Kelime, anlamı ve örnek cümle kilit ekranında."))
+        .supportedFamilies([.accessoryRectangular])
+    }
+}
+
 @main
 struct LexaWidgetBundle: WidgetBundle {
     var body: some Widget {
         LexaWordWidget()
+        LexaMinimalWidget()
+        LexaCardWidget()
+        LexaBoldWidget()
+        LexaSentenceWidget()
+        LexaLockBigWidget()
+        LexaLockSentenceWidget()
     }
 }
 
