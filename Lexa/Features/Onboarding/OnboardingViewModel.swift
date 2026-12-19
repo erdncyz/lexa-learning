@@ -22,6 +22,11 @@ final class OnboardingViewModel {
 
     // Seçimler doğrudan kullanıcı verisine yazılır (prototipteki gibi).
     var language: LearningLanguage? { app.data.learnLang }
+    /// Seçilmediyse arayüz diline göre önerilen; ilk adımdan çıkarken kaydedilir.
+    var explanation: ExplanationLanguage {
+        guard let chosen = app.data.explainLang, chosen.isAvailable(for: language) else { return .suggested(for: language) }
+        return chosen
+    }
     var level: Level? { app.data.level }
     var goal: LearningGoal? { app.data.goal }
     var exam: Exam? { app.data.exam }
@@ -44,11 +49,18 @@ final class OnboardingViewModel {
     func selectLanguage(_ lang: LearningLanguage) {
         app.update { data in
             data.learnLang = lang
+            // Açıklama dili öğrenilen dille aynı olamaz; çakışan seçim bırakılır.
+            if let explain = data.explainLang, !explain.isAvailable(for: lang) { data.explainLang = nil }
             if lang != .en, data.goal == .exam {
                 data.goal = nil
                 data.exam = nil
             }
         }
+    }
+
+    func selectExplanation(_ language: ExplanationLanguage) {
+        guard language.isAvailable(for: self.language) else { return }
+        app.update { $0.explainLang = language }
     }
 
     func selectLevel(_ level: Level) { app.update { $0.level = level } }
@@ -78,6 +90,9 @@ final class OnboardingViewModel {
 
     func next() {
         guard canContinue else { return }
+        if step == .language, app.data.explainLang == nil {
+            selectExplanation(explanation)
+        }
         if let nextStep = Step(rawValue: step.rawValue + 1) {
             step = nextStep
         } else {

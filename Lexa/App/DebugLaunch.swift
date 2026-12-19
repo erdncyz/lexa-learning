@@ -10,6 +10,8 @@ import Foundation
 /// (today, explore, practice, drills, widgets, profile).
 /// `-lexaOnboarding <adım>`: kurulum akışını açar (0–4).
 /// `-lexaExam ielts|toefl|yds` (+ `-lexaDemo`): öğrenme amacını o sınav yapar.
+/// `-lexaExplain tr|en` (+ `-lexaDemo`): açıklama dili. `-lexaLang en|de|es` (+ `-lexaDemo`): öğrenme dili.
+/// `-lexaOfflineWords YES`: kelime setini indirmez; cihazdaki `lexa-words-v1.json` kullanılır.
 /// `-lexaDailyWord YES` (+ `-lexaDemo`): günün kelimesi bildirimine basılmış gibi açar.
 /// `-lexaJourneyDone <n>` (+ `-lexaDemo`): alıştırma yolunda tamamlanan adım sayısı (varsayılan 2).
 /// `-lexaRate YES` (+ `-lexaDemo`): uygulama puanlama penceresini hemen gösterir.
@@ -41,6 +43,12 @@ extension AppState {
                 }
                 $0.setJourneyDone(defaults.object(forKey: "lexaJourneyDone") != nil ? defaults.integer(forKey: "lexaJourneyDone") : 2)
                 $0.decks = [Deck(name: "Seyahat", wordIds: ["en:ticket", "en:luggage", "en:itinerary"])]
+                if let raw = defaults.string(forKey: "lexaExplain") {
+                    $0.explainLang = ExplanationLanguage(rawValue: raw)
+                }
+                if let raw = defaults.string(forKey: "lexaLang"), let lang = LearningLanguage(rawValue: raw) {
+                    $0.learnLang = lang
+                }
                 if let raw = defaults.string(forKey: "lexaExam"), let exam = Exam(rawValue: raw) {
                     $0.goal = .exam
                     $0.exam = exam

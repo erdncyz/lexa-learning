@@ -8,11 +8,19 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
     var ipa: String?
     var pos: String?
     var level: Level?
-    /// Türkçe anlam
+    /// Açıklama dilindeki anlam. Veri setinde Türkçedir; İngilizce açıklama seçildiyse ve
+    /// `meaningEn` varsa `explained(in:)` bunu İngilizceyle değiştirir.
     var meaning: String
     var example: String?
+    /// Örnek cümlenin açıklama dilindeki çevirisi (veri setinde Türkçe).
     var exampleTr: String?
     var usage: String?
+    /// İngilizce açıklamalar (isteğe bağlı; veri setinde olmayabilir).
+    var meaningEn: String?
+    var exampleEn: String?
+    var usageEn: String?
+    /// İngilizce açıklama istendi ama bu kelimede yok: Türkçe gösteriliyor. Kaydedilmez.
+    var explanationMissing = false
     var synonyms: [String]
     var topics: [String]
     var exams: [String]
@@ -33,7 +41,10 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
         synonyms: [String] = [],
         topics: [String] = [],
         exams: [String] = [],
-        isCustom: Bool = false
+        isCustom: Bool = false,
+        meaningEn: String? = nil,
+        exampleEn: String? = nil,
+        usageEn: String? = nil
     ) {
         self.id = id ?? "\(lang.rawValue):\(term.lowercased())"
         self.lang = lang
@@ -49,10 +60,14 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
         self.topics = topics
         self.exams = exams
         self.isCustom = isCustom
+        self.meaningEn = meaningEn
+        self.exampleEn = exampleEn
+        self.usageEn = usageEn
     }
 
     enum CodingKeys: String, CodingKey {
         case id, lang, term, ipa, pos, level, meaning, example, exampleTr, usage, synonyms, topics, exams, isCustom
+        case meaningEn, exampleEn, usageEn
     }
 
     init(from decoder: Decoder) throws {
@@ -73,12 +88,47 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
             synonyms: try c.decodeIfPresent([String].self, forKey: .synonyms) ?? [],
             topics: try c.decodeIfPresent([String].self, forKey: .topics) ?? [],
             exams: try c.decodeIfPresent([String].self, forKey: .exams) ?? [],
-            isCustom: try c.decodeIfPresent(Bool.self, forKey: .isCustom) ?? false
+            isCustom: try c.decodeIfPresent(Bool.self, forKey: .isCustom) ?? false,
+            meaningEn: try c.decodeIfPresent(String.self, forKey: .meaningEn),
+            exampleEn: try c.decodeIfPresent(String.self, forKey: .exampleEn),
+            usageEn: try c.decodeIfPresent(String.self, forKey: .usageEn)
         )
     }
 }
 
 extension Word {
+    /// Kelimeyi seçilen açıklama diline çevirir. Görünümler hep `meaning` / `exampleTr` / `usage`
+    /// okur; dil seçimi yalnızca burada uygulanır (bkz. `WordRepository.explained(in:)`).
+    /// İngilizce açıklaması olmayan kelime Türkçe kalır ve `explanationMissing` işaretlenir.
+    func explained(in language: ExplanationLanguage) -> Word {
+        guard language == .en, language.isAvailable(for: lang), !isCustom else { return self }
+        var copy = self
+        copy.pos = pos.map(Self.englishPartOfSpeech)
+        guard let english = meaningEn?.trimmingCharacters(in: .whitespacesAndNewlines), !english.isEmpty else {
+            copy.explanationMissing = true
+            return copy
+        }
+        copy.meaning = english
+        copy.exampleTr = exampleEn
+        copy.usage = usageEn
+        return copy
+    }
+
+    static func englishPartOfSpeech(_ pos: String) -> String {
+        switch pos {
+        case "isim": "noun"
+        case "fiil": "verb"
+        case "sıfat": "adjective"
+        case "zarf": "adverb"
+        case "zamir": "pronoun"
+        case "edat": "preposition"
+        case "bağlaç": "conjunction"
+        case "ünlem": "interjection"
+        case "ifade": "phrase"
+        default: pos
+        }
+    }
+
     func widgetEntry(start: Date? = nil) -> WidgetSnapshot.Entry {
         WidgetSnapshot.Entry(word: term, ipa: ipa, meaning: meaning, level: level?.rawValue, id: id, start: start,
                              example: example?.trimmingCharacters(in: .whitespacesAndNewlines),

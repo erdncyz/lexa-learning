@@ -227,6 +227,7 @@ struct WordDetailCard: View {
             Text(word.meaning)
                 .font(LexaFont.ui(20, weight: .semibold))
                 .foregroundStyle(LexaColor.ink)
+            if word.explanationMissing { ExplanationMissingNote() }
 
             if let example = word.example, !example.isEmpty {
                 section(L10n.text("Örnek cümle")) {

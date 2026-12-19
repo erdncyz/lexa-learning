@@ -6,13 +6,16 @@ import Foundation
 final class WordRepository: Sendable {
     let all: [Word]
     private let byId: [String: Word]
+    /// `all` içindeki anlamların dili.
+    let explanation: ExplanationLanguage
 
     /// Cihazdaki son kopya → yoksa uygulamadaki yedek.
     convenience init(bundle: Bundle = .main) {
         self.init(words: WordSync.cachedWords() ?? Self.bundled(bundle))
     }
 
-    init(words: [Word]) {
+    init(words: [Word], explanation: ExplanationLanguage = .tr) {
+        self.explanation = explanation
         all = words
         byId = Dictionary(words.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
     }
@@ -21,6 +24,12 @@ final class WordRepository: Sendable {
         guard let url = bundle.url(forResource: "words", withExtension: "json"),
               let data = try? Data(contentsOf: url) else { return [] }
         return (try? JSONDecoder().decode([Word].self, from: data)) ?? []
+    }
+
+    /// Aynı kelimeler, anlam ve açıklamaları seçilen dilde (yalnızca Türkçe kaynaktan çağrılır).
+    func explained(in language: ExplanationLanguage) -> WordRepository {
+        guard language != explanation else { return self }
+        return WordRepository(words: all.map { $0.explained(in: language) }, explanation: language)
     }
 
     func word(id: String, custom: [Word] = []) -> Word? {
@@ -95,7 +104,6 @@ final class WordRepository: Sendable {
         let termLocale = lang.locale
         let trLocale = Locale(identifier: "tr")
         let termQuery = trimmed.lowercased(with: termLocale)
-        let meaningQuery = trimmed.lowercased(with: trLocale)
 
         var ranked: [(rank: Int, word: Word)] = []
         for word in all + custom where word.lang == lang {
@@ -106,7 +114,7 @@ final class WordRepository: Sendable {
                 ranked.append((1, word))
             } else if loweredTerm.contains(termQuery) {
                 ranked.append((2, word))
-            } else if word.meaning.lowercased(with: trLocale).contains(meaningQuery) {
+            } else if Self.meaning(of: word, in: explanation, trLocale: trLocale, contains: trimmed) {
                 ranked.append((3, word))
             }
         }
@@ -115,6 +123,16 @@ final class WordRepository: Sendable {
             return lhs.word.term.count < rhs.word.term.count
         }
         return ranked.map(\.word)
+    }
+}
+
+private extension WordRepository {
+    /// Anlam araması: anlam İngilizceyse İngilizce, Türkçeyse (özel kartlar ve çevirisi
+    /// olmayan kelimeler dahil) Türkçe büyük/küçük harf kuralıyla karşılaştırılır.
+    static func meaning(of word: Word, in explanation: ExplanationLanguage, trLocale: Locale, contains query: String) -> Bool {
+        let english = explanation == .en && !word.isCustom && !word.explanationMissing
+        let locale = english ? ExplanationLanguage.en.locale : trLocale
+        return word.meaning.lowercased(with: locale).contains(query.lowercased(with: locale))
     }
 }
 
@@ -141,6 +159,10 @@ enum WordSync {
 
     /// Yeni bir set indirildiyse onu döner; değişiklik yoksa ya da hata olursa nil.
     static func refresh() async -> [Word]? {
+        #if DEBUG
+        // QA: cihazdaki kelime dosyasını (ör. deneme verisi) indirilen setle ezme.
+        if UserDefaults.standard.bool(forKey: "lexaOfflineWords") { return nil }
+        #endif
         var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 15)
         if cachedWords() != nil, let etag = UserDefaults.standard.string(forKey: etagKey) {
             request.setValue(etag, forHTTPHeaderField: "If-None-Match")

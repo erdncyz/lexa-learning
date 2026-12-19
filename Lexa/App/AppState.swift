@@ -1,3 +1,4 @@
+import FirebaseAnalytics
 import Foundation
 import Observation
 
@@ -19,14 +20,26 @@ final class AppState {
     private(set) var data = UserData()
     private(set) var user: AuthUser?
     private(set) var isGuest = false
-    private(set) var wordsVersion = 0
+    /// Kelime seti ya da açıklama dili değişince değişir (önbellekli havuzlar buna bakar).
+    var wordsVersion: Int { wordsRevision * 2 + (data.effectiveExplainLang == .en ? 1 : 0) }
+    private var wordsRevision = 0
     private(set) var syncError: String?
     private(set) var syncBlocked = false
     private(set) var isSyncing = false
     var selectedTab: MainTab = .today
     var toast: ToastMessage?
 
-    private(set) var words: WordRepository
+    /// Veri setindeki hâliyle (Türkçe açıklamalı) kelimeler.
+    private var baseWords: WordRepository
+    @ObservationIgnored private var englishWords: WordRepository?
+    /// Kullanıcının seçtiği açıklama dilindeki kelimeler.
+    var words: WordRepository {
+        guard data.effectiveExplainLang == .en else { return baseWords }
+        if let englishWords { return englishWords }
+        let built = baseWords.explained(in: .en)
+        englishWords = built
+        return built
+    }
     let auth: AuthServicing
     let repository: UserRepositing
     let dictionary: DictionaryServicing
@@ -51,7 +64,7 @@ final class AppState {
         notifications: NotificationService? = nil,
         saveDebounce: Duration = .milliseconds(1500)
     ) {
-        self.words = words
+        self.baseWords = words
         self.auth = auth
         self.repository = repository
         self.dictionary = dictionary
@@ -163,8 +176,9 @@ final class AppState {
     /// Firebase Hosting'deki kelime setinde değişiklik varsa indirip uygular.
     func refreshWords() async {
         guard let fresh = await WordSync.refresh() else { return }
-        words = WordRepository(words: fresh)
-        wordsVersion += 1
+        baseWords = WordRepository(words: fresh)
+        englishWords = nil
+        wordsRevision += 1
         publishWidget()
     }
 
@@ -361,6 +375,9 @@ final class AppState {
         // "LEXA hazır!" ekranından gelindiyse kurulum tamamlanmış sayılır.
         if phase == .ready { guestData.onboarded = true }
 
+        // Analytics'e kullanıcı kimliği veya öğrenme içeriği gönderilmez.
+        Analytics.logEvent(isNewAccount ? AnalyticsEventSignUp : AnalyticsEventLogin,
+                           parameters: [AnalyticsParameterMethod: String(describing: authUser.provider)])
         let sid = beginSession()
         user = authUser
         isGuest = false
@@ -497,6 +514,7 @@ final class AppState {
         if let uid = user?.uid, !syncBlocked, !isDeletingAccount, LocalStore.pendingDeletionUid != uid, !pendingPatch.isEmpty {
             await flushPendingSync()
         }
+        await PushRegistration.shared.forgetAccount()
         try? auth.signOut()
         resetSession()
     }
@@ -572,6 +590,7 @@ final class AppState {
     }
 
     func completeOnboarding() {
+        Analytics.logEvent(AnalyticsEventTutorialComplete, parameters: nil)
         update { $0.onboarded = true }
         selectedTab = .today
         phase = .main
@@ -616,8 +635,11 @@ final class AppState {
     }
 
     private var scheduleKey: String {
-        [data.effectiveLang.rawValue, data.effectiveLevel.rawValue,
-         data.effectiveExam?.rawValue ?? "-", String(data.effectiveRefresh.rawValue)].joined(separator: "|")
+        var parts = [data.effectiveLang.rawValue, data.effectiveLevel.rawValue,
+                     data.effectiveExam?.rawValue ?? "-", String(data.effectiveRefresh.rawValue)]
+        // Türkçede anahtar eskisiyle aynı kalır (güncellemede widget takvimi sıfırlanmaz).
+        if data.effectiveExplainLang != .tr { parts.append(data.effectiveExplainLang.rawValue) }
+        return parts.joined(separator: "|")
     }
 
     /// Kelime takvimi: şu anki kelime + sıradaki kelimeler, her biri başlangıç zamanıyla.

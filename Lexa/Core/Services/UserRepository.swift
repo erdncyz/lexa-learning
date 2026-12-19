@@ -14,7 +14,7 @@ protocol UserRepositing: Sendable {
 /// ücretsiz kotadaki günlük 20.000 yazma limiti rahatça yeter.
 final class FirestoreUserRepository: UserRepositing {
     private var db: Firestore { Firestore.firestore() }
-    private static let nullableScalars = ["displayName", "learnLang", "level", "goal", "exam", "refresh", "todayWordId", "todayWordShownAt"]
+    private static let nullableScalars = ["displayName", "learnLang", "level", "goal", "exam", "refresh", "explainLang", "todayWordId", "todayWordShownAt"]
 
     func load(uid: String) async throws -> UserData? {
         let snapshot = try await db.collection("users").document(uid).getDocument()

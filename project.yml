@@ -34,6 +34,9 @@ targets:
       - path: Lexa
       - path: Shared
     dependencies:
+      # Reklam kimliği (IDFA) desteği olmayan Analytics sürümü.
+      - package: Firebase
+        product: FirebaseAnalyticsCore
       - package: Firebase
         product: FirebaseAuth
       - package: Firebase
@@ -71,6 +74,7 @@ targets:
         LexaAppOpenID: "ca-app-pub-1271900948473545/8810647207"
         LexaResultBannerID: "ca-app-pub-1271900948473545/5401564439"
         GADDelayAppMeasurementInit: true
+        GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS: false
         SKAdNetworkItems:
           - SKAdNetworkIdentifier: 22mmun2rn5.skadnetwork
           - SKAdNetworkIdentifier: 2fnua5tdw4.skadnetwork

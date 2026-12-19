@@ -6,7 +6,7 @@ import Observation
 @Observable
 final class PreferencesViewModel {
     enum Sheet: String, Identifiable {
-        case language, level, frequency, goal
+        case language, explanation, level, frequency, goal
         var id: String { rawValue }
     }
 
@@ -18,6 +18,7 @@ final class PreferencesViewModel {
     }
 
     var language: LearningLanguage { app.data.effectiveLang }
+    var explanation: ExplanationLanguage { app.data.effectiveExplainLang }
     var level: Level { app.data.effectiveLevel }
     var refresh: RefreshOption { app.data.effectiveRefresh }
     var goal: LearningGoal? { app.data.goal }
@@ -33,6 +34,8 @@ final class PreferencesViewModel {
         app.update { data in
             data.migrateLegacyJourneyIfNeeded()
             data.learnLang = lang
+            // Açıklama dili öğrenilen dille aynı olamaz.
+            if let explain = data.explainLang, !explain.isAvailable(for: lang) { data.explainLang = .tr }
             data.syncLegacyJourneyDone()
             // Almanca/İspanyolcada sınav hedefi yok.
             if lang != .en, data.goal == .exam {
@@ -42,6 +45,12 @@ final class PreferencesViewModel {
             data.todayWordId = nil
             data.todayWordShownAt = nil
         }
+        sheet = nil
+    }
+
+    func setExplanation(_ language: ExplanationLanguage) {
+        guard language.isAvailable(for: self.language) else { return }
+        app.update { $0.explainLang = language }
         sheet = nil
     }
 

@@ -1,4 +1,6 @@
+import FirebaseAuth
 import FirebaseCore
+import FirebaseFirestore
 import FirebaseMessaging
 import GoogleSignIn
 import SwiftUI
@@ -18,10 +20,17 @@ final class AppRouter {
 }
 
 /// Duyuru tercihi bu kuruluma aittir, kullanıcı hesabıyla başka cihaza taşınmaz.
+/// Duyurular açıkken kurulum kimliği (FID) hesabın kaydına yazılır; böylece
+/// FCM'in `fid` hedefiyle o kullanıcıya özel bildirim gönderilebilir.
 @MainActor
 final class PushRegistration {
+    static let shared = PushRegistration()
     nonisolated static let preference = "lexa.announcements"
+    private static let field = "pushInstallations"
     private let pendingRemoval = "lexa.fcmRegistration"
+    private let ownerKey = "lexa.pushOwner"
+    private var installation: String?
+    private var stored: String?
     private var operation: Task<Void, Never>?
     private var enabled = false
     private var registeredToken: Data?
@@ -33,6 +42,8 @@ final class PushRegistration {
         enabled = allowed && UserDefaults.standard.bool(forKey: Self.preference)
         if enabled {
             UIApplication.shared.registerForRemoteNotifications()
+            // Sonradan giriş yapılırsa veya ilk yazma başarısız olduysa tamamla.
+            if installation != nil { syncAccount() }
         } else if registeredToken != nil || UserDefaults.standard.bool(forKey: pendingRemoval) {
             registeredToken = nil
             UIApplication.shared.unregisterForRemoteNotifications()
@@ -47,6 +58,53 @@ final class PushRegistration {
         syncRegistration()
     }
 
+    func receivedRegistration(_ id: String?) {
+        guard enabled, let id else { return }
+        installation = id
+        syncAccount()
+    }
+
+    private func syncAccount() {
+        let previous = operation
+        operation = Task {
+            await previous?.value
+            await storeInstallation()
+        }
+    }
+
+    private func storeInstallation() async {
+        guard enabled, let id = installation, let uid = Auth.auth().currentUser?.uid,
+              LocalStore.pendingDeletionUid != uid, stored != uid + id else { return }
+        UserDefaults.standard.set(["uid": uid, "id": id], forKey: ownerKey)
+        // Profil henüz yoksa yazma reddedilir, uygulama tekrar etkinleşince yeniden denenir.
+        if await update(uid, .arrayUnion([id])) { stored = uid + id }
+    }
+
+    /// Çıkış yapılırken veya duyurular kapatılırken kurulum hesaptan ayrılır.
+    func forgetAccount() async {
+        stored = nil
+        guard let owner = UserDefaults.standard.dictionary(forKey: ownerKey) as? [String: String],
+              let uid = owner["uid"], let id = owner["id"],
+              Auth.auth().currentUser?.uid == uid else { return }
+        if await update(uid, .arrayRemove([id])) {
+            UserDefaults.standard.removeObject(forKey: ownerKey)
+        }
+    }
+
+    // Çevrim dışıyken Firestore yanıtı gelmez; çıkış ve kayıt sırası bunu beklemez.
+    private func update(_ uid: String, _ value: FieldValue) async -> Bool {
+        let (results, continuation) = AsyncStream<Bool>.makeStream()
+        Firestore.firestore().collection("users").document(uid)
+            .updateData([Self.field: value]) { continuation.yield($0 == nil) }
+        let timeout = Task {
+            try? await Task.sleep(for: .seconds(4))
+            continuation.yield(false)
+        }
+        defer { timeout.cancel() }
+        var iterator = results.makeAsyncIterator()
+        return await iterator.next() ?? false
+    }
+
     // Tercih hızla değişirse son işlem önceki ağ isteğinin bitmesini bekler.
     private func syncRegistration() {
         let previous = operation
@@ -59,6 +117,8 @@ final class PushRegistration {
                     try await messaging.register()
                     try await messaging.subscribe(toTopic: "lexa_announcements")
                 } else {
+                    installation = nil
+                    await forgetAccount()
                     try await messaging.unregister()
                     UserDefaults.standard.removeObject(forKey: pendingRemoval)
                 }
@@ -71,8 +131,12 @@ final class PushRegistration {
     }
 }
 
-final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate {
-    let push = PushRegistration()
+final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate, MessagingDelegate {
+    let push = PushRegistration.shared
+
+    nonisolated func messaging(_ messaging: Messaging, didReceiveRegistration installationId: String?) {
+        Task { @MainActor in PushRegistration.shared.receivedRegistration(installationId) }
+    }
 
     func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
         push.receivedAPNsToken(deviceToken)
@@ -84,6 +148,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         FirebaseApp.configure()
+        Messaging.messaging().delegate = self
         do {
             try Tips.configure()
         } catch {
@@ -138,6 +203,7 @@ struct LexaApp: App {
             .onAppear { appearance.apply() }
             .onChange(of: app?.adAudience, initial: true) { _, audience in
                 LexaAds.shared.observeSettings(for: audience)
+                Task { await delegate.push.refresh() }
             }
             .onChange(of: scenePhase, initial: true) { _, phase in
                 OpeningAds.shared.sceneChanged(phase, app: app)

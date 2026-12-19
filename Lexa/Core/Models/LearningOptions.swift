@@ -50,6 +50,48 @@ enum LearningLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
     var locale: Locale { Locale(identifier: speechCode) }
 }
 
+/// Kelime anlamı, tanımı ve açıklamalarının gösterileceği dil.
+/// Arayüz dilinden (`AppLanguage`) bağımsızdır.
+enum ExplanationLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
+    case tr, en
+
+    var id: String { rawValue }
+
+    var name: String {
+        switch self {
+        case .tr: L10n.text("Türkçe")
+        case .en: L10n.text("İngilizce")
+        }
+    }
+
+    var nativeName: String {
+        switch self {
+        case .tr: "Türkçe"
+        case .en: "English"
+        }
+    }
+
+    var flag: String {
+        switch self {
+        case .tr: "🇹🇷"
+        case .en: "🇬🇧"
+        }
+    }
+
+    var locale: Locale { Locale(identifier: rawValue) }
+
+    /// Açıklama dili öğrenilen dille aynı olamaz: İngilizce öğrenirken yalnızca Türkçe seçilebilir.
+    func isAvailable(for learning: LearningLanguage?) -> Bool {
+        !(self == .en && learning == .en)
+    }
+
+    /// İlk kurulumda önerilen seçim: arayüz İngilizceyse İngilizce, değilse Türkçe
+    /// (İngilizce öğrenene İngilizce önerilmez).
+    static func suggested(for learning: LearningLanguage?) -> Self {
+        AppLanguage.current.code == "en" && ExplanationLanguage.en.isAvailable(for: learning) ? .en : .tr
+    }
+}
+
 enum Level: String, Codable, CaseIterable, Identifiable, Comparable, Sendable {
     case a1 = "A1", a2 = "A2", b1 = "B1", b2 = "B2", c1 = "C1", c2 = "C2"
 

@@ -32,6 +32,7 @@ struct PreferenceSheet: View {
     private var title: String {
         switch sheet {
         case .language: L10n.text("Öğrenme Dili")
+        case .explanation: L10n.text("Açıklama Dili")
         case .level: L10n.text("Kelime Seviyesi")
         case .frequency: L10n.text("Kelime Değişim Sıklığı")
         case .goal: L10n.text("Öğrenme Amacı")
@@ -46,6 +47,20 @@ struct PreferenceSheet: View {
                 ChoiceCard(title: lang.name, subtitle: lang.nativeName, emoji: lang.flag, cardTint: lang.tint,
                            isSelected: viewModel.language == lang) { viewModel.setLanguage(lang) }
             }
+        case .explanation:
+            ForEach(ExplanationLanguage.allCases) { option in
+                let available = option.isAvailable(for: viewModel.language)
+                ChoiceCard(title: option.name, subtitle: option.nativeName, emoji: option.flag,
+                           isSelected: viewModel.explanation == option) { viewModel.setExplanation(option) }
+                    .disabled(!available)
+                    .opacity(available ? 1 : 0.45)
+            }
+            if !ExplanationLanguage.en.isAvailable(for: viewModel.language) {
+                Label(L10n.text("İngilizce öğrendiğin için açıklamalar Türkçe gösterilir."), systemImage: "lock")
+                    .font(LexaFont.ui(13, weight: .semibold)).foregroundStyle(LexaColor.ink)
+            }
+            Label(L10n.text("Kelime anlamları, örnek çevirileri ve kullanım notları bu dilde gösterilir. İngilizce açıklaması henüz hazır olmayan kelimeler Türkçe kalır."), systemImage: "info.circle")
+                .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
         case .level:
             LevelGrid(selection: viewModel.level) { viewModel.setLevel($0) }
         case .frequency:

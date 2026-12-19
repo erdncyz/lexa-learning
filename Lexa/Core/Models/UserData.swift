@@ -13,6 +13,8 @@ struct UserData: Codable, Equatable, Sendable {
     var goal: LearningGoal?
     var exam: Exam?
     var refresh: RefreshOption?
+    /// Anlam ve açıklamaların dili. Alan yoksa (eski kayıtlar) Türkçe.
+    var explainLang: ExplanationLanguage?
 
     // Bildirim
     var notifyOn = false
@@ -55,6 +57,7 @@ struct UserData: Codable, Equatable, Sendable {
         goal = try c.decodeIfPresent(LearningGoal.self, forKey: .goal)
         exam = try c.decodeIfPresent(Exam.self, forKey: .exam)
         refresh = try c.decodeIfPresent(RefreshOption.self, forKey: .refresh)
+        explainLang = try? c.decodeIfPresent(ExplanationLanguage.self, forKey: .explainLang)
         notifyOn = try c.decodeIfPresent(Bool.self, forKey: .notifyOn) ?? false
         notifyHour = try c.decodeIfPresent(Int.self, forKey: .notifyHour) ?? 9
         notifyMinute = try c.decodeIfPresent(Int.self, forKey: .notifyMinute) ?? 0
@@ -84,6 +87,11 @@ struct UserData: Codable, Equatable, Sendable {
     var effectiveLang: LearningLanguage { learnLang ?? .en }
     var effectiveLevel: Level { level ?? .b1 }
     var effectiveRefresh: RefreshOption { refresh ?? .hourly }
+    /// Kayıtta öğrenme diliyle aynı dil duruyorsa (İngilizce + İngilizce) Türkçe sayılır.
+    var effectiveExplainLang: ExplanationLanguage {
+        guard let explainLang, explainLang.isAvailable(for: effectiveLang) else { return .tr }
+        return explainLang
+    }
     /// Öğrenme amacı “sınav” ise seçilen sınav; değilse nil (kelime önceliği için).
     var effectiveExam: Exam? { goal == .exam ? exam : nil }
 
@@ -152,7 +160,7 @@ struct UserData: Codable, Equatable, Sendable {
 /// Çıkış/çevrim dışı durumda veri kaybını önler ve çoklu cihaz değişikliklerini birleştirir.
 struct UserDataPatch: Codable, Equatable, Sendable {
     enum ScalarField: String, Codable, Hashable, Sendable {
-        case displayName, onboarded, learnLang, level, goal, exam, refresh
+        case displayName, onboarded, learnLang, level, goal, exam, refresh, explainLang
         case notifyOn, notifyHour, notifyMinute
         case todayWordId, todayWordShownAt
         case journeyDone, widgetMode
@@ -168,6 +176,8 @@ struct UserDataPatch: Codable, Equatable, Sendable {
     var goal: LearningGoal?
     var exam: Exam?
     var refresh: RefreshOption?
+    // İsteğe bağlı: eski sürümün diske yazdığı bekleyen yamalar bu alan olmadan da çözülür.
+    var explainLang: ExplanationLanguage?
     var notifyOn = false
     var notifyHour = 9
     var notifyMinute = 0
@@ -234,6 +244,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
         if old.goal != new.goal { dirtyScalars.insert(.goal); goal = new.goal }
         if old.exam != new.exam { dirtyScalars.insert(.exam); exam = new.exam }
         if old.refresh != new.refresh { dirtyScalars.insert(.refresh); refresh = new.refresh }
+        if old.explainLang != new.explainLang { dirtyScalars.insert(.explainLang); explainLang = new.explainLang }
         if old.notifyOn != new.notifyOn { dirtyScalars.insert(.notifyOn); notifyOn = new.notifyOn }
         if old.notifyHour != new.notifyHour { dirtyScalars.insert(.notifyHour); notifyHour = new.notifyHour }
         if old.notifyMinute != new.notifyMinute { dirtyScalars.insert(.notifyMinute); notifyMinute = new.notifyMinute }
@@ -300,6 +311,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
             case .goal: combined.goal = newer.goal
             case .exam: combined.exam = newer.exam
             case .refresh: combined.refresh = newer.refresh
+            case .explainLang: combined.explainLang = newer.explainLang
             case .notifyOn: combined.notifyOn = newer.notifyOn
             case .notifyHour: combined.notifyHour = newer.notifyHour
             case .notifyMinute: combined.notifyMinute = newer.notifyMinute
@@ -360,6 +372,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
             case .goal: result.goal = goal
             case .exam: result.exam = exam
             case .refresh: result.refresh = refresh
+            case .explainLang: result.explainLang = explainLang
             case .notifyOn: result.notifyOn = notifyOn
             case .notifyHour: result.notifyHour = notifyHour
             case .notifyMinute: result.notifyMinute = notifyMinute

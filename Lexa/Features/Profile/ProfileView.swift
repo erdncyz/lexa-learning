@@ -48,6 +48,8 @@ struct ProfileView: View {
                         SectionTitle(L10n.text("Öğrenme Tercihlerim")).padding(.bottom, 4)
                         SettingRow(symbol: "globe", label: L10n.text("Öğrenme Dili"), value: preferences.language.name) { preferences.sheet = .language }
                         Divider().overlay(LexaColor.line.opacity(0.5))
+                        SettingRow(symbol: "text.bubble", label: L10n.text("Açıklama Dili"), value: preferences.explanation.name) { preferences.sheet = .explanation }
+                        Divider().overlay(LexaColor.line.opacity(0.5))
                         SettingRow(symbol: "chart.bar", label: L10n.text("Kelime Seviyesi"), value: preferences.level.rawValue) { preferences.sheet = .level }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         SettingRow(symbol: "target", label: L10n.text("Öğrenme Amacı"), value: preferences.goalLabel) { preferences.sheet = .goal }

@@ -14,16 +14,19 @@ service cloud.firestore {
       }
       function validProfile() {
         return request.resource.data.keys().hasOnly([
-          'adsEnabled', 'displayName', 'onboarded', 'learnLang', 'level', 'goal', 'exam', 'refresh',
+          'adsEnabled', 'displayName', 'onboarded', 'learnLang', 'level', 'goal', 'exam', 'refresh', 'explainLang',
           'notifyOn', 'notifyHour', 'notifyMinute',
           'known', 'learning', 'saved', 'customWords', 'decks',
           'todayWordId', 'todayWordShownAt',
-          'dailyPractice', 'journeyDone', 'journeyProgress', 'widgetMode', 'updatedAt'
+          'dailyPractice', 'journeyDone', 'journeyProgress', 'widgetMode', 'updatedAt',
+          'pushInstallations'
         ])
         && (!('known' in request.resource.data) || request.resource.data.known.size() <= 25000)
         && (!('learning' in request.resource.data) || request.resource.data.learning.size() <= 25000)
         && (!('saved' in request.resource.data) || request.resource.data.saved.size() <= 10000)
-        && (!('customWords' in request.resource.data) || request.resource.data.customWords.size() <= 2000);
+        && (!('customWords' in request.resource.data) || request.resource.data.customWords.size() <= 2000)
+        && (!('pushInstallations' in request.resource.data) ||
+            (request.resource.data.pushInstallations is list && request.resource.data.pushInstallations.size() <= 20));
       }
 
       allow read, delete: if owner();

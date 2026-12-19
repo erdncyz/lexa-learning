@@ -483,3 +483,10 @@
 "Kelime, anlamı ve örnek cümle kilit ekranında." = "The word, its meaning and an example sentence on your Lock Screen.";
 "Tasarımı, widget eklerken LEXA’nın widget listesini kaydırarak seçersin." = "When adding a widget, swipe through LEXA’s widgets to pick a design.";
 "%@ tasarımı" = "%@ design";
+"Açıklama Dili" = "Explanation Language";
+"Türkçe" = "Turkish";
+"Açıklamalar hangi dilde olsun?" = "Which language for explanations?";
+"Kelime anlamları ve açıklamalar bu dilde gösterilir. Daha sonra profilinden değiştirebilirsin." = "Word meanings and explanations are shown in this language. You can change it later in your profile.";
+"Kelime anlamları, örnek çevirileri ve kullanım notları bu dilde gösterilir. İngilizce açıklaması henüz hazır olmayan kelimeler Türkçe kalır." = "Word meanings, example translations and usage notes are shown in this language. Words that don’t have an English explanation yet stay in Turkish.";
+"Bu kelimenin İngilizce açıklaması henüz yok; Türkçe gösteriliyor." = "This word doesn’t have an English explanation yet; showing Turkish.";
+"İngilizce öğrendiğin için açıklamalar Türkçe gösterilir." = "You’re learning English, so explanations are shown in Turkish.";

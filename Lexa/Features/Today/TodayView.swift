@@ -101,6 +101,14 @@ struct TodayView: View {
     }
 }
 
+/// İngilizce açıklama seçiliyken açıklaması henüz olmayan kelimede gösterilen not.
+struct ExplanationMissingNote: View {
+    var body: some View {
+        Label(L10n.text("Bu kelimenin İngilizce açıklaması henüz yok; Türkçe gösteriliyor."), systemImage: "info.circle")
+            .font(LexaFont.ui(12)).foregroundStyle(LexaColor.ink2)
+    }
+}
+
 /// Kaydırılabilir kelime kartı: sağa = Biliyorum, sola = Öğreneceğim.
 struct WordCard: View {
     let word: Word
@@ -148,6 +156,7 @@ struct WordCard: View {
             Text(word.meaning)
                 .font(LexaFont.ui(20, weight: .semibold))
                 .foregroundStyle(LexaColor.ink)
+            if word.explanationMissing { ExplanationMissingNote() }
             if let example = word.example {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("“\(example)”")

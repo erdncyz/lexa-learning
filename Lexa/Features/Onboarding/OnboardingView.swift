@@ -58,9 +58,27 @@ struct OnboardingView: View {
                                isSelected: viewModel.language == lang) { viewModel.selectLanguage(lang) }
                 }
             }
-            Text(L10n.text("Kelime anlamları Türkçe gösterilir."))
-                .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
-                .frame(maxWidth: .infinity)
+            VStack(alignment: .leading, spacing: LexaSpacing.s) {
+                Text(L10n.text("Açıklamalar hangi dilde olsun?"))
+                    .font(LexaFont.ui(19, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                Text(L10n.text("Kelime anlamları ve açıklamalar bu dilde gösterilir. Daha sonra profilinden değiştirebilirsin."))
+                    .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+                HStack(spacing: LexaSpacing.m) {
+                    ForEach(ExplanationLanguage.allCases) { option in
+                        let available = option.isAvailable(for: viewModel.language)
+                        ExplanationChoice(option: option, isSelected: viewModel.explanation == option) {
+                            viewModel.selectExplanation(option)
+                        }
+                        .disabled(!available)
+                        .opacity(available ? 1 : 0.45)
+                    }
+                }
+                .padding(.top, 4)
+                if !ExplanationLanguage.en.isAvailable(for: viewModel.language) {
+                    Label(L10n.text("İngilizce öğrendiğin için açıklamalar Türkçe gösterilir."), systemImage: "lock")
+                        .font(LexaFont.ui(13, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                }
+            }
 
         case .level:
             StepHeader(title: L10n.text("Bu dilde seviyen nedir?"), subtitle: L10n.text("Sana uygun kelimelerle başlayalım. Seviyeni daha sonra değiştirebilirsin."))
@@ -126,6 +144,31 @@ struct OnboardingView: View {
         }
         .padding(.horizontal, LexaSpacing.gutter)
         .padding(.bottom, LexaSpacing.l)
+    }
+}
+
+/// İlk adımdaki açıklama dili seçeneği (yan yana iki küçük kart).
+private struct ExplanationChoice: View {
+    let option: ExplanationLanguage
+    let isSelected: Bool
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: LexaSpacing.s) {
+                Text(option.flag).font(.system(size: 22))
+                Text(option.nativeName).font(LexaFont.ui(16, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                Spacer(minLength: 0)
+                RadioMark(isOn: isSelected)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity)
+            .background(RoundedRectangle(cornerRadius: LexaRadius.tile, style: .continuous).fill(LexaColor.glass.opacity(isSelected ? 0.85 : 0.5)))
+            .overlay(RoundedRectangle(cornerRadius: LexaRadius.tile, style: .continuous).strokeBorder(isSelected ? LexaColor.accent : LexaColor.glass.opacity(0.8), lineWidth: isSelected ? 2 : 1))
+        }
+        .buttonStyle(PressableStyle())
+        .accessibilityLabel(option.name)
+        .accessibilityAddTraits(isSelected ? [.isSelected] : [])
     }
 }
 

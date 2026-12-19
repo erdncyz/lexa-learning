@@ -8,7 +8,9 @@ import Foundation
 ///
 /// İki istek `async let` ile paralel atılır, sonuçlar bellekte önbelleğe alınır.
 protocol DictionaryServicing: Sendable {
-    func lookup(_ term: String, lang: LearningLanguage) async throws -> Word
+    /// `explanation` İngilizceyse Almanca/İspanyolca kelimede İngilizce çeviri döner.
+    /// İngilizce kelimede açıklama her zaman Türkçedir (açıklama dili öğrenilen dille aynı olamaz).
+    func lookup(_ term: String, lang: LearningLanguage, explanation: ExplanationLanguage) async throws -> Word
 }
 
 enum DictionaryError: LocalizedError {
@@ -35,28 +37,30 @@ actor DictionaryService: DictionaryServicing {
         session = URLSession(configuration: config)
     }
 
-    func lookup(_ rawTerm: String, lang: LearningLanguage) async throws -> Word {
+    func lookup(_ rawTerm: String, lang: LearningLanguage, explanation requested: ExplanationLanguage) async throws -> Word {
+        let explanation: ExplanationLanguage = requested.isAvailable(for: lang) ? requested : .tr
         let term = rawTerm.trimmingCharacters(in: .whitespacesAndNewlines).lowercased(with: lang.locale)
         guard !term.isEmpty else { throw DictionaryError.notFound }
         let key = "\(lang.rawValue):\(term)"
-        if let hit = cache[key] { return hit }
+        let cacheKey = "\(key)|\(explanation.rawValue)"
+        if let hit = cache[cacheKey] { return hit }
 
-        async let translation = translate(term, from: lang)
+        async let translation = translate(term, from: lang, to: explanation)
         async let entry: FreeDictionaryEntry? = lang == .en ? (try? define(term)) : nil
 
         let meaning = try await translation
         let dict = await entry
 
+        let firstMeaning = dict?.meanings.first
         guard let meaning, meaning.lowercased() != term else { throw DictionaryError.notFound }
 
-        let firstMeaning = dict?.meanings.first
         let example = dict?.meanings.lazy.flatMap(\.definitions).compactMap(\.example).first
         let word = Word(
             id: key,
             lang: lang,
             term: term,
             ipa: dict?.phonetic ?? dict?.phonetics.compactMap(\.text).first,
-            pos: firstMeaning.map { Self.turkishPartOfSpeech($0.partOfSpeech) },
+            pos: firstMeaning.map { explanation == .en ? $0.partOfSpeech : Self.turkishPartOfSpeech($0.partOfSpeech) },
             level: nil,
             meaning: meaning,
             example: example,
@@ -64,7 +68,7 @@ actor DictionaryService: DictionaryServicing {
             usage: firstMeaning?.definitions.first?.definition,
             synonyms: Array((firstMeaning?.synonyms ?? []).prefix(4))
         )
-        cache[key] = word
+        cache[cacheKey] = word
         return word
     }
 
@@ -76,11 +80,11 @@ actor DictionaryService: DictionaryServicing {
         let responseStatus: Int
     }
 
-    private func translate(_ term: String, from lang: LearningLanguage) async throws -> String? {
+    private func translate(_ term: String, from lang: LearningLanguage, to target: ExplanationLanguage) async throws -> String? {
         var comps = URLComponents(string: "https://api.mymemory.translated.net/get")!
         comps.queryItems = [
             URLQueryItem(name: "q", value: term),
-            URLQueryItem(name: "langpair", value: "\(lang.rawValue)|tr")
+            URLQueryItem(name: "langpair", value: "\(lang.rawValue)|\(target.rawValue)")
         ]
         do {
             let (data, response) = try await session.data(from: comps.url!)
@@ -88,7 +92,7 @@ actor DictionaryService: DictionaryServicing {
             let decoded = try JSONDecoder().decode(MyMemoryResponse.self, from: data)
             guard decoded.responseStatus == 200 else { return nil }
             let text = decoded.responseData.translatedText.trimmingCharacters(in: .whitespacesAndNewlines)
-            return text.isEmpty ? nil : text.lowercased(with: Locale(identifier: "tr"))
+            return text.isEmpty ? nil : text.lowercased(with: target.locale)
         } catch is DecodingError {
             return nil
         } catch {

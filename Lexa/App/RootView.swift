@@ -1,3 +1,4 @@
+import FirebaseAnalytics
 import SwiftUI
 
 struct RootView: View {
@@ -106,6 +107,11 @@ struct MainTabView: View {
         }
         .onChange(of: router.showDailyWord, initial: true) { _, show in
             if show { app.selectedTab = .practice }
+        }
+        // SwiftUI sekmeleri otomatik ekran görüntüleme olayı üretmez.
+        .onChange(of: app.selectedTab, initial: true) { _, tab in
+            Analytics.logEvent(AnalyticsEventScreenView,
+                               parameters: [AnalyticsParameterScreenName: String(describing: tab)])
         }
     }
 }
