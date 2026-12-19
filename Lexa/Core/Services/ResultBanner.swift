@@ -111,13 +111,11 @@ final class LexaAds {
                         return
                     }
                     // Eski sürümler tüm profili yeniden yazarken alanı silebilir.
-                    // Geçiş öncesinde açılan hesaplar bu durumda da kapalı başlar.
+                    // Alan eksikse açık olarak yazılır; sonraki snapshot reklamları etkinleştirir.
                     if snapshot.data()?["adsEnabled"] == nil {
                         self.setEligible(false)
-                        guard let user = Auth.auth().currentUser, user.uid == uid,
-                              let created = user.metadata.creationDate else { return }
-                        let migration = Date(timeIntervalSince1970: 1797524276.868337)
-                        try? await ref.updateData(["adsEnabled": created > migration])
+                        guard Auth.auth().currentUser?.uid == uid else { return }
+                        try? await ref.updateData(["adsEnabled": true])
                         return
                     }
                     let value = snapshot.data()?["adsEnabled"] as? NSNumber
