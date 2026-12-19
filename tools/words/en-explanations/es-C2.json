@@ -1,0 +1,2160 @@
+{
+"es:ubicuo": {
+"meaningEn": "ubiquitous, found everywhere",
+"exampleEn": "Mobile phones are ubiquitous."
+},
+"es:inefable": {
+"meaningEn": "ineffable, indescribable",
+"exampleEn": "I felt an ineffable joy."
+},
+"es:la ambigüedad": {
+"meaningEn": "ambiguity",
+"exampleEn": "The ambiguity of the sentence caused confusion.",
+"usageEn": "With the indefinite article it is “una ambigüedad”."
+},
+"es:la incertidumbre": {
+"meaningEn": "uncertainty",
+"exampleEn": "The essay analyses uncertainty.",
+"usageEn": "With the indefinite article it is “una incertidumbre”."
+},
+"es:la arbitrariedad": {
+"meaningEn": "arbitrariness",
+"exampleEn": "The essay analyses arbitrariness.",
+"usageEn": "With the indefinite article it is “una arbitrariedad”."
+},
+"es:la imparcialidad": {
+"meaningEn": "impartiality",
+"exampleEn": "The essay analyses impartiality.",
+"usageEn": "With the indefinite article it is “una imparcialidad”."
+},
+"es:la interacción": {
+"meaningEn": "interaction",
+"exampleEn": "The essay analyses interaction.",
+"usageEn": "With the indefinite article it is “una interacción”."
+},
+"es:la discrepancia": {
+"meaningEn": "discrepancy, disagreement",
+"exampleEn": "The essay analyses the discrepancy.",
+"usageEn": "With the indefinite article it is “una discrepancia”."
+},
+"es:el alcance": {
+"meaningEn": "scope, reach, extent",
+"exampleEn": "We do not yet know the extent of the decision.",
+"usageEn": "With the indefinite article it is “un alcance”."
+},
+"es:la fugacidad": {
+"meaningEn": "fleetingness, transience",
+"exampleEn": "The poem is about the fleetingness of life.",
+"usageEn": "With the indefinite article it is “una fugacidad”."
+},
+"es:la ambivalencia": {
+"meaningEn": "ambivalence",
+"exampleEn": "The essay analyses ambivalence.",
+"usageEn": "With the indefinite article it is “una ambivalencia”."
+},
+"es:la proporcionalidad": {
+"meaningEn": "proportionality",
+"exampleEn": "The essay analyses proportionality.",
+"usageEn": "With the indefinite article it is “una proporcionalidad”."
+},
+"es:la incompatibilidad": {
+"meaningEn": "incompatibility",
+"exampleEn": "The essay analyses incompatibility.",
+"usageEn": "With the indefinite article it is “una incompatibilidad”."
+},
+"es:la insuficiencia": {
+"meaningEn": "insufficiency, inadequacy",
+"exampleEn": "The essay analyses insufficiency.",
+"usageEn": "With the indefinite article it is “una insuficiencia”."
+},
+"es:la autonomía": {
+"meaningEn": "autonomy",
+"exampleEn": "The essay analyses autonomy.",
+"usageEn": "With the indefinite article it is “una autonomía”."
+},
+"es:la contradicción": {
+"meaningEn": "contradiction",
+"exampleEn": "There is a contradiction between the two versions.",
+"usageEn": "With the indefinite article it is “una contradicción”."
+},
+"es:la interdependencia": {
+"meaningEn": "interdependence",
+"exampleEn": "The chart shows the interdependence of the markets.",
+"usageEn": "With the indefinite article it is “una interdependencia”."
+},
+"es:el sesgo": {
+"meaningEn": "bias",
+"exampleEn": "The survey shows a clear bias.",
+"usageEn": "With the indefinite article it is “un sesgo”."
+},
+"es:el margen de discreción": {
+"meaningEn": "margin of discretion, discretionary power",
+"exampleEn": "The judge has a certain margin of discretion.",
+"usageEn": "With the indefinite article it is “un margen de discreción”."
+},
+"es:la constancia": {
+"meaningEn": "constancy, perseverance",
+"exampleEn": "The essay analyses constancy.",
+"usageEn": "With the indefinite article it is “una constancia”."
+},
+"es:encubrir": {
+"meaningEn": "to conceal, to cover up",
+"exampleEn": "The author wants to conceal the contradiction.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo encubrir”."
+},
+"es:desvirtuar": {
+"meaningEn": "to undermine, to distort, to nullify",
+"exampleEn": "The author wants to undermine the contradiction.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo desvirtuar”."
+},
+"es:negar": {
+"meaningEn": "to deny",
+"exampleEn": "The author wants to deny the contradiction.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo negar”."
+},
+"es:evidenciar": {
+"meaningEn": "to make evident, to demonstrate",
+"exampleEn": "The author wants to make the contradiction evident.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo evidenciar”."
+},
+"es:enfatizar": {
+"meaningEn": "to emphasise",
+"exampleEn": "The author wants to emphasise the contradiction.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo enfatizar”."
+},
+"es:investigar a fondo": {
+"meaningEn": "to investigate thoroughly",
+"exampleEn": "The author wants to investigate the contradiction thoroughly.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo investigar a fondo”."
+},
+"es:minimizar": {
+"meaningEn": "to minimise, to downplay",
+"exampleEn": "The author wants to downplay the contradiction.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo minimizar”."
+},
+"es:superar": {
+"meaningEn": "to overcome, to surpass",
+"exampleEn": "The author wants to overcome the contradiction.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo superar”."
+},
+"es:ambiguo": {
+"meaningEn": "ambiguous, open to two interpretations",
+"exampleEn": "The comment seems ambiguous.",
+"usageEn": "The feminine singular form is “ambigua”."
+},
+"es:descabellado": {
+"meaningEn": "wild, preposterous, absurd",
+"exampleEn": "The comment seems preposterous.",
+"usageEn": "The feminine singular form is “descabellada”."
+},
+"es:arrogante": {
+"meaningEn": "arrogant, insolent",
+"exampleEn": "The comment seems arrogant.",
+"usageEn": "In the singular, the form “arrogante” is used with both masculine and feminine nouns."
+},
+"es:engañoso": {
+"meaningEn": "misleading, deceptive",
+"exampleEn": "The comment seems misleading.",
+"usageEn": "The feminine singular form is “engañosa”."
+},
+"es:revelador": {
+"meaningEn": "revealing, enlightening",
+"exampleEn": "The comment seems revealing.",
+"usageEn": "The feminine singular form is “reveladora”."
+},
+"es:sesgado": {
+"meaningEn": "biased, slanted",
+"exampleEn": "The comment seems biased.",
+"usageEn": "The feminine singular form is “sesgada”."
+},
+"es:burlón": {
+"meaningEn": "mocking, sarcastic",
+"exampleEn": "The comment seems mocking.",
+"usageEn": "The feminine singular form is “burlona”."
+},
+"es:acertado": {
+"meaningEn": "apt, accurate, on target",
+"exampleEn": "The comment seems apt.",
+"usageEn": "The feminine singular form is “acertada”."
+},
+"es:infundado": {
+"meaningEn": "unfounded, groundless",
+"exampleEn": "The comment seems unfounded.",
+"usageEn": "The feminine singular form is “infundada”."
+},
+"es:inequívoco": {
+"meaningEn": "unequivocal, unmistakable",
+"exampleEn": "The comment seems unequivocal.",
+"usageEn": "The feminine singular form is “inequívoca”."
+},
+"es:condescendiente": {
+"meaningEn": "condescending, patronising",
+"exampleEn": "The comment seems condescending.",
+"usageEn": "In the singular, the form “condescendiente” is used with both masculine and feminine nouns."
+},
+"es:arbitrario": {
+"meaningEn": "arbitrary",
+"exampleEn": "The comment seems arbitrary.",
+"usageEn": "The feminine singular form is “arbitraria”."
+},
+"es:lógico": {
+"meaningEn": "logical, plausible",
+"exampleEn": "The comment seems logical.",
+"usageEn": "The feminine singular form is “lógica”."
+},
+"es:absurdo": {
+"meaningEn": "absurd, illogical",
+"exampleEn": "The comment seems absurd.",
+"usageEn": "The feminine singular form is “absurda”."
+},
+"es:ingenioso": {
+"meaningEn": "ingenious, clever",
+"exampleEn": "The comment seems clever.",
+"usageEn": "The feminine singular form is “ingeniosa”."
+},
+"es:malicioso": {
+"meaningEn": "malicious, ill-intentioned",
+"exampleEn": "The comment seems malicious.",
+"usageEn": "The feminine singular form is “maliciosa”."
+},
+"es:la apicultura": {
+"meaningEn": "beekeeping",
+"exampleEn": "I am passionate about beekeeping.",
+"usageEn": "“apicultura” is a feminine noun. Its definite article is “la”."
+},
+"es:el fotón": {
+"meaningEn": "photon",
+"exampleEn": "The article mentions the photon.",
+"usageEn": "“fotón” is a masculine noun. Its plural is “los fotones”."
+},
+"es:la cotorra": {
+"meaningEn": "parrot, parakeet",
+"exampleEn": "There is a parrot in the aviary.",
+"usageEn": "“cotorra” is a feminine noun. Its plural is “las cotorras”."
+},
+"es:la farmacología": {
+"meaningEn": "pharmacology",
+"exampleEn": "The central topic is pharmacology.",
+"usageEn": "“farmacología” is a feminine noun. Its plural is “las farmacologías”."
+},
+"es:la guinda": {
+"meaningEn": "sour cherry, morello cherry",
+"exampleEn": "This section describes the sour cherry.",
+"usageEn": "“guinda” is a feminine noun. Its plural is “las guindas”."
+},
+"es:el infortunio": {
+"meaningEn": "misfortune",
+"exampleEn": "This section describes the misfortune.",
+"usageEn": "“infortunio” is a masculine noun. Its plural is “los infortunios”."
+},
+"es:el identificador": {
+"meaningEn": "identifier",
+"exampleEn": "The article mentions the identifier.",
+"usageEn": "“identificador” is a masculine noun. Its plural is “los identificadores”."
+},
+"es:la apoplejía": {
+"meaningEn": "stroke, apoplexy",
+"exampleEn": "The topic of the week is stroke.",
+"usageEn": "“apoplejía” is a feminine noun. Its plural is “las apoplejías”."
+},
+"es:raspar": {
+"meaningEn": "to scrape, to scrape off",
+"exampleEn": "The old paint needs to be scraped off.",
+"usageEn": "“raspar” is the infinitive. It ends in “-ar”."
+},
+"es:omnipotente": {
+"meaningEn": "omnipotent, all-powerful",
+"exampleEn": "The hero is not omnipotent.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “omnipotente” in the example."
+},
+"es:el electrodo": {
+"meaningEn": "electrode",
+"exampleEn": "The electrode is being discussed here.",
+"usageEn": "“electrodo” is a masculine noun. Its plural is “los electrodos”."
+},
+"es:reconciliar": {
+"meaningEn": "to reconcile, to make up",
+"exampleEn": "My mother tried to reconcile the couple.",
+"usageEn": "“reconciliar” is the infinitive. It ends in “-ar”."
+},
+"es:lúcido": {
+"meaningEn": "lucid, clear-minded",
+"exampleEn": "My grandfather is still very lucid.",
+"usageEn": "“lúcido” is the masculine singular form. The feminine singular form is “lúcida”."
+},
+"es:el azulejo": {
+"meaningEn": "tile (glazed)",
+"exampleEn": "The article mentions the tile.",
+"usageEn": "“azulejo” is a masculine noun. Its plural is “los azulejos”."
+},
+"es:el cerrojo": {
+"meaningEn": "bolt, latch",
+"exampleEn": "This section describes the bolt.",
+"usageEn": "“cerrojo” is a masculine noun. Its plural is “los cerrojos”."
+},
+"es:aislar": {
+"meaningEn": "to insulate; to isolate",
+"exampleEn": "The windows need to be insulated.",
+"usageEn": "“aislar” is the infinitive. It ends in “-ar”."
+},
+"es:teñir": {
+"meaningEn": "to dye",
+"exampleEn": "I am going to dye the cloth blue.",
+"usageEn": "“teñir” is the infinitive. It ends in “-ir”."
+},
+"es:cronológico": {
+"meaningEn": "chronological",
+"exampleEn": "Put the letters in chronological order.",
+"usageEn": "“cronológico” is the masculine singular form. The feminine singular form is “cronológica”."
+},
+"es:enciclopédico": {
+"meaningEn": "encyclopaedic",
+"exampleEn": "He has an encyclopaedic knowledge of cinema.",
+"usageEn": "“enciclopédico” is the masculine singular form. The feminine singular form is “enciclopédica”."
+},
+"es:chocho": {
+"meaningEn": "delighted, doting, very pleased",
+"exampleEn": "He dotes on his granddaughter.",
+"usageEn": "“Estar chocho con alguien” is used in everyday language to mean being crazy about someone."
+},
+"es:el fideo": {
+"meaningEn": "noodle, thin pasta",
+"exampleEn": "Only one noodle was left on the plate.",
+"usageEn": "“fideo” is a masculine noun. Its plural is “los fideos”."
+},
+"es:la toxicología": {
+"meaningEn": "toxicology",
+"exampleEn": "Today we are talking about toxicology.",
+"usageEn": "“toxicología” is a feminine noun. Its plural is “las toxicologías”."
+},
+"es:endémico": {
+"meaningEn": "endemic, native to a region",
+"exampleEn": "This tree is endemic to the island.",
+"usageEn": "“endémico” is the masculine singular form. The feminine singular form is “endémica”."
+},
+"es:la turbulencia": {
+"meaningEn": "turbulence",
+"exampleEn": "The topic of the week is turbulence.",
+"usageEn": "“turbulencia” is a feminine noun. Its plural is “las turbulencias”."
+},
+"es:emigrante": {
+"meaningEn": "emigrant, emigrating",
+"exampleEn": "The emigrant writer remembers his country.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “emigrante” in the example."
+},
+"es:rapaz": {
+"meaningEn": "predatory, of prey",
+"exampleEn": "The eagle is a bird of prey.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “rapaz” in the example."
+},
+"es:el designio": {
+"meaningEn": "design, purpose, intention",
+"exampleEn": "The intention is being discussed here.",
+"usageEn": "“designio” is a masculine noun. Its plural is “los designios”."
+},
+"es:la margarina": {
+"meaningEn": "margarine",
+"exampleEn": "She replaced the margarine with lard.",
+"usageEn": "“margarina” is a feminine noun. Its plural is “las margarinas”."
+},
+"es:el chimpancé": {
+"meaningEn": "chimpanzee",
+"exampleEn": "This section describes the chimpanzee.",
+"usageEn": "“chimpancé” is a masculine noun. Its plural is “los chimpancés”."
+},
+"es:irritar": {
+"meaningEn": "to irritate, to annoy",
+"exampleEn": "That noise can irritate anyone.",
+"usageEn": "“irritar” is the infinitive. It ends in “-ar”."
+},
+"es:el garbanzo": {
+"meaningEn": "chickpea",
+"exampleEn": "This section describes the chickpea.",
+"usageEn": "“garbanzo” is a masculine noun. Its plural is “los garbanzos”."
+},
+"es:el astrónomo": {
+"meaningEn": "astronomer",
+"exampleEn": "The astronomer is being discussed here.",
+"usageEn": "“astrónomo” is a masculine noun. Its plural is “los astrónomos”."
+},
+"es:mirón": {
+"meaningEn": "nosy, prying (given to staring at others)",
+"exampleEn": "The neighbour is very nosy.",
+"usageEn": "The feminine form is “mirona”. It can describe being so curious about others that it bothers them."
+},
+"es:ambivalente": {
+"meaningEn": "ambivalent, having mixed feelings",
+"exampleEn": "His attitude is ambivalent.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “ambivalente” in the example."
+},
+"es:absolver": {
+"meaningEn": "to acquit, to absolve",
+"exampleEn": "The judge decided to acquit the defendant.",
+"usageEn": "“absolver” is the infinitive. It ends in “-er”."
+},
+"es:el restorán": {
+"meaningEn": "restaurant",
+"exampleEn": "On Saturday we went to the cinema, and then to the restaurant.",
+"usageEn": "“restorán” is a masculine noun. Its plural is “los restoranes”."
+},
+"es:el boquerón": {
+"meaningEn": "anchovy",
+"exampleEn": "The anchovy is being discussed here.",
+"usageEn": "“boquerón” is a masculine noun. Its plural is “los boquerones”."
+},
+"es:cuantitativo": {
+"meaningEn": "quantitative",
+"exampleEn": "The analysis is quantitative.",
+"usageEn": "“cuantitativo” is the masculine singular form. The feminine singular form is “cuantitativa”."
+},
+"es:el vórtice": {
+"meaningEn": "vortex, whirlpool",
+"exampleEn": "The text deals with the vortex.",
+"usageEn": "“vórtice” is a masculine noun. Its plural is “los vórtices”."
+},
+"es:la suficiencia": {
+"meaningEn": "sufficiency, competence",
+"exampleEn": "Today we are talking about sufficiency.",
+"usageEn": "“suficiencia” is a feminine noun. Its plural is “las suficiencias”."
+},
+"es:el columpio": {
+"meaningEn": "swing",
+"exampleEn": "The article mentions the swing.",
+"usageEn": "“columpio” is a masculine noun. Its plural is “los columpios”."
+},
+"es:la extremidad": {
+"meaningEn": "limb, extremity",
+"exampleEn": "The central topic is the limb.",
+"usageEn": "“extremidad” is a feminine noun. Its plural is “las extremidades”."
+},
+"es:la menopausia": {
+"meaningEn": "menopause",
+"exampleEn": "Menopause is being discussed here.",
+"usageEn": "“menopausia” is a feminine noun. Its definite article is “la”."
+},
+"es:la climatología": {
+"meaningEn": "climatology",
+"exampleEn": "The chapter deals with climatology.",
+"usageEn": "“climatología” is a feminine noun. Its plural is “las climatologías”."
+},
+"es:la fotocopiadora": {
+"meaningEn": "photocopier",
+"exampleEn": "We ran out of paper for the photocopier.",
+"usageEn": "“fotocopiadora” is a feminine noun. Its plural is “las fotocopiadoras”."
+},
+"es:la lanzadera": {
+"meaningEn": "shuttle",
+"exampleEn": "The text deals with the shuttle.",
+"usageEn": "“lanzadera” is a feminine noun. Its plural is “las lanzaderas”."
+},
+"es:el aminoácido": {
+"meaningEn": "amino acid",
+"exampleEn": "What is an amino acid?",
+"usageEn": "“aminoácido” is a masculine noun. Its plural is “los aminoácidos”."
+},
+"es:el tejo": {
+"meaningEn": "yew tree",
+"exampleEn": "The yew tree in the garden is very old.",
+"usageEn": "“El tejo” is the tree species. For the badger (the animal) “el tejón” is used."
+},
+"es:el eucalipto": {
+"meaningEn": "eucalyptus",
+"exampleEn": "Koala bears smell like eucalyptus.",
+"usageEn": "“eucalipto” is a masculine noun. Its plural is “los eucaliptos”."
+},
+"es:el apareamiento": {
+"meaningEn": "mating",
+"exampleEn": "During the mating season many animals give off strong scents.",
+"usageEn": "“apareamiento” is a masculine noun. Its plural is “los apareamientos”."
+},
+"es:la papelería": {
+"meaningEn": "stationery shop, stationery",
+"exampleEn": "The topic of the week is stationery.",
+"usageEn": "“papelería” is a feminine noun. Its plural is “las papelerías”."
+},
+"es:ahogarse": {
+"meaningEn": "to drown, to choke",
+"exampleEn": "The policeman saved the boy from drowning.",
+"usageEn": "“ahogarse” is a reflexive infinitive. The pronoun changes according to the subject."
+},
+"es:el espárrago": {
+"meaningEn": "asparagus",
+"exampleEn": "Tom eats asparagus but his brother doesn't.",
+"usageEn": "“espárrago” is a masculine noun. Its plural is “los espárragos”."
+},
+"es:electromagnético": {
+"meaningEn": "electromagnetic",
+"exampleEn": "We measured the electromagnetic field.",
+"usageEn": "“electromagnético” is the masculine singular form. The feminine singular form is “electromagnética”."
+},
+"es:la alquimista": {
+"meaningEn": "alchemist (female)",
+"exampleEn": "The alchemist is being discussed here.",
+"usageEn": "“alquimista” is a feminine noun. Its plural is “las alquimistas”."
+},
+"es:la aneurisma": {
+"meaningEn": "aneurysm",
+"exampleEn": "I looked up the word “aneurisma” in the dictionary.",
+"usageEn": "“El aneurisma” is a masculine noun. The plural is “los aneurismas”."
+},
+"es:la regadera": {
+"meaningEn": "watering can",
+"exampleEn": "The flowers don't look happy. I would like to water them. Is there a watering can?",
+"usageEn": "“regadera” is a feminine noun. Its plural is “las regaderas”."
+},
+"es:el albaricoque": {
+"meaningEn": "apricot",
+"exampleEn": "Have you ever swallowed an apricot stone?",
+"usageEn": "“albaricoque” is a masculine noun. Its plural is “los albaricoques”."
+},
+"es:el limonero": {
+"meaningEn": "lemon tree",
+"exampleEn": "This is a lemon tree.",
+"usageEn": "“limonero” is a masculine noun. Its plural is “los limoneros”."
+},
+"es:la quilla": {
+"meaningEn": "keel",
+"exampleEn": "The text deals with the keel.",
+"usageEn": "“quilla” is a feminine noun. Its plural is “las quillas”."
+},
+"es:la sardina": {
+"meaningEn": "sardine",
+"exampleEn": "This section describes the sardine.",
+"usageEn": "“sardina” is a feminine noun. Its plural is “las sardinas”."
+},
+"es:diferir": {
+"meaningEn": "to differ",
+"exampleEn": "The results may differ.",
+"usageEn": "“diferir” is the infinitive. It ends in “-ir”."
+},
+"es:el cubito": {
+"meaningEn": "ice cube",
+"exampleEn": "I put an ice cube down his shirt.",
+"usageEn": "“cubito” is a masculine noun. Its plural is “los cubitos”."
+},
+"es:la neurología": {
+"meaningEn": "neurology",
+"exampleEn": "The chapter deals with neurology.",
+"usageEn": "“neurología” is a feminine noun. Its plural is “las neurologías”."
+},
+"es:el saxofón": {
+"meaningEn": "saxophone",
+"exampleEn": "I can hear a saxophone playing somewhere.",
+"usageEn": "“saxofón” is a masculine noun. Its plural is “los saxofones”."
+},
+"es:degustar": {
+"meaningEn": "to taste, to sample",
+"exampleEn": "We can taste the local cheese.",
+"usageEn": "“degustar” is the infinitive. It ends in “-ar”."
+},
+"es:la cardiología": {
+"meaningEn": "cardiology",
+"exampleEn": "The central topic is cardiology.",
+"usageEn": "“cardiología” is a feminine noun. Its definite article is “la”."
+},
+"es:el retrovisor": {
+"meaningEn": "rear-view mirror",
+"exampleEn": "Red and blue lights were flashing in Tom's rear-view mirror.",
+"usageEn": "“retrovisor” is a masculine noun. Its plural is “los retrovisores”."
+},
+"es:el hámster": {
+"meaningEn": "hamster",
+"exampleEn": "Tom has a hamster.",
+"usageEn": "“hámster” is a masculine noun. Its definite article is “el”."
+},
+"es:la oncología": {
+"meaningEn": "oncology",
+"exampleEn": "Today we are talking about oncology.",
+"usageEn": "“oncología” is a feminine noun. Its definite article is “la”."
+},
+"es:sectario": {
+"meaningEn": "sectarian, partisan",
+"exampleEn": "He rejected the sectarian discourse.",
+"usageEn": "“sectario” is the masculine singular form. The feminine singular form is “sectaria”."
+},
+"es:el destornillador": {
+"meaningEn": "screwdriver",
+"exampleEn": "Careful, you could hurt yourself with a screwdriver.",
+"usageEn": "“destornillador” is a masculine noun. Its plural is “los destornilladores”."
+},
+"es:la tetera": {
+"meaningEn": "teapot, kettle",
+"exampleEn": "Bob filled the teapot with water.",
+"usageEn": "“tetera” is a feminine noun. Its plural is “las teteras”."
+},
+"es:impulsivo": {
+"meaningEn": "impulsive",
+"exampleEn": "Tom was impulsive.",
+"usageEn": "“impulsivo” is the masculine singular form. The feminine singular form is “impulsiva”."
+},
+"es:la albahaca": {
+"meaningEn": "basil",
+"exampleEn": "The article mentions basil.",
+"usageEn": "“albahaca” is a feminine noun. Its plural is “las albahacas”."
+},
+"es:saciar": {
+"meaningEn": "to satisfy, to quench",
+"exampleEn": "I drank water to quench my thirst.",
+"usageEn": "“saciar” is the infinitive. It ends in “-ar”."
+},
+"es:el cucharón": {
+"meaningEn": "ladle",
+"exampleEn": "Do you really eat using a ladle?",
+"usageEn": "“cucharón” is a masculine noun. Its plural is “los cucharones”."
+},
+"es:mascar": {
+"meaningEn": "to chew",
+"exampleEn": "Many Peruvians have the habit of chewing coca leaves.",
+"usageEn": "“mascar” is the infinitive. It ends in “-ar”."
+},
+"es:el genoma": {
+"meaningEn": "genome",
+"exampleEn": "The article mentions the genome.",
+"usageEn": "“genoma” is a masculine noun. Its plural is “los genomas”."
+},
+"es:la adivinación": {
+"meaningEn": "divination, fortune-telling",
+"exampleEn": "The topic of the week is divination.",
+"usageEn": "“adivinación” is a feminine noun. Its plural is “las adivinaciones”."
+},
+"es:el mulo": {
+"meaningEn": "mule",
+"exampleEn": "This mule cannot carry any more load.",
+"usageEn": "“mulo” is a masculine noun. Its plural is “los mulos”."
+},
+"es:simétrico": {
+"meaningEn": "symmetrical",
+"exampleEn": "It needs to be perfectly symmetrical.",
+"usageEn": "“simétrico” is the masculine singular form. The feminine singular form is “simétrica”."
+},
+"es:la psicoterapia": {
+"meaningEn": "psychotherapy",
+"exampleEn": "The article mentions psychotherapy.",
+"usageEn": "“psicoterapia” is a feminine noun. Its plural is “las psicoterapias”."
+},
+"es:la gaveta": {
+"meaningEn": "drawer",
+"exampleEn": "The handkerchiefs are in the drawer.",
+"usageEn": "“gaveta” is a feminine noun. Its plural is “las gavetas”."
+},
+"es:la abreviatura": {
+"meaningEn": "abbreviation",
+"exampleEn": "What is this an abbreviation of?",
+"usageEn": "“abreviatura” is a feminine noun. Its plural is “las abreviaturas”."
+},
+"es:el hummus": {
+"meaningEn": "hummus",
+"exampleEn": "This section describes hummus.",
+"usageEn": "“hummus” is a masculine noun. Its definite article is “el”."
+},
+"es:fraterno": {
+"meaningEn": "brotherly, fraternal",
+"exampleEn": "He gave him a brotherly hug.",
+"usageEn": "“fraterno” is the masculine singular form. The feminine singular form is “fraterna”."
+},
+"es:la miga": {
+"meaningEn": "crumb",
+"exampleEn": "The crumb is being discussed here.",
+"usageEn": "“miga” is a feminine noun. Its plural is “las migas”."
+},
+"es:el kiwi": {
+"meaningEn": "kiwi (fruit)",
+"exampleEn": "This section describes the kiwi.",
+"usageEn": "“kiwi” is a masculine noun. Its plural is “los kiwis”."
+},
+"es:la fotosíntesis": {
+"meaningEn": "photosynthesis",
+"exampleEn": "The text deals with photosynthesis.",
+"usageEn": "“fotosíntesis” is a feminine noun. Its definite article is “la”."
+},
+"es:brincar": {
+"meaningEn": "to jump, to hop",
+"exampleEn": "Sometimes you have to jump.",
+"usageEn": "“brincar” is the infinitive. It ends in “-ar”."
+},
+"es:el parachoques": {
+"meaningEn": "bumper",
+"exampleEn": "The text deals with the bumper.",
+"usageEn": "“parachoques” is a masculine noun. Its plural is “los parachoques”."
+},
+"es:anexar": {
+"meaningEn": "to attach, to append",
+"exampleEn": "You must attach a copy to the report.",
+"usageEn": "“anexar” is the infinitive. It ends in “-ar”."
+},
+"es:la serotonina": {
+"meaningEn": "serotonin",
+"exampleEn": "The article mentions serotonin.",
+"usageEn": "“serotonina” is a feminine noun. Its plural is “las serotoninas”."
+},
+"es:el membrillo": {
+"meaningEn": "quince",
+"exampleEn": "The text deals with the quince.",
+"usageEn": "“membrillo” is a masculine noun. Its plural is “los membrillos”."
+},
+"es:puntiagudo": {
+"meaningEn": "pointed, sharp-tipped",
+"exampleEn": "It has a pointed beak.",
+"usageEn": "“puntiagudo” is the masculine singular form. The feminine singular form is “puntiaguda”."
+},
+"es:la legua": {
+"meaningEn": "league (old unit of distance)",
+"exampleEn": "The text deals with the league.",
+"usageEn": "“legua” is a feminine noun. Its plural is “las leguas”."
+},
+"es:la nanotecnología": {
+"meaningEn": "nanotechnology",
+"exampleEn": "The chapter deals with nanotechnology.",
+"usageEn": "“nanotecnología” is a feminine noun. Its plural is “las nanotecnologías”."
+},
+"es:la ostra": {
+"meaningEn": "oyster",
+"exampleEn": "This section describes the oyster.",
+"usageEn": "“ostra” is a feminine noun. Its plural is “las ostras”."
+},
+"es:la bellota": {
+"meaningEn": "acorn",
+"exampleEn": "The text deals with the acorn.",
+"usageEn": "“bellota” is a feminine noun. Its plural is “las bellotas”."
+},
+"es:el acetato": {
+"meaningEn": "acetate",
+"exampleEn": "Do you know what benzyl acetate smells like?",
+"usageEn": "“acetato” is a masculine noun. Its plural is “los acetatos”."
+},
+"es:el estreñimiento": {
+"meaningEn": "constipation",
+"exampleEn": "The central topic is constipation.",
+"usageEn": "“estreñimiento” is a masculine noun. Its definite article is “el”."
+},
+"es:enjuiciar": {
+"meaningEn": "to judge; to put on trial",
+"exampleEn": "It is not for me to judge his conduct.",
+"usageEn": "“enjuiciar” is the infinitive. It ends in “-ar”."
+},
+"es:el harén": {
+"meaningEn": "harem",
+"exampleEn": "The harem is being discussed here.",
+"usageEn": "“harén” is a masculine noun. Its plural is “los harenes”."
+},
+"es:el quiste": {
+"meaningEn": "cyst",
+"exampleEn": "The cyst is being discussed here.",
+"usageEn": "“quiste” is a masculine noun. Its plural is “los quistes”."
+},
+"es:el almohadón": {
+"meaningEn": "cushion, large pillow",
+"exampleEn": "Shall I bring you a cushion?",
+"usageEn": "“almohadón” is a masculine noun. Its plural is “los almohadones”."
+},
+"es:la filantropía": {
+"meaningEn": "philanthropy",
+"exampleEn": "The topic of the week is philanthropy.",
+"usageEn": "“filantropía” is a feminine noun. Its definite article is “la”."
+},
+"es:el hangar": {
+"meaningEn": "hangar",
+"exampleEn": "The text deals with the hangar.",
+"usageEn": "“hangar” is a masculine noun. Its plural is “los hangares”."
+},
+"es:cansar": {
+"meaningEn": "to tire, to tire out",
+"exampleEn": "A long journey can tire anyone out.",
+"usageEn": "“cansar” is the infinitive. It ends in “-ar”."
+},
+"es:el bistec": {
+"meaningEn": "steak",
+"exampleEn": "I like my steak rare.",
+"usageEn": "“bistec” is a masculine noun. Its plural is “los bistecs”."
+},
+"es:el espantapájaros": {
+"meaningEn": "scarecrow",
+"exampleEn": "I can't scare the birds away. I'm not a scarecrow.",
+"usageEn": "“espantapájaros” is a masculine noun. Its plural is “los espantapájaros”."
+},
+"es:el asbesto": {
+"meaningEn": "asbestos",
+"exampleEn": "This section describes asbestos.",
+"usageEn": "“asbesto” is a masculine noun. Its plural is “los asbestos”."
+},
+"es:el cromosoma": {
+"meaningEn": "chromosome",
+"exampleEn": "The chromosome is being discussed here.",
+"usageEn": "“cromosoma” is a masculine noun. Its plural is “los cromosomas”."
+},
+"es:la peca": {
+"meaningEn": "freckle",
+"exampleEn": "The text deals with the freckle.",
+"usageEn": "“peca” is a feminine noun. Its plural is “las pecas”."
+},
+"es:el participio": {
+"meaningEn": "participle",
+"exampleEn": "The article mentions the participle.",
+"usageEn": "“participio” is a masculine noun. Its plural is “los participios”."
+},
+"es:el molinero": {
+"meaningEn": "miller",
+"exampleEn": "The text deals with the miller.",
+"usageEn": "“molinero” is a masculine noun. Its plural is “los molineros”."
+},
+"es:el gladiador": {
+"meaningEn": "gladiator",
+"exampleEn": "The text deals with the gladiator.",
+"usageEn": "“gladiador” is a masculine noun. Its plural is “los gladiadores”."
+},
+"es:la fermentación": {
+"meaningEn": "fermentation",
+"exampleEn": "The central topic is fermentation.",
+"usageEn": "“fermentación” is a feminine noun. Its plural is “las fermentaciones”."
+},
+"es:artero": {
+"meaningEn": "cunning, crafty",
+"exampleEn": "Tom was cunning.",
+"usageEn": "“artero” is the masculine singular form. The feminine singular form is “artera”."
+},
+"es:el yunque": {
+"meaningEn": "anvil",
+"exampleEn": "This section describes the anvil.",
+"usageEn": "“yunque” is a masculine noun. Its plural is “los yunques”."
+},
+"es:percatarse": {
+"meaningEn": "to notice, to realise",
+"exampleEn": "It is not always easy to notice.",
+"usageEn": "“percatarse” is a reflexive infinitive. The pronoun changes according to the subject."
+},
+"es:el kilogramo": {
+"meaningEn": "kilogram",
+"exampleEn": "The article mentions the kilogram.",
+"usageEn": "“kilogramo” is a masculine noun. Its plural is “los kilogramos”."
+},
+"es:la tuna": {
+"meaningEn": "prickly pear",
+"exampleEn": "The prickly pear is a cactus fruit.",
+"usageEn": "“tuna” is a feminine noun. Its plural is “las tunas”."
+},
+"es:la epistemología": {
+"meaningEn": "epistemology",
+"exampleEn": "The chapter deals with epistemology.",
+"usageEn": "“epistemología” is a feminine noun. Its plural is “las epistemologías”."
+},
+"es:la tomografía": {
+"meaningEn": "tomography, CT scan",
+"exampleEn": "Today we are talking about tomography.",
+"usageEn": "“tomografía” is a feminine noun. Its plural is “las tomografías”."
+},
+"es:la garrapata": {
+"meaningEn": "tick",
+"exampleEn": "The article mentions the tick.",
+"usageEn": "“garrapata” is a feminine noun. Its plural is “las garrapatas”."
+},
+"es:apresurarse": {
+"meaningEn": "to hurry, to rush",
+"exampleEn": "It is not always easy to hurry.",
+"usageEn": "“apresurarse” is a reflexive infinitive. The pronoun changes according to the subject."
+},
+"es:insomne": {
+"meaningEn": "sleepless, suffering from insomnia",
+"exampleEn": "The sleepless traveller turned on the light.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “insomne” in the example."
+},
+"es:el plutonio": {
+"meaningEn": "plutonium",
+"exampleEn": "Plutonium has a metallic taste.",
+"usageEn": "“plutonio” is a masculine noun. Its definite article is “el”."
+},
+"es:el delantal": {
+"meaningEn": "apron",
+"exampleEn": "The text deals with the apron.",
+"usageEn": "“delantal” is a masculine noun. Its plural is “los delantales”."
+},
+"es:pueril": {
+"meaningEn": "childish, puerile",
+"exampleEn": "His argument seemed childish to me.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “pueril” in the example."
+},
+"es:el ternero": {
+"meaningEn": "calf",
+"exampleEn": "Tom branded the calf.",
+"usageEn": "“ternero” is a masculine noun. Its plural is “los terneros”."
+},
+"es:prorrogar": {
+"meaningEn": "to extend (a deadline or contract)",
+"exampleEn": "We are going to extend the contract.",
+"usageEn": "“prorrogar” is the infinitive. It ends in “-ar”."
+},
+"es:el corsé": {
+"meaningEn": "corset",
+"exampleEn": "The corset is being discussed here.",
+"usageEn": "“corsé” is a masculine noun. Its plural is “los corsés”."
+},
+"es:el estribillo": {
+"meaningEn": "chorus, refrain",
+"exampleEn": "The text deals with the chorus.",
+"usageEn": "“estribillo” is a masculine noun. Its plural is “los estribillos”."
+},
+"es:el calefactor": {
+"meaningEn": "heater",
+"exampleEn": "Our electric heater doesn't work well.",
+"usageEn": "“calefactor” is a masculine noun. Its plural is “los calefactores”."
+},
+"es:el semental": {
+"meaningEn": "stallion, stud",
+"exampleEn": "The text deals with the stallion.",
+"usageEn": "“semental” is a masculine noun. Its plural is “los sementales”."
+},
+"es:inalcanzable": {
+"meaningEn": "unattainable, out of reach",
+"exampleEn": "The goal seemed unattainable.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “inalcanzable” in the example."
+},
+"es:astronómico": {
+"meaningEn": "astronomical",
+"exampleEn": "We visited an astronomical observatory.",
+"usageEn": "“astronómico” is the masculine singular form. The feminine singular form is “astronómica”."
+},
+"es:el rinoceronte": {
+"meaningEn": "rhinoceros",
+"exampleEn": "The article mentions the rhinoceros.",
+"usageEn": "“rinoceronte” is a masculine noun. Its plural is “los rinocerontes”."
+},
+"es:expedir": {
+"meaningEn": "to issue, to draw up",
+"exampleEn": "The office can issue a certificate.",
+"usageEn": "“expedir” is the infinitive. It ends in “-ir”."
+},
+"es:legible": {
+"meaningEn": "legible, readable",
+"exampleEn": "The text is still legible.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “legible” in the example."
+},
+"es:melancólico": {
+"meaningEn": "melancholy, wistful",
+"exampleEn": "The waltz sounds melancholy.",
+"usageEn": "“melancólico” is the masculine singular form. The feminine singular form is “melancólica”."
+},
+"es:la guirnalda": {
+"meaningEn": "garland, wreath",
+"exampleEn": "The article mentions the garland.",
+"usageEn": "“guirnalda” is a feminine noun. Its plural is “las guirnaldas”."
+},
+"es:el anticristo": {
+"meaningEn": "Antichrist",
+"exampleEn": "This section describes the Antichrist.",
+"usageEn": "“anticristo” is a masculine noun. Its plural is “los anticristos”."
+},
+"es:la aorta": {
+"meaningEn": "aorta",
+"exampleEn": "The text deals with the aorta.",
+"usageEn": "“aorta” is a feminine noun. Its plural is “las aortas”."
+},
+"es:bromista": {
+"meaningEn": "joker, fond of joking",
+"exampleEn": "My uncle is a big joker.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “bromista” in the example."
+},
+"es:el alpinismo": {
+"meaningEn": "mountaineering",
+"exampleEn": "I am interested in mountaineering.",
+"usageEn": "“alpinismo” is a masculine noun. Its plural is “los alpinismos”."
+},
+"es:la podredumbre": {
+"meaningEn": "rot, decay",
+"exampleEn": "Rot is being discussed here.",
+"usageEn": "“podredumbre” is a feminine noun. Its plural is “las podredumbres”."
+},
+"es:la jeringa": {
+"meaningEn": "syringe",
+"exampleEn": "The syringe is being discussed here.",
+"usageEn": "“jeringa” is a feminine noun. Its plural is “las jeringas”."
+},
+"es:el tilo": {
+"meaningEn": "linden tree, lime tree",
+"exampleEn": "The text deals with the linden tree.",
+"usageEn": "“tilo” is a masculine noun. Its plural is “los tilos”."
+},
+"es:clarificar": {
+"meaningEn": "to clarify",
+"exampleEn": "We want to clarify the situation.",
+"usageEn": "“clarificar la situación” means to make the situation clear."
+},
+"es:la excomunión": {
+"meaningEn": "excommunication",
+"exampleEn": "The text deals with excommunication.",
+"usageEn": "“excomunión” is a feminine noun. Its plural is “las excomuniones”."
+},
+"es:el sarcófago": {
+"meaningEn": "sarcophagus",
+"exampleEn": "There was a lot of gold inside the sarcophagus.",
+"usageEn": "“sarcófago” is a masculine noun. Its plural is “los sarcófagos”."
+},
+"es:la gravitación": {
+"meaningEn": "gravitation, gravity",
+"exampleEn": "The central topic is gravitation.",
+"usageEn": "“gravitación” is a feminine noun. Its definite article is “la”."
+},
+"es:el calabacín": {
+"meaningEn": "courgette, zucchini",
+"exampleEn": "Do you like courgette?",
+"usageEn": "“calabacín” is a masculine noun. Its plural is “los calabacines”."
+},
+"es:la fregona": {
+"meaningEn": "mop",
+"exampleEn": "This section describes the mop.",
+"usageEn": "“fregona” is a feminine noun. Its plural is “las fregonas”."
+},
+"es:el hidrocarburo": {
+"meaningEn": "hydrocarbon",
+"exampleEn": "Hexane is a hydrocarbon.",
+"usageEn": "“hidrocarburo” is a masculine noun. Its plural is “los hidrocarburos”."
+},
+"es:la golondrina": {
+"meaningEn": "swallow (bird)",
+"exampleEn": "The article mentions the swallow.",
+"usageEn": "“golondrina” is a feminine noun. Its plural is “las golondrinas”."
+},
+"es:fortuito": {
+"meaningEn": "chance, accidental",
+"exampleEn": "It was a chance meeting.",
+"usageEn": "“fortuito” is the masculine singular form. The feminine singular form is “fortuita”."
+},
+"es:la alcachofa": {
+"meaningEn": "artichoke",
+"exampleEn": "Tomás says he has never eaten an artichoke.",
+"usageEn": "“alcachofa” is a feminine noun. Its plural is “las alcachofas”."
+},
+"es:el tentempié": {
+"meaningEn": "snack",
+"exampleEn": "You can't be hungry. You had a snack a few minutes ago.",
+"usageEn": "“tentempié” is a masculine noun. Its plural is “los tentempiés”."
+},
+"es:intercontinental": {
+"meaningEn": "intercontinental",
+"exampleEn": "We took an intercontinental flight.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “intercontinental” in the example."
+},
+"es:la codorniz": {
+"meaningEn": "quail",
+"exampleEn": "I prefer quail eggs.",
+"usageEn": "“codorniz” is a feminine noun. Its plural is “las codornices”."
+},
+"es:embellecer": {
+"meaningEn": "to beautify, to make beautiful",
+"exampleEn": "They planted trees to beautify the square.",
+"usageEn": "“embellecer” is the infinitive. It ends in “-er”."
+},
+"es:holgazán": {
+"meaningEn": "lazy, idle",
+"exampleEn": "He is a lazy student.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “holgazán” in the example."
+},
+"es:rescindir": {
+"meaningEn": "to terminate, to rescind (a contract)",
+"exampleEn": "They decided to terminate the contract.",
+"usageEn": "“rescindir” is the infinitive. It ends in “-ir”."
+},
+"es:el abecedario": {
+"meaningEn": "alphabet",
+"exampleEn": "Can I change the English alphabet?",
+"usageEn": "“abecedario” is a masculine noun. Its plural is “los abecedarios”."
+},
+"es:anatómico": {
+"meaningEn": "anatomical",
+"exampleEn": "The museum is exhibiting an anatomical model.",
+"usageEn": "“anatómico” is the masculine singular form. The feminine singular form is “anatómica”."
+},
+"es:la frambuesa": {
+"meaningEn": "raspberry",
+"exampleEn": "Toast with raspberry jam is my favourite breakfast.",
+"usageEn": "“frambuesa” is a feminine noun. Its plural is “las frambuesas”."
+},
+"es:el cilantro": {
+"meaningEn": "coriander, cilantro",
+"exampleEn": "This section describes coriander.",
+"usageEn": "“cilantro” is a masculine noun. Its plural is “los cilantros”."
+},
+"es:tiroides": {
+"meaningEn": "thyroid",
+"exampleEn": "We studied the thyroid gland.",
+"usageEn": "Used as “la tiroides” or “la glándula tiroides”."
+},
+"es:el tomillo": {
+"meaningEn": "thyme",
+"exampleEn": "Thyme is being discussed here.",
+"usageEn": "“tomillo” is a masculine noun. Its plural is “los tomillos”."
+},
+"es:arar": {
+"meaningEn": "to plough",
+"exampleEn": "It is time to plough the field.",
+"usageEn": "“arar” is the infinitive. It ends in “-ar”."
+},
+"es:el embudo": {
+"meaningEn": "funnel",
+"exampleEn": "The text deals with the funnel.",
+"usageEn": "“embudo” is a masculine noun. Its plural is “los embudos”."
+},
+"es:la alpinista": {
+"meaningEn": "mountaineer (female), climber",
+"exampleEn": "She is a doctor as well as a mountaineer.",
+"usageEn": "“alpinista” is a feminine noun. Its plural is “las alpinistas”."
+},
+"es:el boro": {
+"meaningEn": "boron",
+"exampleEn": "The article mentions boron.",
+"usageEn": "“boro” is a masculine noun. Its definite article is “el”."
+},
+"es:beige": {
+"meaningEn": "beige",
+"exampleEn": "I bought a beige coat.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “beige” in the example."
+},
+"es:la morsa": {
+"meaningEn": "walrus",
+"exampleEn": "The article mentions the walrus.",
+"usageEn": "“morsa” is a feminine noun. Its plural is “las morsas”."
+},
+"es:el holograma": {
+"meaningEn": "hologram",
+"exampleEn": "The article mentions the hologram.",
+"usageEn": "“holograma” is a masculine noun. Its plural is “los hologramas”."
+},
+"es:la clonación": {
+"meaningEn": "cloning",
+"exampleEn": "Cloning is a controversial method of reproducing organisms.",
+"usageEn": "“clonación” is a feminine noun. Its plural is “las clonaciones”."
+},
+"es:la termodinámica": {
+"meaningEn": "thermodynamics",
+"exampleEn": "This section describes thermodynamics.",
+"usageEn": "“termodinámica” is a feminine noun. Its definite article is “la”."
+},
+"es:la mercadotecnia": {
+"meaningEn": "marketing",
+"exampleEn": "This section describes marketing.",
+"usageEn": "“mercadotecnia” is a feminine noun. Its plural is “las mercadotecnias”."
+},
+"es:el esmoquin": {
+"meaningEn": "dinner jacket, tuxedo",
+"exampleEn": "I have never worn a tuxedo.",
+"usageEn": "“esmoquin” is a masculine noun. Its plural is “los esmóquines”."
+},
+"es:la medallista": {
+"meaningEn": "medallist (female), medal winner",
+"exampleEn": "This section describes the medallist.",
+"usageEn": "“medallista” is a feminine noun. Its plural is “las medallistas”."
+},
+"es:el fieltro": {
+"meaningEn": "felt (fabric)",
+"exampleEn": "The hat is made of felt.",
+"usageEn": "“fieltro” is a masculine noun. Its plural is “los fieltros”."
+},
+"es:la añoranza": {
+"meaningEn": "longing, yearning, nostalgia",
+"exampleEn": "The article mentions longing.",
+"usageEn": "“añoranza” is a feminine noun. Its plural is “las añoranzas”."
+},
+"es:la lavanda": {
+"meaningEn": "lavender",
+"exampleEn": "Lavender is being discussed here.",
+"usageEn": "“lavanda” is a feminine noun. Its plural is “las lavandas”."
+},
+"es:la ingle": {
+"meaningEn": "groin",
+"exampleEn": "The text deals with the groin.",
+"usageEn": "“ingle” is a feminine noun. Its plural is “las ingles”."
+},
+"es:el bandolero": {
+"meaningEn": "bandit, highwayman",
+"exampleEn": "The article mentions the bandit.",
+"usageEn": "“bandolero” is a masculine noun. Its plural is “los bandoleros”."
+},
+"es:la brasa": {
+"meaningEn": "ember, glowing coal",
+"exampleEn": "The article mentions the ember.",
+"usageEn": "“brasa” is a feminine noun. Its plural is “las brasas”."
+},
+"es:el almíbar": {
+"meaningEn": "syrup (sugar syrup)",
+"exampleEn": "The text deals with the syrup.",
+"usageEn": "“almíbar” is a masculine noun. Its plural is “los almíbares”."
+},
+"es:la comadreja": {
+"meaningEn": "weasel",
+"exampleEn": "The weasel is recognised by its bad smell.",
+"usageEn": "“comadreja” is a feminine noun. Its plural is “las comadrejas”."
+},
+"es:el panqueque": {
+"meaningEn": "pancake",
+"exampleEn": "This section describes the pancake.",
+"usageEn": "“panqueque” is a masculine noun. Its plural is “los panqueques”."
+},
+"es:la radiología": {
+"meaningEn": "radiology",
+"exampleEn": "Today we are talking about radiology.",
+"usageEn": "“radiología” is a feminine noun. Its definite article is “la”."
+},
+"es:el crucigrama": {
+"meaningEn": "crossword puzzle",
+"exampleEn": "He solved the crossword easily.",
+"usageEn": "“crucigrama” is a masculine noun. Its plural is “los crucigramas”."
+},
+"es:el pigmento": {
+"meaningEn": "pigment",
+"exampleEn": "The text deals with the pigment.",
+"usageEn": "“pigmento” is a masculine noun. Its plural is “los pigmentos”."
+},
+"es:la telepatía": {
+"meaningEn": "telepathy",
+"exampleEn": "The topic of the week is telepathy.",
+"usageEn": "“telepatía” is a feminine noun. Its plural is “las telepatías”."
+},
+"es:la catarata": {
+"meaningEn": "cataract; waterfall",
+"exampleEn": "The article mentions the cataract.",
+"usageEn": "“catarata” is a feminine noun. Its plural is “las cataratas”."
+},
+"es:silbar": {
+"meaningEn": "to whistle",
+"exampleEn": "Please stop whistling.",
+"usageEn": "“silbar” is the infinitive. It ends in “-ar”."
+},
+"es:la camarilla": {
+"meaningEn": "clique, coterie",
+"exampleEn": "The clique is being discussed here.",
+"usageEn": "“camarilla” is a feminine noun. Its plural is “las camarillas”."
+},
+"es:la pseudociencia": {
+"meaningEn": "pseudoscience",
+"exampleEn": "Today we are talking about pseudoscience.",
+"usageEn": "“pseudociencia” is a feminine noun. Its plural is “las pseudociencias”."
+},
+"es:el violonchelo": {
+"meaningEn": "cello",
+"exampleEn": "He plays the cello exceptionally well.",
+"usageEn": "“violonchelo” is a masculine noun. Its plural is “los violonchelos”."
+},
+"es:la cizaña": {
+"meaningEn": "darnel, weeds; discord",
+"exampleEn": "Darnel is being discussed here.",
+"usageEn": "“cizaña” is a feminine noun. Its plural is “las cizañas”."
+},
+"es:el comino": {
+"meaningEn": "cumin",
+"exampleEn": "The article mentions cumin.",
+"usageEn": "“comino” is a masculine noun. Its plural is “los cominos”."
+},
+"es:el arete": {
+"meaningEn": "earring",
+"exampleEn": "I lost my earring.",
+"usageEn": "“arete” is a masculine noun. Its plural is “los aretes”."
+},
+"es:impasible": {
+"meaningEn": "impassive, unmoved",
+"exampleEn": "He remained impassive in front of the cameras.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “impasible” in the example."
+},
+"es:enigmático": {
+"meaningEn": "enigmatic, mysterious",
+"exampleEn": "The ending is enigmatic.",
+"usageEn": "“enigmático” is the masculine singular form. The feminine singular form is “enigmática”."
+},
+"es:el poni": {
+"meaningEn": "pony",
+"exampleEn": "Sofía had her own pony. Her father had given it to her.",
+"usageEn": "“poni” is a masculine noun. Its plural is “los ponis”."
+},
+"es:el tótem": {
+"meaningEn": "totem",
+"exampleEn": "The article mentions the totem.",
+"usageEn": "“tótem” is a masculine noun. Its plural is “los tótems”."
+},
+"es:la alquimia": {
+"meaningEn": "alchemy",
+"exampleEn": "Alchemy is being discussed here.",
+"usageEn": "“alquimia” is a feminine noun. Its plural is “las alquimias”."
+},
+"es:la laringe": {
+"meaningEn": "larynx",
+"exampleEn": "The text deals with the larynx.",
+"usageEn": "“laringe” is a feminine noun. Its plural is “las laringes”."
+},
+"es:el calambre": {
+"meaningEn": "cramp",
+"exampleEn": "I got a cramp in my leg while I was swimming.",
+"usageEn": "“calambre” is a masculine noun. Its plural is “los calambres”."
+},
+"es:caracterizar": {
+"meaningEn": "to characterise, to describe",
+"exampleEn": "How can we characterise his style?",
+"usageEn": "“caracterizar” is the infinitive. It ends in “-ar”."
+},
+"es:la adultez": {
+"meaningEn": "adulthood",
+"exampleEn": "Today we are talking about adulthood.",
+"usageEn": "“adultez” is a feminine noun. Its plural is “las adulteces”."
+},
+"es:la guantera": {
+"meaningEn": "glove compartment",
+"exampleEn": "Tom folded the map and put it back in the glove compartment.",
+"usageEn": "“guantera” is a feminine noun. Its plural is “las guanteras”."
+},
+"es:alucinar": {
+"meaningEn": "to be amazed, to be astonished",
+"exampleEn": "You're going to be amazed by the views.",
+"usageEn": "“alucinar” is the infinitive. It ends in “-ar”."
+},
+"es:la hebilla": {
+"meaningEn": "buckle, clasp",
+"exampleEn": "This section describes the buckle.",
+"usageEn": "“hebilla” is a feminine noun. Its plural is “las hebillas”."
+},
+"es:el espagueti": {
+"meaningEn": "spaghetti",
+"exampleEn": "Tom likes spaghetti.",
+"usageEn": "“espagueti” is a masculine noun. Its plural is “los espaguetis”."
+},
+"es:el denominador": {
+"meaningEn": "denominator",
+"exampleEn": "The denominator is being discussed here.",
+"usageEn": "“denominador” is a masculine noun. Its plural is “los denominadores”."
+},
+"es:el adhesivo": {
+"meaningEn": "adhesive, glue",
+"exampleEn": "The adhesive is being discussed here.",
+"usageEn": "“adhesivo” is a masculine noun. Its plural is “los adhesivos”."
+},
+"es:el bloguero": {
+"meaningEn": "blogger",
+"exampleEn": "The blogger is being discussed here.",
+"usageEn": "“bloguero” is a masculine noun. Its plural is “los blogueros”."
+},
+"es:el idilio": {
+"meaningEn": "idyll, romance",
+"exampleEn": "The idyll is being discussed here.",
+"usageEn": "“idilio” is a masculine noun. Its plural is “los idilios”."
+},
+"es:el cucurucho": {
+"meaningEn": "cone (ice-cream cone)",
+"exampleEn": "Jane wanted an ice cream in a cone.",
+"usageEn": "“cucurucho” is a masculine noun. Its plural is “los cucuruchos”."
+},
+"es:la sustentación": {
+"meaningEn": "lift (aerodynamic force)",
+"exampleEn": "The central topic is lift.",
+"usageEn": "“sustentación” is a feminine noun. Its plural is “las sustentaciones”."
+},
+"es:el almizcle": {
+"meaningEn": "musk",
+"exampleEn": "Musk is one of the best smells.",
+"usageEn": "“almizcle” is a masculine noun. Its plural is “los almizcles”."
+},
+"es:el divisor": {
+"meaningEn": "divisor",
+"exampleEn": "The divisor is being discussed here.",
+"usageEn": "“divisor” is a masculine noun. Its plural is “los divisores”."
+},
+"es:el eunuco": {
+"meaningEn": "eunuch",
+"exampleEn": "This section describes the eunuch.",
+"usageEn": "“eunuco” is a masculine noun. Its plural is “los eunucos”."
+},
+"es:la gangrena": {
+"meaningEn": "gangrene",
+"exampleEn": "Gangrene is being discussed here.",
+"usageEn": "“gangrena” is a feminine noun. Its plural is “las gangrenas”."
+},
+"es:el zafiro": {
+"meaningEn": "sapphire",
+"exampleEn": "This section describes the sapphire.",
+"usageEn": "“zafiro” is a masculine noun. Its plural is “los zafiros”."
+},
+"es:el limpiaparabrisas": {
+"meaningEn": "windscreen wiper",
+"exampleEn": "This section describes the windscreen wiper.",
+"usageEn": "“limpiaparabrisas” is a masculine noun. Its plural is “los limpiaparabrisas”."
+},
+"es:el sionismo": {
+"meaningEn": "Zionism",
+"exampleEn": "Today we are talking about Zionism.",
+"usageEn": "“sionismo” is a masculine noun. Its plural is “los sionismos”."
+},
+"es:el óvalo": {
+"meaningEn": "oval",
+"exampleEn": "The oval is being discussed here.",
+"usageEn": "“óvalo” is a masculine noun. Its plural is “los óvalos”."
+},
+"es:acentuar": {
+"meaningEn": "to stress, to emphasise (a syllable); to accentuate",
+"exampleEn": "You have to stress the last syllable.",
+"usageEn": "“acentuar” is the infinitive. It ends in “-ar”."
+},
+"es:el tubérculo": {
+"meaningEn": "tuber",
+"exampleEn": "The tuber is being discussed here.",
+"usageEn": "“tubérculo” is a masculine noun. Its plural is “los tubérculos”."
+},
+"es:asimétrico": {
+"meaningEn": "asymmetrical",
+"exampleEn": "The universe is asymmetrical.",
+"usageEn": "“asimétrico” is the masculine singular form. The feminine singular form is “asimétrica”."
+},
+"es:la déspota": {
+"meaningEn": "despot, tyrant (female)",
+"exampleEn": "The article mentions the despot.",
+"usageEn": "“déspota” is a feminine noun. Its plural is “las déspotas”."
+},
+"es:el radiador": {
+"meaningEn": "radiator",
+"exampleEn": "The text deals with the radiator.",
+"usageEn": "“radiador” is a masculine noun. Its plural is “los radiadores”."
+},
+"es:reticente": {
+"meaningEn": "reluctant, hesitant",
+"exampleEn": "He seemed reluctant to take part.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “reticente” in the example."
+},
+"es:el anís": {
+"meaningEn": "aniseed",
+"exampleEn": "The text deals with aniseed.",
+"usageEn": "“anís” is a masculine noun. Its definite article is “el”."
+},
+"es:el escabeche": {
+"meaningEn": "pickling marinade, escabeche (sauce)",
+"exampleEn": "The article mentions the escabeche.",
+"usageEn": "“escabeche” is a masculine noun. Its plural is “los escabeches”."
+},
+"es:acaudalado": {
+"meaningEn": "wealthy, well-off",
+"exampleEn": "The merchant was wealthy.",
+"usageEn": "“acaudalado” is the masculine singular form. The feminine singular form is “acaudalada”."
+},
+"es:la exclamación": {
+"meaningEn": "exclamation",
+"exampleEn": "This sentence ends with an exclamation mark!",
+"usageEn": "“exclamación” is a feminine noun. Its plural is “las exclamaciones”."
+},
+"es:la perplejidad": {
+"meaningEn": "perplexity, bewilderment",
+"exampleEn": "The central topic is perplexity.",
+"usageEn": "“perplejidad” is a feminine noun. Its plural is “las perplejidades”."
+},
+"es:el pitido": {
+"meaningEn": "beep, whistle, pip",
+"exampleEn": "The article mentions the beep.",
+"usageEn": "“pitido” is a masculine noun. Its plural is “los pitidos”."
+},
+"es:el ladrido": {
+"meaningEn": "bark",
+"exampleEn": "The bark of the hyena sounds like laughter.",
+"usageEn": "“ladrido” is a masculine noun. Its plural is “los ladridos”."
+},
+"es:el faisán": {
+"meaningEn": "pheasant",
+"exampleEn": "That is a pheasant.",
+"usageEn": "“faisán” is a masculine noun. Its plural is “los faisanes”."
+},
+"es:la raqueta": {
+"meaningEn": "racket",
+"exampleEn": "Excuse me, but that is my racket.",
+"usageEn": "“raqueta” is a feminine noun. Its plural is “las raquetas”."
+},
+"es:incandescente": {
+"meaningEn": "incandescent, white-hot",
+"exampleEn": "The metal was white-hot.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “incandescente” in the example."
+},
+"es:el ultrasonido": {
+"meaningEn": "ultrasound",
+"exampleEn": "Ultrasound is being discussed here.",
+"usageEn": "“ultrasonido” is a masculine noun. Its plural is “los ultrasonidos”."
+},
+"es:el cítrico": {
+"meaningEn": "citrus fruit",
+"exampleEn": "The text deals with the citrus fruit.",
+"usageEn": "“cítrico” is a masculine noun. Its plural is “los cítricos”."
+},
+"es:el samurái": {
+"meaningEn": "samurai",
+"exampleEn": "The samurai is being discussed here.",
+"usageEn": "“samurái” is a masculine noun. Its plural is “los samuráis”."
+},
+"es:la oscilación": {
+"meaningEn": "oscillation",
+"exampleEn": "The central topic is oscillation.",
+"usageEn": "“oscilación” is a feminine noun. Its plural is “las oscilaciones”."
+},
+"es:nostálgico": {
+"meaningEn": "nostalgic, longing for the past",
+"exampleEn": "I feel nostalgic today.",
+"usageEn": "“nostálgico” is the masculine singular form. The feminine singular form is “nostálgica”."
+},
+"es:atmosférico": {
+"meaningEn": "atmospheric, relating to the atmosphere",
+"exampleEn": "We are studying an atmospheric phenomenon.",
+"usageEn": "“atmosférico” is the masculine singular form. The feminine singular form is “atmosférica”."
+},
+"es:el conspirador": {
+"meaningEn": "conspirator",
+"exampleEn": "The text deals with the conspirator.",
+"usageEn": "“conspirador” is a masculine noun. Its plural is “los conspiradores”."
+},
+"es:ocioso": {
+"meaningEn": "idle, unused",
+"exampleEn": "The workshop remains idle.",
+"usageEn": "“ocioso” is the masculine singular form. The feminine singular form is “ociosa”."
+},
+"es:el expolio": {
+"meaningEn": "plunder, pillage",
+"exampleEn": "The text deals with the plunder.",
+"usageEn": "“expolio” is a masculine noun. Its plural is “los expolios”."
+},
+"es:el visir": {
+"meaningEn": "vizier",
+"exampleEn": "The article mentions the vizier.",
+"usageEn": "“visir” is a masculine noun. Its plural is “los visires”."
+},
+"es:inservible": {
+"meaningEn": "useless, unusable",
+"exampleEn": "The engine became unusable.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “inservible” in the example."
+},
+"es:multitudinario": {
+"meaningEn": "attended by many people, massive",
+"exampleEn": "It was a massive concert.",
+"usageEn": "“multitudinario” is the masculine singular form. The feminine singular form is “multitudinaria”."
+},
+"es:magnánimo": {
+"meaningEn": "magnanimous, generous-spirited",
+"exampleEn": "He was magnanimous towards his rival.",
+"usageEn": "“magnánimo” is the masculine singular form. The feminine singular form is “magnánima”."
+},
+"es:el tiesto": {
+"meaningEn": "flowerpot, plant pot",
+"exampleEn": "The text deals with the flowerpot.",
+"usageEn": "“tiesto” is a masculine noun. Its plural is “los tiestos”."
+},
+"es:gruñón": {
+"meaningEn": "grumpy, grouchy",
+"exampleEn": "The character seems grumpy.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “gruñón” in the example."
+},
+"es:el trípode": {
+"meaningEn": "tripod",
+"exampleEn": "Tom bought a camera and a tripod.",
+"usageEn": "“trípode” is a masculine noun. Its plural is “los trípodes”."
+},
+"es:la traviesa": {
+"meaningEn": "sleeper (railway), crosspiece",
+"exampleEn": "This section describes the sleeper.",
+"usageEn": "“traviesa” is a feminine noun. Its plural is “las traviesas”."
+},
+"es:arenoso": {
+"meaningEn": "sandy",
+"exampleEn": "The soil is sandy.",
+"usageEn": "“arenoso” is the masculine singular form. The feminine singular form is “arenosa”."
+},
+"es:el miocardio": {
+"meaningEn": "myocardium, heart muscle",
+"exampleEn": "The article mentions the myocardium.",
+"usageEn": "“miocardio” is a masculine noun. Its plural is “los miocardios”."
+},
+"es:caníbal": {
+"meaningEn": "cannibal, cannibalistic",
+"exampleEn": "Save a human being. Eat a cannibal.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “caníbal” in the example."
+},
+"es:el morral": {
+"meaningEn": "backpack, knapsack",
+"exampleEn": "The article mentions the backpack.",
+"usageEn": "“morral” is a masculine noun. Its plural is “los morrales”."
+},
+"es:la metalurgia": {
+"meaningEn": "metallurgy",
+"exampleEn": "Metallurgy is being discussed here.",
+"usageEn": "“metalurgia” is a feminine noun. Its plural is “las metalurgias”."
+},
+"es:el flúor": {
+"meaningEn": "fluorine, fluoride",
+"exampleEn": "This section describes fluorine.",
+"usageEn": "“flúor” is a masculine noun. Its definite article is “el”."
+},
+"es:biográfico": {
+"meaningEn": "biographical",
+"exampleEn": "I read a biographical essay.",
+"usageEn": "“biográfico” is the masculine singular form. The feminine singular form is “biográfica”."
+},
+"es:la correlación": {
+"meaningEn": "correlation",
+"exampleEn": "Today we are talking about correlation.",
+"usageEn": "“correlación” is a feminine noun. Its plural is “las correlaciones”."
+},
+"es:la bisagra": {
+"meaningEn": "hinge",
+"exampleEn": "The hinge is being discussed here.",
+"usageEn": "“bisagra” is a feminine noun. Its plural is “las bisagras”."
+},
+"es:sinuoso": {
+"meaningEn": "winding, sinuous",
+"exampleEn": "We followed a winding road.",
+"usageEn": "“sinuoso” is the masculine singular form. The feminine singular form is “sinuosa”."
+},
+"es:el alquitrán": {
+"meaningEn": "tar",
+"exampleEn": "This section describes tar.",
+"usageEn": "“alquitrán” is a masculine noun. Its plural is “los alquitranes”."
+},
+"es:desechable": {
+"meaningEn": "disposable",
+"exampleEn": "It is a disposable cup.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “desechable” in the example."
+},
+"es:la golosina": {
+"meaningEn": "sweet, confection, treat",
+"exampleEn": "This section describes the sweet.",
+"usageEn": "“golosina” is a feminine noun. Its plural is “las golosinas”."
+},
+"es:la probidad": {
+"meaningEn": "probity, integrity",
+"exampleEn": "Today we are talking about probity.",
+"usageEn": "“probidad” is a feminine noun. Its plural is “las probidades”."
+},
+"es:el rábano": {
+"meaningEn": "radish",
+"exampleEn": "The radish is being discussed here.",
+"usageEn": "“rábano” is a masculine noun. Its plural is “los rábanos”."
+},
+"es:la grulla": {
+"meaningEn": "crane (bird)",
+"exampleEn": "Will you make me a paper crane?",
+"usageEn": "“grulla” is a feminine noun. Its plural is “las grullas”."
+},
+"es:el contratiempo": {
+"meaningEn": "setback, hitch, mishap",
+"exampleEn": "This section describes the setback.",
+"usageEn": "“contratiempo” is a masculine noun. Its plural is “los contratiempos”."
+},
+"es:el pelícano": {
+"meaningEn": "pelican",
+"exampleEn": "What does the pelican eat?",
+"usageEn": "“pelícano” is a masculine noun. Its plural is “los pelícanos”."
+},
+"es:aromático": {
+"meaningEn": "aromatic, fragrant",
+"exampleEn": "It is an aromatic rice.",
+"usageEn": "“aromático” is the masculine singular form. The feminine singular form is “aromática”."
+},
+"es:la acacia": {
+"meaningEn": "acacia",
+"exampleEn": "This section describes the acacia.",
+"usageEn": "“acacia” is a feminine noun. Its plural is “las acacias”."
+},
+"es:la cuadrícula": {
+"meaningEn": "grid",
+"exampleEn": "The article mentions the grid.",
+"usageEn": "“cuadrícula” is a feminine noun. Its plural is “las cuadrículas”."
+},
+"es:la abnegación": {
+"meaningEn": "self-sacrifice, selflessness",
+"exampleEn": "The central topic is self-sacrifice.",
+"usageEn": "“abnegación” is a feminine noun. Its plural is “las abnegaciones”."
+},
+"es:patógeno": {
+"meaningEn": "pathogenic, disease-causing",
+"exampleEn": "The report identifies a pathogenic agent.",
+"usageEn": "“patógeno” is the masculine singular form. The feminine singular form is “patógena”."
+},
+"es:el bisturí": {
+"meaningEn": "scalpel",
+"exampleEn": "This section describes the scalpel.",
+"usageEn": "“bisturí” is a masculine noun. Its definite article is “el”."
+},
+"es:el trapecio": {
+"meaningEn": "trapezium, trapezoid",
+"exampleEn": "The trapezium is being discussed here.",
+"usageEn": "“trapecio” is a masculine noun. Its plural is “los trapecios”."
+},
+"es:la pescadería": {
+"meaningEn": "fishmonger's, fish market",
+"exampleEn": "You can buy cuttlefish at the fishmonger's.",
+"usageEn": "“pescadería” is a feminine noun. Its plural is “las pescaderías”."
+},
+"es:el acertijo": {
+"meaningEn": "riddle, puzzle",
+"exampleEn": "Is it a riddle?",
+"usageEn": "“acertijo” is a masculine noun. Its plural is “los acertijos”."
+},
+"es:el palillo": {
+"meaningEn": "toothpick",
+"exampleEn": "Give me a toothpick.",
+"usageEn": "“palillo” is a masculine noun. Its plural is “los palillos”."
+},
+"es:el polietileno": {
+"meaningEn": "polyethylene",
+"exampleEn": "The article mentions polyethylene.",
+"usageEn": "“polietileno” is a masculine noun. Its plural is “los polietilenos”."
+},
+"es:paracaidista": {
+"meaningEn": "parachutist, paratrooper",
+"exampleEn": "Tom is a former parachutist.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “paracaidista” in the example."
+},
+"es:la fisioterapia": {
+"meaningEn": "physiotherapy",
+"exampleEn": "The text deals with physiotherapy.",
+"usageEn": "“fisioterapia” is a feminine noun. Its definite article is “la”."
+},
+"es:la aerodinámica": {
+"meaningEn": "aerodynamics",
+"exampleEn": "The text deals with aerodynamics.",
+"usageEn": "“aerodinámica” is a feminine noun. Its definite article is “la”."
+},
+"es:proletario": {
+"meaningEn": "proletarian, working-class",
+"exampleEn": "The book portrays a working-class neighbourhood.",
+"usageEn": "“proletario” is the masculine singular form. The feminine singular form is “proletaria”."
+},
+"es:polvoriento": {
+"meaningEn": "dusty",
+"exampleEn": "The book is dusty.",
+"usageEn": "“polvoriento” is the masculine singular form. The feminine singular form is “polvorienta”."
+},
+"es:recalcitrante": {
+"meaningEn": "stubborn, unyielding, recalcitrant",
+"exampleEn": "He is an unyielding critic.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “recalcitrante” in the example."
+},
+"es:el epíteto": {
+"meaningEn": "epithet, descriptive adjective",
+"exampleEn": "This section describes the epithet.",
+"usageEn": "“epíteto” is a masculine noun. Its plural is “los epítetos”."
+},
+"es:el chándal": {
+"meaningEn": "tracksuit",
+"exampleEn": "My tracksuit has become too small for me.",
+"usageEn": "“chándal” is a masculine noun. Its plural is “los chándales”."
+},
+"es:cirílico": {
+"meaningEn": "Cyrillic",
+"exampleEn": "He is studying the Cyrillic alphabet.",
+"usageEn": "“cirílico” is the masculine singular form. The feminine singular form is “cirílica”."
+},
+"es:isleño": {
+"meaningEn": "island (of an island), insular",
+"exampleEn": "I like the island scenery.",
+"usageEn": "“isleño” is the masculine singular form. The feminine singular form is “isleña”."
+},
+"es:la hiena": {
+"meaningEn": "hyena",
+"exampleEn": "The hyena laughs.",
+"usageEn": "“hiena” is a feminine noun. Its plural is “las hienas”."
+},
+"es:el chakra": {
+"meaningEn": "chakra",
+"exampleEn": "What does “chakra” mean?",
+"usageEn": "“chakra” is a masculine noun. Its definite article is “el”."
+},
+"es:talibán": {
+"meaningEn": "Taliban (relating to the Taliban)",
+"exampleEn": "The article analyses the Taliban movement.",
+"usageEn": "“Movimiento talibán” means the Taliban movement."
+},
+"es:el cobalto": {
+"meaningEn": "cobalt",
+"exampleEn": "Cobalt is being discussed here.",
+"usageEn": "“cobalto” is a masculine noun. Its definite article is “el”."
+},
+"es:el regaliz": {
+"meaningEn": "liquorice",
+"exampleEn": "The cough syrup has a liquorice flavour.",
+"usageEn": "“regaliz” is a masculine noun. Its plural is “los regalices”."
+},
+"es:la acupuntura": {
+"meaningEn": "acupuncture",
+"exampleEn": "The central topic is acupuncture.",
+"usageEn": "“acupuntura” is a feminine noun. Its plural is “las acupunturas”."
+},
+"es:el dividendo": {
+"meaningEn": "dividend (in division: the number being divided)",
+"exampleEn": "The article mentions the dividend.",
+"usageEn": "“dividendo” is a masculine noun. Its plural is “los dividendos”."
+},
+"es:el bádminton": {
+"meaningEn": "badminton",
+"exampleEn": "Tom and Mary like playing badminton.",
+"usageEn": "“bádminton” is a masculine noun. Its definite article is “el”."
+},
+"es:la caspa": {
+"meaningEn": "dandruff",
+"exampleEn": "The article mentions dandruff.",
+"usageEn": "“caspa” is a feminine noun. Its plural is “las caspas”."
+},
+"es:la placenta": {
+"meaningEn": "placenta",
+"exampleEn": "The placenta is being discussed here.",
+"usageEn": "“placenta” is a feminine noun. Its plural is “las placentas”."
+},
+"es:el lazarillo": {
+"meaningEn": "guide for a blind person (person or guide dog)",
+"exampleEn": "The guide dog stopped at the traffic light.",
+"usageEn": "“lazarillo” is a masculine noun. Its plural is “los lazarillos”."
+},
+"es:la corrosión": {
+"meaningEn": "corrosion",
+"exampleEn": "Today we are talking about corrosion.",
+"usageEn": "“corrosión” is a feminine noun. Its plural is “las corrosiones”."
+},
+"es:la alienación": {
+"meaningEn": "alienation",
+"exampleEn": "The topic of the week is alienation.",
+"usageEn": "“alienación” is a feminine noun. Its plural is “las alienaciones”."
+},
+"es:achacar": {
+"meaningEn": "to attribute, to blame (something) on",
+"exampleEn": "Analysts attribute the fall in sales to inflation.",
+"usageEn": "Used in the structure “achacar algo a alguien/algo”; it usually assigns responsibility for a negative situation."
+},
+"es:adolecer": {
+"meaningEn": "to suffer from, to be afflicted by (a defect or illness)",
+"exampleEn": "The report suffers from a lack of up-to-date empirical data.",
+"usageEn": "Almost always used with the preposition “de” (“adolecer de”); the first person singular present is “adolezco”."
+},
+"es:aunar": {
+"meaningEn": "to unite, to combine, to bring together",
+"exampleEn": "We must join forces to complete the project before Friday.",
+"usageEn": "When the “u” is stressed it takes an accent (“aúno”, “aúnan”); the most common collocation is “aunar esfuerzos/criterios”."
+},
+"es:catalizar": {
+"meaningEn": "to speed up, to act as a catalyst, to trigger",
+"exampleEn": "Foreign investment managed to speed up the modernisation of the sector.",
+"usageEn": "In scientific and institutional language it describes factors that accelerate a process; the “z” changes to “c” before “e” (“catalicé”)."
+},
+"es:cercenar": {
+"meaningEn": "to curtail, to cut back, to cut off",
+"exampleEn": "Budget cuts threaten to curtail university autonomy.",
+"usageEn": "A strong, literary verb for the harsh cutting back of rights, freedoms, budgets or resources."
+},
+"es:compendiar": {
+"meaningEn": "to summarise, to condense, to compile in outline",
+"exampleEn": "The textbook manages to condense centuries of economic theory into three hundred pages.",
+"usageEn": "In academic and literary language it means to shorten and bring together extensive knowledge systematically."
+},
+"es:depurar": {
+"meaningEn": "to purify, to refine; to clarify (responsibility or style)",
+"exampleEn": "It is essential to establish responsibilities after the accident at the plant.",
+"usageEn": "Its uses range widely, from purifying water (“depurar agua”) and removing defects to the phrase “depurar responsabilidades”."
+},
+"es:desentrañar": {
+"meaningEn": "to unravel, to get to the bottom of, to reveal",
+"exampleEn": "It took scientists years to unravel the mechanism of the disease.",
+"usageEn": "An intellectual verb meaning to examine and grasp a complex, hidden or hard-to-understand phenomenon in depth."
+},
+"es:dirimir": {
+"meaningEn": "to settle (a dispute), to resolve, to bring to an end",
+"exampleEn": "An arbitration tribunal will have to settle the dispute between the two companies.",
+"usageEn": "Usually found in legal and institutional contexts of disputes, such as “dirimir un conflicto/litigio/diferencia”."
+},
+"es:emanar": {
+"meaningEn": "to stem from, to arise, to emanate",
+"exampleEn": "All legitimate authority must stem from the consensus of the citizens.",
+"usageEn": "Used with the preposition “de” (“emanar de”) both in abstract senses (law, power, right) and in concrete ones such as smell or light."
+},
+"es:encauzar": {
+"meaningEn": "to channel, to direct, to set on the right path",
+"exampleEn": "The counsellor helped the student to direct her professional career.",
+"usageEn": "Describes putting a process, energy or problem in the right direction; the “z” changes to “c” before “e” (“encaucé”)."
+},
+"es:exacerbar": {
+"meaningEn": "to aggravate, to exacerbate, to intensify",
+"exampleEn": "The prolonged drought has aggravated the region's food crisis.",
+"usageEn": "Used to mean making an already existing negative feeling, tension or problem even worse."
+},
+"es:fraguar": {
+"meaningEn": "to forge, to hatch, to develop gradually",
+"exampleEn": "The trade agreement began to take shape during the autumn meetings.",
+"usageEn": "Used reflexively as “fraguarse” to describe an idea, plan or event taking shape; it is written with “gü” before “e” (“fragüé”)."
+},
+"es:mermar": {
+"meaningEn": "to reduce, to diminish, to erode",
+"exampleEn": "A lack of rest can seriously reduce the ability to concentrate.",
+"usageEn": "Used both transitively (“mermar la salud/los ingresos”) and intransitively (“las reservas merman”)."
+},
+"es:recabar": {
+"meaningEn": "to gather, to obtain, to collect (information or support)",
+"exampleEn": "The research team needs to gather more testimonies before publishing.",
+"usageEn": "Common in formal and academic texts with the collocations “recabar información/datos/apoyo/fondos”."
+},
+"es:redundar": {
+"meaningEn": "to result in, to contribute to, to redound to (benefit or harm)",
+"exampleEn": "Improving customer service will result in greater loyalty.",
+"usageEn": "Almost always used with the preposition “en” (“redundar en beneficio/perjuicio de”)."
+},
+"es:socavar": {
+"meaningEn": "to undermine, to erode, to weaken",
+"exampleEn": "The unfounded rumours ended up undermining trust within the family.",
+"usageEn": "Literally it means to dig underneath; figuratively it means to wear away the foundations of an institution, value or trust."
+},
+"es:subsanar": {
+"meaningEn": "to remedy, to correct, to make up for",
+"exampleEn": "We have ten working days to correct the errors in the application.",
+"usageEn": "The standard verb in administrative and legal language for correcting documents, errors or omissions (“subsanar una falta/error”)."
+},
+"es:por ende": {
+"meaningEn": "therefore, hence, consequently",
+"exampleEn": "Energy costs rose and, therefore, the price of the product increased.",
+"usageEn": "In formal and academic texts it introduces a logical consequence; it is usually set off by commas."
+},
+"es:en virtud de": {
+"meaningEn": "by virtue of, pursuant to, thanks to",
+"exampleEn": "Pursuant to the fourth clause, the contract will be renewed automatically.",
+"usageEn": "In legal and administrative texts it shows that one is acting on the basis of a law, article, authority or agreement."
+},
+"es:con miras a": {
+"meaningEn": "with a view to, with the aim of, bearing in mind",
+"exampleEn": "They renovated the kitchen with a view to opening the restaurant in summer.",
+"usageEn": "Used with a noun or an infinitive (“con miras a + infinitive”) to express a future intention or strategic goal."
+},
+"es:habida cuenta de": {
+"meaningEn": "taking into account, in view of",
+"exampleEn": "In view of the weather forecast, we postponed the outing.",
+"usageEn": "A formal causal expression; the form “habida” is fixed, and it can be followed by a noun or by “que + clause”."
+},
+"es:so pretexto de": {
+"meaningEn": "under the pretext of, on the pretence of",
+"exampleEn": "They cancelled the project under the pretext of reducing overheads.",
+"usageEn": "A set phrase that preserves the old preposition “so” (under); it critically reports a justification that hides the real intention."
+},
+"es:a tenor de": {
+"meaningEn": "according to, in light of, pursuant to",
+"exampleEn": "According to the latest reports, the economic recovery will be gradual.",
+"usageEn": "In formal, legal and journalistic language it expresses a judgment based on a document, rule or conclusion."
+},
+"es:el acierto": {
+"meaningEn": "good judgement, right decision, wise move",
+"exampleEn": "The appointment of the new judge was a real stroke of good judgement for the court.",
+"usageEn": "Usually used in the phrases “dar en el acierto” or “ser un acierto” to express a positive judgment; the plural is “los aciertos”."
+},
+"es:el desatino": {
+"meaningEn": "folly, blunder, foolish mistake",
+"exampleEn": "He made the blunder of signing the contract without first consulting his lawyer.",
+"usageEn": "In written and literary language it often appears in “cometer un desatino” or “decir desatinos”; it is the opposite of “el acierto”."
+},
+"es:el desamparo": {
+"meaningEn": "helplessness, abandonment, lack of protection",
+"exampleEn": "The ruling denounced the absolute helplessness in which the minors were left.",
+"usageEn": "Common in legal and literary language in “situación de desamparo” or “dejar en el desamparo”; usually used in the singular."
+},
+"es:el desconcierto": {
+"meaningEn": "bewilderment, confusion, disarray",
+"exampleEn": "The sudden announcement of the merger caused deep bewilderment among the partners.",
+"usageEn": "Used in phrases such as “sumir en el desconcierto” or “causar desconcierto”; it describes emotional or mental disorientation."
+},
+"es:el desdén": {
+"meaningEn": "disdain, scorn, contempt",
+"exampleEn": "He answered the accusations with a smile full of disdain.",
+"usageEn": "In literary language it is used in “mirar con desdén” or “tratar con desdén”; the plural is “los desdenes”."
+},
+"es:el desenfreno": {
+"meaningEn": "wild excess, lack of restraint, licentiousness",
+"exampleEn": "The excesses of the carnival festivities ended up prompting intervention by the council.",
+"usageEn": "Used in a critical or literary style to describe excessive, uncontrolled behaviour; usually singular."
+},
+"es:el desplante": {
+"meaningEn": "rude remark, brazen attitude, snub",
+"exampleEn": "Nobody expected that brazen behaviour from the defendant before the supreme court.",
+"usageEn": "Used in the structure “hacer un desplante a alguien” to mean giving someone a curt, rude response."
+},
+"es:el estupor": {
+"meaningEn": "stupor, astonishment, being dumbstruck",
+"exampleEn": "The news of the verdict was received with astonishment by the whole courtroom.",
+"usageEn": "Very common in the phrases “con estupor” and “causar estupor”; in a medical context it also means a state of clouded consciousness or numbness."
+},
+"es:el frenesí": {
+"meaningEn": "frenzy, wild enthusiasm, delirium",
+"exampleEn": "The audience applauded with such frenzy that the orchestra had to repeat the piece.",
+"usageEn": "Used in the singular and often seen in the phrases “con frenesí” and “desatar el frenesí”."
+},
+"es:el hastío": {
+"meaningEn": "weariness, boredom, disgust, being fed up",
+"exampleEn": "After years of bureaucratic procedures, weariness overcame the plaintiff.",
+"usageEn": "The initial “h” is silent; in literature it is a high-register noun describing deep, existential weariness."
+},
+"es:el ímpetu": {
+"meaningEn": "impetus, drive, force, violence",
+"exampleEn": "The reform advanced with its initial momentum, but soon lost strength.",
+"usageEn": "The plural is “los ímpetus”; the phrase “frenar los ímpetus” means to curb one's speed or enthusiasm."
+},
+"es:el letargo": {
+"meaningEn": "lethargy, torpor, deep sleep",
+"exampleEn": "The regional economy finally emerged from its prolonged lethargy after the investment.",
+"usageEn": "Used both in medicine and figuratively to describe stagnation, as in “sumirse en un letargo” or “despertar del letargo”."
+},
+"es:el oprobio": {
+"meaningEn": "disgrace, shame, heavy stain on one's reputation",
+"exampleEn": "That tax fraud was an indelible disgrace to his public career.",
+"usageEn": "Belongs to elevated literary and legal or political language; usually used in the structures “ser un oprobio” or “cubrir de oprobio”."
+},
+"es:el recelo": {
+"meaningEn": "suspicion, wariness, mistrust",
+"exampleEn": "The observers looked with suspicion at the hidden clauses of the agreement.",
+"usageEn": "Common in the phrases “mirar con recelo” or “despertar recelos”; it comes from the same root as the verb “recelar de algo”."
+},
+"es:el resquemor": {
+"meaningEn": "resentment, lingering bitterness, nagging unease",
+"exampleEn": "Although he accepted the apology, he still harboured some resentment about what had happened.",
+"usageEn": "Used as “guardar resquemor” for a mild, unsettled resentment or pang of conscience rather than open hatred."
+},
+"es:el sosiego": {
+"meaningEn": "calm, tranquillity, peace of mind",
+"exampleEn": "In night-time reading he sought the calm that his working day denied him.",
+"usageEn": "Used in literary and formal language in the phrases “con sosiego” or “perder el sosiego”; the verb is “sosegar”."
+},
+"es:el vaivén": {
+"meaningEn": "swaying, back and forth, fluctuation",
+"exampleEn": "The company survived the constant ups and downs of the international markets.",
+"usageEn": "A compound noun formed from “va” and “ven”; the plural is written “los vaivenes”, without an accent mark."
+},
+"es:la alevosía": {
+"meaningEn": "treachery, perfidy; in law, premeditated act against a defenceless victim",
+"exampleEn": "The prosecutor argued that the homicide was committed with manifest treachery.",
+"usageEn": "In criminal law it appears as an aggravating circumstance in the phrases “con alevosía” or “premeditación y alevosía”."
+},
+"es:la beligerancia": {
+"meaningEn": "belligerence, aggressiveness, hostile attitude",
+"exampleEn": "The belligerent tone of his plea made any out-of-court agreement difficult.",
+"usageEn": "In legal and political discourse it is also common in the expression “dar beligerancia a algo” (to give something legitimacy or importance)."
+},
+"es:la coercición": {
+"meaningEn": "coercion, pressure, compulsion",
+"exampleEn": "The law expressly prohibits obtaining statements by any form of coercion.",
+"usageEn": "Common in law and political science; the adjective form is “coercitivo”."
+},
+"es:la displicencia": {
+"meaningEn": "indifference, nonchalance, disdainful coldness",
+"exampleEn": "He dealt with the complaint with irritating indifference, without even looking at the documents.",
+"usageEn": "Especially in formal and literary texts, it often appears in the adverbial phrase “con displicencia” (in a cold, uninterested manner)."
+},
+"es:la impunidad": {
+"meaningEn": "impunity, going unpunished",
+"exampleEn": "The report demands urgent measures to put an end to the impunity of these crimes.",
+"usageEn": "Common in law and journalism in the phrases “actuar con impunidad” and “gozar de impunidad”."
+},
+"es:la jurisdicción": {
+"meaningEn": "jurisdiction, authority to judge",
+"exampleEn": "The court declared itself incompetent as it lacked jurisdiction over the case.",
+"usageEn": "Used in legal language in the structures “bajo la jurisdicción de...” and “ejercer jurisdicción”."
+},
+"es:la prevaricación": {
+"meaningEn": "abuse of office, knowingly giving an unjust ruling",
+"exampleEn": "The magistrate was prosecuted for an alleged offence of administrative abuse of office.",
+"usageEn": "In Spanish law it is a technical term for a public official or judge knowingly making an unjust decision."
+},
+"es:acérrimo": {
+"meaningEn": "staunch, fierce, unyielding",
+"exampleEn": "He was a staunch defender of the independence of the judiciary.",
+"usageEn": "A superlative adjective used in the phrases “enemigo acérrimo” (sworn enemy) and “defensor acérrimo” (ardent defender)."
+},
+"es:baldío": {
+"meaningEn": "barren, futile, in vain; uncultivated (land)",
+"exampleEn": "All his efforts to contest the will proved futile.",
+"usageEn": "In abstract contexts it is used as “esfuerzo baldío” (futile effort), and in concrete ones as “terreno baldío” (empty or uncultivated land)."
+},
+"es:cabal": {
+"meaningEn": "complete, exact, upright, honest",
+"exampleEn": "She presented a sound argument that convinced even the most sceptical jury.",
+"usageEn": "Often seen in the idiom “en sus cabales” (in one's right mind) and in formal phrases such as “conocimiento cabal” (full, complete knowledge)."
+},
+"es:elocuente": {
+"meaningEn": "eloquent, expressive, telling",
+"exampleEn": "His silence in response to the judge's question was more telling than any excuse.",
+"usageEn": "Used both for people who speak well (“orador elocuente”) and for facts that say a lot (“dato elocuente”)."
+},
+"es:fútil": {
+"meaningEn": "trivial, worthless, frivolous, flimsy",
+"exampleEn": "They dismissed the appeal, considering the arguments of the defence flimsy.",
+"usageEn": "The stress is on the first syllable (“fútil”); the plural is “fútiles”, and it is common in formal correspondence."
+},
+"es:ineludible": {
+"meaningEn": "unavoidable, inescapable, mandatory",
+"exampleEn": "Compliance with procedural deadlines is an unavoidable requirement.",
+"usageEn": "Used in legal and formal texts in phrases such as “deber ineludible” or “cita ineludible”."
+},
+"es:inaudito": {
+"meaningEn": "unheard-of, unprecedented, outrageous",
+"exampleEn": "The ruling imposed compensation of an amount unheard of to date.",
+"usageEn": "Usually used to express surprise or reaction in the structure “me parece inaudito que...”, and can be placed before or after the noun."
+},
+"es:lacónico": {
+"meaningEn": "laconic, terse, sparing with words",
+"exampleEn": "The witness gave a terse answer that left many doubts hanging.",
+"usageEn": "Describes a style that says much in few words or cuts things short coolly; the adverb is “lacónicamente”."
+},
+"es:mordaz": {
+"meaningEn": "biting, caustic, scathing",
+"exampleEn": "His parliamentary column stood out for its biting and relentless humour.",
+"usageEn": "Especially found in the phrases “crítica mordaz” and “ironía mordaz”; the plural is “mordaces”."
+},
+"es:nefando": {
+"meaningEn": "heinous, abominable, too wicked to be spoken of",
+"exampleEn": "The historical chronicle remembers that episode as a heinous crime.",
+"usageEn": "Carries very strong moral condemnation; used only in elevated literary or serious legal texts."
+},
+"es:palmario": {
+"meaningEn": "obvious, evident, undeniable",
+"exampleEn": "The conflict of interest between the expert witness and the defendant party was plain as day.",
+"usageEn": "Often used in formal and legal expressions such as “es palmario que...” or “prueba palmaria”."
+},
+"es:perentorio": {
+"meaningEn": "peremptory, final, urgent, non-extendable",
+"exampleEn": "The judge set a firm deadline of ten days for submitting the evidence.",
+"usageEn": "Very common in legal and administrative language in the phrases “plazo perentorio” (strict deadline) and “necesidad perentoria”."
+},
+"es:perspicaz": {
+"meaningEn": "perceptive, shrewd, sharp-witted",
+"exampleEn": "A perceptive analysis made it possible to uncover the inconsistency in the accounting balances.",
+"usageEn": "Describes both people and products of the mind (“observación perspicaz”); the plural is “perspicaces”."
+},
+"es:tácito": {
+"meaningEn": "tacit, implied, unspoken",
+"exampleEn": "The lack of objections was interpreted as tacit consent to the reform.",
+"usageEn": "Often found in law in the concepts “acuerdo tácito” and “aceptación tácita”; its opposite is “expreso”."
+},
+"es:unívoco": {
+"meaningEn": "unambiguous, having only one meaning",
+"exampleEn": "The rule must be drafted in unambiguous language that prevents arbitrary interpretations.",
+"usageEn": "Used in philosophy, linguistics and law in the phrase “sentido unívoco”; its opposites are “equívoco” or “ambivalente”."
+},
+"es:indultar": {
+"meaningEn": "to pardon, to grant a pardon",
+"exampleEn": "The Council of Ministers decided to partially pardon the convicted man after ten years.",
+"usageEn": "Used in law and politics when state authority remits a sentence; the noun is “el indulto”."
+},
+"es:menguar": {
+"meaningEn": "to diminish, to wane, to weaken, to shrink",
+"exampleEn": "As the months went by, his moral authority began to visibly diminish.",
+"usageEn": "Can be used both intransitively and transitively; in forms where the “u” is kept before “e” it takes a diaeresis (e.g. “mengüe”)."
+},
+"es:transgredir": {
+"meaningEn": "to infringe, to break, to overstep",
+"exampleEn": "By disclosing confidential information, the official infringed the regulations in force.",
+"usageEn": "Used for crossing rules, laws or moral limits; it can also be spelt “trasgredir”, but “transgredir” is preferred."
+},
+"es:a rajatabla": {
+"meaningEn": "to the letter, strictly, without compromise",
+"exampleEn": "He demanded that employees follow the safety protocol to the letter.",
+"usageEn": "A strong idiomatic adverbial phrase, usually used with the verbs “cumplir”, “obedecer” or “seguir”."
+},
+"es:a sabiendas": {
+"meaningEn": "knowingly, deliberately, with full awareness",
+"exampleEn": "He submitted the forged document knowing that it constituted a serious crime.",
+"usageEn": "In law it is used to indicate intent, in the structures “a sabiendas de que + indicative” or “a sabiendas de + noun”."
+},
+"es:sin ambages": {
+"meaningEn": "plainly, without beating about the bush, bluntly",
+"exampleEn": "He set out the financial risks of the operation to him plainly, without any evasion.",
+"usageEn": "In modern Spanish the word “ambages” survives almost only in the negative phrase “sin ambages”."
+},
+"es:so pena de": {
+"meaningEn": "under penalty of, on pain of",
+"exampleEn": "The witness was summoned to testify on pain of being held in contempt of court.",
+"usageEn": "A set legal phrase that keeps the archaic preposition “so” (under); it is followed by an infinitive or a noun."
+}
+}

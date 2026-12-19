@@ -1,0 +1,3557 @@
+{
+"en:breakfast": {
+"meaningEn": "the first meal of the day, eaten in the morning",
+"usageEn": "Used in the phrase “have breakfast”; “eat breakfast” is also correct."
+},
+"en:ticket": {
+"meaningEn": "a piece of paper or card that lets you travel or enter a place",
+"usageEn": "“One-way ticket” means a ticket for a single journey, and “return ticket” means a round-trip ticket."
+},
+"en:apple": {
+"meaningEn": "a round fruit with red, green or yellow skin"
+},
+"en:book": {
+"meaningEn": "a set of printed pages fixed together inside a cover, for reading"
+},
+"en:water": {
+"meaningEn": "the clear liquid that falls as rain and is used for drinking and washing"
+},
+"en:house": {
+"meaningEn": "a building where a person or family lives"
+},
+"en:friend": {
+"meaningEn": "a person you know well and like, who is not a family member"
+},
+"en:sun": {
+"meaningEn": "the star in the sky that gives us light and heat"
+},
+"en:moon": {
+"meaningEn": "the large round object that shines in the sky at night"
+},
+"en:star": {
+"meaningEn": "a small bright light that you can see in the sky at night"
+},
+"en:morning": {
+"meaningEn": "the early part of the day, from sunrise until noon"
+},
+"en:night": {
+"meaningEn": "the dark part of the day, when most people sleep"
+},
+"en:school": {
+"meaningEn": "a place where children go to learn"
+},
+"en:window": {
+"meaningEn": "an opening in a wall with glass in it, for light and air"
+},
+"en:time": {
+"meaningEn": "what is measured in hours, days and years; the period available for doing something"
+},
+"en:road": {
+"meaningEn": "a long hard surface for cars and other vehicles to travel on"
+},
+"en:cat": {
+"meaningEn": "a small furry animal that people keep as a pet"
+},
+"en:dog": {
+"meaningEn": "a common animal that people keep as a pet or for guarding"
+},
+"en:bread": {
+"meaningEn": "a food made from flour and water and baked in an oven"
+},
+"en:milk": {
+"meaningEn": "a white liquid from cows that people drink"
+},
+"en:tea": {
+"meaningEn": "a hot drink made by pouring boiling water onto dried leaves"
+},
+"en:coffee": {
+"meaningEn": "a hot brown drink made from roasted coffee beans"
+},
+"en:car": {
+"meaningEn": "a road vehicle with an engine and four wheels"
+},
+"en:city": {
+"meaningEn": "a large and important town"
+},
+"en:tree": {
+"meaningEn": "a tall plant with a thick trunk, branches and leaves"
+},
+"en:music": {
+"meaningEn": "sounds made by singing or playing instruments, which people enjoy listening to"
+},
+"en:family": {
+"meaningEn": "a group of people related to each other, such as parents and children"
+},
+"en:door": {
+"meaningEn": "a piece of wood or metal that you open to enter or leave a room or building"
+},
+"en:table": {
+"meaningEn": "a piece of furniture with a flat top on legs"
+},
+"en:phone": {
+"meaningEn": "a device you use to talk to someone who is far away"
+},
+"en:rain": {
+"meaningEn": "water that falls from the clouds in small drops"
+},
+"en:kitchen": {
+"meaningEn": "the room where food is prepared and cooked",
+"usageEn": "Often used in the phrase “in the kitchen”."
+},
+"en:bedroom": {
+"meaningEn": "a room in a house where you sleep",
+"usageEn": "In property adverts it gives the number of rooms: “a two-bedroom flat”."
+},
+"en:garden": {
+"meaningEn": "a piece of land next to a house, where plants and flowers grow",
+"usageEn": "In American English, the garden of a house is usually called a “yard”."
+},
+"en:beach": {
+"meaningEn": "an area of sand or small stones next to the sea",
+"usageEn": "The phrases “on the beach” and “go to the beach” are common."
+},
+"en:airport": {
+"meaningEn": "a place where aeroplanes take off and land and passengers wait",
+"usageEn": "Used as “at the airport”."
+},
+"en:hospital": {
+"meaningEn": "a building where sick or injured people are treated",
+"usageEn": "For someone being treated there, British English says “in hospital” and American English says “in the hospital”."
+},
+"en:restaurant": {
+"meaningEn": "a place where you buy and eat a meal",
+"usageEn": "Eating out is expressed with “eat out”: “We often eat out at restaurants.”"
+},
+"en:weather": {
+"meaningEn": "the conditions outside, such as sun, rain, wind and temperature",
+"usageEn": "It is an uncountable noun: you cannot say “a weather”; say “the weather” or “nice weather”."
+},
+"en:holiday": {
+"meaningEn": "a period of time away from work or school, often spent travelling",
+"usageEn": "In British English a holiday is “holiday”, in American English it is “vacation”; in the US “holiday” means a public holiday."
+},
+"en:weekend": {
+"meaningEn": "Saturday and Sunday",
+"usageEn": "British English says “at the weekend”; American English says “on the weekend”."
+},
+"en:birthday": {
+"meaningEn": "the day each year when you celebrate the day you were born",
+"usageEn": "When congratulating someone you say “Happy birthday!”."
+},
+"en:money": {
+"meaningEn": "coins and notes that you use to buy things",
+"usageEn": "It is an uncountable noun: say “much money”, not “many moneys”."
+},
+"en:question": {
+"meaningEn": "a sentence you ask to get an answer or information",
+"usageEn": "In English you “ask a question”; you do not say “make a question”."
+},
+"en:lunch": {
+"meaningEn": "the meal you eat in the middle of the day",
+"usageEn": "Used in the phrase “have lunch”, without “a”: “I had lunch.”"
+},
+"en:dinner": {
+"meaningEn": "the main meal of the day, usually eaten in the evening",
+"usageEn": "The phrase “have dinner” is common."
+},
+"en:vegetable": {
+"meaningEn": "a plant or part of a plant that you eat, such as a carrot or potato",
+"usageEn": "Usually used in the plural: “vegetables”. In everyday speech it is also shortened to “veg”."
+},
+"en:fruit": {
+"meaningEn": "a sweet food that grows on plants and trees, such as an apple or orange",
+"usageEn": "In general it is uncountable: “some fruit”. When talking about different kinds, the plural “fruits” is used."
+},
+"en:cheese": {
+"meaningEn": "a food made from milk, which can be soft or hard",
+"usageEn": "It is an uncountable noun: “a piece of cheese”."
+},
+"en:mountain": {
+"meaningEn": "a very high hill, often with snow at the top",
+"usageEn": "“Mount” is used in the names of mountains: “Mount Ararat”."
+},
+"en:river": {
+"meaningEn": "a long natural stream of water that flows to the sea",
+"usageEn": "“The” is used before the names of rivers: “the Nile”, “the Euphrates”."
+},
+"en:eat": {
+"meaningEn": "to put food in your mouth and swallow it; to have a meal",
+"usageEn": "An irregular verb: eat – ate – eaten."
+},
+"en:drink": {
+"meaningEn": "to take liquid into your mouth and swallow it",
+"usageEn": "An irregular verb: drink – drank – drunk."
+},
+"en:cook": {
+"meaningEn": "to prepare food by heating it",
+"usageEn": "As a noun it also means a person who cooks: “He is a good cook.”"
+},
+"en:sleep": {
+"meaningEn": "to rest with your eyes closed and your mind switched off",
+"usageEn": "An irregular verb: sleep – slept – slept. To start sleeping, we say “fall asleep”."
+},
+"en:buy": {
+"meaningEn": "to get something by paying money for it",
+"usageEn": "An irregular verb: buy – bought – bought."
+},
+"en:help": {
+"meaningEn": "to do something useful for another person",
+"usageEn": "Used in the pattern “help someone with something”; as a noun it means assistance."
+},
+"en:learn": {
+"meaningEn": "to get new knowledge or a new skill by study or practice",
+"usageEn": "The pattern “learn to do something” is common; the word for the opposite action, giving lessons, is “teach”."
+},
+"en:remember": {
+"meaningEn": "to keep something in your mind or bring it back to mind",
+"usageEn": "“Remember to do” means not to forget to do something; “remember doing” means to recall something you did."
+},
+"en:forget": {
+"meaningEn": "to not remember something or fail to bring it with you",
+"usageEn": "An irregular verb: forget – forgot – forgotten."
+},
+"en:wait": {
+"meaningEn": "to stay in a place until someone comes or something happens",
+"usageEn": "“For” is used to say who or what you are waiting for: “wait for the bus”."
+},
+"en:travel": {
+"meaningEn": "to go from one place to another, especially over a long distance",
+"usageEn": "The means of transport is introduced with “by”: “travel by bus”, “travel by plane”."
+},
+"en:visit": {
+"meaningEn": "to go to see a person or place for a short time",
+"usageEn": "It is also used for sightseeing in a place: “visit Paris”."
+},
+"en:wash": {
+"meaningEn": "to clean something with water and soap",
+"usageEn": "“Wash the dishes” means to clean plates, cups and other things used for eating."
+},
+"en:swim": {
+"meaningEn": "to move through water using your arms and legs",
+"usageEn": "An irregular verb: swim – swam – swum. To go and swim we say “go swimming”."
+},
+"en:laugh": {
+"meaningEn": "to make sounds with your voice that show you think something is funny",
+"usageEn": "To laugh at someone is “laugh at someone”; the word for a smaller, silent expression is “smile”."
+},
+"en:choose": {
+"meaningEn": "to pick one thing from several possibilities",
+"usageEn": "An irregular verb: choose – chose – chosen."
+},
+"en:happy": {
+"meaningEn": "feeling pleased and glad",
+"usageEn": "Also used in greetings: “Happy birthday!”, “Happy New Year!”"
+},
+"en:tired": {
+"meaningEn": "feeling that you need to rest or sleep",
+"usageEn": "“Tired of something” means bored with or fed up with it."
+},
+"en:hungry": {
+"meaningEn": "wanting to eat food",
+"usageEn": "To become hungry we say “get hungry”."
+},
+"en:busy": {
+"meaningEn": "having a lot to do; not free; full of people or traffic",
+"usageEn": "Also used for a crowded place: “a busy street”."
+},
+"en:easy": {
+"meaningEn": "not difficult; needing little effort",
+"usageEn": "“Take it easy!” is an expression meaning “calm down” or “don't worry”."
+},
+"en:difficult": {
+"meaningEn": "not easy; hard to do or understand",
+"usageEn": "In everyday English “hard” is often used with the same meaning."
+},
+"en:expensive": {
+"meaningEn": "costing a lot of money",
+"usageEn": "The opposite is “cheap”."
+},
+"en:delicious": {
+"meaningEn": "having a very good taste or smell",
+"usageEn": "Because it is already a strong word, it is not usually used with “very”; you can say “really delicious”."
+},
+"en:beautiful": {
+"meaningEn": "very pleasant to look at",
+"usageEn": "For men, “handsome” or “good-looking” is more usual."
+},
+"en:quiet": {
+"meaningEn": "making little or no noise; calm and peaceful",
+"usageEn": "Do not confuse it with “quite” (fairly)."
+},
+"en:famous": {
+"meaningEn": "known by many people",
+"usageEn": "To be famous because of something is “famous for something”."
+},
+"en:healthy": {
+"meaningEn": "strong and well, not ill; good for your health",
+"usageEn": "Used for both people and food: “a healthy child”, “healthy food”."
+},
+"en:lucky": {
+"meaningEn": "having good things happen to you by chance",
+"usageEn": "“Good luck!” comes from the same root."
+},
+"en:warm": {
+"meaningEn": "pleasantly hot, not cold",
+"usageEn": "It is milder than “hot”; it describes a pleasant temperature that does not make you uncomfortable."
+},
+"en:brother": {
+"meaningEn": "a boy or man who has the same parents as you",
+"usageEn": "To say which one is younger or older, use “younger brother” or “older brother”."
+},
+"en:sister": {
+"meaningEn": "a girl or woman who has the same parents as you",
+"usageEn": "To say which one is younger or older, use “younger sister” or “older sister”."
+},
+"en:teacher": {
+"meaningEn": "a person whose job is to teach in a school",
+"usageEn": "When addressing a teacher, a surname is used, such as “Mr Smith” or “Ms Smith”, rather than “Teacher!”."
+},
+"en:doctor": {
+"meaningEn": "a person whose job is to treat sick people",
+"usageEn": "To visit a doctor is “see a doctor” or “go to the doctor”."
+},
+"en:station": {
+"meaningEn": "a place where trains or buses stop for passengers",
+"usageEn": "It varies by type: “train station”, “bus station”, “police station”."
+},
+"en:umbrella": {
+"meaningEn": "a folding cover on a stick that you hold over your head in the rain",
+"usageEn": "It starts with a vowel sound, so it takes “an”: “an umbrella”."
+},
+"en:jacket": {
+"meaningEn": "a short coat that you wear on the top half of your body",
+"usageEn": "To wear it is “put on”, and to remove it is “take off”."
+},
+"en:homework": {
+"meaningEn": "school work that a student does at home",
+"usageEn": "It is an uncountable noun: you cannot say “a homework”; use the phrase “do homework”."
+},
+"en:open": {
+"meaningEn": "to move something so that it is no longer closed",
+"usageEn": "As an adjective it also means “not closed”: “The shop is open.”"
+},
+"en:write": {
+"meaningEn": "to put words on paper or a screen",
+"usageEn": "An irregular verb: write – wrote – written. The first “w” is silent."
+},
+"en:read": {
+"meaningEn": "to look at words and understand them",
+"usageEn": "The past tense is spelled the same but pronounced differently: read /riːd/ – read /red/ – read /red/."
+},
+"en:sing": {
+"meaningEn": "to make music with your voice",
+"usageEn": "An irregular verb: sing – sang – sung. The noun for a piece of music with words is “song”."
+},
+"en:walk": {
+"meaningEn": "to move on foot at a normal speed",
+"usageEn": "The “l” is silent. To go on a walk for pleasure, say “go for a walk”."
+},
+"en:hot": {
+"meaningEn": "having a high temperature; having a strong spicy taste",
+"usageEn": "For food it can also mean spicy: “hot sauce”."
+},
+"en:cold": {
+"meaningEn": "having a low temperature; a common illness that makes your nose run",
+"usageEn": "As a noun it means a minor illness: “I have a cold.”"
+},
+"en:small": {
+"meaningEn": "not large in size or amount",
+"usageEn": "In everyday English “little” is also used with the same meaning; “little” often adds a feeling of warmth."
+},
+"en:big": {
+"meaningEn": "large in size or amount",
+"usageEn": "A slightly more formal synonym is “large”."
+},
+"en:angry": {
+"meaningEn": "feeling strong displeasure towards someone or something",
+"usageEn": "You are angry with someone and angry about something."
+},
+"en:action": {
+"meaningEn": "the process of doing something; things that happen in a lively way",
+"usageEn": "The phrase “take action” is very common."
+},
+"en:activity": {
+"meaningEn": "something that you do for pleasure or as part of a plan",
+"usageEn": "The plural “activities” often appears in school and holiday programmes."
+},
+"en:actor": {
+"meaningEn": "a person who plays a part in a film, play or television show",
+"usageEn": "Nowadays “actor” can also be used for women."
+},
+"en:actress": {
+"meaningEn": "a woman who plays a part in a film, play or television show",
+"usageEn": "Some performers prefer the gender-neutral word “actor”."
+},
+"en:add": {
+"meaningEn": "to put something with something else; to join one thing to another",
+"usageEn": "Used in the pattern “add something to something”."
+},
+"en:address": {
+"meaningEn": "the details of the place where someone lives or works, written on letters",
+"usageEn": "“Email address” is also expressed with the same word."
+},
+"en:adult": {
+"meaningEn": "a fully grown person",
+"usageEn": "In ticket prices, “adults” and “children” are often listed separately."
+},
+"en:afraid": {
+"meaningEn": "feeling fear; frightened",
+"usageEn": "Used in the pattern “be afraid of something”; “I'm afraid…” is also a polite way to say “unfortunately…”."
+},
+"en:afternoon": {
+"meaningEn": "the part of the day between noon and evening",
+"usageEn": "We say “in the afternoon”, but for a particular day we say “on Monday afternoon”."
+},
+"en:again": {
+"meaningEn": "one more time; once more",
+"usageEn": "It usually comes at the end of a sentence."
+},
+"en:age": {
+"meaningEn": "the number of years someone has lived or something has existed",
+"usageEn": "The pattern “at the age of…” is common."
+},
+"en:ago": {
+"meaningEn": "back in the past, counting from now",
+"usageEn": "It comes after the time expression, as in “two days ago”, and is used with the past tense."
+},
+"en:agree": {
+"meaningEn": "to have the same opinion as someone else",
+"usageEn": "“Agree with someone” means to share their opinion; “agree on something” means to reach a decision together."
+},
+"en:air": {
+"meaningEn": "the mixture of gases around us that we breathe",
+"usageEn": "For conditions such as sun and rain, “weather” is used; “air” is what we breathe."
+},
+"en:amazing": {
+"meaningEn": "very surprising and wonderful",
+"usageEn": "It is used very often in everyday conversation to show that you like something."
+},
+"en:animal": {
+"meaningEn": "a living creature that is not a plant or a human",
+"usageEn": "“Wild animals” live in nature, and “farm animals” are kept on farms."
+},
+"en:answer": {
+"meaningEn": "something you say or write in reply to a question; to reply to a question",
+"usageEn": "“The answer to a question” takes “to”; as a verb, “answer the phone” means to pick up a call."
+},
+"en:apartment": {
+"meaningEn": "a set of rooms for living in, on one floor of a larger building",
+"usageEn": "This is American English; British English says “flat”. For the whole building, “apartment building” is used."
+},
+"en:area": {
+"meaningEn": "a part of a town, country or region; a space or surface",
+"usageEn": "The phrase “in this area” is common."
+},
+"en:arm": {
+"meaningEn": "the part of the body between the shoulder and the hand",
+"usageEn": "With body parts, English uses “his/her/my” where Turkish uses a possessive ending."
+},
+"en:arrive": {
+"meaningEn": "to reach a place at the end of a journey",
+"usageEn": "Use “arrive in” for a city or country, and “arrive at” for a building or station."
+},
+"en:art": {
+"meaningEn": "paintings, drawings and other things that people create to be beautiful or interesting",
+"usageEn": "“Work of art” and “art gallery” are common phrases."
+},
+"en:article": {
+"meaningEn": "a piece of writing in a newspaper, magazine or website",
+"usageEn": "In grammar, “a/an/the” are also called “articles”."
+},
+"en:artist": {
+"meaningEn": "a person who creates art, such as paintings or drawings",
+"usageEn": "It can be used for painters and also for musicians."
+},
+"en:ask": {
+"meaningEn": "to put a question to someone; to request something",
+"usageEn": "“Ask for something” means to request it: “ask for help”."
+},
+"en:aunt": {
+"meaningEn": "the sister of your mother or father, or the wife of your uncle",
+"usageEn": "English does not distinguish between a mother's sister, a father's sister and an uncle's wife; all are “aunt”."
+},
+"en:away": {
+"meaningEn": "at a distance from a place; to or at another place",
+"usageEn": "The phrases “go away” and “far away” are common."
+},
+"en:awesome": {
+"meaningEn": "extremely good or impressive",
+"usageEn": "It is a casual, friendly word and is not used in formal writing."
+},
+"en:baby": {
+"meaningEn": "a very young child who cannot yet walk or talk",
+"usageEn": "A toy baby is called a “doll”."
+},
+"en:back": {
+"meaningEn": "the rear part of the human body from the neck to the waist; in the direction you came from",
+"usageEn": "As an adverb the meaning “returning” is very common: “come back”."
+},
+"en:bad": {
+"meaningEn": "not good; of poor quality or unpleasant",
+"usageEn": "Its comparative forms are irregular: bad – worse – worst."
+},
+"en:bag": {
+"meaningEn": "a container made of paper, plastic or cloth for carrying things",
+"usageEn": "“Plastic bag” means a carrier bag, and “handbag” means a small bag carried in the hand."
+},
+"en:ball": {
+"meaningEn": "a round object used in games and sports",
+"usageEn": "It also means a formal dance, but at A1 level the “round object” meaning is learned."
+},
+"en:banana": {
+"meaningEn": "a long curved fruit with a yellow skin",
+"usageEn": "It is a countable noun: “a banana”, “two bananas”."
+},
+"en:band": {
+"meaningEn": "a group of musicians who play together",
+"usageEn": "Used in phrases such as “rock band” and “jazz band”."
+},
+"en:bank": {
+"meaningEn": "a place where people keep their money",
+"usageEn": "It can also mean the side of a river: “river bank”."
+},
+"en:bar": {
+"meaningEn": "a place where people drink alcohol and chat; a solid block of something",
+"usageEn": "The phrase “a bar of chocolate” is also common."
+},
+"en:baseball": {
+"meaningEn": "a team game in which players hit a ball with a bat and run round four bases",
+"usageEn": "No “the” is used before the names of sports: “play baseball”."
+},
+"en:basketball": {
+"meaningEn": "a team game in which players throw a ball through a high net",
+"usageEn": "No “the” is used before the names of sports: “play basketball”."
+},
+"en:bath": {
+"meaningEn": "a container you fill with water to wash your whole body in; the act of washing in it",
+"usageEn": "American English says “take a bath”; British English says “have a bath”."
+},
+"en:bathroom": {
+"meaningEn": "a room with a bath or shower; a toilet",
+"usageEn": "In American English it is also used as a polite way to ask for the toilet."
+},
+"en:bed": {
+"meaningEn": "a piece of furniture that you sleep on",
+"usageEn": "No “the” is used in the phrases “go to bed” and “in bed”."
+},
+"en:beer": {
+"meaningEn": "an alcoholic drink made from grain, often yellow or brown",
+"usageEn": "It is usually uncountable, but when ordering you can say “two beers”."
+},
+"en:begin": {
+"meaningEn": "to start to do something or happen",
+"usageEn": "An irregular verb: begin – began – begun. It often means the same as “start”."
+},
+"en:beginning": {
+"meaningEn": "the first part or the start of something",
+"usageEn": "Used in the pattern “at the beginning of…”."
+},
+"en:believe": {
+"meaningEn": "to think that something is true or real",
+"usageEn": "“Believe in something” means to trust that it exists or has value: “believe in yourself”."
+},
+"en:below": {
+"meaningEn": "in a lower place or position; underneath",
+"usageEn": "It is also used as a preposition: “below zero”."
+},
+"en:best": {
+"meaningEn": "better than all others; of the highest quality",
+"usageEn": "It is the superlative of “good”: good – better – best."
+},
+"en:better": {
+"meaningEn": "of a higher quality or standard than something else",
+"usageEn": "It is the comparative of “good”: good – better – best. Used in the pattern “better than”."
+},
+"en:bicycle": {
+"meaningEn": "a vehicle with two wheels that you ride by pushing pedals",
+"usageEn": "No “a/the” is used in “by bicycle”. In everyday speech it is shortened to “bike”."
+},
+"en:bike": {
+"meaningEn": "a bicycle",
+"usageEn": "The phrase “ride a bike” is common; it is sometimes also used for a motorbike."
+},
+"en:bird": {
+"meaningEn": "an animal with feathers and wings that can usually fly",
+"usageEn": "To describe their sound, we say “birds sing”."
+},
+"en:black": {
+"meaningEn": "having the darkest colour, like coal or the night sky",
+"usageEn": "Coffee without milk is called “black coffee”."
+},
+"en:blog": {
+"meaningEn": "a website where a person regularly writes about their thoughts or experiences",
+"usageEn": "A single entry in a blog is called a “blog post”."
+},
+"en:blond": {
+"meaningEn": "having light yellow or golden hair",
+"usageEn": "For women, the spelling “blonde” is also seen."
+},
+"en:blue": {
+"meaningEn": "having the colour of a clear sky or the sea",
+"usageEn": "The idiom “feel blue” means to feel sad."
+},
+"en:boat": {
+"meaningEn": "a small vehicle for travelling on water",
+"usageEn": "Used in the phrases “by boat” and “on a boat”."
+},
+"en:body": {
+"meaningEn": "the whole physical form of a person or animal",
+"usageEn": "“Body language” means communicating without words, by movements and posture."
+},
+"en:boot": {
+"meaningEn": "a strong shoe that covers the foot and ankle",
+"usageEn": "It is usually used in the plural: “a pair of boots”."
+},
+"en:bored": {
+"meaningEn": "feeling tired and unhappy because you have nothing interesting to do",
+"usageEn": "It describes how a person feels; for the thing that causes the feeling, “boring” is used."
+},
+"en:boring": {
+"meaningEn": "not interesting; making you feel tired and impatient",
+"usageEn": "It describes the thing that causes the feeling; “I'm boring” means “I am a dull person”, not “I am bored”."
+},
+"en:born": {
+"meaningEn": "brought into life at birth",
+"usageEn": "It is always used in “be born”: “I was born…”."
+},
+"en:bottle": {
+"meaningEn": "a container with a narrow neck for liquids",
+"usageEn": "Used in the pattern “a bottle of…”."
+},
+"en:box": {
+"meaningEn": "a container with straight sides and often a lid",
+"usageEn": "The plural is “boxes”."
+},
+"en:boy": {
+"meaningEn": "a male child",
+"usageEn": "For adult males, “man” is used."
+},
+"en:boyfriend": {
+"meaningEn": "a man or boy you have a romantic relationship with",
+"usageEn": "It describes a romantic relationship; for an ordinary male friend, “a friend” is used."
+},
+"en:break": {
+"meaningEn": "to make something split into pieces; a short rest from work",
+"usageEn": "An irregular verb: break – broke – broken. As a noun, “take a break” means to rest for a short while."
+},
+"en:bring": {
+"meaningEn": "to carry or take something to the place where you are or are going",
+"usageEn": "An irregular verb: bring – brought – brought. It describes movement towards the speaker; for movement away, “take” is used."
+},
+"en:brown": {
+"meaningEn": "having the colour of earth or chocolate",
+"usageEn": "“Brown bread” means wholemeal bread."
+},
+"en:build": {
+"meaningEn": "to make something by putting parts together",
+"usageEn": "An irregular verb: build – built – built."
+},
+"en:building": {
+"meaningEn": "a structure with walls and a roof, such as a house or office",
+"usageEn": "“Apartment building” means a block of flats."
+},
+"en:bus": {
+"meaningEn": "a large vehicle that carries many passengers along a fixed route",
+"usageEn": "You “take the bus” or travel “by bus”; a “bus stop” is the place where it stops."
+},
+"en:business": {
+"meaningEn": "the work of buying and selling goods or services; a company",
+"usageEn": "“On business” means for work purposes: “He is in Ankara on business.”"
+},
+"en:butter": {
+"meaningEn": "a soft yellow food made from cream, spread on bread",
+"usageEn": "It is an uncountable noun: “some butter”."
+},
+"en:cafe": {
+"meaningEn": "a small place where you can buy drinks and light meals",
+"usageEn": "It is also written “café”."
+},
+"en:cake": {
+"meaningEn": "a sweet food made from flour, eggs and sugar and baked in an oven",
+"usageEn": "The idiom “a piece of cake” means something very easy."
+},
+"en:call": {
+"meaningEn": "to telephone someone; to give someone or something a name or to shout for them",
+"usageEn": "“Call someone” does not take “to”. “Be called” means to have a name: “He is called Ali.”"
+},
+"en:camera": {
+"meaningEn": "a device for taking photographs or recording video",
+"usageEn": "It is used for both photo and video cameras."
+},
+"en:capital": {
+"meaningEn": "the most important city of a country, where the government is",
+"usageEn": "“Capital letter” means a big letter, such as A or B."
+},
+"en:card": {
+"meaningEn": "a piece of stiff paper or plastic with information on it, used for paying or sending greetings",
+"usageEn": "“Credit card” is a card for paying, and “birthday card” is a card sent for someone's birthday."
+},
+"en:carrot": {
+"meaningEn": "a long orange vegetable that grows under the ground",
+"usageEn": "It is a countable noun: “two carrots”."
+},
+"en:carry": {
+"meaningEn": "to hold something and take it from one place to another",
+"usageEn": "Its past tense is “carried”."
+},
+"en:cent": {
+"meaningEn": "a small coin or unit of money worth one hundredth of a dollar or euro",
+"usageEn": "It is one hundredth of a dollar or euro."
+},
+"en:center": {
+"meaningEn": "the middle part of something; the middle of a town",
+"usageEn": "This is the American spelling; the British spelling is “centre”. “Shopping center” means a mall."
+},
+"en:chair": {
+"meaningEn": "a seat for one person, with a back and usually four legs",
+"usageEn": "A comfortable chair with arms is called an “armchair”."
+},
+"en:change": {
+"meaningEn": "to make something different; to replace something; the process of becoming different",
+"usageEn": "As a noun it also means coins or the money returned to you: “Keep the change.”"
+},
+"en:chart": {
+"meaningEn": "a drawing or table that shows information clearly",
+"usageEn": "In music, “the charts” is the list of the most popular songs."
+},
+"en:check": {
+"meaningEn": "to look at something to make sure it is correct or safe",
+"usageEn": "In American English, in a restaurant “the check” means the bill."
+},
+"en:chicken": {
+"meaningEn": "a bird kept on farms for its meat and eggs; the meat of this bird",
+"usageEn": "As food it is uncountable (“some chicken”); as an animal it is countable (“three chickens”)."
+},
+"en:child": {
+"meaningEn": "a young person who is not yet an adult",
+"usageEn": "Its plural is irregular: one child – two children."
+},
+"en:chocolate": {
+"meaningEn": "a sweet brown food made from cocoa",
+"usageEn": "“Hot chocolate” is a drink."
+},
+"en:class": {
+"meaningEn": "a group of students who are taught together; a lesson",
+"usageEn": "It can mean either the group of students or the lesson; the room is called a “classroom”."
+},
+"en:classroom": {
+"meaningEn": "a room in a school where lessons take place",
+"usageEn": "Used in the phrase “in the classroom”."
+},
+"en:clean": {
+"meaningEn": "not dirty; to remove dirt from something",
+"usageEn": "It is also used as a verb: “clean the house”."
+},
+"en:climb": {
+"meaningEn": "to go up something such as a hill, tree or wall",
+"usageEn": "The final “b” is silent."
+},
+"en:clock": {
+"meaningEn": "an instrument on a wall or table that shows the time",
+"usageEn": "A watch worn on the wrist is called a “watch”; “alarm clock” is a clock that rings to wake you."
+},
+"en:close": {
+"meaningEn": "to shut something so that it is no longer open",
+"usageEn": "As an adjective meaning “near”, it is pronounced differently: /kloʊs/."
+},
+"en:clothes": {
+"meaningEn": "things that people wear, such as shirts and trousers",
+"usageEn": "It is always plural and has no singular form. For one item, “a piece of clothing” is used."
+},
+"en:club": {
+"meaningEn": "a group of people who meet to share an interest or play a sport",
+"usageEn": "“Join a club” is a common phrase; a place for dancing at night is a “nightclub”."
+},
+"en:coat": {
+"meaningEn": "a piece of warm clothing with long sleeves, worn over other clothes outside",
+"usageEn": "“Put on your coat” and “take off your coat” are common phrases."
+},
+"en:college": {
+"meaningEn": "a place where people study after school, such as a university",
+"usageEn": "In American English, “go to college” means to attend university, and no “the” is used."
+},
+"en:color": {
+"meaningEn": "the quality of things such as red, blue or green that you see with your eyes",
+"usageEn": "This is the American spelling; the British spelling is “colour”."
+},
+"en:come": {
+"meaningEn": "to move or travel towards the speaker or to a place",
+"usageEn": "An irregular verb: come – came – come. “Come from” means to be from a place: “I come from Izmir.”"
+},
+"en:common": {
+"meaningEn": "happening or found often; shared by two or more people or things",
+"usageEn": "The phrase “have something in common” is common."
+},
+"en:company": {
+"meaningEn": "a business that sells goods or services",
+"usageEn": "You “work for a company”. “Keep someone company” means to stay with someone so they are not alone."
+},
+"en:compare": {
+"meaningEn": "to look at things to see how they are similar or different",
+"usageEn": "Used in the pattern “compare A with/to B”."
+},
+"en:complete": {
+"meaningEn": "to finish something or add what is missing; whole, with nothing missing",
+"usageEn": "As an adjective it means “whole, with nothing missing”: “a complete list”."
+},
+"en:computer": {
+"meaningEn": "an electronic machine that stores information and does tasks",
+"usageEn": "Used in the phrase “on the computer”."
+},
+"en:concert": {
+"meaningEn": "a performance of live music for an audience",
+"usageEn": "Used in the phrase “at a concert”."
+},
+"en:conversation": {
+"meaningEn": "a talk between two or more people",
+"usageEn": "The phrase “have a conversation” is common; you do not say “make a conversation”."
+},
+"en:cooking": {
+"meaningEn": "the activity or skill of preparing food; food that someone prepares",
+"usageEn": "“Do the cooking” means to prepare the meals at home."
+},
+"en:cool": {
+"meaningEn": "slightly cold in a pleasant way; fashionable and impressive",
+"usageEn": "In everyday English it is often used to mean “great”: “That's cool!”"
+},
+"en:correct": {
+"meaningEn": "right, with no mistakes; to change something to make it right",
+"usageEn": "As a verb it means to fix mistakes: “The teacher corrected my mistakes.”"
+},
+"en:cost": {
+"meaningEn": "to have a price of; the amount of money needed to buy or do something",
+"usageEn": "An irregular verb: cost – cost – cost."
+},
+"en:country": {
+"meaningEn": "an area of land with its own government, such as France; the land outside towns and cities",
+"usageEn": "“The country” can also mean the countryside, away from towns."
+},
+"en:course": {
+"meaningEn": "a series of lessons on a subject; one part of a meal",
+"usageEn": "The phrase “of course” is very common. In a meal, “main course” is the main dish."
+},
+"en:cousin": {
+"meaningEn": "a child of your uncle or aunt",
+"usageEn": "The same word is used for both male and female cousins."
+},
+"en:cow": {
+"meaningEn": "a large farm animal that gives milk",
+"usageEn": "The meat of this animal is called “beef”."
+},
+"en:cream": {
+"meaningEn": "the thick, pale liquid that rises to the top of milk; a soft substance you put on your skin",
+"usageEn": "“Ice cream” is a frozen sweet food, and “sun cream” is a lotion that protects your skin from the sun."
+},
+"en:create": {
+"meaningEn": "to make something new that did not exist before",
+"usageEn": "The noun is “creation” and the adjective is “creative”."
+},
+"en:culture": {
+"meaningEn": "the customs, arts and way of life of a group of people",
+"usageEn": "The adjective is “cultural”."
+},
+"en:cup": {
+"meaningEn": "a small round container with a handle, used for drinking hot drinks",
+"usageEn": "“A cup of…” is used for hot drinks; “a glass of…” is used for cold drinks. In sport, “cup” also means a trophy."
+},
+"en:cut": {
+"meaningEn": "to divide or remove something with a knife or scissors",
+"usageEn": "An irregular verb: cut – cut – cut. “Cut down on” means to reduce something."
+},
+"en:dad": {
+"meaningEn": "father",
+"usageEn": "It is the informal form of “father”."
+},
+"en:dance": {
+"meaningEn": "to move your body to music; a series of movements done to music",
+"usageEn": "It can also be a noun: “a traditional dance”."
+},
+"en:dancer": {
+"meaningEn": "a person who dances, especially as a job",
+"usageEn": "The ending “-er” makes a noun for a person or job from a verb: dance → dancer."
+},
+"en:dark": {
+"meaningEn": "with little or no light; deep in colour",
+"usageEn": "With colours it means deep: “dark blue”."
+},
+"en:date": {
+"meaningEn": "a particular day shown by its day, month and year; a romantic meeting",
+"usageEn": "It is also used for a romantic meeting: “go on a date”. It is also the name of a sweet brown fruit."
+},
+"en:daughter": {
+"meaningEn": "your female child",
+"usageEn": "It means a girl in relation to her parents; in general, a girl is called a “girl”."
+},
+"en:day": {
+"meaningEn": "a period of twenty-four hours",
+"usageEn": "“Every day” is two words; “everyday” is an adjective meaning ordinary."
+},
+"en:dear": {
+"meaningEn": "much loved; used at the start of a letter before a person's name",
+"usageEn": "Used to begin letters and emails: “Dear Ali,”."
+},
+"en:describe": {
+"meaningEn": "to say what someone or something is like",
+"usageEn": "Use “describe something to someone”; “describe someone something” is wrong."
+},
+"en:description": {
+"meaningEn": "a piece of writing or speech that says what someone or something is like",
+"usageEn": "“Job description” means a list of the duties of a job."
+},
+"en:design": {
+"meaningEn": "a plan or drawing showing how something will look or work; to plan how something will look",
+"usageEn": "It is also used as a verb: “design a website”."
+},
+"en:desk": {
+"meaningEn": "a table, often with drawers, where you work or study",
+"usageEn": "It is for working; for eating, “table” is used. “Front desk” is the reception of a hotel."
+},
+"en:detail": {
+"meaningEn": "a small fact or piece of information about something",
+"usageEn": "The phrase “in detail” is common."
+},
+"en:dialogue": {
+"meaningEn": "a conversation between two or more people, in a book, film or lesson",
+"usageEn": "In American English the spelling “dialog” is also used."
+},
+"en:dictionary": {
+"meaningEn": "a book or website that lists words and explains their meanings",
+"usageEn": "Used in the phrase “look up a word”, meaning to check it in a dictionary."
+},
+"en:die": {
+"meaningEn": "to stop living",
+"usageEn": "The “-ing” form is spelled “dying”. The adjective is “dead”."
+},
+"en:diet": {
+"meaningEn": "the food that a person or animal usually eats; a special plan of eating to lose weight or be healthy",
+"usageEn": "The phrase “be on a diet” is common."
+},
+"en:difference": {
+"meaningEn": "a way in which things are not the same",
+"usageEn": "The phrase “make a difference” is common."
+},
+"en:different": {
+"meaningEn": "not the same as another thing",
+"usageEn": "Used in the pattern “different from”."
+},
+"en:dirty": {
+"meaningEn": "not clean",
+"usageEn": "The opposite is “clean”."
+},
+"en:discuss": {
+"meaningEn": "to talk about something with other people, often to reach a decision",
+"usageEn": "It takes a direct object: “discuss the problem”; “discuss about” is wrong."
+},
+"en:dish": {
+"meaningEn": "food prepared in a particular way; a plate or bowl",
+"usageEn": "“Do the dishes” means to wash the plates and cups."
+},
+"en:dollar": {
+"meaningEn": "the unit of money used in the United States and some other countries",
+"usageEn": "Its symbol “$” is written before the number: $15."
+},
+"en:down": {
+"meaningEn": "towards a lower place or position",
+"usageEn": "It appears in many phrasal verbs: “sit down”, “slow down”."
+},
+"en:draw": {
+"meaningEn": "to make a picture with a pencil or pen",
+"usageEn": "An irregular verb: draw – drew – drawn. It is for pencil or pen pictures; making pictures with paint is “paint”."
+},
+"en:dress": {
+"meaningEn": "a piece of women's clothing that covers the body and legs; to put clothes on",
+"usageEn": "As a verb, the phrase “get dressed” is common."
+},
+"en:drive": {
+"meaningEn": "to control a car or other vehicle",
+"usageEn": "An irregular verb: drive – drove – driven. “Drive someone to…” means to take someone somewhere by car."
+},
+"en:driver": {
+"meaningEn": "a person who drives a vehicle",
+"usageEn": "“Driver's license” means the document that allows you to drive."
+},
+"en:ear": {
+"meaningEn": "one of the two parts of the head that you hear with",
+"usageEn": "“Earring” is a piece of jewellery for the ear, and “earphones” are worn over or in the ears to listen to music."
+},
+"en:early": {
+"meaningEn": "near the beginning of a period of time; before the usual or expected time",
+"usageEn": "It is also an adjective: “an early train”. The opposite is “late”."
+},
+"en:east": {
+"meaningEn": "the direction where the sun rises",
+"usageEn": "Used as “in the east”; the adjective is “eastern”."
+},
+"en:egg": {
+"meaningEn": "an oval object laid by a hen, eaten as food",
+"usageEn": "A “boiled egg” is cooked in water; a “fried egg” is cooked in a pan."
+},
+"en:elephant": {
+"meaningEn": "a very large grey animal with a long nose called a trunk",
+"usageEn": "It begins with a vowel sound, so it takes “an”: “an elephant”."
+},
+"en:email": {
+"meaningEn": "a message sent by computer; to send a message by computer",
+"usageEn": "It is also used as a verb: “Email me tomorrow.”"
+},
+"en:end": {
+"meaningEn": "the last part of something; to finish",
+"usageEn": "“At the end of…” and “in the end” (finally) are different phrases."
+},
+"en:enjoy": {
+"meaningEn": "to get pleasure from something",
+"usageEn": "When a verb follows, it takes “-ing”: “I enjoy swimming.” “Enjoy your meal!” is said before someone eats."
+},
+"en:euro": {
+"meaningEn": "the unit of money used in many European countries",
+"usageEn": "Its symbol is “€”."
+},
+"en:evening": {
+"meaningEn": "the part of the day between the afternoon and night",
+"usageEn": "“In the evening” is used for regular habits, and “Good evening” is a greeting."
+},
+"en:event": {
+"meaningEn": "something that happens, especially something planned or important",
+"usageEn": "It is used for both planned events and important happenings."
+},
+"en:example": {
+"meaningEn": "something that shows what other things of the same kind are like",
+"usageEn": "The phrase “for example” is very common."
+},
+"en:excited": {
+"meaningEn": "feeling happy and full of energy about something that will happen",
+"usageEn": "It describes how a person feels; for the thing that causes it, “exciting” is used. It is used in the pattern “excited about something”."
+},
+"en:exciting": {
+"meaningEn": "making you feel happy and full of energy",
+"usageEn": "It describes the thing that causes the feeling; for the person who feels it, “excited” is used."
+},
+"en:exercise": {
+"meaningEn": "physical activity that keeps you healthy; a task for practising a skill",
+"usageEn": "At school it means a practice task: “Do exercise 4 on page 10.”"
+},
+"en:extra": {
+"meaningEn": "more than the usual or necessary amount",
+"usageEn": "“At no extra cost” means without any additional charge."
+},
+"en:eye": {
+"meaningEn": "one of the two parts of the face that you see with",
+"usageEn": "“Keep an eye on” means to watch something carefully."
+},
+"en:face": {
+"meaningEn": "the front part of the head, with the eyes, nose and mouth",
+"usageEn": "As a verb it means to deal with something unpleasant: “face a problem”."
+},
+"en:fact": {
+"meaningEn": "something that is true and can be proved",
+"usageEn": "The phrase “in fact” is very common."
+},
+"en:fall": {
+"meaningEn": "to drop down from a higher place; the season between summer and winter",
+"usageEn": "An irregular verb: fall – fell – fallen. In American English, as a noun it means autumn."
+},
+"en:false": {
+"meaningEn": "not true; wrong",
+"usageEn": "In tests, “true or false” questions are common."
+},
+"en:fantastic": {
+"meaningEn": "extremely good; wonderful",
+"usageEn": "In everyday speech it shows strong approval."
+},
+"en:far": {
+"meaningEn": "at a long distance; to a long distance",
+"usageEn": "It is used in “far from”; in positive sentences “a long way” is usually preferred."
+},
+"en:farm": {
+"meaningEn": "an area of land used for growing crops or keeping animals",
+"usageEn": "We say “on a farm”; “in a farm” is wrong."
+},
+"en:farmer": {
+"meaningEn": "a person who owns or works on a farm",
+"usageEn": "The ending “-er” makes a noun for a person: farm → farmer."
+},
+"en:fast": {
+"meaningEn": "moving or happening quickly",
+"usageEn": "The adverb is also “fast”: “He runs fast.” There is no word “fastly”."
+},
+"en:father": {
+"meaningEn": "a male parent",
+"usageEn": "In informal speech, “dad” is used."
+},
+"en:favorite": {
+"meaningEn": "liked more than all others of the same kind",
+"usageEn": "This is the American spelling; the British spelling is “favourite”. It already means “most liked”, so “most favorite” is not used."
+},
+"en:feel": {
+"meaningEn": "to experience an emotion or physical sensation",
+"usageEn": "An irregular verb: feel – felt – felt. “Feel like doing” means to want to do something."
+},
+"en:feeling": {
+"meaningEn": "an emotion; a belief that you cannot fully explain",
+"usageEn": "“Hurt someone's feelings” means to make someone sad or upset."
+},
+"en:festival": {
+"meaningEn": "a series of events such as music, films or food that is held at a special time",
+"usageEn": "Used in the phrase “at a festival”."
+},
+"en:fill": {
+"meaningEn": "to make a container or space full",
+"usageEn": "“Fill in a form” and “fill in the blanks” are common phrases."
+},
+"en:final": {
+"meaningEn": "last in a series; at the end",
+"usageEn": "As a noun, it is the last match of a competition in sport; “finals” are the last exams of a school term."
+},
+"en:find": {
+"meaningEn": "to discover or get something you were looking for",
+"usageEn": "An irregular verb: find – found – found. “Find out” means to learn or discover something."
+},
+"en:fine": {
+"meaningEn": "well, healthy or satisfactory; very thin",
+"usageEn": "As a noun it also means a payment for breaking a rule: “a parking fine”."
+},
+"en:finish": {
+"meaningEn": "to complete something or come to the end of it",
+"usageEn": "When a verb follows, it takes “-ing”: “finish reading”."
+},
+"en:fire": {
+"meaningEn": "the flames and heat produced when something burns; a destructive blaze",
+"usageEn": "As a verb, it means to dismiss someone from a job: “He was fired.”"
+},
+"en:fish": {
+"meaningEn": "an animal that lives in water and swims; its meat as food",
+"usageEn": "The plural is usually also “fish”: “two fish”. As a verb it means to try to catch fish."
+},
+"en:floor": {
+"meaningEn": "the surface you walk on inside a room; one level of a building",
+"usageEn": "For levels, use “on the … floor”; for the surface, use “on the floor”."
+},
+"en:fly": {
+"meaningEn": "to move through the air; to travel by aeroplane",
+"usageEn": "An irregular verb: fly – flew – flown. As a noun it means a small flying insect."
+},
+"en:food": {
+"meaningEn": "things that people and animals eat",
+"usageEn": "It is usually uncountable: “some food”, “a lot of food”."
+},
+"en:foot": {
+"meaningEn": "the part of the body at the end of the leg that you stand on",
+"usageEn": "Its plural is irregular: one foot – two feet. “On foot” means walking."
+},
+"en:football": {
+"meaningEn": "a game played by two teams who try to kick a ball into a goal",
+"usageEn": "In American English it means American football; for the game played with the feet, “soccer” is used."
+},
+"en:form": {
+"meaningEn": "an official paper with spaces for you to write information; a type or kind of something",
+"usageEn": "It also means a kind or type: “a form of exercise”."
+},
+"en:free": {
+"meaningEn": "costing no money; not busy or not in use",
+"usageEn": "“Free time” means time when you are not working; “Are you free tonight?” means “Are you available?”"
+},
+"en:friendly": {
+"meaningEn": "kind and pleasant towards other people",
+"usageEn": "Although it ends in “-ly”, it is an adjective, not an adverb; “He spoke friendly” is wrong, you say “in a friendly way”."
+},
+"en:front": {
+"meaningEn": "the part of something that faces forward or is nearest the viewer",
+"usageEn": "“In front of” is very common; “front door” and “front seat” are other examples."
+},
+"en:full": {
+"meaningEn": "holding as much as possible; having eaten enough",
+"usageEn": "After a meal you say “I'm full.” The pattern “full of” is common."
+},
+"en:fun": {
+"meaningEn": "enjoyment; amusing and enjoyable",
+"usageEn": "The phrase “have fun” is common. Do not confuse it with “funny”."
+},
+"en:funny": {
+"meaningEn": "making you laugh; amusing",
+"usageEn": "It can also mean strange: “That's funny, my keys were here.”"
+},
+"en:future": {
+"meaningEn": "the time that will come after now",
+"usageEn": "Used in the phrase “in the future”."
+},
+"en:game": {
+"meaningEn": "an activity with rules that people play for fun; a sports match",
+"usageEn": "In American English it is also used for a sports match: “a basketball game”."
+},
+"en:geography": {
+"meaningEn": "the study of the Earth's surface, countries, climate and people",
+"usageEn": "No “the” is used before names of school subjects."
+},
+"en:get": {
+"meaningEn": "to receive or obtain something; to become; to arrive",
+"usageEn": "An irregular verb: get – got – gotten (American). It has many meanings: “get tired”, “get a job”."
+},
+"en:girl": {
+"meaningEn": "a female child",
+"usageEn": "For adult females, “woman” is more suitable."
+},
+"en:girlfriend": {
+"meaningEn": "a woman or girl you have a romantic relationship with",
+"usageEn": "It describes a romantic relationship; among women it can be used informally for a female friend."
+},
+"en:give": {
+"meaningEn": "to hand something to someone so that they have it",
+"usageEn": "An irregular verb: give – gave – given. “Give up” means to stop trying."
+},
+"en:glass": {
+"meaningEn": "a container for drinking; the hard clear material used for windows",
+"usageEn": "As a material it is uncountable (“made of glass”); the plural “glasses” also means spectacles."
+},
+"en:go": {
+"meaningEn": "to move or travel from one place to another",
+"usageEn": "An irregular verb: go – went – gone. No “to” is used in “go home”."
+},
+"en:good": {
+"meaningEn": "of a high quality; pleasant or satisfactory",
+"usageEn": "Its adverb is “well”: “She sings well.” Comparison: good – better – best."
+},
+"en:grandfather": {
+"meaningEn": "the father of your mother or father",
+"usageEn": "Informally it is called “grandpa”. English does not distinguish between the mother's side and the father's side."
+},
+"en:grandmother": {
+"meaningEn": "the mother of your mother or father",
+"usageEn": "Informally it is called “grandma”. English does not distinguish between the mother's side and the father's side."
+},
+"en:grandparent": {
+"meaningEn": "the mother or father of your mother or father",
+"usageEn": "It is usually used in the plural: “my grandparents”."
+},
+"en:gray": {
+"meaningEn": "having the colour between black and white, like rain clouds",
+"usageEn": "This is the American spelling; the British spelling is “grey”. “Gray hair” means white or grey hair."
+},
+"en:great": {
+"meaningEn": "very good; important or large",
+"usageEn": "It can also mean important: “a great writer”."
+},
+"en:green": {
+"meaningEn": "having the colour of grass",
+"usageEn": "It can also mean good for the environment: “green energy”."
+},
+"en:group": {
+"meaningEn": "a number of people or things that are together",
+"usageEn": "Used in “in groups” and “a group of friends”."
+},
+"en:grow": {
+"meaningEn": "to become bigger; to plant and look after plants",
+"usageEn": "An irregular verb: grow – grew – grown. “Grow up” means to change from a child into an adult."
+},
+"en:guess": {
+"meaningEn": "to give an answer or opinion without being sure it is right",
+"usageEn": "In American speech, “I guess…” means “I suppose…”."
+},
+"en:guitar": {
+"meaningEn": "a musical instrument with strings that you play with your fingers",
+"usageEn": "With instruments we say “play the guitar”, using “the”."
+},
+"en:gym": {
+"meaningEn": "a place with equipment where people exercise",
+"usageEn": "It is short for “gymnasium”."
+},
+"en:hair": {
+"meaningEn": "the thin threads that grow on your head",
+"usageEn": "It is uncountable and singular: “her hair is long”; “hairs” means separate single strands."
+},
+"en:half": {
+"meaningEn": "one of two equal parts of something",
+"usageEn": "Its plural is “halves”. “Half past three” means 3.30."
+},
+"en:hand": {
+"meaningEn": "the part of the body at the end of the arm",
+"usageEn": "“Give someone a hand” means to help them; “on the other hand” introduces a different point of view."
+},
+"en:happen": {
+"meaningEn": "to take place, especially without being planned",
+"usageEn": "It cannot be used in the passive; “It was happened” is wrong."
+},
+"en:hard": {
+"meaningEn": "not easy; firm and not soft",
+"usageEn": "As an adverb it means with a lot of effort: “work hard”. “Hardly” means almost not at all."
+},
+"en:hat": {
+"meaningEn": "a covering that you wear on your head",
+"usageEn": "“Put on a hat” and “take off your hat” are common phrases."
+},
+"en:head": {
+"meaningEn": "the part of the body above the neck, containing the brain",
+"usageEn": "As a verb it means to go in a direction: “head home”. “Head of” means the person in charge of an organisation."
+},
+"en:health": {
+"meaningEn": "the condition of your body and mind; being free from illness",
+"usageEn": "It is an uncountable noun. The adjective is “healthy”."
+},
+"en:hear": {
+"meaningEn": "to notice sounds with your ears",
+"usageEn": "An irregular verb: hear – heard – heard. It means to hear without trying; to listen carefully is “listen”."
+},
+"en:high": {
+"meaningEn": "a long way from the bottom to the top; large in amount or level",
+"usageEn": "For buildings and people, “tall” is used; “high” is for things such as mountains, prices and temperature."
+},
+"en:history": {
+"meaningEn": "the study or record of past events",
+"usageEn": "For a date on the calendar, “date” is used."
+},
+"en:hobby": {
+"meaningEn": "an activity that you enjoy doing in your free time",
+"usageEn": "The plural is “hobbies”."
+},
+"en:home": {
+"meaningEn": "the place where you live",
+"usageEn": "No “to/the” is used in “go home” and “at home”. A “house” is a building; “home” is the feeling of the place where you live."
+},
+"en:hope": {
+"meaningEn": "to want something to happen and think it is possible",
+"usageEn": "“I hope so” and “I hope not” are short answers."
+},
+"en:horse": {
+"meaningEn": "a large animal that people ride and use for pulling loads",
+"usageEn": "Used in the phrase “ride a horse”."
+},
+"en:hotel": {
+"meaningEn": "a building where people pay to stay for a short time",
+"usageEn": "The phrase “stay at a hotel” is common."
+},
+"en:hour": {
+"meaningEn": "a period of sixty minutes",
+"usageEn": "The “h” is silent, so we say “an hour”. To ask the time, use “What time is it?”."
+},
+"en:however": {
+"meaningEn": "but; in spite of what has just been said",
+"usageEn": "It is usually placed at the start of a sentence with a comma; it is more formal than “but”."
+},
+"en:husband": {
+"meaningEn": "the man a woman is married to",
+"usageEn": "For a female spouse, “wife” is used."
+},
+"en:ice": {
+"meaningEn": "water that has frozen and become hard",
+"usageEn": "It is uncountable; for a single piece, “an ice cube” is used."
+},
+"en:ice cream": {
+"meaningEn": "a frozen sweet food made from milk or cream",
+"usageEn": "It is written as two words; for a single cone you can say “an ice cream”."
+},
+"en:idea": {
+"meaningEn": "a thought or plan about what to do",
+"usageEn": "“I have no idea” is very common."
+},
+"en:imagine": {
+"meaningEn": "to form a picture or idea in your mind",
+"usageEn": "When a verb follows, it takes “-ing”: “I can't imagine living there.”"
+},
+"en:important": {
+"meaningEn": "having great value or meaning; needing attention",
+"usageEn": "The pattern “It's important to…” is very common."
+},
+"en:include": {
+"meaningEn": "to have something as a part of a whole",
+"usageEn": "The opposite is “exclude”. The phrase “including” is common."
+},
+"en:information": {
+"meaningEn": "facts or details about something",
+"usageEn": "It is an uncountable noun: “informations” and “an information” are wrong; say “a piece of information”."
+},
+"en:interest": {
+"meaningEn": "a feeling of wanting to know or learn about something; money paid for borrowing or lending money",
+"usageEn": "Used in the pattern “interest in something”; in banking it means the extra money paid on a loan or savings."
+},
+"en:interested": {
+"meaningEn": "wanting to know or learn more about something",
+"usageEn": "Used in the pattern “interested in”. It describes the person; for the thing that attracts interest, “interesting” is used."
+},
+"en:interesting": {
+"meaningEn": "making you want to know more or pay attention",
+"usageEn": "It describes the thing that attracts attention; for the person who feels interest, “interested” is used."
+},
+"en:internet": {
+"meaningEn": "the worldwide network that connects computers",
+"usageEn": "We say “on the internet”, with “the”."
+},
+"en:interview": {
+"meaningEn": "a formal meeting where someone is asked questions",
+"usageEn": "A “job interview” is a meeting to get a job; as a verb: “interview someone”."
+},
+"en:introduce": {
+"meaningEn": "to tell people each other's names when they first meet; to present something new",
+"usageEn": "“Introduce yourself” means to tell people who you are; the pattern is “introduce A to B”."
+},
+"en:island": {
+"meaningEn": "a piece of land completely surrounded by water",
+"usageEn": "The “s” is silent. We say “on an island”."
+},
+"en:jeans": {
+"meaningEn": "trousers made of strong blue cotton cloth",
+"usageEn": "It is always plural; for one item, “a pair of jeans” is used."
+},
+"en:job": {
+"meaningEn": "the work that a person does regularly to earn money",
+"usageEn": "It is a countable noun (“a job”); for work in general, the uncountable “work” is used."
+},
+"en:join": {
+"meaningEn": "to become a member of a group; to take part with other people",
+"usageEn": "It takes a direct object: “join a club”; “join to” is wrong."
+},
+"en:juice": {
+"meaningEn": "the liquid that comes from fruit or vegetables",
+"usageEn": "It is usually uncountable: “some juice”."
+},
+"en:keep": {
+"meaningEn": "to have something and not give it away; to store something in a place",
+"usageEn": "An irregular verb: keep – kept – kept. “Keep doing” means to continue doing something."
+},
+"en:key": {
+"meaningEn": "a small piece of metal used to open or lock a door",
+"usageEn": "As an adjective it means very important: “a key point”."
+},
+"en:kind": {
+"meaningEn": "a type or sort of something; friendly and caring towards others",
+"usageEn": "As an adjective it means gentle and helpful: “That's very kind of you.”"
+},
+"en:know": {
+"meaningEn": "to have information in your mind; to be familiar with a person or place",
+"usageEn": "An irregular verb: know – knew – known. The first “k” is silent."
+},
+"en:land": {
+"meaningEn": "the solid part of the Earth's surface; ground used for farming or building; to come down to the ground from the air",
+"usageEn": "As a verb it means that an aeroplane comes down to the ground: “The plane landed at 10.”"
+},
+"en:language": {
+"meaningEn": "a system of words used by the people of a country or area",
+"usageEn": "For the part of the body in the mouth, “tongue” is used."
+},
+"en:large": {
+"meaningEn": "big in size or amount",
+"usageEn": "It is similar to “big” but more formal; in clothing sizes it is shown with the letter “L”."
+},
+"en:late": {
+"meaningEn": "after the usual or expected time",
+"usageEn": "The adverb is also “late”: “I got up late.” “Lately” means recently."
+},
+"en:later": {
+"meaningEn": "at a time after now or after the time you are talking about",
+"usageEn": "“See you later!” is a very common way to say goodbye."
+},
+"en:leave": {
+"meaningEn": "to go away from a place; to put something somewhere and not take it with you",
+"usageEn": "An irregular verb: leave – left – left. “Leave something somewhere” means to forget or put something there."
+},
+"en:left": {
+"meaningEn": "on or towards the side of the body where the heart is",
+"usageEn": "Used in “on the left” and “turn left”. It is also the past form of “leave”."
+},
+"en:leg": {
+"meaningEn": "one of the two long parts of the body that you walk on",
+"usageEn": "It is also used for the legs of furniture: “table leg”."
+},
+"en:lesson": {
+"meaningEn": "a period of time in which you are taught something",
+"usageEn": "“Learn a lesson” means to learn something useful from an experience."
+},
+"en:let": {
+"meaningEn": "to allow someone to do something",
+"usageEn": "An irregular verb: let – let – let. It is followed by the base verb without “to”. “Let's…” is used to make a suggestion."
+},
+"en:letter": {
+"meaningEn": "a written message sent by post; a sign used in writing a word",
+"usageEn": "It is also used for the signs of the alphabet: “The word has five letters.”"
+},
+"en:library": {
+"meaningEn": "a place where books can be read or borrowed",
+"usageEn": "A shop that sells books is a “bookstore”; do not confuse it with “library”."
+},
+"en:lie": {
+"meaningEn": "to put your body flat on a surface; to say something that is not true",
+"usageEn": "In the first meaning: lie – lay – lain; in the second meaning: lie – lied – lied. The “-ing” form is “lying”."
+},
+"en:life": {
+"meaningEn": "the state of being alive; the time between birth and death",
+"usageEn": "Its plural is “lives” /laɪvz/."
+},
+"en:light": {
+"meaningEn": "brightness that lets you see; a lamp; not heavy",
+"usageEn": "As an adjective it means “not heavy” (“a light bag”), and with colours it means pale (“light blue”)."
+},
+"en:line": {
+"meaningEn": "a long thin mark; a row of people waiting for something",
+"usageEn": "In American English a row of people waiting is a “line”; in British English it is a “queue”."
+},
+"en:lion": {
+"meaningEn": "a large wild cat that lives in Africa, the male having a thick mane",
+"usageEn": "A female lion is called a “lioness”."
+},
+"en:list": {
+"meaningEn": "a set of names, items or numbers written one under another; to write items one after another",
+"usageEn": "The phrase “make a list” is common."
+},
+"en:listen": {
+"meaningEn": "to pay attention in order to hear something",
+"usageEn": "“To” is needed before the object: “listen to music”. The “t” is silent."
+},
+"en:little": {
+"meaningEn": "small in size; not much",
+"usageEn": "“A little” is used with uncountable nouns: “a little sugar”."
+},
+"en:live": {
+"meaningEn": "to have your home in a place; to be alive",
+"usageEn": "As an adjective meaning “not recorded”, it is pronounced differently: /laɪv/, as in “live music”."
+},
+"en:long": {
+"meaningEn": "measuring a large distance or lasting a large amount of time",
+"usageEn": "To ask about duration, “How long…?” is used."
+},
+"en:look": {
+"meaningEn": "to turn your eyes towards something; to seem or appear",
+"usageEn": "“Look at”, “look for” (search) and “look like” (resemble) have different meanings."
+},
+"en:love": {
+"meaningEn": "to like someone or something very much; a strong feeling of affection",
+"usageEn": "“Love doing” means to enjoy doing something very much: “I love cooking.”"
+},
+"en:machine": {
+"meaningEn": "a piece of equipment with moving parts that does a job",
+"usageEn": "A “washing machine” washes clothes and a “coffee machine” makes coffee."
+},
+"en:magazine": {
+"meaningEn": "a thin book with pictures and articles, published every week or month",
+"usageEn": "Used in the phrase “in a magazine”."
+},
+"en:main": {
+"meaningEn": "most important; chief",
+"usageEn": "It always comes before a noun: “main road”, “main course”."
+},
+"en:make": {
+"meaningEn": "to produce or create something",
+"usageEn": "An irregular verb: make – made – made. We say “make a mistake” and “make a decision”, but “do homework”."
+},
+"en:mall": {
+"meaningEn": "a large building with many shops inside",
+"usageEn": "This is American English; it is also called a “shopping mall”."
+},
+"en:man": {
+"meaningEn": "an adult male person",
+"usageEn": "Its plural is irregular: one man – two men."
+},
+"en:map": {
+"meaningEn": "a drawing of an area that shows roads, towns and countries",
+"usageEn": "Used in the phrase “on the map”."
+},
+"en:married": {
+"meaningEn": "having a husband or wife",
+"usageEn": "“Get married” means to become husband and wife; use “married to someone” — “married with” is wrong (except when talking about children)."
+},
+"en:match": {
+"meaningEn": "a sports contest between two teams or players; to look good together",
+"usageEn": "As a verb it means to go well with or to be the same as: “Your shoes match your bag.” It also means a small stick that makes fire."
+},
+"en:maybe": {
+"meaningEn": "perhaps; possibly",
+"usageEn": "It usually comes at the start of a sentence; “perhaps” is a more formal synonym."
+},
+"en:meal": {
+"meaningEn": "food eaten at a particular time, such as breakfast or dinner",
+"usageEn": "“Enjoy your meal!” is said to wish someone a nice meal."
+},
+"en:mean": {
+"meaningEn": "to have a particular meaning; to intend to say something",
+"usageEn": "An irregular verb: mean – meant – meant /ment/. As an adjective it means unkind or bad-tempered."
+},
+"en:meaning": {
+"meaningEn": "what a word or sign expresses or represents",
+"usageEn": "Used in the pattern “the meaning of…”."
+},
+"en:meat": {
+"meaningEn": "the flesh of animals eaten as food",
+"usageEn": "It is an uncountable noun: “some meat”. It sounds the same as “meet”."
+},
+"en:meet": {
+"meaningEn": "to come together with someone by plan or by chance; to see and talk to someone for the first time",
+"usageEn": "An irregular verb: meet – met – met. “Meet with” is used especially for business meetings."
+},
+"en:meeting": {
+"meaningEn": "an event where people come together to talk or make decisions",
+"usageEn": "Used in “have a meeting” and “in a meeting”."
+},
+"en:member": {
+"meaningEn": "a person who belongs to a group or club",
+"usageEn": "“Family member” means a person who is part of a family."
+},
+"en:menu": {
+"meaningEn": "a list of the food and drinks you can order in a restaurant",
+"usageEn": "Used in the phrase “on the menu”; it also applies to menus in apps."
+},
+"en:message": {
+"meaningEn": "a piece of written or spoken information sent to someone",
+"usageEn": "The phrase “leave a message” is common."
+},
+"en:meter": {
+"meaningEn": "a unit of length equal to 100 centimetres",
+"usageEn": "This is the American spelling; the British spelling is “metre”. It also means a measuring device: “gas meter”."
+},
+"en:midnight": {
+"meaningEn": "twelve o'clock at night",
+"usageEn": "No “the” is used in “at midnight”."
+},
+"en:mile": {
+"meaningEn": "a unit of distance equal to about 1.6 kilometres",
+"usageEn": "In the US, distance and speed are measured in miles: “miles per hour”."
+},
+"en:minute": {
+"meaningEn": "a period of sixty seconds",
+"usageEn": "“Wait a minute!” is very common."
+},
+"en:miss": {
+"meaningEn": "to feel sad because someone is not with you; to fail to catch or reach something",
+"usageEn": "It is also used to mean feeling sad that someone is away: “I miss you.”"
+},
+"en:model": {
+"meaningEn": "a particular type or version of a product; a person who shows clothes or is photographed",
+"usageEn": "A person who shows fashion is called a “fashion model”."
+},
+"en:modern": {
+"meaningEn": "of the present or recent times; using the newest ideas or methods",
+"usageEn": "“Modern art” means art of recent times."
+},
+"en:mom": {
+"meaningEn": "mother",
+"usageEn": "This is American English; in British English it is “mum”. The formal word is “mother”."
+},
+"en:moment": {
+"meaningEn": "a very short period of time",
+"usageEn": "The phrase “at the moment” (now) is very common."
+},
+"en:month": {
+"meaningEn": "one of the twelve parts of a year, such as January or February",
+"usageEn": "For the object in the sky, “moon” is used."
+},
+"en:mother": {
+"meaningEn": "a female parent",
+"usageEn": "In informal speech, “mom” is used. “Mother tongue” means your first language."
+},
+"en:mouse": {
+"meaningEn": "a small furry animal with a long tail; a small device you move to control a computer",
+"usageEn": "Its plural is irregular: one mouse – two mice. It is also used for the computer device."
+},
+"en:mouth": {
+"meaningEn": "the opening in the face used for eating and speaking",
+"usageEn": "It is also used for the place where a river meets the sea: “the mouth of the river”."
+},
+"en:movie": {
+"meaningEn": "a story told with moving pictures, shown in a cinema or on television",
+"usageEn": "This is American English; British English uses “film”. “Go to the movies” means to go to the cinema."
+},
+"en:name": {
+"meaningEn": "the word by which a person or thing is known",
+"usageEn": "“First name” is a person's given name, and “last name” is the family name."
+},
+"en:natural": {
+"meaningEn": "found in nature; not made or changed by people",
+"usageEn": "The pattern “It's natural to…” is common."
+},
+"en:negative": {
+"meaningEn": "bad, gloomy or expecting the worst; showing a lack of something",
+"usageEn": "In medicine it describes a test result that shows no illness. The opposite is “positive”."
+},
+"en:neighbor": {
+"meaningEn": "a person who lives next to you or near you",
+"usageEn": "This is the American spelling; the British spelling is “neighbour”. The “gh” is silent."
+},
+"en:neighborhood": {
+"meaningEn": "a part of a town where people live",
+"usageEn": "This is the American spelling; the British spelling is “neighbourhood”."
+},
+"en:never": {
+"meaningEn": "at no time; not ever",
+"usageEn": "It has a negative meaning by itself and is not used with “not”. It goes before the main verb."
+},
+"en:new": {
+"meaningEn": "recently made or bought; not existing before",
+"usageEn": "The opposite for objects is “old”. “Happy New Year!” is said at the start of the year."
+},
+"en:news": {
+"meaningEn": "information about recent events",
+"usageEn": "Although it ends in “s”, it is singular and uncountable: “The news is good.” For one item, “a piece of news” is used."
+},
+"en:newspaper": {
+"meaningEn": "a set of large printed sheets with news, published every day or week",
+"usageEn": "Used in the phrase “in the newspaper”."
+},
+"en:next": {
+"meaningEn": "coming straight after this one; following",
+"usageEn": "No “the” and no “on/in” are used in “next week/month/year”."
+},
+"en:nice": {
+"meaningEn": "pleasant and enjoyable; kind and friendly",
+"usageEn": "“Nice to meet you” is said when you meet someone for the first time."
+},
+"en:north": {
+"meaningEn": "the direction to your left when you face the rising sun",
+"usageEn": "The adjective is “northern”."
+},
+"en:nose": {
+"meaningEn": "the part of the face above the mouth that you smell with",
+"usageEn": "“Runny nose” means that liquid is coming out of the nose."
+},
+"en:note": {
+"meaningEn": "a short piece of writing to help you remember or to tell someone something",
+"usageEn": "The phrase “take notes” (write down points) is common. A mark at school is called a “grade”."
+},
+"en:number": {
+"meaningEn": "a word or symbol used for counting; a set of figures to identify something",
+"usageEn": "“A number of” (several) takes a plural verb."
+},
+"en:nurse": {
+"meaningEn": "a person whose job is to look after sick people in a hospital",
+"usageEn": "It is used for both women and men."
+},
+"en:object": {
+"meaningEn": "a thing that you can see or touch",
+"usageEn": "As a verb the stress changes: /əbˈdʒekt/ means to disagree or protest."
+},
+"en:ocean": {
+"meaningEn": "a very large area of sea",
+"usageEn": "“The” is used before the names of oceans: “the Atlantic Ocean”."
+},
+"en:off": {
+"meaningEn": "not switched on; away from a place",
+"usageEn": "It appears in many phrasal verbs: “turn off” (switch off), “take off” (remove; leave the ground). “A day off” is a day when you do not work."
+},
+"en:office": {
+"meaningEn": "a room or building where people do desk work",
+"usageEn": "“Post office” is a place where you send letters and parcels."
+},
+"en:often": {
+"meaningEn": "many times; frequently",
+"usageEn": "The “t” is usually silent. It goes before the main verb."
+},
+"en:old": {
+"meaningEn": "having existed for a long time; having lived for many years",
+"usageEn": "To ask someone's age: “How old are you?” A polite word for old people is “elderly”."
+},
+"en:onion": {
+"meaningEn": "a round vegetable with a strong smell and many layers",
+"usageEn": "Its pronunciation differs from its spelling: it sounds like “UN-yun”."
+},
+"en:online": {
+"meaningEn": "connected to the internet; done on the internet",
+"usageEn": "It is also used as an adverb; the opposite is “offline”."
+},
+"en:only": {
+"meaningEn": "and nobody or nothing else; just",
+"usageEn": "As an adjective it means single: “an only child”."
+},
+"en:opposite": {
+"meaningEn": "facing something from across a space; completely different",
+"usageEn": "As a noun it means a word with the opposite meaning: “The opposite of hot is cold.”"
+},
+"en:orange": {
+"meaningEn": "a round sweet fruit with a thick orange skin; a colour between red and yellow",
+"usageEn": "As an adjective it is a colour: “an orange dress”."
+},
+"en:order": {
+"meaningEn": "to ask for food or goods to be brought or sent to you; the way things are arranged",
+"usageEn": "As a noun it means sequence or arrangement: “in alphabetical order”."
+},
+"en:other": {
+"meaningEn": "different or additional",
+"usageEn": "“The other” is the remaining one of two; “another” means one more (singular)."
+},
+"en:out": {
+"meaningEn": "away from the inside of a place; not at home",
+"usageEn": "It appears in many phrasal verbs: “go out”, “find out” (discover)."
+},
+"en:outside": {
+"meaningEn": "not inside a building; in the open air",
+"usageEn": "It is also used as a preposition: “outside the house”. The opposite is “inside”."
+},
+"en:own": {
+"meaningEn": "belonging to you and no one else; to have something as your property",
+"usageEn": "Used after possessives: “my own car”. As a verb it means to possess: “They own a restaurant.”"
+},
+"en:page": {
+"meaningEn": "one side of a sheet of paper in a book or magazine",
+"usageEn": "No “the” is used in “on page 25”."
+},
+"en:paint": {
+"meaningEn": "to cover a surface with colour; to make a picture with colour; coloured liquid for covering surfaces",
+"usageEn": "It is used both for painting walls and for painting pictures."
+},
+"en:painting": {
+"meaningEn": "a picture made with paint",
+"usageEn": "It is a picture made with paint; a picture made with a pencil is a “drawing”."
+},
+"en:pair": {
+"meaningEn": "two things of the same kind that are used together",
+"usageEn": "It is also used for single items with two parts: “a pair of glasses/jeans”. “In pairs” means in groups of two."
+},
+"en:pants": {
+"meaningEn": "a piece of clothing that covers each leg separately, from the waist down",
+"usageEn": "In American English it means trousers; in British English it means underwear (trousers are “trousers”). It is always plural."
+},
+"en:paper": {
+"meaningEn": "thin material for writing, drawing or wrapping",
+"usageEn": "As a material it is uncountable; for one sheet, “a sheet of paper” is used. “A paper” also means a newspaper or an essay."
+},
+"en:paragraph": {
+"meaningEn": "a part of a text that begins on a new line and deals with one subject",
+"usageEn": "Used in the phrase “in the first paragraph”."
+},
+"en:parent": {
+"meaningEn": "a mother or father",
+"usageEn": "It is usually plural: “my parents” (my mother and father). Other family members are “relatives”."
+},
+"en:park": {
+"meaningEn": "a large public area with grass and trees; to leave a vehicle in a place",
+"usageEn": "As a verb it means to leave a vehicle somewhere: “Where can I park my car?”"
+},
+"en:part": {
+"meaningEn": "a piece or section of something",
+"usageEn": "The phrase “take part in” (join in) is common: “take part in a competition”."
+},
+"en:partner": {
+"meaningEn": "a person you do an activity with; a husband, wife or lover; a person you own a business with",
+"usageEn": "It can be used for a business partner, a boyfriend or girlfriend, or a spouse."
+},
+"en:party": {
+"meaningEn": "a social event where people eat, drink and enjoy themselves",
+"usageEn": "“Have a party” and “throw a party” mean to organise one; it also means a political party."
+},
+"en:passport": {
+"meaningEn": "an official document that you show when you travel to other countries",
+"usageEn": "“Passport control” is the place where passports are checked."
+},
+"en:past": {
+"meaningEn": "the time before now; after the hour",
+"usageEn": "When telling the time it means after the hour: “ten past five”."
+},
+"en:pay": {
+"meaningEn": "to give money for something you buy or a service",
+"usageEn": "An irregular verb: pay – paid – paid. “Pay for something” means to give money for it."
+},
+"en:pen": {
+"meaningEn": "a tool for writing with ink",
+"usageEn": "It writes with ink; a pencil is a different tool, made of wood with a graphite centre."
+},
+"en:pencil": {
+"meaningEn": "a thin wooden tool with a graphite centre, used for writing or drawing",
+"usageEn": "No “a” is used in the phrase “in pencil”."
+},
+"en:people": {
+"meaningEn": "more than one person; men, women and children",
+"usageEn": "It is the plural of “person” and takes a plural verb: “People are…”. “A people” means a nation."
+},
+"en:pepper": {
+"meaningEn": "a hot-tasting powder used to flavour food; a hollow green, red or yellow vegetable",
+"usageEn": "For the vegetable, we say “green pepper” or “red pepper”."
+},
+"en:perfect": {
+"meaningEn": "as good as it could possibly be; without any mistakes",
+"usageEn": "Since it already means the highest degree, “more perfect” is not usually used."
+},
+"en:period": {
+"meaningEn": "a length of time; a short time",
+"usageEn": "In American English it also means the punctuation mark “.”, and at school it can mean a lesson."
+},
+"en:person": {
+"meaningEn": "a human being",
+"usageEn": "Its plural is usually “people”. The phrase “in person” (face to face) is common."
+},
+"en:personal": {
+"meaningEn": "belonging to or concerning one particular person; private",
+"usageEn": "Do not confuse it with “personnel”, which means the staff of a company."
+},
+"en:photo": {
+"meaningEn": "a picture made with a camera",
+"usageEn": "We say “take a photo”; it is short for “photograph”."
+},
+"en:photograph": {
+"meaningEn": "a picture made with a camera",
+"usageEn": "It is more formal than “photo”. A person who takes photographs is a “photographer” /fəˈtɑːɡrəfər/ (the stress changes)."
+},
+"en:phrase": {
+"meaningEn": "a group of words that are used together and have a particular meaning",
+"usageEn": "For tourists, a “phrase book” is a book of useful expressions."
+},
+"en:piano": {
+"meaningEn": "a large musical instrument with black and white keys",
+"usageEn": "With instruments we say “play the piano”, using “the”."
+},
+"en:picture": {
+"meaningEn": "an image made by painting, drawing or photography",
+"usageEn": "It is used for both photographs and drawings: “take a picture”."
+},
+"en:piece": {
+"meaningEn": "a part cut or broken from something larger",
+"usageEn": "It is used to count uncountable nouns: “a piece of advice/paper/information”."
+},
+"en:pig": {
+"meaningEn": "a farm animal with a short tail, kept for its meat",
+"usageEn": "The meat of this animal is called “pork”."
+},
+"en:pink": {
+"meaningEn": "having a colour between red and white",
+"usageEn": "It can also be a noun: “Pink is my favorite color.”"
+},
+"en:pizza": {
+"meaningEn": "a flat round bread baked with cheese and tomato on top",
+"usageEn": "A whole pizza is countable (“a pizza”); for a piece, “a slice of pizza” is used."
+},
+"en:place": {
+"meaningEn": "a particular position, area or building",
+"usageEn": "The phrase “take place” (happen) is common: “The concert takes place in June.”"
+},
+"en:plan": {
+"meaningEn": "an idea of what you will do; to decide what to do and how",
+"usageEn": "As a verb it is used in the pattern “plan to do”."
+},
+"en:plane": {
+"meaningEn": "a vehicle with wings and engines that flies through the air",
+"usageEn": "Used in the phrases “by plane” and “on the plane”."
+},
+"en:plant": {
+"meaningEn": "a living thing that grows in soil, such as a flower or tree; to put something in the ground to grow",
+"usageEn": "As a verb it means to put in the ground: “plant a tree”. In industry it can also mean a factory."
+},
+"en:play": {
+"meaningEn": "to take part in a game or sport; to make music with an instrument",
+"usageEn": "It is also used for musical instruments: “play the guitar”. As a noun it means a piece of theatre."
+},
+"en:player": {
+"meaningEn": "a person who takes part in a game or sport",
+"usageEn": "It is for sportspeople and people who play games; for someone in a film, “actor” is used."
+},
+"en:point": {
+"meaningEn": "a particular place or moment; a unit of score in a game; to show something with your finger",
+"usageEn": "“That's a good point” means a good idea or argument. As a verb: “point at”."
+},
+"en:police": {
+"meaningEn": "the people whose job is to catch criminals and protect the public",
+"usageEn": "It always takes a plural verb: “The police are coming.” For one person, “a police officer” is used."
+},
+"en:pool": {
+"meaningEn": "a small area of water for swimming",
+"usageEn": "A “swimming pool” is a pool for swimming; “pool” is also a game like billiards."
+},
+"en:poor": {
+"meaningEn": "having very little money; deserving sympathy; of low quality",
+"usageEn": "“Poor you!” expresses sympathy, and “poor quality” means low quality."
+},
+"en:popular": {
+"meaningEn": "liked or enjoyed by many people",
+"usageEn": "Used in the pattern “popular with”: “popular with tourists”."
+},
+"en:positive": {
+"meaningEn": "good, hopeful and confident; showing that something is present",
+"usageEn": "In medicine it describes a test result that shows something is present. “Be positive” can also mean to be certain."
+},
+"en:possible": {
+"meaningEn": "able to happen or be done",
+"usageEn": "The phrase “as soon as possible” (ASAP) is very common."
+},
+"en:post": {
+"meaningEn": "a message or picture that someone puts online; to put something online",
+"usageEn": "It is widely used on social media; in British English it also means letters and parcels delivered by mail (American: “mail”)."
+},
+"en:potato": {
+"meaningEn": "a round vegetable with brown skin that grows under the ground",
+"usageEn": "The plural is “potatoes”."
+},
+"en:pound": {
+"meaningEn": "the unit of money used in the United Kingdom; a unit of weight",
+"usageEn": "In the US it is also a unit of weight (about 454 grams); the money symbol is “£”."
+},
+"en:practice": {
+"meaningEn": "doing something many times to get better at it; to do something repeatedly to improve",
+"usageEn": "In American English both the noun and the verb are spelled “practice”; a following verb takes “-ing”: “practice speaking”."
+},
+"en:present": {
+"meaningEn": "something that you give to someone on a special occasion; existing now",
+"usageEn": "As a verb the stress changes: /prɪˈzent/ means to give or show. “At present” means now."
+},
+"en:pretty": {
+"meaningEn": "attractive in a delicate way; rather, fairly",
+"usageEn": "As an adverb it means “fairly”: “It's pretty cold today.”"
+},
+"en:price": {
+"meaningEn": "the amount of money you must pay for something",
+"usageEn": "Prices are asked about with “What's the price of…?” or “How much is…?”."
+},
+"en:problem": {
+"meaningEn": "something that is difficult or causes trouble",
+"usageEn": "“No problem!” is often said in reply to thanks."
+},
+"en:product": {
+"meaningEn": "something that is made or grown to be sold",
+"usageEn": "The verb is “produce” and the noun for making it is “production”."
+},
+"en:program": {
+"meaningEn": "a plan of events; a show on television or radio; a set of instructions for a computer",
+"usageEn": "This is the American spelling; in British English, “programme” is used for TV and “program” for computers."
+},
+"en:project": {
+"meaningEn": "a piece of planned work done over a period of time",
+"usageEn": "As a verb the stress changes: /prəˈdʒekt/ means to show on a screen or to predict."
+},
+"en:purple": {
+"meaningEn": "having a colour between red and blue",
+"usageEn": "It can also be a noun: “Purple suits you.”"
+},
+"en:put": {
+"meaningEn": "to move something to a particular place or position",
+"usageEn": "An irregular verb: put – put – put. “Put on” means to wear and “put off” means to delay."
+},
+"en:quarter": {
+"meaningEn": "one of four equal parts of something",
+"usageEn": "When telling the time: “quarter past/to”. In the US, it is also a coin worth 25 cents."
+},
+"en:quick": {
+"meaningEn": "done or happening in a short time",
+"usageEn": "It is used for things that take little time: “a quick lunch”. The adverb is “quickly”."
+},
+"en:quickly": {
+"meaningEn": "in a short time; at a fast speed",
+"usageEn": "It describes a verb: “run quickly”. The adjective is “quick”."
+},
+"en:quite": {
+"meaningEn": "fairly; to a moderate degree",
+"usageEn": "Do not confuse it with “quiet”; they are pronounced differently."
+},
+"en:radio": {
+"meaningEn": "a device that receives sound programmes sent through the air; the programmes themselves",
+"usageEn": "“The” is used in “on the radio”."
+},
+"en:reader": {
+"meaningEn": "a person who reads",
+"usageEn": "The ending “-er” makes a noun for a person: read → reader."
+},
+"en:reading": {
+"meaningEn": "the activity of looking at and understanding written words",
+"usageEn": "In exams, “reading section” is the part that tests reading."
+},
+"en:ready": {
+"meaningEn": "prepared and able to do something at once",
+"usageEn": "Used in the patterns “be ready for something” and “be ready to do something”; “get ready” means to prepare."
+},
+"en:real": {
+"meaningEn": "actually existing; not false or imitation",
+"usageEn": "The adverb is “really”."
+},
+"en:really": {
+"meaningEn": "in fact; very much",
+"usageEn": "On its own, “Really?” expresses surprise."
+},
+"en:reason": {
+"meaningEn": "the cause of something or an explanation for it",
+"usageEn": "“For” is used in “the reason for something”."
+},
+"en:red": {
+"meaningEn": "having the colour of blood",
+"usageEn": "“Red wine” is a dark wine, and “red hair” is orange-brown hair."
+},
+"en:repeat": {
+"meaningEn": "to say or do something again",
+"usageEn": "“Repeat again” says the same thing twice; “repeat” alone is enough."
+},
+"en:report": {
+"meaningEn": "a spoken or written account of something; to tell people about something",
+"usageEn": "As a verb it means to tell or inform: “report a problem”. “Report card” is a school record of marks."
+},
+"en:result": {
+"meaningEn": "something that happens because of something else; a mark or score",
+"usageEn": "The phrase “as a result” is common."
+},
+"en:rice": {
+"meaningEn": "small white or brown grains that are cooked and eaten",
+"usageEn": "It is an uncountable noun: “some rice”."
+},
+"en:rich": {
+"meaningEn": "having a lot of money; containing a lot of something",
+"usageEn": "“Rich in” means containing a lot of: “rich in vitamins”. Of food, it means heavy, with a lot of fat or cream."
+},
+"en:ride": {
+"meaningEn": "to sit on and control a bicycle, horse or motorbike",
+"usageEn": "An irregular verb: ride – rode – ridden. It is used for bikes, horses and motorbikes; for a car, “drive” is used."
+},
+"en:right": {
+"meaningEn": "correct; on the side opposite to left",
+"usageEn": "As a direction: “turn right”. As a noun it means something you are allowed to have: “human rights”."
+},
+"en:room": {
+"meaningEn": "a part of a building with its own walls and door; space",
+"usageEn": "As an uncountable noun it means space: “There's no room in the car.”"
+},
+"en:routine": {
+"meaningEn": "the usual way in which you do things regularly",
+"usageEn": "“Daily routine” means the things you do every day."
+},
+"en:rule": {
+"meaningEn": "an official statement about what you must or must not do",
+"usageEn": "“Follow the rules” means to obey them and “break the rules” means to disobey them."
+},
+"en:run": {
+"meaningEn": "to move quickly on foot; to manage a business",
+"usageEn": "An irregular verb: run – ran – run. “Run a business” means to manage a business."
+},
+"en:sad": {
+"meaningEn": "feeling unhappy",
+"usageEn": "It is also used for things that make you sad: “a sad movie”."
+},
+"en:salad": {
+"meaningEn": "a cold dish of mixed raw vegetables",
+"usageEn": "It can be countable or uncountable: “a salad”, “some salad”."
+},
+"en:same": {
+"meaningEn": "not different; exactly like another",
+"usageEn": "It is always used with “the”: “the same as”."
+},
+"en:sandwich": {
+"meaningEn": "two slices of bread with food between them",
+"usageEn": "The plural is “sandwiches”."
+},
+"en:say": {
+"meaningEn": "to speak words; to express something in words",
+"usageEn": "An irregular verb: say – said /sed/ – said. You “say something to someone”; “tell someone something”."
+},
+"en:science": {
+"meaningEn": "knowledge about the natural world gained through study and experiments",
+"usageEn": "“Science fiction” means stories about the future or space."
+},
+"en:scientist": {
+"meaningEn": "a person who studies or works in science",
+"usageEn": "The ending “-ist” makes a noun for a person: science → scientist."
+},
+"en:section": {
+"meaningEn": "one of the parts that something is divided into",
+"usageEn": "In shops it also means a department: “the children's section”."
+},
+"en:see": {
+"meaningEn": "to notice with your eyes",
+"usageEn": "An irregular verb: see – saw – seen. “I see” means “I understand”, and “See you!” is a goodbye."
+},
+"en:sell": {
+"meaningEn": "to give something to someone in return for money",
+"usageEn": "An irregular verb: sell – sold – sold. The opposite is “buy”."
+},
+"en:sentence": {
+"meaningEn": "a group of words that expresses a complete thought",
+"usageEn": "In law it also means a punishment given by a judge."
+},
+"en:share": {
+"meaningEn": "to use or have something together with others; to give part of something to others",
+"usageEn": "Used in the pattern “share something with someone”; in finance, a “share” is a part of a company."
+},
+"en:sheep": {
+"meaningEn": "a farm animal with thick wool",
+"usageEn": "The plural is also “sheep”: “one sheep, ten sheep”. The meat of a young sheep is “lamb”."
+},
+"en:shirt": {
+"meaningEn": "a piece of clothing with a collar and buttons, worn on the upper body",
+"usageEn": "A shirt without a collar and buttons is called a “T-shirt”."
+},
+"en:shoe": {
+"meaningEn": "a strong covering for the foot",
+"usageEn": "It is usually used in the plural: “a pair of shoes”."
+},
+"en:shop": {
+"meaningEn": "a place where goods are sold; to buy things in shops",
+"usageEn": "In American English, “store” is more common for large shops. As a verb: “shop for clothes”."
+},
+"en:shopping": {
+"meaningEn": "the activity of buying things in shops",
+"usageEn": "“Go shopping” and “do the shopping” (buy the things needed at home) are common."
+},
+"en:short": {
+"meaningEn": "measuring a small distance; not long or tall",
+"usageEn": "It is also used for height: “He is short.” The opposites are “long” and “tall”."
+},
+"en:show": {
+"meaningEn": "to let someone see something; a performance or programme",
+"usageEn": "An irregular verb: show – showed – shown. As a noun: “TV show”."
+},
+"en:shower": {
+"meaningEn": "a way of washing in which water falls on you from above; a short fall of rain",
+"usageEn": "We say “take a shower”. In weather reports it means a short rainfall."
+},
+"en:sick": {
+"meaningEn": "not well; ill",
+"usageEn": "It is common in American English for “ill”. “Feel sick” means to feel as if you will vomit; “be sick of” means to be fed up with."
+},
+"en:singer": {
+"meaningEn": "a person who sings",
+"usageEn": "The ending “-er” makes a noun for a person: sing → singer."
+},
+"en:sit": {
+"meaningEn": "to rest with your weight on your bottom, not standing",
+"usageEn": "An irregular verb: sit – sat – sat. “Sit down” is very common."
+},
+"en:situation": {
+"meaningEn": "the set of things that are happening around you at a particular time",
+"usageEn": "Used in the phrase “in this situation”."
+},
+"en:skill": {
+"meaningEn": "the ability to do something well",
+"usageEn": "“Language skills” means the abilities used to use a language."
+},
+"en:skirt": {
+"meaningEn": "a piece of women's clothing that hangs from the waist",
+"usageEn": "It is a countable noun: “a skirt”."
+},
+"en:slow": {
+"meaningEn": "not fast; taking a long time",
+"usageEn": "As a verb: “slow down”. The adverb is “slowly”."
+},
+"en:smart": {
+"meaningEn": "intelligent; good at thinking",
+"usageEn": "A “smartphone” is a phone that works like a small computer. In British English it also means neatly dressed."
+},
+"en:snake": {
+"meaningEn": "a long thin animal with no legs that slides along the ground",
+"usageEn": "It is a countable noun: “a snake”."
+},
+"en:snow": {
+"meaningEn": "soft white pieces of frozen water that fall from the sky in cold weather; to fall as snow",
+"usageEn": "As a verb we say “It's snowing.”"
+},
+"en:sometimes": {
+"meaningEn": "on some occasions but not always",
+"usageEn": "It can be placed at the start of a sentence, before the main verb, or at the end."
+},
+"en:son": {
+"meaningEn": "your male child",
+"usageEn": "It sounds the same as “sun”."
+},
+"en:song": {
+"meaningEn": "a piece of music with words that you sing",
+"usageEn": "Used in the phrase “sing a song”."
+},
+"en:soon": {
+"meaningEn": "in a short time from now",
+"usageEn": "The phrase “as soon as possible” is very common."
+},
+"en:sorry": {
+"meaningEn": "feeling sad or guilty about something; used to apologise",
+"usageEn": "“Sorry?” is said when you have not heard something. “Sorry for/about” means being sad about something."
+},
+"en:sound": {
+"meaningEn": "something that you hear; to seem when heard or read about",
+"usageEn": "As a verb it means to seem: “That sounds great!”"
+},
+"en:soup": {
+"meaningEn": "a hot liquid food made from vegetables, meat or fish",
+"usageEn": "In English, soup is used with “eat”, not “drink”: “eat soup”."
+},
+"en:south": {
+"meaningEn": "the direction opposite to north",
+"usageEn": "The adjective is “southern”."
+},
+"en:space": {
+"meaningEn": "an empty area or room; the area beyond the Earth where the stars are",
+"usageEn": "In the sense of outer space, no “the” is used: “travel into space”."
+},
+"en:speak": {
+"meaningEn": "to talk; to use a language",
+"usageEn": "An irregular verb: speak – spoke – spoken. For languages, “speak” is used; “talk English” is not said."
+},
+"en:special": {
+"meaningEn": "better or more important than usual",
+"usageEn": "In restaurants, “today's special” is the dish of the day."
+},
+"en:spell": {
+"meaningEn": "to say or write the letters of a word in the correct order",
+"usageEn": "It means to say the letters of a word one by one. As a noun it also means a magic spell."
+},
+"en:spelling": {
+"meaningEn": "the correct order of letters in a word",
+"usageEn": "“Spelling mistake” means a mistake in the letters of a word."
+},
+"en:spend": {
+"meaningEn": "to use money to pay for things; to pass time",
+"usageEn": "An irregular verb: spend – spent – spent. It is used for both money and time."
+},
+"en:sport": {
+"meaningEn": "a physical activity or game with rules, done for fun or competition",
+"usageEn": "In American English the plural “sports” is generally used: “I love sports.”"
+},
+"en:spring": {
+"meaningEn": "the season between winter and summer",
+"usageEn": "We say “in spring”. It also means a coil of metal and a source of water from the ground."
+},
+"en:stand": {
+"meaningEn": "to be on your feet in an upright position",
+"usageEn": "An irregular verb: stand – stood – stood. “Stand up” means to rise to your feet; “can't stand” means to dislike very much."
+},
+"en:start": {
+"meaningEn": "to begin to do something; the beginning of something",
+"usageEn": "It can be followed by “to” or “-ing”: “start to work” / “start working”."
+},
+"en:statement": {
+"meaningEn": "something that you say or write that gives facts or an opinion",
+"usageEn": "In banking, a “bank statement” is a record of the money in your account."
+},
+"en:stay": {
+"meaningEn": "to remain in a place; to live somewhere for a short time",
+"usageEn": "Used in “stay at a hotel” and “stay home”."
+},
+"en:stop": {
+"meaningEn": "to end a movement or action; to come to a halt",
+"usageEn": "“Stop doing” means to give up an activity; “stop to do” means to pause in order to do something."
+},
+"en:store": {
+"meaningEn": "a place where goods are sold; a shop",
+"usageEn": "In American English it is used for all kinds of shop. As a verb it means to keep for later use."
+},
+"en:story": {
+"meaningEn": "an account of real or imaginary events",
+"usageEn": "We say “tell a story”. In American English it also means a floor of a building."
+},
+"en:street": {
+"meaningEn": "a road in a town with houses or shops along it",
+"usageEn": "In American English we say “on … Street”."
+},
+"en:strong": {
+"meaningEn": "having a lot of physical power; having a powerful taste or effect",
+"usageEn": "For coffee and tea it means not weak. The opposite is “weak”."
+},
+"en:student": {
+"meaningEn": "a person who studies at a school or university",
+"usageEn": "It is used for both school and university students."
+},
+"en:study": {
+"meaningEn": "to learn about something from books or lessons; to be a student of a subject",
+"usageEn": "It is also used for a university subject: “She studies medicine.”"
+},
+"en:style": {
+"meaningEn": "a particular way of doing or looking at something; fashion",
+"usageEn": "“In style” means fashionable."
+},
+"en:subject": {
+"meaningEn": "a topic that is being discussed; an area of knowledge taught at school",
+"usageEn": "In an email, the “subject” is the line stating the topic; in grammar, it is the doer of the action."
+},
+"en:success": {
+"meaningEn": "the achievement of something you wanted; a good result",
+"usageEn": "The adjective is “successful” and the verb is “succeed”."
+},
+"en:sugar": {
+"meaningEn": "a sweet white substance used to flavour food and drinks",
+"usageEn": "It is an uncountable noun: “some sugar”. The pronunciation is “SHOOG-er”."
+},
+"en:summer": {
+"meaningEn": "the warmest season of the year, between spring and autumn",
+"usageEn": "We say “in summer” or “in the summer”; “summer vacation” is the summer holiday."
+},
+"en:sunny": {
+"meaningEn": "bright with light from the sun",
+"usageEn": "Weather adjectives are made with “-y”: sun → sunny, rain → rainy."
+},
+"en:supermarket": {
+"meaningEn": "a large shop that sells food and goods for the home",
+"usageEn": "Used in the phrase “at the supermarket”."
+},
+"en:sure": {
+"meaningEn": "certain; having no doubt",
+"usageEn": "“Sure!” is a very common reply meaning “of course”. “Make sure” means to check or ensure something."
+},
+"en:sweater": {
+"meaningEn": "a warm knitted piece of clothing for the upper body",
+"usageEn": "In British English it is also called a “jumper”."
+},
+"en:swimming": {
+"meaningEn": "the activity of moving through water using your arms and legs",
+"usageEn": "“Go swimming” means to go and swim; “swimming pool” is a pool for swimming."
+},
+"en:t-shirt": {
+"meaningEn": "a light shirt with short sleeves and no collar",
+"usageEn": "It can also be spelled “tee shirt”."
+},
+"en:take": {
+"meaningEn": "to get hold of something and move it; to carry or lead someone somewhere; to travel on something; also to need time",
+"usageEn": "An irregular verb: take – took – taken. It has many meanings: “take a bus” (travel on a bus), “take a photo”."
+},
+"en:talk": {
+"meaningEn": "to speak to someone in order to share information or ideas",
+"usageEn": "Used in the patterns “talk to/with someone” and “talk about something”."
+},
+"en:tall": {
+"meaningEn": "having a greater than average height",
+"usageEn": "It is used for people, buildings and trees; for the length of objects, “long” is used."
+},
+"en:taxi": {
+"meaningEn": "a car with a driver that you pay to take you somewhere",
+"usageEn": "In American English it is also called a “cab”."
+},
+"en:teach": {
+"meaningEn": "to give lessons or help someone learn something",
+"usageEn": "An irregular verb: teach – taught – taught. Used in the pattern “teach someone to do something”."
+},
+"en:team": {
+"meaningEn": "a group of people who play a sport or work together",
+"usageEn": "It is also used for a group at work: “our sales team”."
+},
+"en:teenager": {
+"meaningEn": "a young person between thirteen and nineteen years old",
+"usageEn": "It refers to young people aged 13 to 19 (from “thirteen” to “nineteen”)."
+},
+"en:telephone": {
+"meaningEn": "a device used for talking to someone far away",
+"usageEn": "In everyday speech it is shortened to “phone”; “on the telephone” means during a call."
+},
+"en:television": {
+"meaningEn": "a machine with a screen that shows programmes; the programmes shown on it",
+"usageEn": "We say “on television”; it is shortened to “TV”."
+},
+"en:tell": {
+"meaningEn": "to give someone information in words; to say something to someone",
+"usageEn": "An irregular verb: tell – told – told. It takes a person as object: “tell someone something”, while “say” does not."
+},
+"en:tennis": {
+"meaningEn": "a game in which two or four players hit a ball over a net with rackets",
+"usageEn": "No “the” is used before the names of sports: “play tennis”."
+},
+"en:terrible": {
+"meaningEn": "very bad; extremely unpleasant",
+"usageEn": "The adverb “terribly” is sometimes used to mean “very”: “I'm terribly sorry.”"
+},
+"en:test": {
+"meaningEn": "a set of questions to check what someone knows; to check something to see how well it works",
+"usageEn": "Used in “take a test” and “pass/fail a test”."
+},
+"en:text": {
+"meaningEn": "written words, such as in a book or on a page; to send a written message by phone",
+"usageEn": "As a verb it means to send a phone message: “Text me when you arrive.”"
+},
+"en:thank": {
+"meaningEn": "to tell someone you are grateful for something",
+"usageEn": "Used in the pattern “thank someone for something”; “Thank you!” is the most common way to show thanks."
+},
+"en:theater": {
+"meaningEn": "a building where plays are performed",
+"usageEn": "This is the American spelling; the British spelling is “theatre”. In the US, “movie theater” means a cinema."
+},
+"en:thing": {
+"meaningEn": "an object or item that you do not need to name; a fact or idea",
+"usageEn": "It is very common in speech; for belongings, we say “my things”."
+},
+"en:think": {
+"meaningEn": "to use your mind to form ideas or opinions",
+"usageEn": "An irregular verb: think – thought – thought. Used in “think about/of”."
+},
+"en:title": {
+"meaningEn": "the name of a book, film or piece of music; a word used before a name to show rank or status",
+"usageEn": "It is also used for words such as Mr or Dr placed before a name."
+},
+"en:today": {
+"meaningEn": "on this day",
+"usageEn": "It is not used with “on” or “the”."
+},
+"en:together": {
+"meaningEn": "with each other; in the same place or at the same time",
+"usageEn": "“Get together” means to meet."
+},
+"en:toilet": {
+"meaningEn": "a bowl-shaped seat for getting rid of body waste; a room that has one",
+"usageEn": "In the US it means the bowl itself; to ask for it politely, “restroom” or “bathroom” is more polite."
+},
+"en:tomato": {
+"meaningEn": "a soft round red fruit eaten as a vegetable",
+"usageEn": "The plural is “tomatoes”. In American English it is pronounced “tuh-MAY-toh”, in British English “tuh-MAH-toh”."
+},
+"en:tomorrow": {
+"meaningEn": "on the day after today",
+"usageEn": "No “on” or “the” is used in “tomorrow morning”."
+},
+"en:tonight": {
+"meaningEn": "during the evening or night of today",
+"usageEn": "It is not used with “on” or “the”."
+},
+"en:tooth": {
+"meaningEn": "one of the hard white parts in the mouth used for biting and chewing",
+"usageEn": "Its plural is irregular: one tooth – two teeth. “Brush your teeth” is a common phrase."
+},
+"en:topic": {
+"meaningEn": "a subject that is written or talked about",
+"usageEn": "It is used for subjects of discussions and texts."
+},
+"en:town": {
+"meaningEn": "a place with streets and buildings, larger than a village but smaller than a city; the main shopping area of such a place",
+"usageEn": "“Go into town” means to go to the town centre."
+},
+"en:train": {
+"meaningEn": "a long vehicle that runs on rails and carries people or goods; to practise for a sport",
+"usageEn": "As a verb it means to teach or to exercise for a sport: “train for a marathon”."
+},
+"en:trip": {
+"meaningEn": "a journey to a place and back again",
+"usageEn": "We say “go on a trip” or “take a trip”; it is for short journeys. “Business trip” is a journey for work."
+},
+"en:truck": {
+"meaningEn": "a large road vehicle for carrying goods",
+"usageEn": "This is American English; British English uses “lorry”."
+},
+"en:true": {
+"meaningEn": "correct and based on facts; real",
+"usageEn": "“Come true” means to really happen: “My dream came true.”"
+},
+"en:try": {
+"meaningEn": "to make an effort to do something; to test something to see if you like it",
+"usageEn": "“Try to do” means to attempt to do something; “try on” means to put on clothes to see if they fit."
+},
+"en:turn": {
+"meaningEn": "to change direction; to move round; a chance to do something in a sequence",
+"usageEn": "“Turn on/off” means to switch on or off. As a noun it means a chance to act in order: “It's your turn.”"
+},
+"en:tv": {
+"meaningEn": "television; a television set",
+"usageEn": "No “the” is used in “watch TV”; “on TV” means as a programme."
+},
+"en:type": {
+"meaningEn": "a kind or sort of something; to write using a keyboard",
+"usageEn": "As a verb it means to write on a keyboard: “type a message”."
+},
+"en:uncle": {
+"meaningEn": "the brother of your mother or father, or the husband of your aunt",
+"usageEn": "English does not distinguish between a father's brother, a mother's brother and an aunt's husband; all are “uncle”."
+},
+"en:university": {
+"meaningEn": "a place where people study for degrees after school",
+"usageEn": "Because the “u” sounds like /j/, we say “a university”, not “an”."
+},
+"en:up": {
+"meaningEn": "towards a higher position; out of bed",
+"usageEn": "It appears in many phrasal verbs: “get up”, “give up” (stop trying), “pick up” (lift or collect)."
+},
+"en:upstairs": {
+"meaningEn": "on or to a higher floor of a building",
+"usageEn": "No “to” is used in “go upstairs”. The opposite is “downstairs”."
+},
+"en:use": {
+"meaningEn": "to do something with a tool or machine for a purpose; the act of using something",
+"usageEn": "As a noun it is pronounced differently: /juːs/. “Used to” describes past habits."
+},
+"en:usually": {
+"meaningEn": "in most cases; normally",
+"usageEn": "It goes before the main verb and after the verb “be”."
+},
+"en:vacation": {
+"meaningEn": "a period of time away from work or school, often spent travelling",
+"usageEn": "This is American English; British English uses “holiday”. “On vacation” means during a holiday."
+},
+"en:video": {
+"meaningEn": "a recording of moving pictures with sound; a short film to watch on a device",
+"usageEn": "“Video game” means a game played on a screen."
+},
+"en:visitor": {
+"meaningEn": "a person who comes to see a person or a place",
+"usageEn": "The verb is “visit”."
+},
+"en:waiter": {
+"meaningEn": "a man whose job is to serve food and drink in a restaurant",
+"usageEn": "A woman in this job is a “waitress”; the gender-neutral word “server” is also used."
+},
+"en:wake": {
+"meaningEn": "to stop sleeping; to make someone stop sleeping",
+"usageEn": "An irregular verb: wake – woke – woken. It is usually used as “wake up”."
+},
+"en:wall": {
+"meaningEn": "a solid upright side of a building or room; a barrier around a place",
+"usageEn": "Used in the phrase “on the wall”."
+},
+"en:watch": {
+"meaningEn": "to look at something that is moving or happening; a small clock worn on the wrist",
+"usageEn": "It is used for things that move or change, such as TV and matches. As a noun it means a wristwatch."
+},
+"en:way": {
+"meaningEn": "a road or path; a method of doing something",
+"usageEn": "It also means a method: “the best way to learn”. “By the way” introduces something extra you want to say."
+},
+"en:wear": {
+"meaningEn": "to have clothes or jewellery on your body",
+"usageEn": "An irregular verb: wear – wore – worn. It describes the state of having something on; the action of dressing is “put on”."
+},
+"en:website": {
+"meaningEn": "a place on the internet with pages of information about a subject or company",
+"usageEn": "Used in the phrase “on the website”."
+},
+"en:week": {
+"meaningEn": "a period of seven days",
+"usageEn": "“Weekend” is Saturday and Sunday, and “weekday” is a day from Monday to Friday."
+},
+"en:well": {
+"meaningEn": "in a good way; used before starting to speak or when thinking",
+"usageEn": "It is the adverb of “good”. In speech “Well…” is said while thinking. As a noun it means a deep hole for water."
+},
+"en:west": {
+"meaningEn": "the direction where the sun goes down",
+"usageEn": "The adjective is “western”."
+},
+"en:white": {
+"meaningEn": "having the colour of snow or milk",
+"usageEn": "“White wine” is pale wine, and in British English “white coffee” is coffee with milk."
+},
+"en:wife": {
+"meaningEn": "the woman a man is married to",
+"usageEn": "Its plural is irregular: wife – wives. For a male spouse, “husband” is used."
+},
+"en:win": {
+"meaningEn": "to be the best or first in a game or competition",
+"usageEn": "An irregular verb: win – won – won. It is used for contests and prizes; to get money for work, “earn” is used."
+},
+"en:wine": {
+"meaningEn": "an alcoholic drink made from grapes",
+"usageEn": "It is usually uncountable: “some wine”, “a glass of wine”."
+},
+"en:winter": {
+"meaningEn": "the coldest season of the year, between autumn and spring",
+"usageEn": "We say “in winter” or “in the winter”."
+},
+"en:woman": {
+"meaningEn": "an adult female person",
+"usageEn": "Its plural is irregular: woman – women /ˈwɪmɪn/."
+},
+"en:wonderful": {
+"meaningEn": "very good; causing great pleasure or admiration",
+"usageEn": "The phrase “have a wonderful time” is common."
+},
+"en:word": {
+"meaningEn": "a single unit of language with a meaning; something that someone says",
+"usageEn": "“In other words” and “keep your word” (keep a promise) are common phrases."
+},
+"en:work": {
+"meaningEn": "to do a job; to be active; the job or tasks that you do",
+"usageEn": "As a noun it is uncountable: “I have a lot of work.” For machines it means to function: “It doesn't work.”"
+},
+"en:worker": {
+"meaningEn": "a person who works, especially in a factory or other physical job",
+"usageEn": "“Hard worker” means a person who works very hard."
+},
+"en:world": {
+"meaningEn": "the Earth and all the countries and people on it",
+"usageEn": "Used in the phrase “in the world”."
+},
+"en:writer": {
+"meaningEn": "a person who writes books or articles as a job",
+"usageEn": "The first “w” is silent."
+},
+"en:writing": {
+"meaningEn": "the activity or skill of putting words on paper; the way a person writes",
+"usageEn": "In exams, “writing section” is the part that tests writing; “in writing” means in written form."
+},
+"en:wrong": {
+"meaningEn": "not correct; not right",
+"usageEn": "“What's wrong?” means “What is the problem?” and is very common. The first “w” is silent."
+},
+"en:yard": {
+"meaningEn": "an area of land next to a house; a unit of length",
+"usageEn": "In American English it is the garden of a house (British: “garden”). As a unit of length it is about 91 centimetres."
+},
+"en:year": {
+"meaningEn": "a period of twelve months",
+"usageEn": "Common phrases: “every year”, “last year”, “… years old”."
+},
+"en:yellow": {
+"meaningEn": "having the colour of a lemon or the sun",
+"usageEn": "It can also be a noun: “Yellow is a happy color.”"
+},
+"en:yesterday": {
+"meaningEn": "on the day before today",
+"usageEn": "It is used with the past tense; “the day before yesterday” means two days ago."
+},
+"en:young": {
+"meaningEn": "having lived or existed for only a short time; not old",
+"usageEn": "“The young” means young people; the opposite is “old”."
+},
+"en:any time": {
+"meaningEn": "at whatever time; used to say that you are happy to help whenever needed",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:it's been a while": {
+"meaningEn": "it is a long time since we last met",
+"usageEn": "Said when you meet someone."
+},
+"en:catch you later": {
+"meaningEn": "I'll see or talk to you again later; used to say goodbye",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:have a good day": {
+"meaningEn": "I hope your day goes well; used when saying goodbye",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:see you soon": {
+"meaningEn": "I expect to see you again in a short time; used to say goodbye",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:glad to help": {
+"meaningEn": "I am pleased that I was able to help you",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:i'm off": {
+"meaningEn": "I am leaving now",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:welcome back": {
+"meaningEn": "a greeting to someone who has returned",
+"usageEn": "Said when you meet someone."
+},
+"en:no problem": {
+"meaningEn": "that is fine; used to answer thanks or an apology",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:good evening": {
+"meaningEn": "a greeting used in the evening",
+"usageEn": "Said when you meet someone."
+},
+"en:look who's here": {
+"meaningEn": "used to show surprise or pleasure at someone's arrival",
+"usageEn": "Said when you meet someone."
+},
+"en:of course": {
+"meaningEn": "certainly; used to say yes or to answer thanks politely",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:see you later": {
+"meaningEn": "used to say goodbye when you will meet again later",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:my pleasure": {
+"meaningEn": "I was happy to do it; used to answer thanks",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:have a nice weekend": {
+"meaningEn": "I hope you enjoy your weekend; said before the weekend begins",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:good night": {
+"meaningEn": "used to say goodbye at night or before going to bed",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:see you tomorrow": {
+"meaningEn": "used to say goodbye when you will meet again the next day",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:i'm back": {
+"meaningEn": "I have returned",
+"usageEn": "Said when you meet someone."
+},
+"en:you're welcome": {
+"meaningEn": "a polite reply to someone who has thanked you",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:don't mention it": {
+"meaningEn": "a polite reply to thanks, meaning it was no trouble at all",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:i'll be in touch": {
+"meaningEn": "I will contact you later",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:it was nothing": {
+"meaningEn": "a modest reply to thanks, meaning that it was no trouble",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:long time no see": {
+"meaningEn": "used to greet someone you have not seen for a long time",
+"usageEn": "Said when you meet someone."
+},
+"en:there you are": {
+"meaningEn": "used when you find or meet someone you were looking for",
+"usageEn": "Said when you meet someone."
+},
+"en:nice to meet you": {
+"meaningEn": "a polite thing to say when you meet someone for the first time",
+"usageEn": "Said when you meet someone."
+},
+"en:good afternoon": {
+"meaningEn": "a greeting used after midday and before evening",
+"usageEn": "Said when you meet someone."
+},
+"en:happy to help": {
+"meaningEn": "I am glad to help; used to answer thanks",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:no worries": {
+"meaningEn": "do not worry; it is fine",
+"usageEn": "Used when replying to someone who thanks you."
+},
+"en:good morning": {
+"meaningEn": "a greeting used in the morning",
+"usageEn": "Said when you meet someone."
+},
+"en:i have to go": {
+"meaningEn": "I must leave now",
+"usageEn": "Used when ending a conversation or leaving."
+},
+"en:about": {
+"meaningEn": "on the subject of; approximately",
+"usageEn": "With a noun about a topic, “about” means “on the subject of”; before numbers it means “approximately”."
+},
+"en:above": {
+"meaningEn": "in a higher position than something, without touching it",
+"usageEn": "It is used when something is higher than something else without touching it."
+},
+"en:across": {
+"meaningEn": "on the opposite side of; from one side to the other",
+"usageEn": "It is used mostly in “across the street” and “walk across” (go from one side to the other)."
+},
+"en:after": {
+"meaningEn": "later than; following something in time",
+"usageEn": "Before a noun it is a preposition (“after school”); before a full clause it is a conjunction."
+},
+"en:all": {
+"meaningEn": "the whole number or amount of; everyone or everything",
+"usageEn": "It is used with plural nouns (“all books”) or singular uncountable nouns (“all water”)."
+},
+"en:also": {
+"meaningEn": "in addition; too",
+"usageEn": "It usually comes after the verb “be” and before other verbs: “I also like tea.”"
+},
+"en:and": {
+"meaningEn": "used to join words, phrases or sentences; plus",
+"usageEn": "It is used to join two words, phrases or sentences."
+},
+"en:another": {
+"meaningEn": "one more of the same kind; a different one",
+"usageEn": "It is always used with singular countable nouns; it is formed from “an” + “other”."
+},
+"en:any": {
+"meaningEn": "one or some; no matter which",
+"usageEn": "It is usually used in negative sentences and questions with plural or uncountable nouns."
+},
+"en:anyone": {
+"meaningEn": "any person; no person in negative sentences",
+"usageEn": "It is used in questions and negative sentences; the verb is always singular (“anyone is”)."
+},
+"en:anything": {
+"meaningEn": "any thing; no thing in negative sentences",
+"usageEn": "It is used for things in questions and negative sentences, and takes a singular verb."
+},
+"en:april": {
+"meaningEn": "the fourth month of the year, after March",
+"usageEn": "In English, month names always start with a capital letter and are used with “in”: “in April”."
+},
+"en:around": {
+"meaningEn": "on all sides of something; about or near a number or time",
+"usageEn": "For place it means “on all sides of”; before times and numbers it means “approximately”."
+},
+"en:as": {
+"meaningEn": "in the role or job of; in the same way as",
+"usageEn": "It is used with a job or role in the structure “as a/an + job”."
+},
+"en:at": {
+"meaningEn": "in or near a place or time",
+"usageEn": "It is used with exact times (“at 7:00”) and particular places (“at home”, “at school”)."
+},
+"en:august": {
+"meaningEn": "the eighth month of the year, after July",
+"usageEn": "It is always written with a capital letter and used as “in August”."
+},
+"en:autumn": {
+"meaningEn": "the season between summer and winter",
+"usageEn": "It is common in British English (American English also uses “fall”) and is used with “in”."
+},
+"en:be": {
+"meaningEn": "to exist; to be in a place or state",
+"usageEn": "In the present tense it is “am, is, are”; in the past tense it is “was, were”."
+},
+"en:because": {
+"meaningEn": "for the reason that",
+"usageEn": "It is used to give a reason and is followed by a full clause with a subject and verb."
+},
+"en:before": {
+"meaningEn": "earlier than; in front of in time",
+"usageEn": "It is a preposition before a noun and a conjunction before a full clause."
+},
+"en:behind": {
+"meaningEn": "at the back of something",
+"usageEn": "It describes being at the back of something; the opposite is “in front of”."
+},
+"en:between": {
+"meaningEn": "in the space or time separating two things",
+"usageEn": "It is generally used for position between two people, places or times, in the pattern “between A and B”."
+},
+"en:both": {
+"meaningEn": "the two; one and the other",
+"usageEn": "It talks about two people or things and takes a plural verb; it is also used in “both … and …”."
+},
+"en:but": {
+"meaningEn": "used to introduce something that contrasts with what came before",
+"usageEn": "It joins two statements or sentences that contrast with each other."
+},
+"en:by": {
+"meaningEn": "next to; using a particular method or means",
+"usageEn": "With means of transport it is used without “a/the”: “by bus”, “by car”."
+},
+"en:bye": {
+"meaningEn": "goodbye",
+"usageEn": "It is the short, friendly everyday form of “goodbye”."
+},
+"en:can": {
+"meaningEn": "to be able to; to be allowed to",
+"usageEn": "It expresses ability or permission; the verb after it is always in its base form, without “to”."
+},
+"en:cannot": {
+"meaningEn": "to not be able to; to not be allowed to",
+"usageEn": "It is the formal negative of “can”, written as one word; in speech it is usually shortened to “can't”."
+},
+"en:cd": {
+"meaningEn": "a small round disc that stores music or data",
+"usageEn": "It is short for “compact disc”; the letters are said one by one and the plural is “CDs”."
+},
+"en:cinema": {
+"meaningEn": "a building where people go to watch films",
+"usageEn": "It is usually used in “go to the cinema”; in American English “movie theater” is more common."
+},
+"en:could": {
+"meaningEn": "was able to; used to ask politely for something",
+"usageEn": "It is the past form of “can”; in the present it is used in polite requests: “Could you…?”"
+},
+"en:december": {
+"meaningEn": "the twelfth and last month of the year",
+"usageEn": "As a month name it is always capitalised and used with “in”: “in December”."
+},
+"en:do": {
+"meaningEn": "to carry out an action or task; used to make questions and negatives",
+"usageEn": "It is used both as a main verb (to carry out) and as an auxiliary to make questions and negatives in the present; its past form is “did”."
+},
+"en:during": {
+"meaningEn": "throughout a period of time; at some point in a period",
+"usageEn": "It is always followed by a noun (“during the summer”), not by a full clause."
+},
+"en:dvd": {
+"meaningEn": "a disc that stores films or other video",
+"usageEn": "The letters are said one by one; it is usually used in “watch a DVD” or “on DVD”."
+},
+"en:each": {
+"meaningEn": "every one of two or more things, considered separately",
+"usageEn": "It is always used with a singular countable noun and a singular verb; it stresses individuals in a group."
+},
+"en:eight": {
+"meaningEn": "the number 8",
+"usageEn": "As a number before a noun, a plural noun follows it (“eight books”)."
+},
+"en:eighteen": {
+"meaningEn": "the number 18",
+"usageEn": "To give an age, say “eighteen years old” or just “I am eighteen”."
+},
+"en:eighty": {
+"meaningEn": "the number 80",
+"usageEn": "To avoid confusing it with 18 (“eighteen”), note that the stress is on the first syllable (“EIGH-ty”)."
+},
+"en:eleven": {
+"meaningEn": "the number 11",
+"usageEn": "For the time say “at eleven” or “eleven o'clock”."
+},
+"en:else": {
+"meaningEn": "other; in addition to what has been mentioned",
+"usageEn": "It always follows question words (“what else”, “who else”) or words such as “anything” and “someone”."
+},
+"en:enough": {
+"meaningEn": "as much or as many as is needed",
+"usageEn": "It comes before nouns (“enough money”) but after adjectives and adverbs (“good enough”)."
+},
+"en:even": {
+"meaningEn": "used to emphasise something surprising; level or flat; equal",
+"usageEn": "As an adverb it goes just before the word it stresses and means “also, surprisingly”; as an adjective it means flat or equal, and describes numbers such as 2 and 4."
+},
+"en:every": {
+"meaningEn": "each one of a group, without exception",
+"usageEn": "It is always used with a singular countable noun (“every day”, “every student”) and a singular verb."
+},
+"en:everybody": {
+"meaningEn": "all people",
+"usageEn": "It has the same meaning as “everyone”; although it suggests many people, its verb is always singular (“everybody is”)."
+},
+"en:everyone": {
+"meaningEn": "all people",
+"usageEn": "It has the same meaning as “everybody” and is always used with a singular verb (“everyone likes”)."
+},
+"en:everything": {
+"meaningEn": "all things; all that exists or is relevant",
+"usageEn": "It covers all objects and situations; as a subject it always takes a singular verb (“everything is”)."
+},
+"en:few": {
+"meaningEn": "a small number of; not many",
+"usageEn": "It is used with plural countable nouns; “few” means not enough (very few), while “a few” means some or enough."
+},
+"en:fifteen": {
+"meaningEn": "the number 15",
+"usageEn": "It can be used before a noun like an adjective or on its own, for example “fifteen minutes”."
+},
+"en:fifth": {
+"meaningEn": "coming after the fourth in order",
+"usageEn": "Ordinal numbers are usually used with “the”: “the fifth floor”."
+},
+"en:fifty": {
+"meaningEn": "the number 50",
+"usageEn": "To avoid confusion with “fifteen” (15), the stress in “fifty” is on the first syllable."
+},
+"en:first": {
+"meaningEn": "coming before all others in order; at the beginning",
+"usageEn": "As an adjective it is used as “the first”; as an adverb it means “before anything else”."
+},
+"en:five": {
+"meaningEn": "the number 5",
+"usageEn": "With times, “at five” means at five o'clock; it is also used before plural nouns."
+},
+"en:for": {
+"meaningEn": "intended to be given to; during a period of time",
+"usageEn": "It states a purpose or recipient (“for you”) or a period of time (“for two hours”)."
+},
+"en:forty": {
+"meaningEn": "the number 40",
+"usageEn": "There is no letter “u” in its spelling, unlike “four” (4)."
+},
+"en:four": {
+"meaningEn": "the number 4",
+"usageEn": "To count nouns it goes directly before the noun: “four apples”."
+},
+"en:fourteen": {
+"meaningEn": "the number 14",
+"usageEn": "It is used for ages, times or counting; the stress is on the second syllable."
+},
+"en:fourth": {
+"meaningEn": "coming after the third in order",
+"usageEn": "It is used as “the fourth” in dates and rankings; the short form is “4th”."
+},
+"en:friday": {
+"meaningEn": "the day after Thursday and before Saturday",
+"usageEn": "Day names always start with a capital letter and are used with “on”: “on Friday”."
+},
+"en:from": {
+"meaningEn": "starting at a place or time; showing where someone or something comes from",
+"usageEn": "It shows origin (“from Turkey”), a starting point or a time range (“from 9 to 5”)."
+},
+"en:goodbye": {
+"meaningEn": "used when you leave someone or end a conversation",
+"usageEn": "It is used when parting; the phrase “say goodbye to someone” is common."
+},
+"en:have": {
+"meaningEn": "to own or possess something; to eat or drink",
+"usageEn": "With he/she/it it becomes “has”; in phrases such as “have breakfast” it means “to eat”."
+},
+"en:have to": {
+"meaningEn": "must; to be obliged to do something",
+"usageEn": "It is followed by the base form of the verb; with he/she/it it is “has to”."
+},
+"en:he": {
+"meaningEn": "the male person who has just been mentioned",
+"usageEn": "It is used only for males, as a subject; in the present tense the verb takes “-s”."
+},
+"en:hello": {
+"meaningEn": "used to greet someone or to answer the phone",
+"usageEn": "It is used in both formal and everyday situations, to greet people or to answer the phone."
+},
+"en:her": {
+"meaningEn": "belonging to a woman or girl; the woman or girl as the object of a verb",
+"usageEn": "It is both a possessive adjective (“her bag”) and an object pronoun (“call her”)."
+},
+"en:here": {
+"meaningEn": "in or to this place",
+"usageEn": "It shows the place or direction where the speaker is; it usually comes at the end of a sentence."
+},
+"en:hey": {
+"meaningEn": "an informal word used to get attention or to say hello",
+"usageEn": "It is an informal exclamation used to attract attention or to greet a friend."
+},
+"en:hi": {
+"meaningEn": "an informal way of saying hello",
+"usageEn": "It is a friendlier, more casual form of “hello”, often used between friends."
+},
+"en:him": {
+"meaningEn": "the man or boy as the object of a verb or preposition",
+"usageEn": "It is the object form for males, used after verbs or prepositions (“to him”, “for him”)."
+},
+"en:his": {
+"meaningEn": "belonging to a man or boy",
+"usageEn": "It shows possession for males; it can go before a noun (“his car”) or stand alone (“it is his”)."
+},
+"en:how": {
+"meaningEn": "in what way; to what degree",
+"usageEn": "At the start of a question it asks about the way something is done; in “how old”, “how many”, “how much” it asks about amount or degree."
+},
+"en:hundred": {
+"meaningEn": "the number 100",
+"usageEn": "When saying a whole number, “a hundred” or “one hundred” is used, and it does not take a plural “-s”."
+},
+"en:i": {
+"meaningEn": "the word used by a speaker to refer to themselves",
+"usageEn": "It is always written with a capital letter wherever it appears, and is used as a subject."
+},
+"en:if": {
+"meaningEn": "on the condition that; used to talk about things that may happen",
+"usageEn": "It makes conditional sentences; the “if” part usually does not use the future (“will”)."
+},
+"en:in": {
+"meaningEn": "inside; during a period of time or in a place",
+"usageEn": "It is used for enclosed spaces, cities, countries, months (“in May”) and years (“in 2026”)."
+},
+"en:into": {
+"meaningEn": "to the inside of something; towards the inside",
+"usageEn": "It shows movement or direction from the outside to the inside; for a fixed position, “in” is used."
+},
+"en:its": {
+"meaningEn": "belonging to a thing or animal that has just been mentioned",
+"usageEn": "It shows possession for things and animals; do not confuse it with “it's” (“it is”), which has an apostrophe."
+},
+"en:january": {
+"meaningEn": "the first month of the year",
+"usageEn": "Month names always start with a capital letter and are used with “in”: “in January”."
+},
+"en:july": {
+"meaningEn": "the seventh month of the year",
+"usageEn": "It is always written with a capital letter and used as “in July” when no date is given."
+},
+"en:june": {
+"meaningEn": "the sixth month of the year",
+"usageEn": "It is written with a capital letter; with a specific day it takes “on”, as in “on June 15”."
+},
+"en:just": {
+"meaningEn": "only, simply; a very short time ago",
+"usageEn": "It usually comes after the verb “be” or before the main verb; “just now” means a moment ago."
+},
+"en:last": {
+"meaningEn": "coming at the end; most recent",
+"usageEn": "No preposition (“in/on”) is used before time expressions such as “last week” and “last year”."
+},
+"en:like": {
+"meaningEn": "to find someone or something pleasant; to enjoy",
+"usageEn": "It can be followed by a noun, an “-ing” verb (“like swimming”) or “to + verb” (“like to swim”)."
+},
+"en:lot": {
+"meaningEn": "a large amount or number; a share or part",
+"usageEn": "At A1 level it is mostly used in “a lot of” (many, much) or “a lot” at the end of a sentence (very much)."
+},
+"en:many": {
+"meaningEn": "a large number of",
+"usageEn": "It is used only with plural countable nouns; “how many” (what number) is a very common phrase."
+},
+"en:march": {
+"meaningEn": "the third month of the year",
+"usageEn": "A month name is always capitalised and used with “in”: “in March”."
+},
+"en:may": {
+"meaningEn": "the fifth month of the year",
+"usageEn": "It is capitalised as a month name and should not be confused with the modal verb “may”, which has a small letter."
+},
+"en:me": {
+"meaningEn": "the word used by a speaker to refer to themselves as the object of a verb or preposition",
+"usageEn": "It is the object form of “I” and follows verbs and prepositions (“with me”, “for me”)."
+},
+"en:million": {
+"meaningEn": "the number 1,000,000",
+"usageEn": "With a number before it, it does not take a plural “-s” (“two million”), but for an uncertain large number “millions of” is used."
+},
+"en:monday": {
+"meaningEn": "the day after Sunday and before Tuesday",
+"usageEn": "It is the first working day of the week, always capitalised and used with “on”: “on Monday”."
+},
+"en:more": {
+"meaningEn": "a greater amount or number; to a greater degree",
+"usageEn": "It is used before nouns to mean a greater amount (“more time”) or before long adjectives to make comparatives (“more beautiful”)."
+},
+"en:most": {
+"meaningEn": "the largest part or number; to the greatest degree",
+"usageEn": "It makes the superlative of long adjectives (“the most interesting”), or means “nearly all” before nouns."
+},
+"en:much": {
+"meaningEn": "a large amount of; to a great degree",
+"usageEn": "It is used with uncountable nouns (“much water”) and to ask about price or amount (“how much”), especially in questions and negatives."
+},
+"en:mum": {
+"meaningEn": "mother",
+"usageEn": "It is the everyday word for “mother” in British English; in American English it is spelled “mom”."
+},
+"en:must": {
+"meaningEn": "used to say that something is necessary or that you are sure of something",
+"usageEn": "It expresses strong obligation or a rule; it is always followed by the base form of the verb and never takes “-s”."
+},
+"en:my": {
+"meaningEn": "belonging to me",
+"usageEn": "It is a possessive adjective and always comes before a noun; it is not used alone (“mine” is used instead)."
+},
+"en:near": {
+"meaningEn": "not far from",
+"usageEn": "It shows closeness in distance; “near” is usually followed directly by a noun rather than “near to”."
+},
+"en:need": {
+"meaningEn": "to require something because it is necessary; something that is necessary",
+"usageEn": "Used in the patterns “need to + verb” and “need + noun”."
+},
+"en:next to": {
+"meaningEn": "at the side of; beside",
+"usageEn": "It comes before a noun to show that two things or people are side by side."
+},
+"en:nine": {
+"meaningEn": "the number 9",
+"usageEn": "It is used as a noun or as an adjective before nouns."
+},
+"en:nineteen": {
+"meaningEn": "the number 19",
+"usageEn": "It is used for ages, times and quantities."
+},
+"en:ninety": {
+"meaningEn": "the number 90",
+"usageEn": "A hyphen and another digit can be added: “ninety-one”."
+},
+"en:no": {
+"meaningEn": "used to give a negative answer; not any",
+"usageEn": "Used to answer negatively, or before a noun to mean “not any” (“no time”)."
+},
+"en:no one": {
+"meaningEn": "not any person; nobody",
+"usageEn": "It takes a singular verb and is always written as two words."
+},
+"en:nobody": {
+"meaningEn": "not any person; no one",
+"usageEn": "It takes a singular verb in a positive sentence structure and gives a negative meaning."
+},
+"en:not": {
+"meaningEn": "used to make a verb or statement negative",
+"usageEn": "It comes after auxiliary verbs and is often shortened (“isn't”, “don't”)."
+},
+"en:nothing": {
+"meaningEn": "not any thing; no thing",
+"usageEn": "It is used with a positive verb; English does not use double negatives."
+},
+"en:november": {
+"meaningEn": "the eleventh month of the year",
+"usageEn": "Month names always start with a capital letter and are used with “in”."
+},
+"en:now": {
+"meaningEn": "at the present time",
+"usageEn": "It can be made stronger with “right now”, meaning “immediately”."
+},
+"en:o'clock": {
+"meaningEn": "used after a number to say the exact hour",
+"usageEn": "It is only used for whole hours; it is not used with expressions that give minutes."
+},
+"en:october": {
+"meaningEn": "the tenth month of the year",
+"usageEn": "It is a month name; it is capitalised and used as “in October”."
+},
+"en:of": {
+"meaningEn": "belonging to; used to show a part, amount or contents",
+"usageEn": "It joins two nouns to show possession, a part of a whole or a quantity (“a glass of water”)."
+},
+"en:oh": {
+"meaningEn": "used to show surprise, realisation or other feelings",
+"usageEn": "It is used at the start of a sentence to express feelings such as surprise, noticing something or sadness."
+},
+"en:ok": {
+"meaningEn": "all right; fine; used to agree",
+"usageEn": "It can also be an adjective in “Are you OK?”; it is also spelled “okay”."
+},
+"en:on": {
+"meaningEn": "touching and supported by a surface; used before days and dates",
+"usageEn": "It shows contact with a surface; it is also used before days and dates (“on Monday”)."
+},
+"en:once": {
+"meaningEn": "one time",
+"usageEn": "It is used for frequency in the pattern “once a day/week/year”."
+},
+"en:one": {
+"meaningEn": "the number 1; a single person or thing",
+"usageEn": "It is used as a number and can also replace a noun mentioned earlier (“the red one”)."
+},
+"en:or": {
+"meaningEn": "used to show a choice between things",
+"usageEn": "It offers a choice between two options and can also be used in “either … or”."
+},
+"en:our": {
+"meaningEn": "belonging to us",
+"usageEn": "It is a possessive adjective and always comes before a noun (“our family”)."
+},
+"en:over": {
+"meaningEn": "above something; across the top of something; finished",
+"usageEn": "It shows being above without touching, or that something is finished (“The game is over”)."
+},
+"en:please": {
+"meaningEn": "used to make a request polite; to make someone happy",
+"usageEn": "It makes requests polite and can go at the start or end of a sentence."
+},
+"en:policeman": {
+"meaningEn": "a man who works for the police",
+"usageEn": "Its plural is “policemen”; “police officer” is also widely used for either gender."
+},
+"en:saturday": {
+"meaningEn": "the day after Friday and before Sunday",
+"usageEn": "Day names start with a capital letter in English and are used with “on”."
+},
+"en:second": {
+"meaningEn": "coming after the first; a unit of time",
+"usageEn": "As an ordinal it is used as “the second”; as a unit of time, “60 seconds” make a minute."
+},
+"en:september": {
+"meaningEn": "the ninth month of the year",
+"usageEn": "It is a month name; it always starts with a capital letter and is used as “in September”."
+},
+"en:seven": {
+"meaningEn": "the number 7",
+"usageEn": "It goes before nouns to show quantity."
+},
+"en:seventeen": {
+"meaningEn": "the number 17",
+"usageEn": "The stress is usually on the “-teen” syllable."
+},
+"en:seventy": {
+"meaningEn": "the number 70",
+"usageEn": "The stress is on the first syllable."
+},
+"en:she": {
+"meaningEn": "the female person who has just been mentioned",
+"usageEn": "It is the subject pronoun for women; in the present tense the verb takes “-s” (“she works”)."
+},
+"en:should": {
+"meaningEn": "used to say what is right or a good idea to do",
+"usageEn": "It gives advice or says what is necessary; it is followed by the base form of the verb (“should go”)."
+},
+"en:six": {
+"meaningEn": "the number 6",
+"usageEn": "It can be used as a noun or an adjective."
+},
+"en:sixteen": {
+"meaningEn": "the number 16",
+"usageEn": "It is often used for ages and dates."
+},
+"en:sixty": {
+"meaningEn": "the number 60",
+"usageEn": "“In the sixties” means the years 1960 to 1969."
+},
+"en:so": {
+"meaningEn": "for that reason; to such a degree; very",
+"usageEn": "It is used as a conjunction showing result or before adjectives to mean “very” (“so good”)."
+},
+"en:some": {
+"meaningEn": "an amount or number of something that is not stated",
+"usageEn": "It is mostly used in positive sentences with plural countable nouns and uncountable nouns."
+},
+"en:somebody": {
+"meaningEn": "an unknown or unnamed person",
+"usageEn": "It is mostly used in positive sentences with a singular verb; it means the same as “someone”."
+},
+"en:someone": {
+"meaningEn": "an unknown or unnamed person",
+"usageEn": "It takes a singular verb (“someone is”) and is common in questions and positive sentences."
+},
+"en:something": {
+"meaningEn": "a thing that is not named or known",
+"usageEn": "Adjectives go after “something” (“something new”)."
+},
+"en:still": {
+"meaningEn": "up to now or then, and not finished; not moving",
+"usageEn": "It shows that a situation continues; it comes before the main verb and after the verb “be”."
+},
+"en:sunday": {
+"meaningEn": "the day after Saturday and before Monday",
+"usageEn": "As a day of the week it is capitalised and used as “on Sunday”."
+},
+"en:ten": {
+"meaningEn": "the number 10",
+"usageEn": "It comes before plural nouns to show quantity."
+},
+"en:than": {
+"meaningEn": "used to compare two things",
+"usageEn": "It is used after comparative adjectives and adverbs (“bigger than”, “more than”)."
+},
+"en:thanks": {
+"meaningEn": "used to show you are grateful",
+"usageEn": "It is a more casual form of “Thank you”; it is used in the pattern “thanks for + noun/-ing”."
+},
+"en:that": {
+"meaningEn": "the one over there; the thing or person pointed out",
+"usageEn": "It points to something farther away (singular); its plural is “those”."
+},
+"en:the": {
+"meaningEn": "used before a noun to refer to something already known or mentioned",
+"usageEn": "It is the definite article; it comes before nouns that both the speaker and listener already know."
+},
+"en:their": {
+"meaningEn": "belonging to them",
+"usageEn": "It is a possessive adjective and must come before a noun (“their car”)."
+},
+"en:them": {
+"meaningEn": "the people or things just mentioned, as the object of a verb",
+"usageEn": "It is the object form of “they”; it follows verbs and prepositions (“for them”)."
+},
+"en:then": {
+"meaningEn": "after that; at that time",
+"usageEn": "It is often used in “and then” to describe a sequence of events."
+},
+"en:there": {
+"meaningEn": "in or to that place; used to say that something exists",
+"usageEn": "It is used in the patterns “there is / there are” to show that something exists."
+},
+"en:they": {
+"meaningEn": "the people or things just mentioned",
+"usageEn": "It is the plural subject pronoun for people and objects; it takes “are”."
+},
+"en:third": {
+"meaningEn": "coming after the second; one of three equal parts",
+"usageEn": "As an ordinal it is usually used with “the” (“the third day”)."
+},
+"en:thirteen": {
+"meaningEn": "the number 13",
+"usageEn": "Before nouns it works like an adjective showing quantity; the ordinal form is “thirteenth”."
+},
+"en:thirty": {
+"meaningEn": "the number 30",
+"usageEn": "When combined with other numbers, a hyphen is used, for example “thirty-five”."
+},
+"en:this": {
+"meaningEn": "the person or thing that is near you or has just been mentioned",
+"usageEn": "It points to a single person or thing nearby; its plural is “these”."
+},
+"en:thousand": {
+"meaningEn": "the number 1,000",
+"usageEn": "With exact numbers it does not take a plural “-s” (“two thousand”); for an uncertain large number “thousands of” is used."
+},
+"en:three": {
+"meaningEn": "the number 3",
+"usageEn": "It is used with plural nouns (“three books”); for the time, “three o'clock”."
+},
+"en:through": {
+"meaningEn": "from one end or side of something to the other; during; by means of",
+"usageEn": "It describes entering one side of a place and leaving by the other, or a process from start to finish."
+},
+"en:thursday": {
+"meaningEn": "the day after Wednesday and before Friday",
+"usageEn": "Day names always start with a capital letter in English and are used with “on” (“on Thursday”)."
+},
+"en:to": {
+"meaningEn": "towards; used before a verb to make the infinitive",
+"usageEn": "It shows direction (“go to work”) and comes before verbs to form the infinitive (“want to eat”)."
+},
+"en:too": {
+"meaningEn": "more than is wanted or needed; also",
+"usageEn": "Before adjectives it means “more than necessary”; at the end of a sentence it means “also” (“Me too”)."
+},
+"en:trousers": {
+"meaningEn": "a piece of clothing that covers the legs, from the waist to the feet",
+"usageEn": "It is always plural and takes a plural verb (“These trousers are”); for one item, “a pair of trousers” is used."
+},
+"en:tuesday": {
+"meaningEn": "the day after Monday and before Wednesday",
+"usageEn": "It is capitalised; to say “every Tuesday”, the plural “on Tuesdays” can be used."
+},
+"en:twelve": {
+"meaningEn": "the number 12",
+"usageEn": "On the clock it can mean noon or midnight; the ordinal form is “twelfth”."
+},
+"en:twenty": {
+"meaningEn": "the number 20",
+"usageEn": "To talk about ages from 20 to 29, the plural is used: “in my twenties”."
+},
+"en:twice": {
+"meaningEn": "two times",
+"usageEn": "It is used for frequency with time expressions such as “twice a week”."
+},
+"en:two": {
+"meaningEn": "the number 2",
+"usageEn": "“Two” (number), “too” (also/more than needed) and “to” (preposition) are pronounced the same."
+},
+"en:under": {
+"meaningEn": "in or to a lower position than something; less than a number or age",
+"usageEn": "It means below something physically, or less than a value such as an age or price (“under 18”)."
+},
+"en:until": {
+"meaningEn": "up to a particular time",
+"usageEn": "It shows how long a situation lasts; in everyday speech “till” is also used."
+},
+"en:us": {
+"meaningEn": "me and other people, as the object of a verb or preposition",
+"usageEn": "It is the object form of “we”; it comes after verbs and prepositions such as “for, with, to”."
+},
+"en:very": {
+"meaningEn": "to a high degree; extremely",
+"usageEn": "It goes before adjectives and adverbs to make them stronger (“very good”, “very fast”)."
+},
+"en:we": {
+"meaningEn": "I and one or more other people",
+"usageEn": "It is the first person plural subject pronoun; in the present tense it takes “are”."
+},
+"en:wednesday": {
+"meaningEn": "the day after Tuesday and before Thursday",
+"usageEn": "The first “d” in the spelling is silent; it starts with a capital letter and takes “on”."
+},
+"en:welcome": {
+"meaningEn": "used to greet someone who arrives; to greet someone in a friendly way",
+"usageEn": "A common reply to thanks is “You're welcome”."
+},
+"en:what": {
+"meaningEn": "used to ask for information about something; which",
+"usageEn": "In questions it can also come before nouns to mean “which” (“What time”, “What day”)."
+},
+"en:when": {
+"meaningEn": "at what time; at the time that",
+"usageEn": "It is used both to ask about time and to join two clauses with the meaning “at the time that”."
+},
+"en:where": {
+"meaningEn": "in or to which place",
+"usageEn": "It begins questions about position or direction, such as “Where are you from?”."
+},
+"en:which": {
+"meaningEn": "used to ask about a choice from a limited group",
+"usageEn": "It is used instead of “what” when choosing among limited or known options."
+},
+"en:who": {
+"meaningEn": "used to ask which person; which person",
+"usageEn": "It is used only for questions about people or in clauses describing a person."
+},
+"en:why": {
+"meaningEn": "for what reason",
+"usageEn": "It asks about reasons; the answer usually starts with “because”."
+},
+"en:will": {
+"meaningEn": "used to talk about the future; used to show willingness",
+"usageEn": "It forms the future tense; it comes after the subject and is followed by the base form of the verb (short form 'll, negative won't)."
+},
+"en:with": {
+"meaningEn": "together with; having",
+"usageEn": "It shows company, means or a feature (“with my friends”, “a house with a garden”)."
+},
+"en:without": {
+"meaningEn": "not having; not with",
+"usageEn": "It is the opposite of “with”; if a verb follows, it takes “-ing” (“without saying”)."
+},
+"en:would": {
+"meaningEn": "used to talk about possible or imagined situations; used in polite requests and offers",
+"usageEn": "It is often used in polite requests and offers with “would like” (“I'd like water”)."
+},
+"en:yeah": {
+"meaningEn": "yes",
+"usageEn": "It is the informal, everyday form of “yes”; in formal situations, “yes” is preferred."
+},
+"en:yes": {
+"meaningEn": "used to give a positive answer",
+"usageEn": "It gives a positive answer to yes/no questions; in short answers it comes with the subject (“Yes, I do”)."
+},
+"en:you": {
+"meaningEn": "the person or people you are speaking to",
+"usageEn": "It is used for both singular and plural, and always takes a plural verb form (“you are”)."
+},
+"en:your": {
+"meaningEn": "belonging to you",
+"usageEn": "It is a possessive adjective and must come before a noun; do not confuse it with “you're” (“you are”)."
+},
+"en:yourself": {
+"meaningEn": "you, referring back to the person you are talking to",
+"usageEn": "It is the reflexive pronoun for singular “you”; the plural is “yourselves”."
+},
+"en:a": {
+"meaningEn": "one; used before a singular noun when talking about something for the first time or in general",
+"usageEn": "It is the indefinite article used before singular countable nouns that start with a consonant sound."
+},
+"en:okay": {
+"meaningEn": "all right; used to agree or to check that someone is fine",
+"usageEn": "In everyday speech it is used to agree, accept, or ask how someone is, as an interjection and also as an adjective or adverb."
+},
+"en:airplane": {
+"meaningEn": "a vehicle with wings and engines that flies through the air",
+"usageEn": "American English uses “airplane”; British English spells it “aeroplane”."
+}
+}

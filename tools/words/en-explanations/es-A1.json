@@ -1,0 +1,4283 @@
+{
+"es:la manzana": {
+"meaningEn": "apple",
+"exampleEn": "I saved an apple for lunch."
+},
+"es:el libro": {
+"meaningEn": "book",
+"exampleEn": "This book is for you."
+},
+"es:el agua": {
+"meaningEn": "water",
+"exampleEn": "The water is cold.",
+"usageEn": "A feminine noun. In the singular, “el agua” is used, but the adjective stays feminine, for example “agua fría”."
+},
+"es:la casa": {
+"meaningEn": "house, home",
+"exampleEn": "Our house has a garden."
+},
+"es:el amigo": {
+"meaningEn": "friend",
+"exampleEn": "My friend lives nearby."
+},
+"es:el sol": {
+"meaningEn": "sun",
+"exampleEn": "The sun is shining today."
+},
+"es:la luna": {
+"meaningEn": "moon",
+"exampleEn": "Tonight there is a full moon."
+},
+"es:la estrella": {
+"meaningEn": "star",
+"exampleEn": "I can see a bright star."
+},
+"es:la mañana": {
+"meaningEn": "morning",
+"exampleEn": "I go for a walk every morning."
+},
+"es:la noche": {
+"meaningEn": "night",
+"exampleEn": "It was a quiet night."
+},
+"es:la escuela": {
+"meaningEn": "school",
+"exampleEn": "The school is near the park."
+},
+"es:la ventana": {
+"meaningEn": "window",
+"exampleEn": "Open the window, please."
+},
+"es:el tiempo": {
+"meaningEn": "time",
+"exampleEn": "We still have time."
+},
+"es:el camino": {
+"meaningEn": "road, path",
+"exampleEn": "This road leads to the sea."
+},
+"es:el gato": {
+"meaningEn": "cat",
+"exampleEn": "The cat is sleeping on the sofa."
+},
+"es:el perro": {
+"meaningEn": "dog",
+"exampleEn": "Our dog loves the beach."
+},
+"es:el pan": {
+"meaningEn": "bread",
+"exampleEn": "The bread is still warm."
+},
+"es:la leche": {
+"meaningEn": "milk",
+"exampleEn": "There is no milk left."
+},
+"es:el té": {
+"meaningEn": "tea",
+"exampleEn": "Would you like some tea?"
+},
+"es:el café": {
+"meaningEn": "coffee",
+"exampleEn": "I drink my coffee without sugar."
+},
+"es:el coche": {
+"meaningEn": "car",
+"exampleEn": "Our car is blue."
+},
+"es:la ciudad": {
+"meaningEn": "city",
+"exampleEn": "I love this city."
+},
+"es:el árbol": {
+"meaningEn": "tree",
+"exampleEn": "There is a bird in the tree."
+},
+"es:la flor": {
+"meaningEn": "flower",
+"exampleEn": "This flower smells very nice."
+},
+"es:la música": {
+"meaningEn": "music",
+"exampleEn": "I listen to music on the bus."
+},
+"es:la familia": {
+"meaningEn": "family",
+"exampleEn": "My family lives in Ankara."
+},
+"es:la puerta": {
+"meaningEn": "door",
+"exampleEn": "The door is open."
+},
+"es:la mesa": {
+"meaningEn": "table",
+"exampleEn": "The keys are on the table."
+},
+"es:el teléfono": {
+"meaningEn": "telephone, phone",
+"exampleEn": "Can you hear the phone?"
+},
+"es:la lluvia": {
+"meaningEn": "rain",
+"exampleEn": "The rain stopped at midday."
+},
+"es:la madre": {
+"meaningEn": "mother",
+"exampleEn": "The mother lives next door.",
+"usageEn": "With the indefinite article it is “una madre”."
+},
+"es:el padre": {
+"meaningEn": "father",
+"exampleEn": "The father lives next door.",
+"usageEn": "With the indefinite article it is “un padre”."
+},
+"es:el hermano": {
+"meaningEn": "brother",
+"exampleEn": "The brother lives next door.",
+"usageEn": "With the indefinite article it is “un hermano”."
+},
+"es:la hermana": {
+"meaningEn": "sister",
+"exampleEn": "The sister lives next door.",
+"usageEn": "With the indefinite article it is “una hermana”."
+},
+"es:la abuela": {
+"meaningEn": "grandmother",
+"exampleEn": "The grandmother lives next door.",
+"usageEn": "With the indefinite article it is “una abuela”."
+},
+"es:el abuelo": {
+"meaningEn": "grandfather",
+"exampleEn": "The grandfather lives next door.",
+"usageEn": "With the indefinite article it is “un abuelo”."
+},
+"es:el tío": {
+"meaningEn": "uncle",
+"exampleEn": "The uncle lives next door.",
+"usageEn": "With the indefinite article it is “un tío”."
+},
+"es:la tía": {
+"meaningEn": "aunt",
+"exampleEn": "The aunt lives next door.",
+"usageEn": "With the indefinite article it is “una tía”."
+},
+"es:el primo": {
+"meaningEn": "cousin (male)",
+"exampleEn": "The cousin lives next door.",
+"usageEn": "With the indefinite article it is “un primo”."
+},
+"es:la prima": {
+"meaningEn": "cousin (female)",
+"exampleEn": "The cousin lives next door.",
+"usageEn": "With the indefinite article it is “una prima”."
+},
+"es:el hijo": {
+"meaningEn": "son",
+"exampleEn": "The son is coming to visit today.",
+"usageEn": "With the indefinite article it is “un hijo”."
+},
+"es:la hija": {
+"meaningEn": "daughter",
+"exampleEn": "The daughter is coming to visit today.",
+"usageEn": "With the indefinite article it is “una hija”."
+},
+"es:el nieto": {
+"meaningEn": "grandson",
+"exampleEn": "The grandson is coming to visit today.",
+"usageEn": "With the indefinite article it is “un nieto”."
+},
+"es:la nieta": {
+"meaningEn": "granddaughter",
+"exampleEn": "The granddaughter is coming to visit today.",
+"usageEn": "With the indefinite article it is “una nieta”."
+},
+"es:el sobrino": {
+"meaningEn": "nephew",
+"exampleEn": "The nephew is coming to visit today.",
+"usageEn": "With the indefinite article it is “un sobrino”."
+},
+"es:la sobrina": {
+"meaningEn": "niece",
+"exampleEn": "The niece is coming to visit today.",
+"usageEn": "With the indefinite article it is “una sobrina”."
+},
+"es:el esposo": {
+"meaningEn": "husband",
+"exampleEn": "The husband is coming to visit today.",
+"usageEn": "With the indefinite article it is “un esposo”."
+},
+"es:la esposa": {
+"meaningEn": "wife",
+"exampleEn": "The wife is coming to visit today.",
+"usageEn": "With the indefinite article it is “una esposa”."
+},
+"es:el vecino": {
+"meaningEn": "neighbour (male)",
+"exampleEn": "The neighbour is coming to visit today.",
+"usageEn": "With the indefinite article it is “un vecino”."
+},
+"es:la vecina": {
+"meaningEn": "neighbour (female)",
+"exampleEn": "The neighbour is coming to visit today.",
+"usageEn": "With the indefinite article it is “una vecina”."
+},
+"es:el niño": {
+"meaningEn": "child, boy",
+"exampleEn": "The child is still asleep.",
+"usageEn": "With the indefinite article it is “un niño”."
+},
+"es:el bebé": {
+"meaningEn": "baby",
+"exampleEn": "The baby is still asleep.",
+"usageEn": "With the indefinite article it is “un bebé”."
+},
+"es:el chico": {
+"meaningEn": "boy, lad",
+"exampleEn": "The boy is still asleep.",
+"usageEn": "With the indefinite article it is “un chico”."
+},
+"es:la chica": {
+"meaningEn": "girl",
+"exampleEn": "The girl is still asleep.",
+"usageEn": "With the indefinite article it is “una chica”."
+},
+"es:el hombre": {
+"meaningEn": "man",
+"exampleEn": "The man is still asleep.",
+"usageEn": "With the indefinite article it is “un hombre”."
+},
+"es:la mujer": {
+"meaningEn": "woman",
+"exampleEn": "The woman is still asleep.",
+"usageEn": "With the indefinite article it is “una mujer”."
+},
+"es:el médico": {
+"meaningEn": "doctor (male)",
+"exampleEn": "The doctor is working until five today.",
+"usageEn": "With the indefinite article it is “un médico”."
+},
+"es:la médica": {
+"meaningEn": "doctor (female)",
+"exampleEn": "The doctor is working until five today.",
+"usageEn": "With the indefinite article it is “una médica”."
+},
+"es:el profesor": {
+"meaningEn": "teacher (male)",
+"exampleEn": "The teacher is working until five today.",
+"usageEn": "With the indefinite article it is “un profesor”."
+},
+"es:la profesora": {
+"meaningEn": "teacher (female)",
+"exampleEn": "The teacher is working until five today.",
+"usageEn": "With the indefinite article it is “una profesora”."
+},
+"es:el cocinero": {
+"meaningEn": "cook, chef",
+"exampleEn": "The cook is working until five today.",
+"usageEn": "With the indefinite article it is “un cocinero”."
+},
+"es:el camarero": {
+"meaningEn": "waiter",
+"exampleEn": "The waiter is working until five today.",
+"usageEn": "With the indefinite article it is “un camarero”."
+},
+"es:el conductor": {
+"meaningEn": "driver",
+"exampleEn": "The driver is working until five today.",
+"usageEn": "With the indefinite article it is “un conductor”."
+},
+"es:el vendedor": {
+"meaningEn": "seller, salesman",
+"exampleEn": "The seller is working until five today.",
+"usageEn": "With the indefinite article it is “un vendedor”."
+},
+"es:el panadero": {
+"meaningEn": "baker",
+"exampleEn": "The baker is working until five today.",
+"usageEn": "With the indefinite article it is “un panadero”."
+},
+"es:el policía": {
+"meaningEn": "police officer",
+"exampleEn": "The police officer is working until five today.",
+"usageEn": "With the indefinite article it is “un policía”."
+},
+"es:el dentista": {
+"meaningEn": "dentist",
+"exampleEn": "The dentist is working until five today.",
+"usageEn": "The same word is used for women as “la dentista”."
+},
+"es:el baño": {
+"meaningEn": "bathroom",
+"exampleEn": "Where is the bathroom?",
+"usageEn": "With the indefinite article it is “un baño”."
+},
+"es:el dormitorio": {
+"meaningEn": "bedroom",
+"exampleEn": "Where is the bedroom?",
+"usageEn": "With the indefinite article it is “un dormitorio”."
+},
+"es:el salón": {
+"meaningEn": "living room",
+"exampleEn": "Where is the living room?",
+"usageEn": "With the indefinite article it is “un salón”."
+},
+"es:el jardín": {
+"meaningEn": "garden",
+"exampleEn": "Where is the garden?",
+"usageEn": "With the indefinite article it is “un jardín”."
+},
+"es:la cochera": {
+"meaningEn": "garage",
+"exampleEn": "Where is the garage?",
+"usageEn": "With the indefinite article it is “una cochera”."
+},
+"es:la llave": {
+"meaningEn": "key",
+"exampleEn": "Where is the key?",
+"usageEn": "With the indefinite article it is “una llave”."
+},
+"es:el aseo": {
+"meaningEn": "toilet, restroom",
+"exampleEn": "Where is the toilet?",
+"usageEn": "With the indefinite article it is “un aseo”."
+},
+"es:la entrada": {
+"meaningEn": "entrance",
+"exampleEn": "Where is the entrance?",
+"usageEn": "With the indefinite article it is “una entrada”."
+},
+"es:la salida": {
+"meaningEn": "exit",
+"exampleEn": "Where is the exit?",
+"usageEn": "With the indefinite article it is “una salida”."
+},
+"es:la cama": {
+"meaningEn": "bed",
+"exampleEn": "The bed is new.",
+"usageEn": "With the indefinite article it is “una cama”."
+},
+"es:la silla": {
+"meaningEn": "chair",
+"exampleEn": "The chair is new.",
+"usageEn": "With the indefinite article it is “una silla”."
+},
+"es:el sofá": {
+"meaningEn": "sofa",
+"exampleEn": "The sofa is new.",
+"usageEn": "With the indefinite article it is “un sofá”."
+},
+"es:el armario": {
+"meaningEn": "cupboard, wardrobe",
+"exampleEn": "The wardrobe is new.",
+"usageEn": "With the indefinite article it is “un armario”."
+},
+"es:el espejo": {
+"meaningEn": "mirror",
+"exampleEn": "The mirror is new.",
+"usageEn": "With the indefinite article it is “un espejo”."
+},
+"es:la lámpara": {
+"meaningEn": "lamp",
+"exampleEn": "The lamp is new.",
+"usageEn": "With the indefinite article it is “una lámpara”."
+},
+"es:la alfombra": {
+"meaningEn": "rug, carpet",
+"exampleEn": "The rug is new.",
+"usageEn": "With the indefinite article it is “una alfombra”."
+},
+"es:el televisor": {
+"meaningEn": "television set",
+"exampleEn": "The television is new.",
+"usageEn": "With the indefinite article it is “un televisor”."
+},
+"es:el ordenador": {
+"meaningEn": "computer",
+"exampleEn": "The computer is new.",
+"usageEn": "With the indefinite article it is “un ordenador”."
+},
+"es:el móvil": {
+"meaningEn": "mobile phone",
+"exampleEn": "The mobile phone is new.",
+"usageEn": "With the indefinite article it is “un móvil”."
+},
+"es:el reloj": {
+"meaningEn": "clock, watch (the object)",
+"exampleEn": "The clock is new.",
+"usageEn": "With the indefinite article it is “un reloj”."
+},
+"es:la radio": {
+"meaningEn": "radio",
+"exampleEn": "The radio is new.",
+"usageEn": "With the indefinite article it is “una radio”."
+},
+"es:el bolso": {
+"meaningEn": "bag, handbag",
+"exampleEn": "The bag is new.",
+"usageEn": "With the indefinite article it is “un bolso”."
+},
+"es:el plato": {
+"meaningEn": "plate, dish",
+"exampleEn": "The plate is on the table.",
+"usageEn": "With the indefinite article it is “un plato”."
+},
+"es:el vaso": {
+"meaningEn": "glass",
+"exampleEn": "The glass is on the table.",
+"usageEn": "With the indefinite article it is “un vaso”."
+},
+"es:la taza": {
+"meaningEn": "cup",
+"exampleEn": "The cup is on the table.",
+"usageEn": "With the indefinite article it is “una taza”."
+},
+"es:la botella": {
+"meaningEn": "bottle",
+"exampleEn": "The bottle is on the table.",
+"usageEn": "With the indefinite article it is “una botella”."
+},
+"es:el cuenco": {
+"meaningEn": "bowl",
+"exampleEn": "The bowl is on the table.",
+"usageEn": "With the indefinite article it is “un cuenco”."
+},
+"es:la olla": {
+"meaningEn": "pot, saucepan",
+"exampleEn": "The pot is on the table.",
+"usageEn": "With the indefinite article it is “una olla”."
+},
+"es:la sartén": {
+"meaningEn": "frying pan",
+"exampleEn": "The frying pan is on the table.",
+"usageEn": "With the indefinite article it is “una sartén”."
+},
+"es:la jarra": {
+"meaningEn": "jug, pitcher",
+"exampleEn": "The jug is on the table.",
+"usageEn": "With the indefinite article it is “una jarra”."
+},
+"es:la lata": {
+"meaningEn": "tin, can",
+"exampleEn": "The can is on the table.",
+"usageEn": "With the indefinite article it is “una lata”."
+},
+"es:el cuchillo": {
+"meaningEn": "knife",
+"exampleEn": "I need the knife.",
+"usageEn": "With the indefinite article it is “un cuchillo”."
+},
+"es:el tenedor": {
+"meaningEn": "fork",
+"exampleEn": "I need the fork.",
+"usageEn": "With the indefinite article it is “un tenedor”."
+},
+"es:la cuchara": {
+"meaningEn": "spoon",
+"exampleEn": "I need the spoon.",
+"usageEn": "With the indefinite article it is “una cuchara”."
+},
+"es:la servilleta": {
+"meaningEn": "napkin",
+"exampleEn": "I need the napkin.",
+"usageEn": "With the indefinite article it is “una servilleta”."
+},
+"es:la sal": {
+"meaningEn": "salt",
+"exampleEn": "I need the salt.",
+"usageEn": "With the indefinite article it is “una sal”."
+},
+"es:el azúcar": {
+"meaningEn": "sugar",
+"exampleEn": "I need the sugar.",
+"usageEn": "Both “el azúcar” and “la azúcar” are used."
+},
+"es:el aceite": {
+"meaningEn": "oil",
+"exampleEn": "I need the oil.",
+"usageEn": "With the indefinite article it is “un aceite”."
+},
+"es:la harina": {
+"meaningEn": "flour",
+"exampleEn": "I need the flour.",
+"usageEn": "With the indefinite article it is “una harina”."
+},
+"es:la mantequilla": {
+"meaningEn": "butter",
+"exampleEn": "I need the butter.",
+"usageEn": "With the indefinite article it is “una mantequilla”."
+},
+"es:la pimienta": {
+"meaningEn": "black pepper",
+"exampleEn": "I need the pepper.",
+"usageEn": "With the indefinite article it is “una pimienta”."
+},
+"es:el queso": {
+"meaningEn": "cheese",
+"exampleEn": "The cheese is in the fridge.",
+"usageEn": "With the indefinite article it is “un queso”."
+},
+"es:el huevo": {
+"meaningEn": "egg",
+"exampleEn": "The egg is in the fridge.",
+"usageEn": "With the indefinite article it is “un huevo”."
+},
+"es:el yogur": {
+"meaningEn": "yoghurt",
+"exampleEn": "The yoghurt is in the fridge.",
+"usageEn": "With the indefinite article it is “un yogur”."
+},
+"es:la salchicha": {
+"meaningEn": "sausage",
+"exampleEn": "The sausage is in the fridge.",
+"usageEn": "With the indefinite article it is “una salchicha”."
+},
+"es:el pescado": {
+"meaningEn": "fish (as food)",
+"exampleEn": "The fish is in the fridge.",
+"usageEn": "With the indefinite article it is “un pescado”."
+},
+"es:la carne": {
+"meaningEn": "meat",
+"exampleEn": "The meat is in the fridge.",
+"usageEn": "With the indefinite article it is “una carne”."
+},
+"es:el pollo": {
+"meaningEn": "chicken (meat)",
+"exampleEn": "The chicken is in the fridge.",
+"usageEn": "With the indefinite article it is “un pollo”."
+},
+"es:el zumo": {
+"meaningEn": "juice",
+"exampleEn": "The juice is in the fridge.",
+"usageEn": "With the indefinite article it is “un zumo”."
+},
+"es:la limonada": {
+"meaningEn": "lemonade",
+"exampleEn": "The lemonade is in the fridge.",
+"usageEn": "With the indefinite article it is “una limonada”."
+},
+"es:la sopa": {
+"meaningEn": "soup",
+"exampleEn": "The soup is in the fridge.",
+"usageEn": "With the indefinite article it is “una sopa”."
+},
+"es:la ensalada": {
+"meaningEn": "salad",
+"exampleEn": "The salad is in the fridge.",
+"usageEn": "With the indefinite article it is “una ensalada”."
+},
+"es:la tarta": {
+"meaningEn": "cake",
+"exampleEn": "The cake is in the fridge.",
+"usageEn": "With the indefinite article it is “una tarta”."
+},
+"es:el plátano": {
+"meaningEn": "banana",
+"exampleEn": "The banana is already ripe.",
+"usageEn": "With the indefinite article it is “un plátano”."
+},
+"es:la naranja": {
+"meaningEn": "orange",
+"exampleEn": "The orange is already ripe.",
+"usageEn": "With the indefinite article it is “una naranja”."
+},
+"es:la pera": {
+"meaningEn": "pear",
+"exampleEn": "The pear is already ripe.",
+"usageEn": "With the indefinite article it is “una pera”."
+},
+"es:el limón": {
+"meaningEn": "lemon",
+"exampleEn": "The lemon is already ripe.",
+"usageEn": "With the indefinite article it is “un limón”."
+},
+"es:la fresa": {
+"meaningEn": "strawberry",
+"exampleEn": "The strawberry is already ripe.",
+"usageEn": "With the indefinite article it is “una fresa”."
+},
+"es:la cereza": {
+"meaningEn": "cherry",
+"exampleEn": "The cherry is already ripe.",
+"usageEn": "With the indefinite article it is “una cereza”."
+},
+"es:el tomate": {
+"meaningEn": "tomato",
+"exampleEn": "The tomato is already ripe.",
+"usageEn": "With the indefinite article it is “un tomate”."
+},
+"es:el melón": {
+"meaningEn": "melon",
+"exampleEn": "The melon is already ripe.",
+"usageEn": "With the indefinite article it is “un melón”."
+},
+"es:la sandía": {
+"meaningEn": "watermelon",
+"exampleEn": "The watermelon is already ripe.",
+"usageEn": "With the indefinite article it is “una sandía”."
+},
+"es:el melocotón": {
+"meaningEn": "peach",
+"exampleEn": "The peach is already ripe.",
+"usageEn": "With the indefinite article it is “un melocotón”."
+},
+"es:la ciruela": {
+"meaningEn": "plum",
+"exampleEn": "The plum is already ripe.",
+"usageEn": "With the indefinite article it is “una ciruela”."
+},
+"es:la piña": {
+"meaningEn": "pineapple",
+"exampleEn": "The pineapple is already ripe.",
+"usageEn": "With the indefinite article it is “una piña”."
+},
+"es:el mango": {
+"meaningEn": "mango",
+"exampleEn": "The mango is already ripe.",
+"usageEn": "With the indefinite article it is “un mango”."
+},
+"es:la uva": {
+"meaningEn": "grape",
+"exampleEn": "The grape is already ripe.",
+"usageEn": "With the indefinite article it is “una uva”."
+},
+"es:el vestido": {
+"meaningEn": "dress",
+"exampleEn": "The dress is too expensive.",
+"usageEn": "With the indefinite article it is “un vestido”."
+},
+"es:el pantalón": {
+"meaningEn": "trousers",
+"exampleEn": "The trousers are too expensive.",
+"usageEn": "With the indefinite article it is “un pantalón”."
+},
+"es:la camisa": {
+"meaningEn": "shirt",
+"exampleEn": "The shirt is too expensive.",
+"usageEn": "With the indefinite article it is “una camisa”."
+},
+"es:la chaqueta": {
+"meaningEn": "jacket",
+"exampleEn": "The jacket is too expensive.",
+"usageEn": "With the indefinite article it is “una chaqueta”."
+},
+"es:el abrigo": {
+"meaningEn": "coat, overcoat",
+"exampleEn": "The coat is too expensive.",
+"usageEn": "With the indefinite article it is “un abrigo”."
+},
+"es:la falda": {
+"meaningEn": "skirt",
+"exampleEn": "The skirt is too expensive.",
+"usageEn": "With the indefinite article it is “una falda”."
+},
+"es:el jersey": {
+"meaningEn": "jumper, sweater",
+"exampleEn": "The jumper is too expensive.",
+"usageEn": "With the indefinite article it is “un jersey”."
+},
+"es:la camiseta": {
+"meaningEn": "T-shirt",
+"exampleEn": "The T-shirt is too expensive.",
+"usageEn": "With the indefinite article it is “una camiseta”."
+},
+"es:el sombrero": {
+"meaningEn": "hat",
+"exampleEn": "The hat is too expensive.",
+"usageEn": "With the indefinite article it is “un sombrero”."
+},
+"es:el gorro": {
+"meaningEn": "woolly hat, cap",
+"exampleEn": "The hat is too expensive.",
+"usageEn": "With the indefinite article it is “un gorro”."
+},
+"es:la bufanda": {
+"meaningEn": "scarf",
+"exampleEn": "The scarf is too expensive.",
+"usageEn": "With the indefinite article it is “una bufanda”."
+},
+"es:el zapato": {
+"meaningEn": "shoe",
+"exampleEn": "The shoe is too expensive.",
+"usageEn": "With the indefinite article it is “un zapato”."
+},
+"es:la cabeza": {
+"meaningEn": "head",
+"exampleEn": "My head hurts.",
+"usageEn": "With the indefinite article it is “una cabeza”."
+},
+"es:la garganta": {
+"meaningEn": "throat",
+"exampleEn": "My throat hurts.",
+"usageEn": "With the indefinite article it is “una garganta”."
+},
+"es:la barriga": {
+"meaningEn": "belly, stomach",
+"exampleEn": "My stomach hurts.",
+"usageEn": "With the indefinite article it is “una barriga”."
+},
+"es:la espalda": {
+"meaningEn": "back",
+"exampleEn": "My back hurts.",
+"usageEn": "With the indefinite article it is “una espalda”."
+},
+"es:el brazo": {
+"meaningEn": "arm",
+"exampleEn": "My arm hurts.",
+"usageEn": "With the indefinite article it is “un brazo”."
+},
+"es:la mano": {
+"meaningEn": "hand",
+"exampleEn": "My hand hurts.",
+"usageEn": "A feminine noun even though it ends in “o”. “La mano derecha” means the right hand."
+},
+"es:el dedo": {
+"meaningEn": "finger, toe",
+"exampleEn": "My finger hurts.",
+"usageEn": "With the indefinite article it is “un dedo”."
+},
+"es:la pierna": {
+"meaningEn": "leg",
+"exampleEn": "My leg hurts.",
+"usageEn": "With the indefinite article it is “una pierna”."
+},
+"es:el pie": {
+"meaningEn": "foot",
+"exampleEn": "My foot hurts.",
+"usageEn": "With the indefinite article it is “un pie”."
+},
+"es:la rodilla": {
+"meaningEn": "knee",
+"exampleEn": "My knee hurts.",
+"usageEn": "With the indefinite article it is “una rodilla”."
+},
+"es:el diente": {
+"meaningEn": "tooth",
+"exampleEn": "My tooth hurts.",
+"usageEn": "With the indefinite article it is “un diente”."
+},
+"es:el oído": {
+"meaningEn": "ear (inner ear, hearing)",
+"exampleEn": "My ear hurts.",
+"usageEn": "With the indefinite article it is “un oído”."
+},
+"es:el ojo": {
+"meaningEn": "eye",
+"exampleEn": "My eye hurts.",
+"usageEn": "With the indefinite article it is “un ojo”."
+},
+"es:la nariz": {
+"meaningEn": "nose",
+"exampleEn": "My nose hurts.",
+"usageEn": "With the indefinite article it is “una nariz”."
+},
+"es:la estación de tren": {
+"meaningEn": "train station",
+"exampleEn": "The train station is just around the corner.",
+"usageEn": "With the indefinite article it is “una estación de tren”."
+},
+"es:la parada": {
+"meaningEn": "stop (bus stop)",
+"exampleEn": "The stop is just around the corner.",
+"usageEn": "With the indefinite article it is “una parada”."
+},
+"es:el hotel": {
+"meaningEn": "hotel",
+"exampleEn": "The hotel is just around the corner.",
+"usageEn": "With the indefinite article it is “un hotel”."
+},
+"es:el restaurante": {
+"meaningEn": "restaurant",
+"exampleEn": "The restaurant is just around the corner.",
+"usageEn": "With the indefinite article it is “un restaurante”."
+},
+"es:la cafetería": {
+"meaningEn": "café",
+"exampleEn": "The café is just around the corner.",
+"usageEn": "With the indefinite article it is “una cafetería”."
+},
+"es:el mercado": {
+"meaningEn": "market",
+"exampleEn": "The market is just around the corner.",
+"usageEn": "With the indefinite article it is “un mercado”."
+},
+"es:el supermercado": {
+"meaningEn": "supermarket",
+"exampleEn": "The supermarket is just around the corner.",
+"usageEn": "With the indefinite article it is “un supermercado”."
+},
+"es:el banco": {
+"meaningEn": "bank",
+"exampleEn": "The bank is just around the corner.",
+"usageEn": "With the indefinite article it is “un banco”."
+},
+"es:la farmacia": {
+"meaningEn": "pharmacy, chemist's",
+"exampleEn": "The pharmacy is just around the corner.",
+"usageEn": "With the indefinite article it is “una farmacia”."
+},
+"es:el hospital": {
+"meaningEn": "hospital",
+"exampleEn": "The hospital is just around the corner.",
+"usageEn": "With the indefinite article it is “un hospital”."
+},
+"es:el parque": {
+"meaningEn": "park",
+"exampleEn": "The park is just around the corner.",
+"usageEn": "With the indefinite article it is “un parque”."
+},
+"es:el cine": {
+"meaningEn": "cinema",
+"exampleEn": "The cinema is just around the corner.",
+"usageEn": "With the indefinite article it is “un cine”."
+},
+"es:el museo": {
+"meaningEn": "museum",
+"exampleEn": "The museum is just around the corner.",
+"usageEn": "With the indefinite article it is “un museo”."
+},
+"es:la iglesia": {
+"meaningEn": "church",
+"exampleEn": "The church is just around the corner.",
+"usageEn": "With the indefinite article it is “una iglesia”."
+},
+"es:el puente": {
+"meaningEn": "bridge",
+"exampleEn": "The bridge is just around the corner.",
+"usageEn": "With the indefinite article it is “un puente”."
+},
+"es:el autobús": {
+"meaningEn": "bus",
+"exampleEn": "The bus is already here.",
+"usageEn": "With the indefinite article it is “un autobús”."
+},
+"es:el tren": {
+"meaningEn": "train",
+"exampleEn": "The train is already here.",
+"usageEn": "With the indefinite article it is “un tren”."
+},
+"es:el taxi": {
+"meaningEn": "taxi",
+"exampleEn": "The taxi is already here.",
+"usageEn": "With the indefinite article it is “un taxi”."
+},
+"es:el avión": {
+"meaningEn": "aeroplane, plane",
+"exampleEn": "The plane is already here.",
+"usageEn": "With the indefinite article it is “un avión”."
+},
+"es:el barco": {
+"meaningEn": "ship, boat",
+"exampleEn": "The ship is already here.",
+"usageEn": "With the indefinite article it is “un barco”."
+},
+"es:el metro": {
+"meaningEn": "underground, metro",
+"exampleEn": "The metro is already here.",
+"usageEn": "With the indefinite article it is “un metro”."
+},
+"es:el tranvía": {
+"meaningEn": "tram",
+"exampleEn": "The tram is already here.",
+"usageEn": "With the indefinite article it is “un tranvía”."
+},
+"es:la bicicleta": {
+"meaningEn": "bicycle",
+"exampleEn": "The bicycle is already here.",
+"usageEn": "With the indefinite article it is “una bicicleta”."
+},
+"es:la moto": {
+"meaningEn": "motorbike",
+"exampleEn": "The motorbike is already here.",
+"usageEn": "With the indefinite article it is “una moto”."
+},
+"es:el camión": {
+"meaningEn": "lorry, truck",
+"exampleEn": "The lorry is already here.",
+"usageEn": "With the indefinite article it is “un camión”."
+},
+"es:la montaña": {
+"meaningEn": "mountain",
+"exampleEn": "The mountain can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una montaña”."
+},
+"es:el río": {
+"meaningEn": "river",
+"exampleEn": "The river can be seen in the photo.",
+"usageEn": "With the indefinite article it is “un río”."
+},
+"es:el lago": {
+"meaningEn": "lake",
+"exampleEn": "The lake can be seen in the photo.",
+"usageEn": "With the indefinite article it is “un lago”."
+},
+"es:el mar": {
+"meaningEn": "sea",
+"exampleEn": "The sea can be seen in the photo.",
+"usageEn": "With the indefinite article it is “un mar”."
+},
+"es:el bosque": {
+"meaningEn": "forest, wood",
+"exampleEn": "The forest can be seen in the photo.",
+"usageEn": "With the indefinite article it is “un bosque”."
+},
+"es:la isla": {
+"meaningEn": "island",
+"exampleEn": "The island can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una isla”."
+},
+"es:el cielo": {
+"meaningEn": "sky",
+"exampleEn": "The sky can be seen in the photo.",
+"usageEn": "With the indefinite article it is “un cielo”."
+},
+"es:la nube": {
+"meaningEn": "cloud",
+"exampleEn": "The cloud can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una nube”."
+},
+"es:la nieve": {
+"meaningEn": "snow",
+"exampleEn": "The snow can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una nieve”."
+},
+"es:la piedra": {
+"meaningEn": "stone, rock",
+"exampleEn": "The stone can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una piedra”."
+},
+"es:la hoja": {
+"meaningEn": "leaf",
+"exampleEn": "The leaf can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una hoja”."
+},
+"es:la planta": {
+"meaningEn": "plant",
+"exampleEn": "The plant can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una planta”."
+},
+"es:la rosa": {
+"meaningEn": "rose",
+"exampleEn": "The rose can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una rosa”."
+},
+"es:la hierba": {
+"meaningEn": "grass",
+"exampleEn": "The grass can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una hierba”."
+},
+"es:la arena": {
+"meaningEn": "sand",
+"exampleEn": "The sand can be seen in the photo.",
+"usageEn": "With the indefinite article it is “una arena”."
+},
+"es:el pájaro": {
+"meaningEn": "bird",
+"exampleEn": "The bird is looking for food.",
+"usageEn": "With the indefinite article it is “un pájaro”."
+},
+"es:el caballo": {
+"meaningEn": "horse",
+"exampleEn": "The horse is looking for food.",
+"usageEn": "With the indefinite article it is “un caballo”."
+},
+"es:la vaca": {
+"meaningEn": "cow",
+"exampleEn": "The cow is looking for food.",
+"usageEn": "With the indefinite article it is “una vaca”."
+},
+"es:la oveja": {
+"meaningEn": "sheep",
+"exampleEn": "The sheep is looking for food.",
+"usageEn": "With the indefinite article it is “una oveja”."
+},
+"es:la cabra": {
+"meaningEn": "goat",
+"exampleEn": "The goat is looking for food.",
+"usageEn": "With the indefinite article it is “una cabra”."
+},
+"es:el cerdo": {
+"meaningEn": "pig",
+"exampleEn": "The pig is looking for food.",
+"usageEn": "With the indefinite article it is “un cerdo”."
+},
+"es:el conejo": {
+"meaningEn": "rabbit",
+"exampleEn": "The rabbit is looking for food.",
+"usageEn": "With the indefinite article it is “un conejo”."
+},
+"es:el ratón": {
+"meaningEn": "mouse",
+"exampleEn": "The mouse is looking for food.",
+"usageEn": "With the indefinite article it is “un ratón”."
+},
+"es:el pato": {
+"meaningEn": "duck",
+"exampleEn": "The duck is looking for food.",
+"usageEn": "With the indefinite article it is “un pato”."
+},
+"es:la gallina": {
+"meaningEn": "hen, chicken",
+"exampleEn": "The hen is looking for food.",
+"usageEn": "With the indefinite article it is “una gallina”."
+},
+"es:el elefante": {
+"meaningEn": "elephant",
+"exampleEn": "The elephant is looking for food.",
+"usageEn": "With the indefinite article it is “un elefante”."
+},
+"es:el león": {
+"meaningEn": "lion",
+"exampleEn": "The lion is looking for food.",
+"usageEn": "With the indefinite article it is “un león”."
+},
+"es:el mono": {
+"meaningEn": "monkey",
+"exampleEn": "The monkey is looking for food.",
+"usageEn": "With the indefinite article it is “un mono”."
+},
+"es:el oso": {
+"meaningEn": "bear",
+"exampleEn": "The bear is looking for food.",
+"usageEn": "With the indefinite article it is “un oso”."
+},
+"es:el tigre": {
+"meaningEn": "tiger",
+"exampleEn": "The tiger is looking for food.",
+"usageEn": "With the indefinite article it is “un tigre”."
+},
+"es:el cuaderno": {
+"meaningEn": "notebook, exercise book",
+"exampleEn": "The notebook is on my desk.",
+"usageEn": "With the indefinite article it is “un cuaderno”."
+},
+"es:el papel": {
+"meaningEn": "paper",
+"exampleEn": "The paper is on my desk.",
+"usageEn": "With the indefinite article it is “un papel”."
+},
+"es:la regla": {
+"meaningEn": "ruler",
+"exampleEn": "The ruler is on my desk.",
+"usageEn": "With the indefinite article it is “una regla”."
+},
+"es:la goma": {
+"meaningEn": "rubber, eraser",
+"exampleEn": "The rubber is on my desk.",
+"usageEn": "With the indefinite article it is “una goma”."
+},
+"es:el diccionario": {
+"meaningEn": "dictionary",
+"exampleEn": "The dictionary is on my desk.",
+"usageEn": "With the indefinite article it is “un diccionario”."
+},
+"es:la carta": {
+"meaningEn": "letter",
+"exampleEn": "The letter is on my desk.",
+"usageEn": "With the indefinite article it is “una carta”."
+},
+"es:la foto": {
+"meaningEn": "photo",
+"exampleEn": "The photo is on my desk.",
+"usageEn": "With the indefinite article it is “una foto”."
+},
+"es:el dibujo": {
+"meaningEn": "drawing, picture",
+"exampleEn": "The drawing is on my desk.",
+"usageEn": "With the indefinite article it is “un dibujo”."
+},
+"es:el periódico": {
+"meaningEn": "newspaper",
+"exampleEn": "The newspaper is on my desk.",
+"usageEn": "With the indefinite article it is “un periódico”."
+},
+"es:la revista": {
+"meaningEn": "magazine",
+"exampleEn": "The magazine is on my desk.",
+"usageEn": "With the indefinite article it is “una revista”."
+},
+"es:el calendario": {
+"meaningEn": "calendar",
+"exampleEn": "The calendar is on my desk.",
+"usageEn": "With the indefinite article it is “un calendario”."
+},
+"es:el día": {
+"meaningEn": "day",
+"exampleEn": "The day is almost over.",
+"usageEn": "A masculine noun even though it ends in “a”. “Un día” means one day."
+},
+"es:la semana": {
+"meaningEn": "week",
+"exampleEn": "The week is almost over.",
+"usageEn": "With the indefinite article it is “una semana”."
+},
+"es:el mes": {
+"meaningEn": "month",
+"exampleEn": "The month is almost over.",
+"usageEn": "With the indefinite article it is “un mes”."
+},
+"es:el año": {
+"meaningEn": "year",
+"exampleEn": "The year is almost over.",
+"usageEn": "With the indefinite article it is “un año”."
+},
+"es:la tarde": {
+"meaningEn": "afternoon, early evening",
+"exampleEn": "The afternoon is almost over.",
+"usageEn": "With the indefinite article it is “una tarde”."
+},
+"es:el mediodía": {
+"meaningEn": "midday, noon",
+"exampleEn": "It is almost midday.",
+"usageEn": "With the indefinite article it is “un mediodía”."
+},
+"es:el verano": {
+"meaningEn": "summer",
+"exampleEn": "The summer is almost over.",
+"usageEn": "With the indefinite article it is “un verano”."
+},
+"es:el invierno": {
+"meaningEn": "winter",
+"exampleEn": "The winter is almost over.",
+"usageEn": "With the indefinite article it is “un invierno”."
+},
+"es:el otoño": {
+"meaningEn": "autumn",
+"exampleEn": "The autumn is almost over.",
+"usageEn": "With the indefinite article it is “un otoño”."
+},
+"es:la primavera": {
+"meaningEn": "spring",
+"exampleEn": "The spring is almost over.",
+"usageEn": "With the indefinite article it is “una primavera”."
+},
+"es:la hora": {
+"meaningEn": "hour",
+"exampleEn": "The hour is almost over.",
+"usageEn": "With the indefinite article it is “una hora”."
+},
+"es:el minuto": {
+"meaningEn": "minute",
+"exampleEn": "The last minute is almost over.",
+"usageEn": "With the indefinite article it is “un minuto”."
+},
+"es:el segundo": {
+"meaningEn": "second (unit of time)",
+"exampleEn": "The second is almost over.",
+"usageEn": "With the indefinite article it is “un segundo”."
+},
+"es:comer": {
+"meaningEn": "to eat",
+"exampleEn": "Now I want to eat.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo comer”."
+},
+"es:beber": {
+"meaningEn": "to drink",
+"exampleEn": "Now I want to drink.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo beber”."
+},
+"es:dormir": {
+"meaningEn": "to sleep",
+"exampleEn": "Now I want to sleep.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo dormir”."
+},
+"es:jugar": {
+"meaningEn": "to play",
+"exampleEn": "Now I want to play.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo jugar”."
+},
+"es:leer": {
+"meaningEn": "to read",
+"exampleEn": "Now I want to read.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo leer”."
+},
+"es:escribir": {
+"meaningEn": "to write",
+"exampleEn": "Now I want to write.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo escribir”."
+},
+"es:hablar": {
+"meaningEn": "to speak, to talk",
+"exampleEn": "Now I want to talk.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo hablar”."
+},
+"es:estudiar": {
+"meaningEn": "to study",
+"exampleEn": "Now I want to study.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo estudiar”."
+},
+"es:trabajar": {
+"meaningEn": "to work",
+"exampleEn": "Now I want to work.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo trabajar”."
+},
+"es:cocinar": {
+"meaningEn": "to cook",
+"exampleEn": "Now I want to cook.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo cocinar”."
+},
+"es:bailar": {
+"meaningEn": "to dance",
+"exampleEn": "Now I want to dance.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo bailar”."
+},
+"es:cantar": {
+"meaningEn": "to sing",
+"exampleEn": "Now I want to sing.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo cantar”."
+},
+"es:nadar": {
+"meaningEn": "to swim",
+"exampleEn": "Now I want to swim.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo nadar”."
+},
+"es:correr": {
+"meaningEn": "to run",
+"exampleEn": "Now I want to run.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo correr”."
+},
+"es:ir": {
+"meaningEn": "to go",
+"exampleEn": "Now I want to go.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo ir”."
+},
+"es:pagar": {
+"meaningEn": "to pay",
+"exampleEn": "Now I want to pay.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo pagar”."
+},
+"es:empezar": {
+"meaningEn": "to begin, to start",
+"exampleEn": "Now I want to start.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo empezar”."
+},
+"es:parar": {
+"meaningEn": "to stop",
+"exampleEn": "Now I want to stop.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo parar”."
+},
+"es:ducharse": {
+"meaningEn": "to take a shower, to shower",
+"exampleEn": "Now I want to take a shower.",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo ducharme”."
+},
+"es:esperar": {
+"meaningEn": "to wait",
+"exampleEn": "Can you wait a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo esperar”."
+},
+"es:venir": {
+"meaningEn": "to come",
+"exampleEn": "Can you come for a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo venir”."
+},
+"es:quedarse": {
+"meaningEn": "to stay, to remain",
+"exampleEn": "Can you stay a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo quedarme”."
+},
+"es:ayudar": {
+"meaningEn": "to help",
+"exampleEn": "Can you help for a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo ayudar”."
+},
+"es:escuchar": {
+"meaningEn": "to listen",
+"exampleEn": "Can you listen for a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo escuchar”."
+},
+"es:detenerse": {
+"meaningEn": "to stop (oneself)",
+"exampleEn": "Can you stop for a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo detenerme”."
+},
+"es:sonreír": {
+"meaningEn": "to smile",
+"exampleEn": "Can you smile for a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo sonreír”."
+},
+"es:levantarse": {
+"meaningEn": "to stand up, to get up",
+"exampleEn": "Can you stand up for a moment, please?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo levantarme”."
+},
+"es:ver": {
+"meaningEn": "to see",
+"exampleEn": "Can you see that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo ver”."
+},
+"es:oír": {
+"meaningEn": "to hear",
+"exampleEn": "Can you hear that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo oír”."
+},
+"es:entender": {
+"meaningEn": "to understand",
+"exampleEn": "Can you understand that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo entender”."
+},
+"es:repetir": {
+"meaningEn": "to repeat",
+"exampleEn": "Can you repeat that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo repetir”."
+},
+"es:decir": {
+"meaningEn": "to say, to tell",
+"exampleEn": "Can you say that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo decir”."
+},
+"es:encontrar": {
+"meaningEn": "to find",
+"exampleEn": "Can you find that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo encontrar”."
+},
+"es:comprar": {
+"meaningEn": "to buy",
+"exampleEn": "Can you buy that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo comprar”."
+},
+"es:traer": {
+"meaningEn": "to bring",
+"exampleEn": "Can you bring that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo traer”."
+},
+"es:tomar": {
+"meaningEn": "to take",
+"exampleEn": "Can you take that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo tomar”."
+},
+"es:abrir": {
+"meaningEn": "to open",
+"exampleEn": "Can you open that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo abrir”."
+},
+"es:cerrar": {
+"meaningEn": "to close",
+"exampleEn": "Can you close that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo cerrar”."
+},
+"es:mostrar": {
+"meaningEn": "to show",
+"exampleEn": "Can you show that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo mostrar”."
+},
+"es:dibujar": {
+"meaningEn": "to draw",
+"exampleEn": "Can you draw that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo dibujar”."
+},
+"es:contar": {
+"meaningEn": "to count",
+"exampleEn": "Can you count that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo contar”."
+},
+"es:deletrear": {
+"meaningEn": "to spell",
+"exampleEn": "Can you spell that?",
+"usageEn": "The infinitive is used with “Poder”. For example, “puedo deletrear”."
+},
+"es:grande": {
+"meaningEn": "big, large",
+"exampleEn": "The room is very big.",
+"usageEn": "In the singular, the form “grande” is used with both masculine and feminine nouns."
+},
+"es:pequeño": {
+"meaningEn": "small, little",
+"exampleEn": "The room is very small.",
+"usageEn": "The feminine singular form is “pequeña”."
+},
+"es:luminoso": {
+"meaningEn": "bright, well-lit",
+"exampleEn": "The room is very bright.",
+"usageEn": "The feminine singular form is “luminosa”."
+},
+"es:oscuro": {
+"meaningEn": "dark",
+"exampleEn": "The room is very dark.",
+"usageEn": "The feminine singular form is “oscura”."
+},
+"es:bonito": {
+"meaningEn": "pretty, nice",
+"exampleEn": "The room is very pretty.",
+"usageEn": "The feminine singular form is “bonita”."
+},
+"es:feo": {
+"meaningEn": "ugly",
+"exampleEn": "The room is very ugly.",
+"usageEn": "The feminine singular form is “fea”."
+},
+"es:limpio": {
+"meaningEn": "clean",
+"exampleEn": "The room is very clean.",
+"usageEn": "The feminine singular form is “limpia”."
+},
+"es:sucio": {
+"meaningEn": "dirty",
+"exampleEn": "The room is very dirty.",
+"usageEn": "The feminine singular form is “sucia”."
+},
+"es:tranquilo": {
+"meaningEn": "calm, quiet",
+"exampleEn": "The room is very quiet.",
+"usageEn": "The feminine singular form is “tranquila”."
+},
+"es:ruidoso": {
+"meaningEn": "noisy",
+"exampleEn": "The room is very noisy.",
+"usageEn": "The feminine singular form is “ruidosa”."
+},
+"es:cálido": {
+"meaningEn": "warm",
+"exampleEn": "The room is very warm.",
+"usageEn": "The feminine singular form is “cálida”."
+},
+"es:frío": {
+"meaningEn": "cold",
+"exampleEn": "The room is very cold.",
+"usageEn": "The feminine singular form is “fría”."
+},
+"es:caro": {
+"meaningEn": "expensive",
+"exampleEn": "The room is very expensive.",
+"usageEn": "The feminine singular form is “cara”."
+},
+"es:barato": {
+"meaningEn": "cheap",
+"exampleEn": "The room is very cheap.",
+"usageEn": "The feminine singular form is “barata”."
+},
+"es:moderno": {
+"meaningEn": "modern",
+"exampleEn": "The room is very modern.",
+"usageEn": "The feminine singular form is “moderna”."
+},
+"es:antiguo": {
+"meaningEn": "old, ancient",
+"exampleEn": "The room is very old.",
+"usageEn": "The feminine singular form is “antigua”."
+},
+"es:nuevo": {
+"meaningEn": "new",
+"exampleEn": "The room is very new.",
+"usageEn": "The feminine singular form is “nueva”."
+},
+"es:cansado": {
+"meaningEn": "tired",
+"exampleEn": "Today he is tired.",
+"usageEn": "The feminine singular form is “cansada”."
+},
+"es:feliz": {
+"meaningEn": "happy",
+"exampleEn": "Today he is happy.",
+"usageEn": "In the singular, the form “feliz” is used with both masculine and feminine nouns."
+},
+"es:triste": {
+"meaningEn": "sad",
+"exampleEn": "Today he is sad.",
+"usageEn": "In the singular, the form “triste” is used with both masculine and feminine nouns."
+},
+"es:enfermo": {
+"meaningEn": "ill, sick",
+"exampleEn": "Today he is ill.",
+"usageEn": "The feminine singular form is “enferma”."
+},
+"es:solo": {
+"meaningEn": "alone, lonely",
+"exampleEn": "Today he is alone.",
+"usageEn": "The feminine singular form is “sola”."
+},
+"es:ocupado": {
+"meaningEn": "busy",
+"exampleEn": "Today he is busy.",
+"usageEn": "The feminine singular form is “ocupada”."
+},
+"es:nervioso": {
+"meaningEn": "nervous, tense",
+"exampleEn": "Today he is nervous.",
+"usageEn": "The feminine singular form is “nerviosa”."
+},
+"es:contento": {
+"meaningEn": "glad, pleased",
+"exampleEn": "Today he is pleased.",
+"usageEn": "The feminine singular form is “contenta”."
+},
+"es:despierto": {
+"meaningEn": "awake",
+"exampleEn": "Today he is awake.",
+"usageEn": "The feminine singular form is “despierta”."
+},
+"es:listo": {
+"meaningEn": "ready",
+"exampleEn": "Today he is ready.",
+"usageEn": "The feminine singular form is “lista”."
+},
+"es:no pasa nada": {
+"meaningEn": "It doesn't matter, No harm done",
+"exampleEn": "He says: “It doesn't matter.”",
+"usageEn": "Used in everyday speech to mean “It doesn't matter, No harm done”."
+},
+"es:buenas noches": {
+"meaningEn": "Good night",
+"exampleEn": "“Good night.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “Good night”."
+},
+"es:el abril": {
+"meaningEn": "April",
+"exampleEn": "March comes between February and April.",
+"usageEn": "“abril” is a masculine noun. Its plural is “los abriles”."
+},
+"es:la física": {
+"meaningEn": "physics",
+"exampleEn": "How was your physics exam?",
+"usageEn": "“física” is a feminine noun. Its plural is “las físicas”."
+},
+"es:el siglo": {
+"meaningEn": "century",
+"exampleEn": "You were born in the wrong century.",
+"usageEn": "“siglo” is a masculine noun. Its plural is “los siglos”."
+},
+"es:el marido": {
+"meaningEn": "husband",
+"exampleEn": "He makes it clear that he is the perfect husband.",
+"usageEn": "“marido” is a masculine noun. Its plural is “los maridos”."
+},
+"es:el canto": {
+"meaningEn": "singing, song",
+"exampleEn": "Did you enter the singing contest?",
+"usageEn": "“canto” is a masculine noun. Its plural is “los cantos”."
+},
+"es:cualquier": {
+"meaningEn": "any, whichever",
+"exampleEn": "I can sit anywhere, right?",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “cualquier” in the example."
+},
+"es:la identidad": {
+"meaningEn": "identity",
+"exampleEn": "You can collect your identity cards.",
+"usageEn": "“identidad” is a feminine noun. Its plural is “las identidades”."
+},
+"es:¿cómo está usted?": {
+"meaningEn": "How are you? (formal)",
+"exampleEn": "She asks: “How are you?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:el fondo": {
+"meaningEn": "bottom",
+"exampleEn": "His stomach seemed like a bottomless pit.",
+"usageEn": "“fondo” is a masculine noun. Its plural is “los fondos”."
+},
+"es:jamás": {
+"meaningEn": "never, ever",
+"exampleEn": "I will never speak in class again.",
+"usageEn": "In this example “jamás” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:el problema": {
+"meaningEn": "problem",
+"exampleEn": "The problem was too much for me.",
+"usageEn": "“problema” is a masculine noun. Its plural is “los problemas”."
+},
+"es:el espacio": {
+"meaningEn": "space",
+"exampleEn": "No creature can live in space.",
+"usageEn": "“espacio” is a masculine noun. Its plural is “los espacios”."
+},
+"es:la actividad": {
+"meaningEn": "activity",
+"exampleEn": "What is your favourite holiday activity?",
+"usageEn": "“actividad” is a feminine noun. Its plural is “las actividades”."
+},
+"es:el final": {
+"meaningEn": "final, end",
+"exampleEn": "The final match wasn't that exciting.",
+"usageEn": "“final” is a masculine noun. Its plural is “los finales”."
+},
+"es:el vuelo": {
+"meaningEn": "flight",
+"exampleEn": "What time is the flight?",
+"usageEn": "“vuelo” is a masculine noun. Its plural is “los vuelos”."
+},
+"es:alguno": {
+"meaningEn": "some, any",
+"exampleEn": "Do you want any of these books?",
+"usageEn": "“alguno” is the masculine singular form. The feminine singular form is “alguna”."
+},
+"es:la habitación": {
+"meaningEn": "room",
+"exampleEn": "I want a room for tonight.",
+"usageEn": "“habitación” is a feminine noun. Its plural is “las habitaciones”."
+},
+"es:el software": {
+"meaningEn": "software",
+"exampleEn": "Your software is up to date.",
+"usageEn": "“software” is a masculine noun. Its plural is “los softwares”."
+},
+"es:el movimiento": {
+"meaningEn": "movement, motion",
+"exampleEn": "You have to keep moving.",
+"usageEn": "“movimiento” is a masculine noun. Its plural is “los movimientos”."
+},
+"es:poner": {
+"meaningEn": "to put, to place",
+"exampleEn": "Could you put these in a box?",
+"usageEn": "“poner” is the infinitive. It ends in “-er”."
+},
+"es:la versión": {
+"meaningEn": "version",
+"exampleEn": "Let's hope the new version comes out soon.",
+"usageEn": "“versión” is a feminine noun. Its plural is “las versiones”."
+},
+"es:sentir": {
+"meaningEn": "to feel",
+"exampleEn": "I will make you feel proud.",
+"usageEn": "“sentir” is the infinitive. It ends in “-ir”."
+},
+"es:cuándo": {
+"meaningEn": "when",
+"exampleEn": "When have I ever shown you disrespect?",
+"usageEn": "In this example “cuándo” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la ocasión": {
+"meaningEn": "opportunity, chance (also: occasion)",
+"exampleEn": "We hardly have the chance to use English.",
+"usageEn": "“ocasión” is a feminine noun. Its plural is “las ocasiones”."
+},
+"es:la cara": {
+"meaningEn": "face",
+"exampleEn": "I wanted to talk to you face to face.",
+"usageEn": "“cara” is a feminine noun. Its plural is “las caras”."
+},
+"es:online": {
+"meaningEn": "online",
+"exampleEn": "I did the shopping online, at the usual supermarket.",
+"usageEn": "In this example “online” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:alrededor": {
+"meaningEn": "around",
+"exampleEn": "They were sitting around the table.",
+"usageEn": "In this example “alrededor” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:recibir": {
+"meaningEn": "to receive, to get",
+"exampleEn": "I prefer giving to receiving gifts.",
+"usageEn": "“recibir” is the infinitive. It ends in “-ir”."
+},
+"es:la pérdida": {
+"meaningEn": "loss",
+"exampleEn": "The loss reached three million yen.",
+"usageEn": "“pérdida” is a feminine noun. Its plural is “las pérdidas”."
+},
+"es:el acceso": {
+"meaningEn": "access",
+"exampleEn": "He had access to the documents.",
+"usageEn": "“acceso” is a masculine noun. Its plural is “los accesos”."
+},
+"es:el gol": {
+"meaningEn": "goal",
+"exampleEn": "Ali scored an own goal.",
+"usageEn": "“gol” is a masculine noun. Its plural is “los goles”."
+},
+"es:único": {
+"meaningEn": "only, sole, unique",
+"exampleEn": "It's the only thing you say.",
+"usageEn": "“único” is the masculine singular form. The feminine singular form is “única”."
+},
+"es:el lenguaje": {
+"meaningEn": "language",
+"exampleEn": "Humans communicate with each other through language.",
+"usageEn": "“lenguaje” is a masculine noun. Its plural is “los lenguajes”."
+},
+"es:la industria": {
+"meaningEn": "industry",
+"exampleEn": "Cinema is an industry.",
+"usageEn": "“industria” is a feminine noun. Its plural is “las industrias”."
+},
+"es:la energía": {
+"meaningEn": "energy",
+"exampleEn": "Another important topic is energy.",
+"usageEn": "“energía” is a feminine noun. Its plural is “las energías”."
+},
+"es:el amo": {
+"meaningEn": "master, owner",
+"exampleEn": "I love listening to you boys.",
+"usageEn": "“amo” is a masculine noun. Its plural is “los amos”."
+},
+"es:el uso": {
+"meaningEn": "use",
+"exampleEn": "Don't encourage the use of Facebook.",
+"usageEn": "“uso” is a masculine noun. Its plural is “los usos”."
+},
+"es:la técnica": {
+"meaningEn": "technique",
+"exampleEn": "The violinist has an excellent technique.",
+"usageEn": "“técnica” is a feminine noun. Its plural is “las técnicas”."
+},
+"es:el mayo": {
+"meaningEn": "May",
+"exampleEn": "If it snowed in May, they would be surprised.",
+"usageEn": "“mayo” is a masculine noun. Its plural is “los mayos”."
+},
+"es:mínimo": {
+"meaningEn": "minimum, at least",
+"exampleEn": "In February it snows at least every three days.",
+"usageEn": "“mínimo” is the masculine singular form. The feminine singular form is “mínima”."
+},
+"es:vivir": {
+"meaningEn": "to live",
+"exampleEn": "I want to live in a big city.",
+"usageEn": "“vivir” is the infinitive. It ends in “-ir”."
+},
+"es:la nación": {
+"meaningEn": "nation",
+"exampleEn": "The United States is not the most democratic nation.",
+"usageEn": "“nación” is a feminine noun. Its plural is “las naciones”."
+},
+"es:el cabo": {
+"meaningEn": "corporal",
+"exampleEn": "The corporal is on leave.",
+"usageEn": "“cabo” is a masculine noun. Its plural is “los cabos”."
+},
+"es:extranjero": {
+"meaningEn": "foreign",
+"exampleEn": "Learning a foreign language is fun.",
+"usageEn": "“extranjero” is the masculine singular form. The feminine singular form is “extranjera”."
+},
+"es:generalmente": {
+"meaningEn": "generally, usually",
+"exampleEn": "Korean food is generally spicy.",
+"usageEn": "In this example “generalmente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:siempre": {
+"meaningEn": "always",
+"exampleEn": "I have always wanted to read that book.",
+"usageEn": "In this example “siempre” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:llamar": {
+"meaningEn": "to call, to phone",
+"exampleEn": "I'll call again later.",
+"usageEn": "“llamar” is the infinitive. It ends in “-ar”."
+},
+"es:buenos días": {
+"meaningEn": "Good morning",
+"exampleEn": "“Good morning! How are you?”",
+"usageEn": "Used in everyday speech to mean “Good morning”."
+},
+"es:el diseño": {
+"meaningEn": "design",
+"exampleEn": "This design is reminiscent of his earlier work.",
+"usageEn": "“diseño” is a masculine noun. Its plural is “los diseños”."
+},
+"es:buen viaje": {
+"meaningEn": "Have a good trip",
+"exampleEn": "“Have a good trip.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “Have a good trip”."
+},
+"es:el oro": {
+"meaningEn": "gold",
+"exampleEn": "The sun shone like gold.",
+"usageEn": "“oro” is a masculine noun. Its plural is “los oros”."
+},
+"es:ven aquí": {
+"meaningEn": "Come here",
+"exampleEn": "She says: “Come here.”",
+"usageEn": "Used in everyday speech to mean “Come here”."
+},
+"es:el recuerdo": {
+"meaningEn": "memory",
+"exampleEn": "What is your favourite childhood memory?",
+"usageEn": "“recuerdo” is a masculine noun. Its plural is “los recuerdos”."
+},
+"es:¿cómo te llamas?": {
+"meaningEn": "What's your name?",
+"exampleEn": "She asks: “What's your name?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:diferente": {
+"meaningEn": "different",
+"exampleEn": "My father was a different man.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “diferente” in the example."
+},
+"es:mucho gusto": {
+"meaningEn": "Pleased to meet you",
+"exampleEn": "He says: “Pleased to meet you.”",
+"usageEn": "Used in everyday speech to mean “Pleased to meet you”."
+},
+"es:mirar": {
+"meaningEn": "to look (at)",
+"exampleEn": "I like the way you look.",
+"usageEn": "“mirar” is the infinitive. It ends in “-ar”."
+},
+"es:el grupo": {
+"meaningEn": "group",
+"exampleEn": "A group of children were playing.",
+"usageEn": "“grupo” is a masculine noun. Its plural is “los grupos”."
+},
+"es:el pelo": {
+"meaningEn": "hair",
+"exampleEn": "Short hair suits that woman much better.",
+"usageEn": "“pelo” is a masculine noun. Its plural is “los pelos”."
+},
+"es:grave": {
+"meaningEn": "serious",
+"exampleEn": "Is this serious, doctor?",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “grave” in the example."
+},
+"es:físico": {
+"meaningEn": "physical",
+"exampleEn": "Physical contact with children is very important.",
+"usageEn": "“físico” is the masculine singular form. The feminine singular form is “física”."
+},
+"es:soy de turquía": {
+"meaningEn": "I'm from Turkey",
+"exampleEn": "My friend says: “I'm from Turkey.”",
+"usageEn": "Used in everyday speech to mean “I'm from Turkey”."
+},
+"es:lindo": {
+"meaningEn": "nice, pretty",
+"exampleEn": "Today is a nice day to sleep.",
+"usageEn": "“lindo” is the masculine singular form. The feminine singular form is “linda”."
+},
+"es:la razón": {
+"meaningEn": "reason",
+"exampleEn": "Can I ask the reason?",
+"usageEn": "“razón” is a feminine noun. Its plural is “las razones”."
+},
+"es:el sentido": {
+"meaningEn": "sense, direction",
+"exampleEn": "You have a really good sense of direction.",
+"usageEn": "“sentido” is a masculine noun. Its plural is “los sentidos”."
+},
+"es:la continuación": {
+"meaningEn": "continuation",
+"exampleEn": "Every day has a continuation.",
+"usageEn": "“continuación” is a feminine noun. Its plural is “las continuaciones”."
+},
+"es:la democracia": {
+"meaningEn": "democracy",
+"exampleEn": "I believe in democracy.",
+"usageEn": "“democracia” is a feminine noun. Its plural is “las democracias”."
+},
+"es:la deuda": {
+"meaningEn": "debt",
+"exampleEn": "The national debt is increasing.",
+"usageEn": "“deuda” is a feminine noun. Its plural is “las deudas”."
+},
+"es:el comercio": {
+"meaningEn": "trade, commerce",
+"exampleEn": "They are very shrewd in business.",
+"usageEn": "“comercio” is a masculine noun. Its plural is “los comercios”."
+},
+"es:únicamente": {
+"meaningEn": "only, solely",
+"exampleEn": "Did you do it only to annoy me?",
+"usageEn": "In this example “únicamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la venta": {
+"meaningEn": "sale",
+"exampleEn": "There is a sale at that department store today.",
+"usageEn": "“venta” is a feminine noun. Its plural is “las ventas”."
+},
+"es:social": {
+"meaningEn": "social",
+"exampleEn": "Tatoeba is not a social network.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “social” in the example."
+},
+"es:que duermas bien": {
+"meaningEn": "Sleep well",
+"exampleEn": "My friend says: “Sleep well.”",
+"usageEn": "Used in everyday speech to mean “Sleep well”."
+},
+"es:el código": {
+"meaningEn": "code",
+"exampleEn": "If you want to put your banner on my site, send me the code.",
+"usageEn": "“código” is a masculine noun. Its plural is “los códigos”."
+},
+"es:rápidamente": {
+"meaningEn": "quickly, fast",
+"exampleEn": "Sound travels very quickly.",
+"usageEn": "In this example “rápidamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:buscar": {
+"meaningEn": "to look for, to search for",
+"exampleEn": "Searching for happiness only makes you unhappy.",
+"usageEn": "“buscar” is the infinitive. It ends in “-ar”."
+},
+"es:ayer": {
+"meaningEn": "yesterday",
+"exampleEn": "Sorry that I couldn't come yesterday.",
+"usageEn": "In this example “ayer” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la basura": {
+"meaningEn": "rubbish, trash",
+"exampleEn": "It's rubbish. Throw it in the bin.",
+"usageEn": "“basura” is a feminine noun. Its plural is “las basuras”."
+},
+"es:el estilo": {
+"meaningEn": "style",
+"exampleEn": "Saúl had the house decorated in a minimalist but very elegant style.",
+"usageEn": "“estilo” is a masculine noun. Its plural is “los estilos”."
+},
+"es:correcto": {
+"meaningEn": "correct, right",
+"exampleEn": "Is it really right?",
+"usageEn": "“correcto” is the masculine singular form. The feminine singular form is “correcta”."
+},
+"es:el deber": {
+"meaningEn": "duty",
+"exampleEn": "He finally completed his duty.",
+"usageEn": "“deber” is a masculine noun. Its plural is “los deberes”."
+},
+"es:la voz": {
+"meaningEn": "voice",
+"exampleEn": "A voice I didn't recognise answered the phone.",
+"usageEn": "“voz” is a feminine noun. Its plural is “las voces”."
+},
+"es:la construcción": {
+"meaningEn": "construction, building",
+"exampleEn": "The construction turned to ashes.",
+"usageEn": "“construcción” is a feminine noun. Its plural is “las construcciones”."
+},
+"es:el orgullo": {
+"meaningEn": "pride",
+"exampleEn": "Pride comes before a fall.",
+"usageEn": "“orgullo” is a masculine noun. Its plural is “los orgullos”."
+},
+"es:la edición": {
+"meaningEn": "edition",
+"exampleEn": "The first edition was published ten years ago.",
+"usageEn": "“edición” is a feminine noun. Its plural is “las ediciones”."
+},
+"es:tercero": {
+"meaningEn": "third",
+"exampleEn": "My name was third on the list.",
+"usageEn": "“tercero” is the masculine singular form. The feminine singular form is “tercera”."
+},
+"es:el intento": {
+"meaningEn": "attempt, try",
+"exampleEn": "I succeeded on my first attempt.",
+"usageEn": "“intento” is a masculine noun. Its plural is “los intentos”."
+},
+"es:no, gracias": {
+"meaningEn": "No, thank you",
+"exampleEn": "The visitor says: “No, thank you.”",
+"usageEn": "Used in everyday speech to mean “No, thank you”."
+},
+"es:la derecha": {
+"meaningEn": "right",
+"exampleEn": "Show me your right hand.",
+"usageEn": "“derecha” is a feminine noun. Its plural is “las derechas”."
+},
+"es:todavía estoy aprendiendo": {
+"meaningEn": "I'm still learning",
+"exampleEn": "She says: “I'm still learning.”",
+"usageEn": "Used in everyday speech to mean “I'm still learning”."
+},
+"es:otra vez, por favor": {
+"meaningEn": "Once more, please",
+"exampleEn": "My friend says: “Once more, please.”",
+"usageEn": "Used in everyday speech to mean “Once more, please”."
+},
+"es:la liga": {
+"meaningEn": "league",
+"exampleEn": "How long is it until the league starts?",
+"usageEn": "“liga” is a feminine noun. Its plural is “las ligas”."
+},
+"es:me llamo ana": {
+"meaningEn": "My name is Ana",
+"exampleEn": "“My name is Ana. And you?”",
+"usageEn": "Used in everyday speech to mean “My name is Ana”."
+},
+"es:quedar": {
+"meaningEn": "to stay, to remain",
+"exampleEn": "Are you going to stay at home?",
+"usageEn": "“quedar” is the infinitive. It ends in “-ar”."
+},
+"es:global": {
+"meaningEn": "global",
+"exampleEn": "Spanish is a global language.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “global” in the example."
+},
+"es:el carácter": {
+"meaningEn": "character",
+"exampleEn": "Filiberto hasn't shown a very brave character.",
+"usageEn": "“carácter” is a masculine noun. Its definite article is “el”."
+},
+"es:viejo": {
+"meaningEn": "old",
+"exampleEn": "He is an old friend of mine.",
+"usageEn": "“viejo” is the masculine singular form. The feminine singular form is “vieja”."
+},
+"es:la página": {
+"meaningEn": "page",
+"exampleEn": "What page of the book are you on?",
+"usageEn": "“página” is a feminine noun. Its plural is “las páginas”."
+},
+"es:el comienzo": {
+"meaningEn": "beginning, start",
+"exampleEn": "Every day is a new beginning.",
+"usageEn": "“comienzo” is a masculine noun. Its plural is “los comienzos”."
+},
+"es:la idea": {
+"meaningEn": "idea",
+"exampleEn": "This has given me an idea.",
+"usageEn": "“idea” is a feminine noun. Its plural is “las ideas”."
+},
+"es:debajo": {
+"meaningEn": "below, underneath",
+"exampleEn": "What is under the blanket?",
+"usageEn": "In this example “debajo” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:buen fin de semana": {
+"meaningEn": "Have a good weekend",
+"exampleEn": "“Have a good weekend.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “Have a good weekend”."
+},
+"es:evitar": {
+"meaningEn": "to avoid",
+"exampleEn": "Try to avoid bad company.",
+"usageEn": "“evitar” is the infinitive. It ends in “-ar”."
+},
+"es:la fotografía": {
+"meaningEn": "photograph, photography",
+"exampleEn": "Photography is her favourite pastime.",
+"usageEn": "“fotografía” is a feminine noun. Its plural is “las fotografías”."
+},
+"es:feliz año nuevo": {
+"meaningEn": "Happy New Year",
+"exampleEn": "Pablo says: “Happy New Year.”",
+"usageEn": "Used in everyday speech to mean “Happy New Year”."
+},
+"es:cuando": {
+"meaningEn": "when",
+"exampleEn": "You can call whenever you want.",
+"usageEn": "In this example “cuando” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:tener": {
+"meaningEn": "to have",
+"exampleEn": "I don't want to have children.",
+"usageEn": "“tener” is the infinitive. It ends in “-er”."
+},
+"es:más despacio, por favor": {
+"meaningEn": "More slowly, please",
+"exampleEn": "The visitor says: “More slowly, please.”",
+"usageEn": "Used in everyday speech to mean “More slowly, please”."
+},
+"es:muchísimas gracias": {
+"meaningEn": "Thank you very much",
+"exampleEn": "Pablo says: “Thank you very much.”",
+"usageEn": "Used in everyday speech to mean “Thank you very much”."
+},
+"es:la villa": {
+"meaningEn": "villa",
+"exampleEn": "Maria compared all the offers and chose this villa.",
+"usageEn": "“villa” is a feminine noun. Its plural is “las villas”."
+},
+"es:el celular": {
+"meaningEn": "mobile phone",
+"exampleEn": "Please don't use your mobile phone while you eat.",
+"usageEn": "“celular” is a masculine noun. Its plural is “los celulares”."
+},
+"es:la fuente": {
+"meaningEn": "fountain",
+"exampleEn": "There is a fountain in the middle of the city.",
+"usageEn": "“fuente” is a feminine noun. Its plural is “las fuentes”."
+},
+"es:sí, por favor": {
+"meaningEn": "Yes, please",
+"exampleEn": "The visitor says: “Yes, please.”",
+"usageEn": "Used in everyday speech to mean “Yes, please”."
+},
+"es:buen provecho": {
+"meaningEn": "Enjoy your meal",
+"exampleEn": "“Enjoy your meal.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “Enjoy your meal”."
+},
+"es:próximo": {
+"meaningEn": "near, next",
+"exampleEn": "Will there be an earthquake in the near future?",
+"usageEn": "“próximo” is the masculine singular form. The feminine singular form is “próxima”."
+},
+"es:el idioma": {
+"meaningEn": "language",
+"exampleEn": "Learning a language is not easy.",
+"usageEn": "“idioma” is a masculine noun. Its plural is “los idiomas”."
+},
+"es:disculpe, por favor": {
+"meaningEn": "Excuse me, please",
+"exampleEn": "Pablo says: “Excuse me, please.”",
+"usageEn": "Used in everyday speech to mean “Excuse me, please”."
+},
+"es:el empleo": {
+"meaningEn": "job, employment",
+"exampleEn": "He came to Tokyo in search of work.",
+"usageEn": "“empleo” is a masculine noun. Its plural is “los empleos”."
+},
+"es:el marzo": {
+"meaningEn": "March",
+"exampleEn": "I'm going to leave in March.",
+"usageEn": "“marzo” is a masculine noun. Its plural is “los marzos”."
+},
+"es:el escritor": {
+"meaningEn": "writer, author",
+"exampleEn": "I'm not a very good writer.",
+"usageEn": "“escritor” is a masculine noun. Its plural is “los escritores”."
+},
+"es:el evento": {
+"meaningEn": "event",
+"exampleEn": "The event is on Monday.",
+"usageEn": "“evento” is a masculine noun. Its plural is “los eventos”."
+},
+"es:con mucho gusto": {
+"meaningEn": "With pleasure",
+"exampleEn": "The visitor says: “With pleasure.”",
+"usageEn": "Used in everyday speech to mean “With pleasure”."
+},
+"es:distinto": {
+"meaningEn": "different",
+"exampleEn": "My project is different from yours.",
+"usageEn": "“distinto” is the masculine singular form. The feminine singular form is “distinta”."
+},
+"es:la investigación": {
+"meaningEn": "research, investigation",
+"exampleEn": "How is the research going?",
+"usageEn": "“investigación” is a feminine noun. Its plural is “las investigaciones”."
+},
+"es:claro que sí": {
+"meaningEn": "Of course",
+"exampleEn": "She says: “Of course.”",
+"usageEn": "Used in everyday speech to mean “Of course”."
+},
+"es:la unidad": {
+"meaningEn": "unity, unit",
+"exampleEn": "He spoke about the unity of the party.",
+"usageEn": "“unidad” is a feminine noun. Its plural is “las unidades”."
+},
+"es:la persona": {
+"meaningEn": "person",
+"exampleEn": "Tom is not a bad person.",
+"usageEn": "“persona” is a feminine noun. Its plural is “las personas”."
+},
+"es:la carretera": {
+"meaningEn": "road, highway",
+"exampleEn": "The road collapsed.",
+"usageEn": "“carretera” is a feminine noun. Its plural is “las carreteras”."
+},
+"es:¿de dónde eres?": {
+"meaningEn": "Where are you from?",
+"exampleEn": "Mía asks: “Where are you from?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:estoy bien": {
+"meaningEn": "I'm fine",
+"exampleEn": "He says: “I'm fine.”",
+"usageEn": "Used in everyday speech to mean “I'm fine”."
+},
+"es:la asamblea": {
+"meaningEn": "meeting, assembly",
+"exampleEn": "That meeting is held every year.",
+"usageEn": "“asamblea” is a feminine noun. Its plural is “las asambleas”."
+},
+"es:el apoyo": {
+"meaningEn": "support",
+"exampleEn": "Thank you in advance for your support.",
+"usageEn": "“apoyo” is a masculine noun. Its plural is “los apoyos”."
+},
+"es:el mundo": {
+"meaningEn": "world",
+"exampleEn": "Is the world getting better or worse?",
+"usageEn": "“mundo” is a masculine noun. Its plural is “los mundos”."
+},
+"es:la temporada": {
+"meaningEn": "season",
+"exampleEn": "Last season Ali was the player with the most assists.",
+"usageEn": "“temporada” is a feminine noun. Its plural is “las temporadas”."
+},
+"es:el gusto": {
+"meaningEn": "taste",
+"exampleEn": "Add salt and pepper to taste.",
+"usageEn": "“gusto” is a masculine noun. Its plural is “los gustos”."
+},
+"es:la asistencia": {
+"meaningEn": "help, assistance",
+"exampleEn": "Your help is indispensable to us.",
+"usageEn": "“asistencia” is a feminine noun. Its plural is “las asistencias”."
+},
+"es:hasta la vista": {
+"meaningEn": "Goodbye, See you later",
+"exampleEn": "My friend says: “See you later.”",
+"usageEn": "Used in everyday speech to mean “Goodbye, See you later”."
+},
+"es:el comentario": {
+"meaningEn": "comment",
+"exampleEn": "Please delete the comment.",
+"usageEn": "“comentario” is a masculine noun. Its plural is “los comentarios”."
+},
+"es:coger": {
+"meaningEn": "to take, to get",
+"exampleEn": "I want to get a good seat, so I plan to arrive early.",
+"usageEn": "“coger” is the infinitive. It ends in “-er”."
+},
+"es:la economía": {
+"meaningEn": "economy, economics",
+"exampleEn": "The Minister of Economy will explain it tomorrow.",
+"usageEn": "“economía” is a feminine noun. Its plural is “las economías”."
+},
+"es:conocer": {
+"meaningEn": "to know (a person or place); to meet",
+"exampleEn": "I can't wait to meet this girl.",
+"usageEn": "“conocer” is the infinitive. It ends in “-er”."
+},
+"es:la pieza": {
+"meaningEn": "piece, part",
+"exampleEn": "Is this an original piece?",
+"usageEn": "“pieza” is a feminine noun. Its plural is “las piezas”."
+},
+"es:acá": {
+"meaningEn": "here",
+"exampleEn": "I want to know what is going on here.",
+"usageEn": "In this example “acá” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la oposición": {
+"meaningEn": "opposition",
+"exampleEn": "Opposition to the embargo was growing.",
+"usageEn": "“oposición” is a feminine noun. Its plural is “las oposiciones”."
+},
+"es:aproximadamente": {
+"meaningEn": "approximately, about",
+"exampleEn": "Approximately how many English words do you know?",
+"usageEn": "In this example “aproximadamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:nacional": {
+"meaningEn": "national",
+"exampleEn": "Next Monday is a national holiday.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “nacional” in the example."
+},
+"es:el doctor": {
+"meaningEn": "doctor",
+"exampleEn": "I didn't know you were a doctor.",
+"usageEn": "“doctor” is a masculine noun. Its plural is “los doctores”."
+},
+"es:la literatura": {
+"meaningEn": "literature",
+"exampleEn": "She went to Italy to study literature.",
+"usageEn": "“literatura” is a feminine noun. Its plural is “las literaturas”."
+},
+"es:el propósito": {
+"meaningEn": "purpose, aim",
+"exampleEn": "For what purpose?",
+"usageEn": "“propósito” is a masculine noun. Its plural is “los propósitos”."
+},
+"es:par": {
+"meaningEn": "pair, couple",
+"exampleEn": "She bought a pair of boots.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “par” in the example."
+},
+"es:el lunes": {
+"meaningEn": "Monday",
+"exampleEn": "I'm not going to work on Monday.",
+"usageEn": "“lunes” is a masculine noun. Its plural is “los lunes”."
+},
+"es:el ambiente": {
+"meaningEn": "environment",
+"exampleEn": "They have no impact on the environment.",
+"usageEn": "“ambiente” is a masculine noun. Its plural is “los ambientes”."
+},
+"es:hasta mañana": {
+"meaningEn": "See you tomorrow",
+"exampleEn": "“See you tomorrow.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “See you tomorrow”."
+},
+"es:el interés": {
+"meaningEn": "interest (on money)",
+"exampleEn": "He lends money at a high interest rate.",
+"usageEn": "“interés” is a masculine noun. Its plural is “los intereses”."
+},
+"es:el producto": {
+"meaningEn": "product",
+"exampleEn": "This product is not sold in Japan.",
+"usageEn": "“producto” is a masculine noun. Its plural is “los productos”."
+},
+"es:anoche": {
+"meaningEn": "last night",
+"exampleEn": "What did you watch on television last night?",
+"usageEn": "In this example “anoche” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:el club": {
+"meaningEn": "club",
+"exampleEn": "Kumi didn't talk about her club.",
+"usageEn": "“club” is a masculine noun. Its definite article is “el”."
+},
+"es:la noticia": {
+"meaningEn": "news",
+"exampleEn": "To me it is good news.",
+"usageEn": "“noticia” is a feminine noun. Its plural is “las noticias”."
+},
+"es:el correo": {
+"meaningEn": "post, mail",
+"exampleEn": "Could you send me the catalogue by post?",
+"usageEn": "“correo” is a masculine noun. Its plural is “los correos”."
+},
+"es:la duda": {
+"meaningEn": "doubt",
+"exampleEn": "He doubts that I will keep my promise.",
+"usageEn": "“duda” is a feminine noun. Its plural is “las dudas”."
+},
+"es:el julio": {
+"meaningEn": "July",
+"exampleEn": "They are getting married in July.",
+"usageEn": "“julio” is a masculine noun. Its plural is “los julios”."
+},
+"es:el auto": {
+"meaningEn": "car",
+"exampleEn": "He can drive a car.",
+"usageEn": "“auto” is a masculine noun. Its plural is “los autos”."
+},
+"es:continuar": {
+"meaningEn": "to continue",
+"exampleEn": "I wanted to try to continue.",
+"usageEn": "“continuar” is the infinitive. It ends in “-ar”."
+},
+"es:la mente": {
+"meaningEn": "mind",
+"exampleEn": "The mind is a good servant but a bad master.",
+"usageEn": "“mente” is a feminine noun. Its plural is “las mentes”."
+},
+"es:la empresa": {
+"meaningEn": "business, company",
+"exampleEn": "The success of the company surprised everyone.",
+"usageEn": "“empresa” is a feminine noun. Its plural is “las empresas”."
+},
+"es:parecido": {
+"meaningEn": "similar",
+"exampleEn": "I think it is very similar.",
+"usageEn": "“parecido” is the masculine singular form. The feminine singular form is “parecida”."
+},
+"es:construir": {
+"meaningEn": "to build",
+"exampleEn": "Whom did you commission to build the house?",
+"usageEn": "“construir” is the infinitive. It ends in “-ir”."
+},
+"es:todo claro": {
+"meaningEn": "Everything is clear",
+"exampleEn": "The visitor says: “Everything is clear.”",
+"usageEn": "Used in everyday speech to mean “Everything is clear”."
+},
+"es:el régimen": {
+"meaningEn": "regime",
+"exampleEn": "The regime has fallen.",
+"usageEn": "“régimen” is a masculine noun. Its plural is “los regímenes”."
+},
+"es:el motivo": {
+"meaningEn": "reason, motive",
+"exampleEn": "What is our real reason for doing this?",
+"usageEn": "“motivo” is a masculine noun. Its plural is “los motivos”."
+},
+"es:detrás": {
+"meaningEn": "behind",
+"exampleEn": "The garden is behind the house.",
+"usageEn": "In this example “detrás” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la izquierda": {
+"meaningEn": "left",
+"exampleEn": "I tried to write with my left hand.",
+"usageEn": "“izquierda” is a feminine noun. Its definite article is “la”."
+},
+"es:humano": {
+"meaningEn": "human",
+"exampleEn": "A cat is not a human.",
+"usageEn": "“humano” is the masculine singular form. The feminine singular form is “humana”."
+},
+"es:¿cómo estás?": {
+"meaningEn": "How are you?",
+"exampleEn": "He asks: “How are you?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:adelante": {
+"meaningEn": "forward, ahead",
+"exampleEn": "The car was moving forward.",
+"usageEn": "In this example “adelante” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la calidad": {
+"meaningEn": "quality",
+"exampleEn": "I prefer quality to quantity.",
+"usageEn": "“calidad” is a feminine noun. Its plural is “las calidades”."
+},
+"es:tengo hambre": {
+"meaningEn": "I'm hungry",
+"exampleEn": "I'm hungry. Shall we eat something?",
+"usageEn": "Used in everyday speech to mean “I'm hungry”."
+},
+"es:fácil": {
+"meaningEn": "easy",
+"exampleEn": "Of course, it's not always easy.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “fácil” in the example."
+},
+"es:el capitán": {
+"meaningEn": "captain",
+"exampleEn": "It was his first voyage as captain.",
+"usageEn": "“capitán” is a masculine noun. Its plural is “los capitanes”."
+},
+"es:extraño": {
+"meaningEn": "stranger, outsider",
+"exampleEn": "A stranger entered the building.",
+"usageEn": "“extraño” is the masculine singular form. The feminine singular form is “extraña”."
+},
+"es:la señal": {
+"meaningEn": "sign, signal",
+"exampleEn": "There is a sign on the door. Go and see what it says.",
+"usageEn": "“señal” is a feminine noun. Its plural is “las señales”."
+},
+"es:la forma": {
+"meaningEn": "shape, form; way",
+"exampleEn": "I feel connected to that place in some way.",
+"usageEn": "“forma” is a feminine noun. Its plural is “las formas”."
+},
+"es:aprender": {
+"meaningEn": "to learn",
+"exampleEn": "Why do you want to learn this language?",
+"usageEn": "“aprender” is the infinitive. It ends in “-er”."
+},
+"es:temprano": {
+"meaningEn": "early",
+"exampleEn": "I left early so as not to be late.",
+"usageEn": "“temprano” is the masculine singular form. The feminine singular form is “temprana”."
+},
+"es:el discurso": {
+"meaningEn": "speech",
+"exampleEn": "Have you given a speech in English before?",
+"usageEn": "“discurso” is a masculine noun. Its plural is “los discursos”."
+},
+"es:la onda": {
+"meaningEn": "wave",
+"exampleEn": "What is wavelength?",
+"usageEn": "“onda” is a feminine noun. Its plural is “las ondas”."
+},
+"es:el sábado": {
+"meaningEn": "Saturday",
+"exampleEn": "They wash their car every Saturday.",
+"usageEn": "“sábado” is a masculine noun. Its plural is “los sábados”."
+},
+"es:el febrero": {
+"meaningEn": "February",
+"exampleEn": "I was in São Paulo in February.",
+"usageEn": "“febrero” is a masculine noun. Its plural is “los febreros”."
+},
+"es:la vida": {
+"meaningEn": "life",
+"exampleEn": "Karl put his life in danger.",
+"usageEn": "“vida” is a feminine noun. Its plural is “las vidas”."
+},
+"es:el noviembre": {
+"meaningEn": "November",
+"exampleEn": "People voted in November.",
+"usageEn": "“noviembre” is a masculine noun. Its plural is “los noviembres”."
+},
+"es:dentro": {
+"meaningEn": "inside, within",
+"exampleEn": "We can deliver it within a week.",
+"usageEn": "In this example “dentro” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:el estudio": {
+"meaningEn": "study (room)",
+"exampleEn": "She is writing something in her study.",
+"usageEn": "“estudio” is a masculine noun. Its plural is “los estudios”."
+},
+"es:la reacción": {
+"meaningEn": "reaction",
+"exampleEn": "I don't understand your reaction.",
+"usageEn": "“reacción” is a feminine noun. Its plural is “las reacciones”."
+},
+"es:anterior": {
+"meaningEn": "previous, earlier",
+"exampleEn": "Our experiment didn't work the previous week.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “anterior” in the example."
+},
+"es:vivo aquí": {
+"meaningEn": "I live here",
+"exampleEn": "The visitor says: “I live here.”",
+"usageEn": "Used in everyday speech to mean “I live here”."
+},
+"es:el éxito": {
+"meaningEn": "success",
+"exampleEn": "Fame doesn't always go with success.",
+"usageEn": "“éxito” is a masculine noun. Its plural is “los éxitos”."
+},
+"es:la carga": {
+"meaningEn": "burden, load",
+"exampleEn": "It was not a financial burden for her.",
+"usageEn": "“carga” is a feminine noun. Its plural is “las cargas”."
+},
+"es:permitir": {
+"meaningEn": "to allow, to permit",
+"exampleEn": "Tom, we can't allow you to do this.",
+"usageEn": "“permitir” is the infinitive. It ends in “-ir”."
+},
+"es:la situación": {
+"meaningEn": "situation",
+"exampleEn": "But this situation may change soon.",
+"usageEn": "“situación” is a feminine noun. Its plural is “las situaciones”."
+},
+"es:aún": {
+"meaningEn": "still, yet",
+"exampleEn": "I don't want to go bald while I'm still young.",
+"usageEn": "In this example “aún” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:cerca": {
+"meaningEn": "near, nearby",
+"exampleEn": "Is there a supermarket near here?",
+"usageEn": "In this example “cerca” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:nada mal": {
+"meaningEn": "Not bad",
+"exampleEn": "Pablo says: “Not bad.”",
+"usageEn": "Used in everyday speech to mean “Not bad”."
+},
+"es:ocho": {
+"meaningEn": "eight",
+"exampleEn": "He works eight hours a day.",
+"usageEn": "“ocho” is the masculine singular form. The feminine singular form is “ocha”."
+},
+"es:ven conmigo": {
+"meaningEn": "Come with me",
+"exampleEn": "She says: “Come with me.”",
+"usageEn": "Used in everyday speech to mean “Come with me”."
+},
+"es:la pareja": {
+"meaningEn": "couple",
+"exampleEn": "Are Tom and Mary a couple?",
+"usageEn": "“pareja” is a feminine noun. Its plural is “las parejas”."
+},
+"es:el control": {
+"meaningEn": "control",
+"exampleEn": "They have everything under control.",
+"usageEn": "“control” is a masculine noun. Its plural is “los controles”."
+},
+"es:la organización": {
+"meaningEn": "organisation",
+"exampleEn": "Have you heard anything about the organisation?",
+"usageEn": "“organización” is a feminine noun. Its plural is “las organizaciones”."
+},
+"es:visitar": {
+"meaningEn": "to visit",
+"exampleEn": "New York is worth visiting.",
+"usageEn": "“visitar” is the infinitive. It ends in “-ar”."
+},
+"es:¿cómo se escribe eso?": {
+"meaningEn": "How do you spell that?",
+"exampleEn": "He asks: “How do you spell that?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:joven": {
+"meaningEn": "young",
+"exampleEn": "He is younger than me.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “joven” in the example."
+},
+"es:el título": {
+"meaningEn": "title, heading",
+"exampleEn": "The title was misleading.",
+"usageEn": "“título” is a masculine noun. Its plural is “los títulos”."
+},
+"es:el precio": {
+"meaningEn": "price",
+"exampleEn": "The price is irrelevant to me.",
+"usageEn": "“precio” is a masculine noun. Its plural is “los precios”."
+},
+"es:la caja": {
+"meaningEn": "box",
+"exampleEn": "This box is full of books.",
+"usageEn": "“caja” is a feminine noun. Its plural is “las cajas”."
+},
+"es:tengo sed": {
+"meaningEn": "I'm thirsty",
+"exampleEn": "I'm thirsty. Is there any water?",
+"usageEn": "Used in everyday speech to mean “I'm thirsty”."
+},
+"es:la elección": {
+"meaningEn": "choice; election",
+"exampleEn": "I had to make a choice.",
+"usageEn": "“elección” is a feminine noun. Its plural is “las elecciones”."
+},
+"es:el fuego": {
+"meaningEn": "fire",
+"exampleEn": "Fire is always dangerous.",
+"usageEn": "“fuego” is a masculine noun. Its plural is “los fuegos”."
+},
+"es:la plata": {
+"meaningEn": "silver",
+"exampleEn": "This is not silver.",
+"usageEn": "“plata” is a feminine noun. Its plural is “las platas”."
+},
+"es:no entiendo": {
+"meaningEn": "I don't understand",
+"exampleEn": "She says: “I don't understand.”",
+"usageEn": "Used in everyday speech to mean “I don't understand”."
+},
+"es:el reino": {
+"meaningEn": "kingdom",
+"exampleEn": "RU is the abbreviation for Reino Unido (United Kingdom).",
+"usageEn": "“reino” is a masculine noun. Its plural is “los reinos”."
+},
+"es:el regalo": {
+"meaningEn": "gift, present",
+"exampleEn": "I gave them a gift.",
+"usageEn": "“regalo” is a masculine noun. Its plural is “los regalos”."
+},
+"es:¿cuántos años tienes?": {
+"meaningEn": "How old are you?",
+"exampleEn": "She asks: “How old are you?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:el sur": {
+"meaningEn": "south",
+"exampleEn": "Spanish is spoken in many countries of South America.",
+"usageEn": "“sur” is a masculine noun. Its plural is “los sures”."
+},
+"es:la televisión": {
+"meaningEn": "television",
+"exampleEn": "Tonight I'm going to watch television.",
+"usageEn": "“televisión” is a feminine noun. Its plural is “las televisiones”."
+},
+"es:la opinión": {
+"meaningEn": "opinion, view",
+"exampleEn": "It's just a personal opinion.",
+"usageEn": "“opinión” is a feminine noun. Its plural is “las opiniones”."
+},
+"es:la ciencia": {
+"meaningEn": "science",
+"exampleEn": "Science is constantly evolving.",
+"usageEn": "“ciencia” is a feminine noun. Its plural is “las ciencias”."
+},
+"es:el deseo": {
+"meaningEn": "desire, wish",
+"exampleEn": "Desire emerges between need and demand.",
+"usageEn": "“deseo” is a masculine noun. Its plural is “los deseos”."
+},
+"es:¿y tú?": {
+"meaningEn": "And you?",
+"exampleEn": "Mía asks: “And you?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:el canal": {
+"meaningEn": "channel",
+"exampleEn": "The BBC is my favourite channel.",
+"usageEn": "“canal” is a masculine noun. Its plural is “los canales”."
+},
+"es:el tribunal": {
+"meaningEn": "court",
+"exampleEn": "They summoned the same witness to the court.",
+"usageEn": "“tribunal” is a masculine noun. Its plural is “los tribunales”."
+},
+"es:tengo sueño": {
+"meaningEn": "I'm sleepy",
+"exampleEn": "He says: “I'm sleepy.”",
+"usageEn": "Used in everyday speech to mean “I'm sleepy”."
+},
+"es:el chile": {
+"meaningEn": "chilli pepper",
+"exampleEn": "You love chilli, don't you?",
+"usageEn": "“chile” is a masculine noun. Its plural is “los chiles”."
+},
+"es:el animal": {
+"meaningEn": "animal",
+"exampleEn": "Every animal cares for its own nest.",
+"usageEn": "“animal” is a masculine noun. Its plural is “los animales”."
+},
+"es:el consejo": {
+"meaningEn": "advice, piece of advice",
+"exampleEn": "María gave me good advice.",
+"usageEn": "“consejo” is a masculine noun. Its plural is “los consejos”."
+},
+"es:anual": {
+"meaningEn": "annual, yearly",
+"exampleEn": "The conference is annual.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “anual” in the example."
+},
+"es:el septiembre": {
+"meaningEn": "September",
+"exampleEn": "They stayed in Rome until September.",
+"usageEn": "“septiembre” is a masculine noun. Its plural is “los septiembres”."
+},
+"es:hasta la semana que viene": {
+"meaningEn": "See you next week",
+"exampleEn": "The visitor says: “See you next week.”",
+"usageEn": "Used in everyday speech to mean “See you next week”."
+},
+"es:cuatro": {
+"meaningEn": "four",
+"exampleEn": "I am four years younger than him.",
+"usageEn": "“cuatro” is the masculine singular form. The feminine singular form is “cuatra”."
+},
+"es:el conocimiento": {
+"meaningEn": "knowledge",
+"exampleEn": "I always place great value on knowledge.",
+"usageEn": "“conocimiento” is a masculine noun. Its plural is “los conocimientos”."
+},
+"es:el octubre": {
+"meaningEn": "October",
+"exampleEn": "I'm getting married in October.",
+"usageEn": "“octubre” is a masculine noun. Its plural is “los octubres”."
+},
+"es:la reina": {
+"meaningEn": "queen",
+"exampleEn": "How old was Queen Victoria when she married?",
+"usageEn": "“reina” is a feminine noun. Its plural is “las reinas”."
+},
+"es:el campeón": {
+"meaningEn": "champion",
+"exampleEn": "The champion was welcomed by an enormous crowd.",
+"usageEn": "“campeón” is a masculine noun. Its plural is “los campeones”."
+},
+"es:el martes": {
+"meaningEn": "Tuesday",
+"exampleEn": "She usually comes here on Tuesdays.",
+"usageEn": "“martes” is a masculine noun. Its plural is “los martes”."
+},
+"es:la luz": {
+"meaningEn": "light",
+"exampleEn": "Is there light at the end of the tunnel?",
+"usageEn": "“luz” is a feminine noun. Its plural is “las luces”."
+},
+"es:el favor": {
+"meaningEn": "favour",
+"exampleEn": "I want you to do me a favour.",
+"usageEn": "“favor” is a masculine noun. Its plural is “los favores”."
+},
+"es:simplemente": {
+"meaningEn": "simply, just",
+"exampleEn": "I simply don't want to believe it.",
+"usageEn": "In this example “simplemente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:nueve": {
+"meaningEn": "nine",
+"exampleEn": "It is nine past ten.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “nueve” in the example."
+},
+"es:la zona": {
+"meaningEn": "zone, area",
+"exampleEn": "All the streets in this area bear the names of famous people.",
+"usageEn": "“zona” is a feminine noun. Its plural is “las zonas”."
+},
+"es:inmediatamente": {
+"meaningEn": "immediately",
+"exampleEn": "If anything happens, let me know immediately, all right?",
+"usageEn": "In this example “inmediatamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:civil": {
+"meaningEn": "civil, civilian",
+"exampleEn": "Tom is a civilian.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “civil” in the example."
+},
+"es:el fútbol": {
+"meaningEn": "football",
+"exampleEn": "Do you want to play football with us?",
+"usageEn": "“fútbol” is a masculine noun. Its definite article is “el”."
+},
+"es:la juventud": {
+"meaningEn": "youth",
+"exampleEn": "She is just jealous of your youth.",
+"usageEn": "“juventud” is a feminine noun. Its plural is “las juventudes”."
+},
+"es:la mamá": {
+"meaningEn": "mum, mother",
+"exampleEn": "Mum has just gone shopping.",
+"usageEn": "“mamá” is a feminine noun. Its plural is “las mamás”."
+},
+"es:verdadero": {
+"meaningEn": "real, true",
+"exampleEn": "I know what your real name is.",
+"usageEn": "“verdadero” is the masculine singular form. The feminine singular form is “verdadera”."
+},
+"es:el contacto": {
+"meaningEn": "contact",
+"exampleEn": "I want to get in touch with him.",
+"usageEn": "“contacto” is a masculine noun. Its plural is “los contactos”."
+},
+"es:la demanda": {
+"meaningEn": "demand",
+"exampleEn": "The price varies with demand.",
+"usageEn": "“demanda” is a feminine noun. Its plural is “las demandas”."
+},
+"es:¿qué significa eso?": {
+"meaningEn": "What does that mean?",
+"exampleEn": "Mía asks: “What does that mean?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:la promesa": {
+"meaningEn": "promise",
+"exampleEn": "I want you to make me a promise.",
+"usageEn": "“promesa” is a feminine noun. Its plural is “las promesas”."
+},
+"es:la región": {
+"meaningEn": "region",
+"exampleEn": "The region is rich in natural resources.",
+"usageEn": "“región” is a feminine noun. Its plural is “las regiones”."
+},
+"es:el diputado": {
+"meaningEn": "member of parliament, deputy",
+"exampleEn": "Today the deputy is speaking.",
+"usageEn": "“diputado” is a masculine noun. Its plural is “los diputados”."
+},
+"es:la comida": {
+"meaningEn": "food",
+"exampleEn": "I don't think we have enough food.",
+"usageEn": "“comida” is a feminine noun. Its plural is “las comidas”."
+},
+"es:internacional": {
+"meaningEn": "international",
+"exampleEn": "Happy International Women's Day!",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “internacional” in the example."
+},
+"es:propio": {
+"meaningEn": "own",
+"exampleEn": "I want to have my own business.",
+"usageEn": "“Mi propio negocio” means “my own business”. Here “propio” emphasises ownership."
+},
+"es:el grado": {
+"meaningEn": "degree, level",
+"exampleEn": "A high degree of specialisation is required at this company.",
+"usageEn": "“grado” is a masculine noun. Its plural is “los grados”."
+},
+"es:vivo": {
+"meaningEn": "alive, living",
+"exampleEn": "The live fish swims under the water.",
+"usageEn": "“vivo” is the masculine singular form. The feminine singular form is “viva”."
+},
+"es:proteger": {
+"meaningEn": "to protect",
+"exampleEn": "We have to protect the furniture.",
+"usageEn": "“proteger” is the infinitive. It ends in “-er”."
+},
+"es:el respeto": {
+"meaningEn": "respect",
+"exampleEn": "Do you think I don't respect people?",
+"usageEn": "“respeto” is a masculine noun. Its plural is “los respetos”."
+},
+"es:muy bien, gracias": {
+"meaningEn": "Very well, thank you",
+"exampleEn": "The visitor says: “Very well, thank you.”",
+"usageEn": "Used in everyday speech to mean “Very well, thank you”."
+},
+"es:el matrimonio": {
+"meaningEn": "marriage",
+"exampleEn": "Marriage frightens some people.",
+"usageEn": "“matrimonio” is a masculine noun. Its plural is “los matrimonios”."
+},
+"es:la sala": {
+"meaningEn": "hall, large room",
+"exampleEn": "The cinema hall was packed.",
+"usageEn": "“sala” is a feminine noun. Its plural is “las salas”."
+},
+"es:la posibilidad": {
+"meaningEn": "possibility, chance",
+"exampleEn": "There is a chance of rain.",
+"usageEn": "“posibilidad” is a feminine noun. Its plural is “las posibilidades”."
+},
+"es:diario": {
+"meaningEn": "daily; diary",
+"exampleEn": "I usually write a diary when I travel.",
+"usageEn": "“diario” is the masculine singular form. The feminine singular form is “diaria”."
+},
+"es:alemán": {
+"meaningEn": "German",
+"exampleEn": "He speaks English with a German accent.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “alemán” in the example."
+},
+"es:gratis": {
+"meaningEn": "free (of charge)",
+"exampleEn": "Take whatever you want, it's free.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “gratis” in the example."
+},
+"es:el maestro": {
+"meaningEn": "teacher",
+"exampleEn": "Maybe he will become a good teacher.",
+"usageEn": "“maestro” is a masculine noun. Its plural is “los maestros”."
+},
+"es:el análisis": {
+"meaningEn": "analysis",
+"exampleEn": "Continue your analysis.",
+"usageEn": "“análisis” is a masculine noun. Its plural is “los análisis”."
+},
+"es:el presente": {
+"meaningEn": "gift, present",
+"exampleEn": "I thanked him for the nice gift.",
+"usageEn": "“presente” is a masculine noun. Its definite article is “el”."
+},
+"es:la esperanza": {
+"meaningEn": "hope",
+"exampleEn": "Maybe there is still hope for you.",
+"usageEn": "“esperanza” is a feminine noun. Its plural is “las esperanzas”."
+},
+"es:el lugar": {
+"meaningEn": "place",
+"exampleEn": "Kuşadası is a very nice place.",
+"usageEn": "“lugar” is a masculine noun. Its plural is “los lugares”."
+},
+"es:el cuarto": {
+"meaningEn": "room",
+"exampleEn": "How much does the room cost?",
+"usageEn": "“cuarto” is a masculine noun. Its plural is “los cuartos”."
+},
+"es:el suelo": {
+"meaningEn": "floor, ground",
+"exampleEn": "The floor was wet with water.",
+"usageEn": "“suelo” is a masculine noun. Its plural is “los suelos”."
+},
+"es:absolutamente": {
+"meaningEn": "absolutely, completely",
+"exampleEn": "I don't completely agree with you.",
+"usageEn": "In this example “absolutamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:completamente": {
+"meaningEn": "completely, entirely",
+"exampleEn": "The classes are taught entirely in English.",
+"usageEn": "In this example “completamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:legal": {
+"meaningEn": "legal",
+"exampleEn": "I don't think what you are doing is legal.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “legal” in the example."
+},
+"es:lo siento": {
+"meaningEn": "I'm sorry",
+"exampleEn": "My friend says: “I'm sorry.”",
+"usageEn": "Used in everyday speech to mean “I'm sorry”."
+},
+"es:cuánto": {
+"meaningEn": "how much, how many",
+"exampleEn": "How much time do we have to finish this?",
+"usageEn": "“cuánto” is the masculine singular form. The feminine singular form is “cuánta”."
+},
+"es:el agosto": {
+"meaningEn": "August",
+"exampleEn": "She told me she would go to Paris in August.",
+"usageEn": "“agosto” is a masculine noun. Its plural is “los agostos”."
+},
+"es:el amor": {
+"meaningEn": "love",
+"exampleEn": "Last night I wrote a love letter.",
+"usageEn": "“amor” is a masculine noun. Its plural is “los amores”."
+},
+"es:que te mejores": {
+"meaningEn": "Get well soon",
+"exampleEn": "“Get well soon.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “Get well soon”."
+},
+"es:la tercera": {
+"meaningEn": "the third (one)",
+"exampleEn": "I can't wait to watch the third season!",
+"usageEn": "“tercera” is a feminine noun. Its plural is “las terceras”."
+},
+"es:allá": {
+"meaningEn": "over there",
+"exampleEn": "I assumed she was over there.",
+"usageEn": "In this example “allá” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la llama": {
+"meaningEn": "flame",
+"exampleEn": "The flame is going out.",
+"usageEn": "“llama” is a feminine noun. Its plural is “las llamas”."
+},
+"es:hermoso": {
+"meaningEn": "beautiful",
+"exampleEn": "It was a really beautiful day.",
+"usageEn": "“hermoso” is the masculine singular form. The feminine singular form is “hermosa”."
+},
+"es:la campaña": {
+"meaningEn": "campaign",
+"exampleEn": "He refused to campaign much.",
+"usageEn": "“campaña” is a feminine noun. Its plural is “las campañas”."
+},
+"es:dulce": {
+"meaningEn": "sweet (also: fresh, of water)",
+"exampleEn": "That fish lives in fresh water.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “dulce” in the example."
+},
+"es:la compañía": {
+"meaningEn": "company",
+"exampleEn": "She works for an American company.",
+"usageEn": "“compañía” is a feminine noun. Its plural is “las compañías”."
+},
+"es:¿habla inglés?": {
+"meaningEn": "Do you speak English? (formal)",
+"exampleEn": "He asks: “Do you speak English?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:occidental": {
+"meaningEn": "western",
+"exampleEn": "France is in Western Europe.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “occidental” in the example."
+},
+"es:el cargo": {
+"meaningEn": "charge, responsibility (also: burden)",
+"exampleEn": "A captain is in charge of his ship and his crew.",
+"usageEn": "“cargo” is a masculine noun. Its plural is “los cargos”."
+},
+"es:la figura": {
+"meaningEn": "figure, shape",
+"exampleEn": "Figure seven shows all the parts of the engine.",
+"usageEn": "“figura” is a feminine noun. Its plural is “las figuras”."
+},
+"es:el honor": {
+"meaningEn": "honour",
+"exampleEn": "I give you my solemn word of honour.",
+"usageEn": "“honor” is a masculine noun. Its plural is “los honores”."
+},
+"es:la acción": {
+"meaningEn": "action",
+"exampleEn": "Where can I download action films for free?",
+"usageEn": "“acción” is a feminine noun. Its plural is “las acciones”."
+},
+"es:la línea": {
+"meaningEn": "line",
+"exampleEn": "The red line on the map represents a railway.",
+"usageEn": "“línea” is a feminine noun. Its plural is “las líneas”."
+},
+"es:la jornada": {
+"meaningEn": "working day, day",
+"exampleEn": "A hard day awaits me tomorrow.",
+"usageEn": "“jornada” is a feminine noun. Its plural is “las jornadas”."
+},
+"es:el esfuerzo": {
+"meaningEn": "effort",
+"exampleEn": "If you make the effort, you can improve your English.",
+"usageEn": "“esfuerzo” is a masculine noun. Its plural is “los esfuerzos”."
+},
+"es:después": {
+"meaningEn": "afterwards, after",
+"exampleEn": "Sunday comes after Saturday.",
+"usageEn": "In this example “después” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:enorme": {
+"meaningEn": "huge, enormous",
+"exampleEn": "She lives in a huge house.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “enorme” in the example."
+},
+"es:el tema": {
+"meaningEn": "topic, subject",
+"exampleEn": "It's a topic we all know.",
+"usageEn": "“tema” is a masculine noun. Its plural is “los temas”."
+},
+"es:el juicio": {
+"meaningEn": "judgement, good sense",
+"exampleEn": "This girl has very good judgement.",
+"usageEn": "“juicio” is a masculine noun. Its plural is “los juicios”."
+},
+"es:exactamente": {
+"meaningEn": "exactly",
+"exampleEn": "This is exactly what I needed.",
+"usageEn": "In this example “exactamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:muchas gracias": {
+"meaningEn": "Thank you very much",
+"exampleEn": "He says: “Thank you very much.”",
+"usageEn": "Used in everyday speech to mean “Thank you very much”."
+},
+"es:aceptar": {
+"meaningEn": "to accept",
+"exampleEn": "I had to accept his proposal.",
+"usageEn": "“aceptar” is the infinitive. It ends in “-ar”."
+},
+"es:la naturaleza": {
+"meaningEn": "nature",
+"exampleEn": "Nature is full of secrets.",
+"usageEn": "“naturaleza” is a feminine noun. Its plural is “las naturalezas”."
+},
+"es:disponible": {
+"meaningEn": "available",
+"exampleEn": "I know there is a room available.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “disponible” in the example."
+},
+"es:que te diviertas": {
+"meaningEn": "Have fun",
+"exampleEn": "My friend says: “Have fun.”",
+"usageEn": "Used in everyday speech to mean “Have fun”."
+},
+"es:solamente": {
+"meaningEn": "only, just",
+"exampleEn": "Only I can clear up all those misunderstandings.",
+"usageEn": "In this example “solamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:el pedido": {
+"meaningEn": "order",
+"exampleEn": "This is not what I had ordered.",
+"usageEn": "“pedido” is a masculine noun. Its plural is “los pedidos”."
+},
+"es:la imagen": {
+"meaningEn": "picture, image",
+"exampleEn": "I am sticking a picture on the wardrobe.",
+"usageEn": "“imagen” is a feminine noun. Its plural is “las imágenes”."
+},
+"es:la poesía": {
+"meaningEn": "poetry",
+"exampleEn": "I am writing poetry.",
+"usageEn": "“poesía” is a feminine noun. Its plural is “las poesías”."
+},
+"es:la escena": {
+"meaningEn": "scene",
+"exampleEn": "What a lovely scene!",
+"usageEn": "“escena” is a feminine noun. Its plural is “las escenas”."
+},
+"es:el jueves": {
+"meaningEn": "Thursday",
+"exampleEn": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+"usageEn": "“jueves” is a masculine noun. Its plural is “los jueves”."
+},
+"es:luego": {
+"meaningEn": "later, then",
+"exampleEn": "I'll talk to the three of you later.",
+"usageEn": "In this example “luego” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:lejos": {
+"meaningEn": "far, far away",
+"exampleEn": "I don't want to be far from home.",
+"usageEn": "In this example “lejos” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la constitución": {
+"meaningEn": "constitution",
+"exampleEn": "The constitution became a patchwork sack.",
+"usageEn": "“constitución” is a feminine noun. Its plural is “las constituciones”."
+},
+"es:la suma": {
+"meaningEn": "sum, total",
+"exampleEn": "The whole is more than the sum of its parts.",
+"usageEn": "“suma” is a feminine noun. Its plural is “las sumas”."
+},
+"es:la copa": {
+"meaningEn": "cup, glass (stemmed)",
+"exampleEn": "She dropped the glass and it broke.",
+"usageEn": "“copa” is a feminine noun. Its plural is “las copas”."
+},
+"es:el dominio": {
+"meaningEn": "domain (internet address)",
+"exampleEn": "I can't figure out how to register a new domain name.",
+"usageEn": "“dominio” is a masculine noun. Its plural is “los dominios”."
+},
+"es:querido": {
+"meaningEn": "dear, beloved",
+"exampleEn": "He lost his dearest son.",
+"usageEn": "“querido” is the masculine singular form. The feminine singular form is “querida”."
+},
+"es:un momento, por favor": {
+"meaningEn": "One moment, please",
+"exampleEn": "My friend says: “One moment, please.”",
+"usageEn": "Used in everyday speech to mean “One moment, please”."
+},
+"es:crear": {
+"meaningEn": "to create",
+"exampleEn": "I have to create a new website.",
+"usageEn": "“crear” is the infinitive. It ends in “-ar”."
+},
+"es:el oriente": {
+"meaningEn": "east, the Orient",
+"exampleEn": "The Middle East is the cradle of civilisation.",
+"usageEn": "“oriente” is a masculine noun. Its plural is “los orientes”."
+},
+"es:¿a qué te dedicas?": {
+"meaningEn": "What do you do for a living?",
+"exampleEn": "Mía asks: “What do you do for a living?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:el premio": {
+"meaningEn": "prize, award",
+"exampleEn": "This is not the prize I expected to get.",
+"usageEn": "“premio” is a masculine noun. Its plural is “los premios”."
+},
+"es:cien": {
+"meaningEn": "one hundred",
+"exampleEn": "Water boils at a hundred degrees.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “cien” in the example."
+},
+"es:el baile": {
+"meaningEn": "dance",
+"exampleEn": "The dance is quite funny.",
+"usageEn": "“baile” is a masculine noun. Its plural is “los bailes”."
+},
+"es:totalmente": {
+"meaningEn": "totally, completely",
+"exampleEn": "Have you been totally honest with me?",
+"usageEn": "In this example “totalmente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la época": {
+"meaningEn": "era, age, period",
+"exampleEn": "The Middle Ages gave way to the Renaissance.",
+"usageEn": "“época” is a feminine noun. Its plural is “las épocas”."
+},
+"es:la crítica": {
+"meaningEn": "criticism, review",
+"exampleEn": "I will write a review of that book.",
+"usageEn": "“crítica” is a feminine noun. Its plural is “las críticas”."
+},
+"es:cinco": {
+"meaningEn": "five",
+"exampleEn": "I'll be back in less than five minutes.",
+"usageEn": "“cinco” is the masculine singular form. The feminine singular form is “cinca”."
+},
+"es:bastante": {
+"meaningEn": "enough, quite",
+"exampleEn": "I think I have seen enough.",
+"usageEn": "In this example “bastante” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la fuerza": {
+"meaningEn": "strength, force",
+"exampleEn": "Silence is strength.",
+"usageEn": "“fuerza” is a feminine noun. Its plural is “las fuerzas”."
+},
+"es:siete": {
+"meaningEn": "seven",
+"exampleEn": "Seven is a good number.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “siete” in the example."
+},
+"es:la tarjeta": {
+"meaningEn": "card",
+"exampleEn": "Can I pay by credit card?",
+"usageEn": "“tarjeta” is a feminine noun. Its plural is “las tarjetas”."
+},
+"es:fundamental": {
+"meaningEn": "fundamental, basic",
+"exampleEn": "This is a fundamental question.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “fundamental” in the example."
+},
+"es:la tecnología": {
+"meaningEn": "technology",
+"exampleEn": "This technology is promising.",
+"usageEn": "“tecnología” is a feminine noun. Its plural is “las tecnologías”."
+},
+"es:pensar": {
+"meaningEn": "to think",
+"exampleEn": "I can't think of anyone else.",
+"usageEn": "“pensar” is the infinitive. It ends in “-ar”."
+},
+"es:profundo": {
+"meaningEn": "deep",
+"exampleEn": "They expressed in their own way their deep love for their country.",
+"usageEn": "“profundo” is the masculine singular form. The feminine singular form is “profunda”."
+},
+"es:la especie": {
+"meaningEn": "species, kind",
+"exampleEn": "It is a kind of orange.",
+"usageEn": "“especie” is a feminine noun. Its plural is “las especies”."
+},
+"es:interesante": {
+"meaningEn": "interesting",
+"exampleEn": "Travelling abroad is very interesting.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “interesante” in the example."
+},
+"es:similar": {
+"meaningEn": "similar",
+"exampleEn": "Do you have a similar saying in Japanese?",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “similar” in the example."
+},
+"es:el material": {
+"meaningEn": "material",
+"exampleEn": "This material has a rough texture.",
+"usageEn": "“material” is a masculine noun. Its plural is “los materiales”."
+},
+"es:famoso": {
+"meaningEn": "famous",
+"exampleEn": "He is tall, famous and rich.",
+"usageEn": "“famoso” is the masculine singular form. The feminine singular form is “famosa”."
+},
+"es:cómo": {
+"meaningEn": "how",
+"exampleEn": "How do you expect me to do this?",
+"usageEn": "In this example “cómo” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:irse": {
+"meaningEn": "to leave, to go away",
+"exampleEn": "I didn't know he had decided to leave.",
+"usageEn": "“irse” is a reflexive infinitive. The pronoun changes according to the subject."
+},
+"es:quizás": {
+"meaningEn": "perhaps, maybe",
+"exampleEn": "Perhaps she will come tomorrow.",
+"usageEn": "In this example “quizás” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:normal": {
+"meaningEn": "normal",
+"exampleEn": "It was a fairly normal party.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “normal” in the example."
+},
+"es:el comercial": {
+"meaningEn": "advert, commercial",
+"exampleEn": "What is your favourite advert?",
+"usageEn": "“comercial” is a masculine noun. Its plural is “los comerciales”."
+},
+"es:la fecha": {
+"meaningEn": "date",
+"exampleEn": "What is your date of birth?",
+"usageEn": "“fecha” is a feminine noun. Its plural is “las fechas”."
+},
+"es:el enero": {
+"meaningEn": "January",
+"exampleEn": "January is the first month of the year.",
+"usageEn": "“enero” is a masculine noun. Its plural is “los eneros”."
+},
+"es:la edad": {
+"meaningEn": "age",
+"exampleEn": "Our age difference is insignificant.",
+"usageEn": "“edad” is a feminine noun. Its plural is “las edades”."
+},
+"es:actual": {
+"meaningEn": "current, present",
+"exampleEn": "She knows a lot about current fashion.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “actual” in the example."
+},
+"es:lleno": {
+"meaningEn": "full",
+"exampleEn": "This book is full of mistakes.",
+"usageEn": "“lleno” is the masculine singular form. The feminine singular form is “llena”."
+},
+"es:quizá": {
+"meaningEn": "perhaps, maybe",
+"exampleEn": "Perhaps we should do something about it.",
+"usageEn": "In this example “quizá” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la información": {
+"meaningEn": "information",
+"exampleEn": "Optimism is a lack of information.",
+"usageEn": "“información” is a feminine noun. Its plural is “las informaciones”."
+},
+"es:el distrito": {
+"meaningEn": "district",
+"exampleEn": "Which district do you live in?",
+"usageEn": "“distrito” is a masculine noun. Its plural is “los distritos”."
+},
+"es:el daño": {
+"meaningEn": "harm, damage",
+"exampleEn": "I won't hurt you.",
+"usageEn": "“daño” is a masculine noun. Its plural is “los daños”."
+},
+"es:el usuario": {
+"meaningEn": "user",
+"exampleEn": "I am a Windows user.",
+"usageEn": "“usuario” is a masculine noun. Its plural is “los usuarios”."
+},
+"es:la producción": {
+"meaningEn": "production",
+"exampleEn": "The jobs of the future are not in production.",
+"usageEn": "“producción” is a feminine noun. Its plural is “las producciones”."
+},
+"es:el aire": {
+"meaningEn": "air",
+"exampleEn": "She went outside to breathe fresh air.",
+"usageEn": "“aire” is a masculine noun. Its plural is “los aires”."
+},
+"es:malo": {
+"meaningEn": "bad",
+"exampleEn": "Who's afraid of the big bad wolf?",
+"usageEn": "“malo” is the masculine singular form. The feminine singular form is “mala”."
+},
+"es:el conocido": {
+"meaningEn": "acquaintance",
+"exampleEn": "An old acquaintance has sent me a letter.",
+"usageEn": "“conocido” is a masculine noun. Its plural is “los conocidos”."
+},
+"es:simple": {
+"meaningEn": "simple",
+"exampleEn": "It is a very simple process.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “simple” in the example."
+},
+"es:la visita": {
+"meaningEn": "visit",
+"exampleEn": "We will pay a visit to our friends.",
+"usageEn": "“visita” is a feminine noun. Its plural is “las visitas”."
+},
+"es:la carrera": {
+"meaningEn": "race (also: career)",
+"exampleEn": "This race has already been won.",
+"usageEn": "“carrera” is a feminine noun. Its plural is “las carreras”."
+},
+"es:doble": {
+"meaningEn": "double",
+"exampleEn": "I booked a double room.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “doble” in the example."
+},
+"es:ya he terminado": {
+"meaningEn": "I've already finished",
+"exampleEn": "He says: “I've already finished.”",
+"usageEn": "Used in everyday speech to mean “I've already finished”."
+},
+"es:compartir": {
+"meaningEn": "to share",
+"exampleEn": "I don't want to share my ice cream with you.",
+"usageEn": "“compartir” is the infinitive. It ends in “-ir”."
+},
+"es:el nacimiento": {
+"meaningEn": "birth",
+"exampleEn": "When is the birth due?",
+"usageEn": "“nacimiento” is a masculine noun. Its plural is “los nacimientos”."
+},
+"es:blanco": {
+"meaningEn": "white",
+"exampleEn": "Why is it blue and white?",
+"usageEn": "“blanco” is the masculine singular form. The feminine singular form is “blanca”."
+},
+"es:el junio": {
+"meaningEn": "June",
+"exampleEn": "In Japan it rains a lot in June.",
+"usageEn": "“junio” is a masculine noun. Its plural is “los junios”."
+},
+"es:el municipio": {
+"meaningEn": "municipality, town council",
+"exampleEn": "The article mentions the municipality.",
+"usageEn": "“municipio” is a masculine noun. Its plural is “los municipios”."
+},
+"es:cultural": {
+"meaningEn": "cultural",
+"exampleEn": "What do you mean by cultural relativism?",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “cultural” in the example."
+},
+"es:rojo": {
+"meaningEn": "red",
+"exampleEn": "My favourite colour is red.",
+"usageEn": "“rojo” is the masculine singular form. The feminine singular form is “roja”."
+},
+"es:la gana": {
+"meaningEn": "desire, wish",
+"exampleEn": "I had no desire to do it.",
+"usageEn": "“gana” is a feminine noun. Its plural is “las ganas”."
+},
+"es:feliz cumpleaños": {
+"meaningEn": "Happy birthday",
+"exampleEn": "She says: “Happy birthday.”",
+"usageEn": "Used in everyday speech to mean “Happy birthday”."
+},
+"es:la expresión": {
+"meaningEn": "expression",
+"exampleEn": "Freedom of expression was strictly limited.",
+"usageEn": "“expresión” is a feminine noun. Its plural is “las expresiones”."
+},
+"es:la mirada": {
+"meaningEn": "look, gaze",
+"exampleEn": "Don't give me such a sad look.",
+"usageEn": "“mirada” is a feminine noun. Its plural is “las miradas”."
+},
+"es:buena suerte": {
+"meaningEn": "Good luck",
+"exampleEn": "“Good luck.” “Thank you!”",
+"usageEn": "Used in everyday speech to mean “Good luck”."
+},
+"es:el dueño": {
+"meaningEn": "owner",
+"exampleEn": "Nobody owns the moon.",
+"usageEn": "“dueño” is a masculine noun. Its plural is “los dueños”."
+},
+"es:la confianza": {
+"meaningEn": "trust, confidence",
+"exampleEn": "Friendship requires mutual trust.",
+"usageEn": "“confianza” is a feminine noun. Its plural is “las confianzas”."
+},
+"es:la visión": {
+"meaningEn": "vision, sight",
+"exampleEn": "Possible side effects include blurred vision and difficulty breathing.",
+"usageEn": "“visión” is a feminine noun. Its plural is “las visiones”."
+},
+"es:nuevamente": {
+"meaningEn": "again, anew",
+"exampleEn": "The sun will shine again soon.",
+"usageEn": "In this example “nuevamente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la educación": {
+"meaningEn": "education",
+"exampleEn": "Education is essential.",
+"usageEn": "“educación” is a feminine noun. Its plural is “las educaciones”."
+},
+"es:la lectura": {
+"meaningEn": "reading",
+"exampleEn": "Reading is my great pleasure.",
+"usageEn": "“lectura” is a feminine noun. Its plural is “las lecturas”."
+},
+"es:la marca": {
+"meaningEn": "brand",
+"exampleEn": "Auldey is a Chinese brand.",
+"usageEn": "“marca” is a feminine noun. Its plural is “las marcas”."
+},
+"es:la unión": {
+"meaningEn": "union",
+"exampleEn": "I was born in the Soviet Union.",
+"usageEn": "“unión” is a feminine noun. Its plural is “las uniones”."
+},
+"es:el sitio": {
+"meaningEn": "place, spot",
+"exampleEn": "I am looking for a place to sleep.",
+"usageEn": "“sitio” is a masculine noun. Its plural is “los sitios”."
+},
+"es:el vacío": {
+"meaningEn": "emptiness, void",
+"exampleEn": "His departure left a great void.",
+"usageEn": "As a noun, “el vacío” means emptiness. The adjective forms are “vacío” and “vacía”."
+},
+"es:la tierra": {
+"meaningEn": "land, earth",
+"exampleEn": "I want to see the earth and the sun.",
+"usageEn": "“tierra” is a feminine noun. Its plural is “las tierras”."
+},
+"es:es tarde": {
+"meaningEn": "It's late",
+"exampleEn": "Pablo says: “It's late.”",
+"usageEn": "Used in everyday speech to mean “It's late”."
+},
+"es:perdido": {
+"meaningEn": "lost",
+"exampleEn": "The police searched for the lost child.",
+"usageEn": "“perdido” is the masculine singular form. The feminine singular form is “perdida”."
+},
+"es:el colegio": {
+"meaningEn": "school",
+"exampleEn": "I go to the same school as Kenji.",
+"usageEn": "“colegio” is a masculine noun. Its plural is “los colegios”."
+},
+"es:el silencio": {
+"meaningEn": "silence",
+"exampleEn": "Silence is not always good.",
+"usageEn": "“silencio” is a masculine noun. Its plural is “los silencios”."
+},
+"es:el deporte": {
+"meaningEn": "sport",
+"exampleEn": "My favourite sport is football.",
+"usageEn": "“deporte” is a masculine noun. Its plural is “los deportes”."
+},
+"es:la cosa": {
+"meaningEn": "thing, matter",
+"exampleEn": "That is another matter.",
+"usageEn": "“cosa” is a feminine noun. Its plural is “las cosas”."
+},
+"es:el sistema": {
+"meaningEn": "system",
+"exampleEn": "This system works.",
+"usageEn": "“sistema” is a masculine noun. Its plural is “los sistemas”."
+},
+"es:probablemente": {
+"meaningEn": "probably",
+"exampleEn": "I will probably be there tonight.",
+"usageEn": "In this example “probablemente” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la serie": {
+"meaningEn": "series, TV show",
+"exampleEn": "What was the first foreign series you watched?",
+"usageEn": "“serie” is a feminine noun. Its plural is “las series”."
+},
+"es:la posición": {
+"meaningEn": "position",
+"exampleEn": "I am in a delicate position right now.",
+"usageEn": "“posición” is a feminine noun. Its plural is “las posiciones”."
+},
+"es:la patria": {
+"meaningEn": "homeland, native country",
+"exampleEn": "Great artists have no homeland.",
+"usageEn": "“patria” is a feminine noun. Its plural is “las patrias”."
+},
+"es:el barrio": {
+"meaningEn": "neighbourhood, district",
+"exampleEn": "He lives in this neighbourhood.",
+"usageEn": "“barrio” is a masculine noun. Its plural is “los barrios”."
+},
+"es:la generación": {
+"meaningEn": "generation",
+"exampleEn": "You are from the next generation.",
+"usageEn": "“generación” is a feminine noun. Its plural is “las generaciones”."
+},
+"es:la suerte": {
+"meaningEn": "luck",
+"exampleEn": "You have brought me bad luck.",
+"usageEn": "“suerte” is a feminine noun. Its plural is “las suertes”."
+},
+"es:no hay problema": {
+"meaningEn": "No problem",
+"exampleEn": "The visitor says: “No problem.”",
+"usageEn": "Used in everyday speech to mean “No problem”."
+},
+"es:es suficiente": {
+"meaningEn": "That's enough",
+"exampleEn": "She says: “That's enough.”",
+"usageEn": "Used in everyday speech to mean “That's enough”."
+},
+"es:rico": {
+"meaningEn": "rich, wealthy",
+"exampleEn": "He worked for a rich man.",
+"usageEn": "“rico” is the masculine singular form. The feminine singular form is “rica”."
+},
+"es:¿dónde vives?": {
+"meaningEn": "Where do you live?",
+"exampleEn": "He asks: “Where do you live?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:quizá más tarde": {
+"meaningEn": "Maybe later",
+"exampleEn": "Pablo says: “Maybe later.”",
+"usageEn": "Used in everyday speech to mean “Maybe later”."
+},
+"es:económico": {
+"meaningEn": "economic",
+"exampleEn": "Large companies need an economic analyst.",
+"usageEn": "“económico” is the masculine singular form. The feminine singular form is “económica”."
+},
+"es:el sueño": {
+"meaningEn": "dream (also: sleep)",
+"exampleEn": "Last night I had a funny dream.",
+"usageEn": "“sueño” is a masculine noun. Its plural is “los sueños”."
+},
+"es:no lo sé": {
+"meaningEn": "I don't know",
+"exampleEn": "My friend says: “I don't know.”",
+"usageEn": "Used in everyday speech to mean “I don't know”."
+},
+"es:falso": {
+"meaningEn": "false, untrue",
+"exampleEn": "What you said was false.",
+"usageEn": "“falso” is the masculine singular form. The feminine singular form is “falsa”."
+},
+"es:escrito": {
+"meaningEn": "written",
+"exampleEn": "The future is not written in stone.",
+"usageEn": "“escrito” is the masculine singular form. The feminine singular form is “escrita”."
+},
+"es:tengo calor": {
+"meaningEn": "I'm hot",
+"exampleEn": "My friend says: “I'm hot.”",
+"usageEn": "Used in everyday speech to mean “I'm hot”."
+},
+"es:el equipo": {
+"meaningEn": "team",
+"exampleEn": "Which team won the match?",
+"usageEn": "“equipo” is a masculine noun. Its plural is “los equipos”."
+},
+"es:futuro": {
+"meaningEn": "future",
+"exampleEn": "We are dreaming of a better future.",
+"usageEn": "“futuro” is the masculine singular form. The feminine singular form is “futura”."
+},
+"es:la ropa": {
+"meaningEn": "clothes, clothing",
+"exampleEn": "We went to a clothes shop to buy coats.",
+"usageEn": "“ropa” is a feminine noun. Its plural is “las ropas”."
+},
+"es:de nada": {
+"meaningEn": "You're welcome",
+"exampleEn": "Pablo says: “You're welcome.”",
+"usageEn": "Used in everyday speech to mean “You're welcome”."
+},
+"es:el video": {
+"meaningEn": "video",
+"exampleEn": "What is your favourite video on YouTube?",
+"usageEn": "“video” is a masculine noun. Its plural is “los videos”."
+},
+"es:el espíritu": {
+"meaningEn": "spirit, soul",
+"exampleEn": "She seems possessed by an evil spirit.",
+"usageEn": "“espíritu” is a masculine noun. Its plural is “los espíritus”."
+},
+"es:qué alegría verte": {
+"meaningEn": "How nice to see you",
+"exampleEn": "He says: “How nice to see you.”",
+"usageEn": "Used in everyday speech to mean “How nice to see you”."
+},
+"es:la administración": {
+"meaningEn": "administration, management",
+"exampleEn": "The administration makes important decisions.",
+"usageEn": "“administración” is a feminine noun. Its plural is “las administraciones”."
+},
+"es:tengo frío": {
+"meaningEn": "I'm cold",
+"exampleEn": "Pablo says: “I'm cold.”",
+"usageEn": "Used in everyday speech to mean “I'm cold”."
+},
+"es:tan": {
+"meaningEn": "so, as",
+"exampleEn": "Can you swim as fast as he can?",
+"usageEn": "In this example “tan” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:hasta luego": {
+"meaningEn": "See you later",
+"exampleEn": "She says: “See you later.”",
+"usageEn": "Used in everyday speech to mean “See you later”."
+},
+"es:aquí": {
+"meaningEn": "here",
+"exampleEn": "Have you lost something here?",
+"usageEn": "In this example “aquí” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:el cumpleaños": {
+"meaningEn": "birthday",
+"exampleEn": "Our birthday party will be here.",
+"usageEn": "“cumpleaños” is a masculine noun. Its plural is “los cumpleaños”."
+},
+"es:el sonido": {
+"meaningEn": "sound",
+"exampleEn": "What sound does a giraffe make?",
+"usageEn": "“sonido” is a masculine noun. Its plural is “los sonidos”."
+},
+"es:la sociedad": {
+"meaningEn": "society",
+"exampleEn": "We live in a democratic society.",
+"usageEn": "“sociedad” is a feminine noun. Its plural is “las sociedades”."
+},
+"es:el diciembre": {
+"meaningEn": "December",
+"exampleEn": "Maciek lost his life in December.",
+"usageEn": "“diciembre” is a masculine noun. Its plural is “los diciembres”."
+},
+"es:la búsqueda": {
+"meaningEn": "search",
+"exampleEn": "We have a search warrant.",
+"usageEn": "“búsqueda” is a feminine noun. Its plural is “las búsquedas”."
+},
+"es:la importancia": {
+"meaningEn": "importance",
+"exampleEn": "That day no importance was given to my words.",
+"usageEn": "“importancia” is a feminine noun. Its plural is “las importancias”."
+},
+"es:la protección": {
+"meaningEn": "protection",
+"exampleEn": "Tom works for the Environmental Protection Agency.",
+"usageEn": "“protección” is a feminine noun. Its plural is “las protecciones”."
+},
+"es:la personaje": {
+"meaningEn": "character (in a story)",
+"exampleEn": "Who is your favourite Disney character?",
+"usageEn": "“personaje” is a feminine noun. Its plural is “las personajes”."
+},
+"es:la cuestión": {
+"meaningEn": "question, issue",
+"exampleEn": "The issue is delicate.",
+"usageEn": "“cuestión” is a feminine noun. Its plural is “las cuestiones”."
+},
+"es:el personal": {
+"meaningEn": "staff, personnel",
+"exampleEn": "On Monday we have a staff meeting.",
+"usageEn": "“personal” is a masculine noun. Its definite article is “el”."
+},
+"es:el autor": {
+"meaningEn": "author",
+"exampleEn": "This novel was written by an American author.",
+"usageEn": "“autor” is a masculine noun. Its plural is “los autores”."
+},
+"es:la publicación": {
+"meaningEn": "publication",
+"exampleEn": "We are waiting for the publication of your book.",
+"usageEn": "“publicación” is a feminine noun. Its plural is “las publicaciones”."
+},
+"es:la presión": {
+"meaningEn": "pressure",
+"exampleEn": "The boiling point depends on the external pressure.",
+"usageEn": "“presión” is a feminine noun. Its plural is “las presiones”."
+},
+"es:el viernes": {
+"meaningEn": "Friday",
+"exampleEn": "Can the lawyer see me on Friday?",
+"usageEn": "“viernes” is a masculine noun. Its plural is “los viernes”."
+},
+"es:la realidad": {
+"meaningEn": "reality",
+"exampleEn": "Books are my alternative reality.",
+"usageEn": "“realidad” is a feminine noun. Its plural is “las realidades”."
+},
+"es:el principio": {
+"meaningEn": "beginning, start",
+"exampleEn": "Everything that has a beginning has an end.",
+"usageEn": "“principio” is a masculine noun. Its plural is “los principios”."
+},
+"es:te damos la bienvenida": {
+"meaningEn": "We welcome you",
+"exampleEn": "She says: “We welcome you.”",
+"usageEn": "Used in everyday speech to mean “We welcome you”."
+},
+"es:hasta pronto": {
+"meaningEn": "See you soon",
+"exampleEn": "She says: “See you soon.”",
+"usageEn": "Used in everyday speech to mean “See you soon”."
+},
+"es:el transporte": {
+"meaningEn": "transport",
+"exampleEn": "Tom uses public transport.",
+"usageEn": "“transporte” is a masculine noun. Its plural is “los transportes”."
+},
+"es:caliente": {
+"meaningEn": "hot, warm",
+"exampleEn": "Please serve me a hot drink.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “caliente” in the example."
+},
+"es:¿qué hora es?": {
+"meaningEn": "What time is it?",
+"exampleEn": "She asks: “What time is it?”",
+"usageEn": "In Spanish, direct questions begin with “¿” and end with “?”."
+},
+"es:buenas tardes": {
+"meaningEn": "Good afternoon, Good evening",
+"exampleEn": "The visitor says: “Good afternoon.”",
+"usageEn": "Used in everyday speech to mean “Good afternoon, Good evening”."
+},
+"es:la prensa": {
+"meaningEn": "press",
+"exampleEn": "In his statement to the press, Ali said they respect their opponent.",
+"usageEn": "“prensa” is a feminine noun. Its plural is “las prensas”."
+},
+"es:la vía": {
+"meaningEn": "road, track",
+"exampleEn": "It looks like they are repairing the road.",
+"usageEn": "“vía” is a feminine noun. Its plural is “las vías”."
+},
+"es:el destino": {
+"meaningEn": "destiny, fate",
+"exampleEn": "Fate gave me a bitter lesson.",
+"usageEn": "“destino” is a masculine noun. Its plural is “los destinos”."
+},
+"es:entrar": {
+"meaningEn": "to enter, to go in",
+"exampleEn": "They saw him enter the room.",
+"usageEn": "“entrar” is the infinitive. It ends in “-ar”."
+},
+"es:la memoria": {
+"meaningEn": "memory",
+"exampleEn": "Plug in the USB memory stick.",
+"usageEn": "“memoria” is a feminine noun. Its plural is “las memorias”."
+},
+"es:la junta": {
+"meaningEn": "meeting, board",
+"exampleEn": "What happened at the meeting?",
+"usageEn": "“junta” is a feminine noun. Its plural is “las juntas”."
+},
+"es:ahí": {
+"meaningEn": "there",
+"exampleEn": "A girl was standing there crying.",
+"usageEn": "In this example “ahí” works as an adverb. Unlike nouns, it takes no article."
+},
+"es:la bandera": {
+"meaningEn": "flag",
+"exampleEn": "Every country has its own flag.",
+"usageEn": "“bandera” is a feminine noun. Its plural is “las banderas”."
+},
+"es:breve": {
+"meaningEn": "brief, short",
+"exampleEn": "The train made a brief stop.",
+"usageEn": "As an adjective it describes a quality of a noun. Look for the form “breve” in the example."
+},
+"es:la comunicación": {
+"meaningEn": "communication",
+"exampleEn": "Life in society requires communication.",
+"usageEn": "“comunicación” is a feminine noun. Its plural is “las comunicaciones”."
+},
+"es:la comunidad": {
+"meaningEn": "community",
+"exampleEn": "Twelve musicians formed a community.",
+"usageEn": "“comunidad” is a feminine noun. Its plural is “las comunidades”."
+},
+"es:el saludo": {
+"meaningEn": "greeting",
+"exampleEn": "Land of freedom, land of the future, I salute you!",
+"usageEn": "“saludo” is a masculine noun. Its plural is “los saludos”."
+},
+"es:la inversión": {
+"meaningEn": "investment",
+"exampleEn": "The government's investment will create many jobs.",
+"usageEn": "“inversión” is a feminine noun. Its plural is “las inversiones”."
+},
+"es:el color": {
+"meaningEn": "colour",
+"exampleEn": "What colour is her hair?",
+"usageEn": "“color” is a masculine noun. Its plural is “los colores”."
+},
+"es:la belleza": {
+"meaningEn": "beauty",
+"exampleEn": "Her sister is a real beauty.",
+"usageEn": "“belleza” is a feminine noun. Its plural is “las bellezas”."
+},
+"es:el trabajo": {
+"meaningEn": "work",
+"exampleEn": "Whose is this book on the work table?",
+"usageEn": "“trabajo” is a masculine noun. Its plural is “los trabajos”."
+},
+"es:a": {
+"meaningEn": "to (direction)",
+"exampleEn": "I'm going to Barcelona by train.",
+"usageEn": "Combines with the masculine singular “el” to form “al”."
+},
+"es:a veces": {
+"meaningEn": "sometimes",
+"exampleEn": "Sometimes I go to work by bicycle.",
+"usageEn": "Used at the start or end of a sentence to show frequency."
+},
+"es:ahora": {
+"meaningEn": "now",
+"exampleEn": "I can't talk now, I'm in class.",
+"usageEn": "The “h” in the middle is silent; “ahora mismo” means right now."
+},
+"es:algo": {
+"meaningEn": "something",
+"exampleEn": "Do you want something to eat?",
+"usageEn": "Used in affirmative sentences and questions to mean “something”."
+},
+"es:alguien": {
+"meaningEn": "someone, somebody",
+"exampleEn": "Is there anyone at home?",
+"usageEn": "Used only for people; its negative is “nadie”."
+},
+"es:antes": {
+"meaningEn": "before, earlier",
+"exampleEn": "I always have breakfast before going to work.",
+"usageEn": "Used in the pattern “antes de” before a noun or an infinitive."
+},
+"es:así": {
+"meaningEn": "like this, this way",
+"exampleEn": "It's written like this, with an h.",
+"usageEn": "Used to show how something is done or to mean “thus”."
+},
+"es:bajo": {
+"meaningEn": "short (in height), low",
+"exampleEn": "My grandmother is short and thin.",
+"usageEn": "The feminine form is “baja”; used for height and elevation."
+},
+"es:bien": {
+"meaningEn": "well, good",
+"exampleEn": "You speak Spanish very well.",
+"usageEn": "Modifies verbs and adjectives; “estar bien” means to be well."
+},
+"es:bueno": {
+"meaningEn": "good",
+"exampleEn": "This restaurant is very good.",
+"usageEn": "The feminine form is “buena”; it becomes “buen” before masculine singular nouns."
+},
+"es:casi": {
+"meaningEn": "almost, nearly",
+"exampleEn": "It's almost three o'clock.",
+"usageEn": "Placed before numbers, times or adjectives to show approximation."
+},
+"es:con": {
+"meaningEn": "with",
+"exampleEn": "I live with my boyfriend in Madrid.",
+"usageEn": "Shows accompaniment; with “mí” and “ti” it becomes “conmigo” and “contigo”."
+},
+"es:la cuenta": {
+"meaningEn": "bill, account",
+"exampleEn": "Could you bring us the bill, please?",
+"usageEn": "Used when asking for the bill in a restaurant and also for a bank account."
+},
+"es:de": {
+"meaningEn": "of, from (possession or origin)",
+"exampleEn": "I'm from Turkey, from Ankara.",
+"usageEn": "Combines with the masculine singular “el” to form “del”."
+},
+"es:desde": {
+"meaningEn": "since, from",
+"exampleEn": "I have been studying Spanish since January.",
+"usageEn": "Used to mark the starting point in time or place."
+},
+"es:dos": {
+"meaningEn": "two",
+"exampleEn": "I want two tickets for Toledo.",
+"usageEn": "It does not change with gender; it stays the same with both masculine and feminine nouns."
+},
+"es:él": {
+"meaningEn": "he",
+"exampleEn": "He is my older brother.",
+"usageEn": "Written with an accent so it is not confused with the definite article “el”."
+},
+"es:en": {
+"meaningEn": "in, on, at",
+"exampleEn": "My keys are in the bag.",
+"usageEn": "Used to indicate place, time and means of transport."
+},
+"es:entonces": {
+"meaningEn": "then, so",
+"exampleEn": "So, shall we meet at eight?",
+"usageEn": "In conversation, used to draw a conclusion or to mean “at that time”."
+},
+"es:entre": {
+"meaningEn": "between, among",
+"exampleEn": "The bank is between the pharmacy and the bar.",
+"usageEn": "Shows position between two places, people or periods of time."
+},
+"es:ese": {
+"meaningEn": "that",
+"exampleEn": "Do you want this book or that one?",
+"usageEn": "Points to things near the listener; the feminine form is “esa”."
+},
+"es:estar": {
+"meaningEn": "to be (state or location)",
+"exampleEn": "Madrid is in the centre of Spain.",
+"usageEn": "Used for location, temporary states and feelings; it should not be confused with “ser”."
+},
+"es:este": {
+"meaningEn": "this",
+"exampleEn": "This is my friend Juan.",
+"usageEn": "Points to things near the speaker; the feminine form is “esta”."
+},
+"es:esto": {
+"meaningEn": "this (thing)",
+"exampleEn": "What is this called in Spanish?",
+"usageEn": "A neuter pronoun that points to an object or situation of unspecified gender."
+},
+"es:fuera": {
+"meaningEn": "outside",
+"exampleEn": "The children are playing outside.",
+"usageEn": "Also used in the pattern “fuera de” to mean “outside of”."
+},
+"es:la gente": {
+"meaningEn": "people",
+"exampleEn": "The people in my neighbourhood are very friendly.",
+"usageEn": "Although it is plural in meaning, grammatically it takes a singular verb."
+},
+"es:gracias": {
+"meaningEn": "thank you, thanks",
+"exampleEn": "Thank you very much for your help.",
+"usageEn": "“Muchas gracias” means thank you very much, and “gracias por…” means thanks for…"
+},
+"es:haber": {
+"meaningEn": "to be, to exist (hay: there is/are)",
+"exampleEn": "There is a supermarket near my house.",
+"usageEn": "The initial “h” is silent; the form “hay” means “there is” or “there are” for both singular and plural."
+},
+"es:hasta": {
+"meaningEn": "until, up to",
+"exampleEn": "The shop is open until nine.",
+"usageEn": "The initial “h” is silent; “hasta luego” means see you later."
+},
+"es:hay que": {
+"meaningEn": "one must, it is necessary to",
+"exampleEn": "You have to arrive at the airport early.",
+"usageEn": "Expresses a general obligation and is always used with an infinitive."
+},
+"es:hoy": {
+"meaningEn": "today",
+"exampleEn": "Today is my birthday.",
+"usageEn": "The initial “h” is silent; “hoy en día” means nowadays."
+},
+"es:mal": {
+"meaningEn": "badly, bad",
+"exampleEn": "I feel bad today.",
+"usageEn": "Modifies verbs; “estar mal” or “sentirse mal” means to feel bad."
+},
+"es:más": {
+"meaningEn": "more",
+"exampleEn": "Madrid is bigger than Seville.",
+"usageEn": "Used in comparisons in the pattern “más … que”."
+},
+"es:mayor": {
+"meaningEn": "older, elder; old",
+"exampleEn": "I have an older sister.",
+"usageEn": "The same for masculine and feminine; the plural is “mayores”."
+},
+"es:mejor": {
+"meaningEn": "better, best",
+"exampleEn": "You are my best friend.",
+"usageEn": "The comparative form of “bueno” and “bien”; it does not change with gender."
+},
+"es:menos": {
+"meaningEn": "less, fewer",
+"exampleEn": "Today it is less hot than yesterday.",
+"usageEn": "Used in comparisons in the pattern “menos … que” and when telling the time."
+},
+"es:mi": {
+"meaningEn": "my",
+"exampleEn": "My house is close to the beach.",
+"usageEn": "Comes before the noun; becomes “mis” with plural nouns."
+},
+"es:mismo": {
+"meaningEn": "same",
+"exampleEn": "We live in the same neighbourhood.",
+"usageEn": "Usually used with a definite article; the feminine form is “misma”."
+},
+"es:el momento": {
+"meaningEn": "moment",
+"exampleEn": "Just a moment, please.",
+"usageEn": "“En este momento” means at the moment, and “un momento” means just a moment."
+},
+"es:mucho": {
+"meaningEn": "a lot, much",
+"exampleEn": "I work a lot during the week.",
+"usageEn": "As an adverb it does not change; as an adjective it agrees with the noun (mucha, muchos, muchas)."
+},
+"es:muy": {
+"meaningEn": "very",
+"exampleEn": "The film is very good.",
+"usageEn": "Comes only before adjectives and adverbs; it is not used on its own."
+},
+"es:nada": {
+"meaningEn": "nothing",
+"exampleEn": "I have nothing in the fridge.",
+"usageEn": "When it comes after the verb, “no” is needed before the verb; “de nada” means you're welcome."
+},
+"es:nadie": {
+"meaningEn": "nobody, no one",
+"exampleEn": "There is nobody in the office.",
+"usageEn": "Used only for people; when it comes after the verb it is used together with “no”."
+},
+"es:no": {
+"meaningEn": "no, not",
+"exampleEn": "No, I don't have a car.",
+"usageEn": "Placed directly before the conjugated verb to make the sentence negative."
+},
+"es:el nombre": {
+"meaningEn": "name",
+"exampleEn": "My name is Ahmet.",
+"usageEn": "Refers to a given name; for a surname “el apellido” is used."
+},
+"es:nunca": {
+"meaningEn": "never",
+"exampleEn": "My brother never eats meat.",
+"usageEn": "Used alone before the verb, or together with “no” after the verb."
+},
+"es:o": {
+"meaningEn": "or",
+"exampleEn": "Do you want tea or coffee?",
+"usageEn": "Becomes “u” before words starting with “o” or “ho”."
+},
+"es:otra vez": {
+"meaningEn": "again, once more",
+"exampleEn": "Can you explain it again?",
+"usageEn": "Describes an action being done again; it means the same as “de nuevo”."
+},
+"es:otro": {
+"meaningEn": "other, another",
+"exampleEn": "Do you want another white coffee?",
+"usageEn": "It is not preceded by the indefinite article “un/una”; the feminine form is “otra”."
+},
+"es:el país": {
+"meaningEn": "country",
+"exampleEn": "Spain is a very beautiful country.",
+"usageEn": "With the indefinite article it is “un país”; the plural is “los países”."
+},
+"es:para": {
+"meaningEn": "for",
+"exampleEn": "This gift is for you.",
+"usageEn": "Used to express purpose, recipient, direction and deadline."
+},
+"es:pero": {
+"meaningEn": "but",
+"exampleEn": "It's expensive, but it's very pretty.",
+"usageEn": "Used to join two contrasting or limiting ideas."
+},
+"es:poco": {
+"meaningEn": "little, not much; a bit",
+"exampleEn": "My son eats very little.",
+"usageEn": "As an adverb it does not change; “un poco de” means a bit of."
+},
+"es:poder": {
+"meaningEn": "to be able to, can",
+"exampleEn": "May I open the window?",
+"usageEn": "Expresses ability and permission; in the present tense the stem changes o → ue (puedo)."
+},
+"es:por": {
+"meaningEn": "for, because of, through, by",
+"exampleEn": "I go for a walk in the park every afternoon.",
+"usageEn": "Used to express cause, place passed through, duration and means."
+},
+"es:por qué": {
+"meaningEn": "why",
+"exampleEn": "Why do you study Spanish?",
+"usageEn": "Written as two words with an accent in questions; “porque” is used in the answer."
+},
+"es:porque": {
+"meaningEn": "because",
+"exampleEn": "I study Spanish because I like it.",
+"usageEn": "Written as one word without an accent; it introduces a clause giving a reason."
+},
+"es:que": {
+"meaningEn": "that",
+"exampleEn": "I think you are right.",
+"usageEn": "Connects subordinate and relative clauses; unlike the question word “qué”, it has no accent."
+},
+"es:qué": {
+"meaningEn": "what, which",
+"exampleEn": "What do you want for dinner?",
+"usageEn": "Always written with an accent in questions and exclamations."
+},
+"es:sí": {
+"meaningEn": "yes",
+"exampleEn": "Yes, I'm from Turkey.",
+"usageEn": "Written with an accent so it is not confused with the conditional conjunction “si”."
+},
+"es:si": {
+"meaningEn": "if",
+"exampleEn": "If it rains, we'll stay at home.",
+"usageEn": "Written without an accent; it introduces a conditional clause."
+},
+"es:sin": {
+"meaningEn": "without",
+"exampleEn": "I would like a coffee without sugar.",
+"usageEn": "Expresses absence; with an infinitive it means “without doing”."
+},
+"es:sobre": {
+"meaningEn": "on, above; about",
+"exampleEn": "The book is on the table.",
+"usageEn": "Physically it means “on”; when indicating a topic it means “about”."
+},
+"es:su": {
+"meaningEn": "his, her, their, your (formal)",
+"exampleEn": "Her husband is a doctor.",
+"usageEn": "Can mean his, her, their or formal “your”; becomes “sus” with plural nouns."
+},
+"es:también": {
+"meaningEn": "also, too",
+"exampleEn": "I also speak English.",
+"usageEn": "Expresses agreement in affirmative sentences; its negative counterpart is “tampoco”."
+},
+"es:tener que": {
+"meaningEn": "to have to, must",
+"exampleEn": "I have to work on Saturday.",
+"usageEn": "Expresses personal obligation; “tener” is conjugated for the subject and followed by an infinitive."
+},
+"es:todo": {
+"meaningEn": "everything, all",
+"exampleEn": "Everything is very tasty, thank you.",
+"usageEn": "As a pronoun it means “everything”; as an adjective it agrees with the noun in gender and number."
+},
+"es:todos los días": {
+"meaningEn": "every day",
+"exampleEn": "I study Spanish every day.",
+"usageEn": "Used to describe regular habits; it means the same as “cada día”."
+},
+"es:tres": {
+"meaningEn": "three",
+"exampleEn": "My son is three years old.",
+"usageEn": "It does not change with gender; it stays the same with both masculine and feminine nouns."
+},
+"es:tu": {
+"meaningEn": "your",
+"exampleEn": "What is your phone number?",
+"usageEn": "Written without an accent so it is not confused with the personal pronoun “tú”; the plural is “tus”."
+},
+"es:uno": {
+"meaningEn": "one",
+"exampleEn": "One plus one is two.",
+"usageEn": "“Uno” is used when counting; it becomes “un” before a masculine noun and “una” before a feminine noun."
+},
+"es:la vez": {
+"meaningEn": "time, occasion",
+"exampleEn": "It's the first time I've visited Madrid.",
+"usageEn": "The plural is “las veces”; “una vez” means once."
+},
+"es:y": {
+"meaningEn": "and",
+"exampleEn": "I have a dog and two cats.",
+"usageEn": "Becomes “e” before words starting with “i” or “hi”."
+},
+"es:ya": {
+"meaningEn": "already, now, anymore",
+"exampleEn": "It's already ten o'clock, I'm leaving.",
+"usageEn": "In an affirmative sentence it means “already” or “by now”; in the pattern “ya no” it means “no longer”."
+},
+"es:yo": {
+"meaningEn": "I",
+"exampleEn": "I am a Spanish student.",
+"usageEn": "Since the verb ending shows the subject, it is usually used in Spanish only for emphasis."
+},
+"es:terminar": {
+"meaningEn": "to finish, to end",
+"exampleEn": "I finish work at five o'clock.",
+"usageEn": "A regular -ar verb; “terminar de + infinitive” means to finish doing something."
+},
+"es:español": {
+"meaningEn": "Spanish",
+"exampleEn": "I really like Spanish music.",
+"usageEn": "The feminine form is “española”; as the name of the language it is written in lower case."
+},
+"es:pobre": {
+"meaningEn": "poor, impoverished; unfortunate",
+"exampleEn": "It is a poor neighbourhood of the city.",
+"usageEn": "After a noun it means “poor” (without money); before a noun it means “poor” in the sense of unfortunate or pitiable."
+},
+"es:demasiado": {
+"meaningEn": "too, too much",
+"exampleEn": "Sorry, you speak too fast for me.",
+"usageEn": "As an adverb it does not change; as an adjective it agrees with the noun in gender and number."
+}
+}

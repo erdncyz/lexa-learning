@@ -9,7 +9,8 @@ import argparse, json, pathlib, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LIVE = ROOT / "hosting/words/v1.json"
-ORDER = ["id", "lang", "term", "meaning", "pos", "level", "example", "exampleTr", "ipa", "usage", "synonyms", "topics", "exams"]
+ORDER = ["id", "lang", "term", "meaning", "pos", "level", "example", "exampleTr", "ipa", "usage", "synonyms", "topics", "exams",
+         "meaningEn", "exampleEn", "usageEn"]  # İngilizce açıklamalar isteğe bağlı
 
 def main():
     ap = argparse.ArgumentParser()
