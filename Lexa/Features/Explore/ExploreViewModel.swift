@@ -237,7 +237,10 @@ final class ExploreViewModel {
             }
         }
         var items: [(LevelFilter, Int)] = [(.all, words.count)]
-        for level in Level.allCases {
+        // Dilin seviyeleri (katalog sırasıyla) + listede olup dilin listesinde olmayan seviyeler.
+        let offered = app.levelOptions(for: lang)
+        let extra = counts.keys.filter { !offered.contains($0) }.sorted()
+        for level in offered + extra {
             items.append((.level(level), counts[level, default: 0]))
         }
         if customCount > 0 {

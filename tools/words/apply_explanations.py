@@ -3,21 +3,23 @@
 Kullanım:
     python3 tools/words/apply_explanations.py                # en-explanations/ altındaki tüm dosyalar
     python3 tools/words/apply_explanations.py dosya.json ... # yalnızca verilen dosyalar
-Hem yayındaki seti (hosting/words/v1.json) hem uygulamadaki yedeği (Lexa/Resources/words.json)
-yazar; mevcut alanlara ve kelime sırasına dokunmaz. Sonra: firebase deploy --only hosting
+Dillerin yayındaki dosyalarını (hosting/words/v2/<dil>.json), eski sürümlerin okuduğu
+hosting/words/v1.json'ı ve uygulamadaki yedeği (Lexa/Resources/words.json) yazar; mevcut alanlara
+ve kelime sırasına dokunmaz. Sonra: firebase deploy --only hosting
 """
 import json, pathlib, sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-LIVE = ROOT / "hosting/words/v1.json"
-BUNDLED = ROOT / "Lexa/Resources/words.json"
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import wordset  # noqa: E402
+
+ROOT = wordset.ROOT
 SOURCES = ROOT / "tools/words/en-explanations"
 EN_FIELDS = ["meaningEn", "exampleEn", "usageEn"]
 
 def main():
     files = [pathlib.Path(p) for p in sys.argv[1:]] or sorted(SOURCES.glob("*.json"))
-    live = json.loads(LIVE.read_text(encoding="utf-8"))
-    by_id = {w["id"]: w for w in live}
+    sets = {lang: wordset.load_lang(lang) for lang in wordset.language_codes()}
+    by_id = {w["id"]: w for words in sets.values() for w in words}
     applied, unknown = 0, []
     for path in files:
         for wid, fields in json.loads(path.read_text(encoding="utf-8")).items():
@@ -35,9 +37,12 @@ def main():
                     continue
                 word[f] = value
             applied += 1
-    text = json.dumps(live, ensure_ascii=False, indent=1) + "\n"
-    LIVE.write_text(text, encoding="utf-8")
-    BUNDLED.write_text(text, encoding="utf-8")
+    for lang, words in sets.items():
+        if words:
+            wordset.save_lang(lang, words)
+    wordset.rebuild_legacy()
+    # Uygulamadaki yedek, eski tek dosyayla aynı içeriği taşır (en/de/es).
+    wordset.BUNDLED_WORDS.write_text(wordset.LEGACY.read_text(encoding="utf-8"), encoding="utf-8")
     for u in unknown: print("BİLİNMEYEN KİMLİK", u)
     print(f"{len(files)} dosya · {applied} kart işlendi · {len(unknown)} bilinmeyen kimlik")
 

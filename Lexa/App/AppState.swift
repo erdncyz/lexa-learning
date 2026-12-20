@@ -24,6 +24,12 @@ final class AppState {
     /// Kelime seti ya da açıklama dili değişince değişir (önbellekli havuzlar buna bakar).
     var wordsVersion: Int { wordsRevision * 2 + (data.effectiveExplainLang == .en ? 1 : 0) }
     private var wordsRevision = 0
+    /// Dil/seviye kataloğu güncellenince artar (seçim listeleri buna bakar).
+    private(set) var catalogRevision = 0
+    /// İndirilmekte olan dil (seçim kartında yükleniyor göstergesi için).
+    private(set) var preparingLanguage: LearningLanguage?
+    /// Etkin dilin kelimeleri indirilemedi (Bugün'de “Tekrar dene” gösterilir).
+    private(set) var wordsDownloadFailed = false
     private(set) var syncError: String?
     private(set) var syncBlocked = false
     private(set) var isSyncing = false
@@ -155,6 +161,10 @@ final class AppState {
                 LocalStore.save(merged, key: uid)
                 phase = merged.onboarded ? .main : .onboarding
                 publishWidget()
+                // Başka cihazda yeni bir dil seçilmiş olabilir: kelimeleri hazırla.
+                if activeLanguageNeedsWords {
+                    Task { _ = await prepareLanguage(merged.effectiveLang) }
+                }
                 if !pending.isEmpty {
                     await flushPendingSync()
                 }
@@ -174,19 +184,102 @@ final class AppState {
         }
     }
 
-    /// Firebase Hosting'deki kelime setinde değişiklik varsa indirip uygular.
+    /// Firebase Hosting'deki dil/seviye kataloğunda ve kelime dosyalarında değişiklik varsa indirip uygular.
+    /// Etkin dil ve daha önce indirilmiş diller tazelenir.
     func refreshWords() async {
-        guard let fresh = await WordSync.refresh() else { return }
+        await refreshCatalog()
+        let languages = [data.effectiveLang] + WordSync.downloadedLanguages()
+        if let fresh = await WordSync.refresh(languages) {
+            applyWords(fresh)
+        }
+        if !words.hasWords(for: data.effectiveLang) {
+            _ = await prepareLanguage(data.effectiveLang)
+        }
+    }
+
+    /// Kataloğu tazeler; değiştiyse dil/seviye listeleri ve widget yeniden çizilir.
+    func refreshCatalog() async {
+        guard let catalog = await CatalogSync.refresh(), catalog != LanguageCatalog.current else { return }
+        LanguageCatalog.install(catalog)
+        catalogRevision += 1
+        // Seviye adları/renkleri değişmiş olabilir: kelimeye bağlı ekranlar da yenilensin.
+        wordsRevision += 1
+        publishWidget()
+    }
+
+    /// Seçim listelerinde gösterilen diller (gözlemlenir: katalog değişince liste yenilenir).
+    var languageOptions: [LearningLanguage] {
+        _ = catalogRevision
+        return LearningLanguage.selectable(including: data.learnLang)
+    }
+
+    /// Dilde sunulan seviyeler (gözlemlenir).
+    func levelOptions(for lang: LearningLanguage) -> [Level] {
+        _ = catalogRevision
+        return lang.levels
+    }
+
+    /// Dilin kelimeleri cihazda yoksa indirir. Kelimeler hazırsa (ya da indirildiyse) true.
+    /// Yerleşik diller (yedekte kelimesi olanlar) hemen true döner.
+    func prepareLanguage(_ lang: LearningLanguage) async -> Bool {
+        if words.hasWords(for: lang) {
+            if lang == data.effectiveLang { wordsDownloadFailed = false }
+            return true
+        }
+        if preparingLanguage == lang { return false }
+        preparingLanguage = lang
+        defer { if preparingLanguage == lang { preparingLanguage = nil } }
+        let outcome = await WordSync.download(lang)
+        if outcome == .updated {
+            applyWords(WordSync.localWords())
+        }
+        let ready = words.hasWords(for: lang)
+        if lang == data.effectiveLang { wordsDownloadFailed = !ready }
+        return ready
+    }
+
+    /// Kelimeleri indirilemeyen dil (seçim ekranında uyarı gösterilir).
+    private(set) var languageDownloadError: LearningLanguage?
+
+    /// Dil seçimi: kelimeler cihazdaysa hemen uygular; değilse indirir, indirilemezse uyarır.
+    func whenLanguageReady(_ lang: LearningLanguage, then apply: @escaping @MainActor () -> Void) {
+        languageDownloadError = nil
+        if words.hasWords(for: lang) {
+            apply()
+            return
+        }
+        guard preparingLanguage == nil else { return }
+        Task {
+            if await prepareLanguage(lang) {
+                apply()
+            } else {
+                // Seçim listesinin altında `LanguageDownloadNotice` gösterilir.
+                languageDownloadError = lang
+            }
+        }
+    }
+
+    private func applyWords(_ fresh: [Word]) {
+        guard !fresh.isEmpty else { return }
         baseWords = WordRepository(words: fresh)
         englishWords = nil
         wordsRevision += 1
         publishWidget()
     }
 
+    /// Etkin dilin kelimeleri hazır değil (yeni dil, henüz indirilmedi).
+    var activeLanguageNeedsWords: Bool {
+        _ = wordsRevision
+        return !words.hasWords(for: data.effectiveLang)
+    }
+
     /// Uygulama öne geldiğinde bildirim penceresini tazeler ve bekleyen bulut eşitlemesini dener.
     func handleForeground() {
         guard phase == .main else { return }
         rescheduleNotification()
+        if activeLanguageNeedsWords, preparingLanguage == nil {
+            Task { _ = await prepareLanguage(data.effectiveLang) }
+        }
         if isSignedIn, (syncBlocked || hasPendingSync || syncError != nil) {
             Task { await retrySync(silent: true) }
         }
@@ -764,7 +857,7 @@ final class AppState {
     func nextAvailableLevel(after level: Level? = nil, in userData: UserData? = nil) -> Level? {
         let source = userData ?? data
         let current = level ?? source.effectiveLevel
-        return Level.allCases.first { candidate in
+        return source.effectiveLang.levels.first { candidate in
             candidate > current && !remainingWords(in: source, level: candidate).isEmpty
         }
     }

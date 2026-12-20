@@ -1,16 +1,17 @@
-"""Kontrolden geçen bir partiyi yayındaki sete (hosting/words/v1.json) ekler.
+"""Kontrolden geçen bir partiyi dilin yayındaki dosyasına (hosting/words/v2/<dil>.json) ekler.
 
 Kullanım:
     python3 tools/words/merge.py tools/words/batches/en-A1-01.json --lang en --level A1
     python3 tools/words/merge.py tools/words/batches/en-ACAD-01.json --lang en   # seviye kelimede
-Sonra: firebase deploy --only hosting
+Dil, katalogda (hosting/catalog/v1.json) olmalı. en/de/es için eski sürümlerin okuduğu
+hosting/words/v1.json da yeniden üretilir. Sonra: firebase deploy --only hosting
 """
 import argparse, json, pathlib, subprocess, sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-LIVE = ROOT / "hosting/words/v1.json"
-ORDER = ["id", "lang", "term", "meaning", "pos", "level", "example", "exampleTr", "ipa", "usage", "synonyms", "topics", "exams",
-         "meaningEn", "exampleEn", "usageEn"]  # İngilizce açıklamalar isteğe bağlı
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import wordset  # noqa: E402
+
+ROOT = wordset.ROOT
 
 def main():
     ap = argparse.ArgumentParser()
@@ -24,17 +25,18 @@ def main():
     if check.returncode != 0:
         sys.exit("Parti kontrolden geçmedi; eklenmedi.")
 
-    live = json.loads(LIVE.read_text(encoding="utf-8"))
+    live = wordset.load_lang(a.lang)
     batch = json.loads(pathlib.Path(a.batch).read_text(encoding="utf-8"))
     for w in batch:
         entry = dict(w, id=w.get("id", f"{a.lang}:{w['term'].lower()}"), lang=a.lang, level=w.get("level", a.level))
-        live.append({k: entry[k] for k in ORDER if k in entry})
-    LIVE.write_text(json.dumps(live, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        live.append({k: entry[k] for k in wordset.ORDER if k in entry})
+    wordset.save_lang(a.lang, live)
+    if a.lang in wordset.LEGACY_LANGS:
+        wordset.rebuild_legacy()
 
     counts = {}
     for w in live:
-        if w["lang"] == a.lang:
-            counts[w.get("level", "?")] = counts.get(w.get("level", "?"), 0) + 1
+        counts[w.get("level", "?")] = counts.get(w.get("level", "?"), 0) + 1
     print(f"Eklendi: {len(batch)} · {a.lang} seviye sayıları:", dict(sorted(counts.items())))
 
 if __name__ == "__main__":

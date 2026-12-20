@@ -1,0 +1,166 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "code": "A1",
+   "name": {
+    "tr": "Başlangıç",
+    "en": "Beginner"
+   },
+   "tint": "#BAE4D6",
+   "tintDark": "#1F3D35",
+   "color": "#2F6F62",
+   "promotionTarget": 150
+  },
+  {
+   "code": "A2",
+   "name": {
+    "tr": "Temel",
+    "en": "Elementary"
+   },
+   "tint": "#BAD6F2",
+   "tintDark": "#1F3349",
+   "color": "#3D6E86",
+   "promotionTarget": 200
+  },
+  {
+   "code": "B1",
+   "name": {
+    "tr": "Orta",
+    "en": "Intermediate"
+   },
+   "tint": "#D6CCEE",
+   "tintDark": "#2F2947",
+   "color": "#3E5680",
+   "promotionTarget": 250
+  },
+  {
+   "code": "B2",
+   "name": {
+    "tr": "Orta Üstü",
+    "en": "Upper intermediate"
+   },
+   "tint": "#F4C6D8",
+   "tintDark": "#46273A",
+   "color": "#5C5278",
+   "promotionTarget": 300
+  },
+  {
+   "code": "C1",
+   "name": {
+    "tr": "İleri",
+    "en": "Advanced"
+   },
+   "tint": "#F6D6BC",
+   "tintDark": "#47311F",
+   "color": "#8A5A3A",
+   "promotionTarget": 300
+  },
+  {
+   "code": "C2",
+   "name": {
+    "tr": "Yetkin",
+    "en": "Proficient"
+   },
+   "tint": "#F6ECD0",
+   "tintDark": "#3E3722",
+   "color": "#8A4450",
+   "promotionTarget": 300
+  }
+ ],
+ "languages": [
+  {
+   "code": "en",
+   "name": {
+    "tr": "İngilizce",
+    "en": "English"
+   },
+   "nativeName": "English",
+   "flag": "🇬🇧",
+   "tint": "#A8D6CC",
+   "speechCode": "en-US",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "defaultLevel": "B1",
+   "exams": [
+    "ielts",
+    "toefl",
+    "yds"
+   ],
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "words": "words/v2/en.json"
+  },
+  {
+   "code": "de",
+   "name": {
+    "tr": "Almanca",
+    "en": "German"
+   },
+   "nativeName": "Deutsch",
+   "flag": "🇩🇪",
+   "tint": "#C6BAE2",
+   "speechCode": "de-DE",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "defaultLevel": "B1",
+   "alphabet": "abcdefghijklmnopqrstuvwxyzß",
+   "words": "words/v2/de.json"
+  },
+  {
+   "code": "es",
+   "name": {
+    "tr": "İspanyolca",
+    "en": "Spanish"
+   },
+   "nativeName": "Español",
+   "flag": "🇪🇸",
+   "tint": "#F2C6B0",
+   "speechCode": "es-ES",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "defaultLevel": "B1",
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "words": "words/v2/es.json"
+  },
+  {
+   "code": "fr",
+   "name": {
+    "tr": "Fransızca",
+    "en": "French"
+   },
+   "nativeName": "Français",
+   "flag": "🇫🇷",
+   "tint": "#B8D3EE",
+   "speechCode": "fr-FR",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "defaultLevel": "B1",
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "words": "words/v2/fr.json"
+  }
+ ]
+}

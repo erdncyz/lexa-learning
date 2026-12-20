@@ -37,6 +37,8 @@ enum LexaColor {
     static let cream = dynamic(light: 0xF6ECD0, dark: 0x3E3722)
 
     static func level(_ code: String) -> Color {
+        // Uzaktan eklenen (ya da rengi değiştirilen) seviyeler: katalogdaki renk.
+        if let hex = LevelColorStore.colors[code] { return Color(hex: hex) }
         switch code {
         case "A1": return Color(hex: 0x2F6F62)
         case "A2": return Color(hex: 0x3D6E86)
@@ -44,7 +46,12 @@ enum LexaColor {
         case "B2": return Color(hex: 0x5C5278)
         case "C1": return Color(hex: 0x8A5A3A)
         case "C2": return Color(hex: 0x8A4450)
-        default: return Color(hex: 0x3A414C)
+        case "": return Color(hex: 0x3A414C)
+        default:
+            // Katalogda rengi olmayan yeni seviye: koddan hep aynı tonu seç.
+            let tones: [UInt32] = [0x2F6F62, 0x3D6E86, 0x3E5680, 0x5C5278, 0x8A5A3A, 0x8A4450]
+            let sum = code.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) & 0xFFFF }
+            return Color(hex: tones[sum % tones.count])
         }
     }
 
@@ -206,5 +213,41 @@ struct HomeWidgetWord: View {
 
     private var detailStyle: AnyShapeStyle {
         usesBrandColors ? AnyShapeStyle(LexaColor.widgetDetail) : AnyShapeStyle(HierarchicalShapeStyle.secondary)
+    }
+}
+
+/// Katalogdaki seviye renkleri ("A1" → 0x2F6F62). Uygulama yazar, widget da App Group'tan okur.
+enum LevelColorStore {
+    private static let key = "lexa.levelColors"
+    private static let store = UserDefaults(suiteName: SharedStore.appGroup) ?? .standard
+    private static let lock = NSLock()
+    nonisolated(unsafe) private static var memo: [String: UInt32]?
+
+    static var colors: [String: UInt32] {
+        lock.lock()
+        defer { lock.unlock() }
+        if let memo { return memo }
+        let raw = store.dictionary(forKey: key) as? [String: String] ?? [:]
+        let parsed = raw.compactMapValues(parse)
+        memo = parsed
+        return parsed
+    }
+
+    /// "#RRGGBB" değerlerini kaydeder (değişmediyse yazmaz).
+    static func save(_ hexByCode: [String: String]) {
+        let parsed = hexByCode.compactMapValues(parse)
+        lock.lock()
+        let changed = memo != parsed
+        memo = parsed
+        lock.unlock()
+        guard changed else { return }
+        store.set(hexByCode.filter { parse($0.value) != nil }, forKey: key)
+    }
+
+    private static func parse(_ text: String) -> UInt32? {
+        var hex = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        if hex.hasPrefix("#") { hex.removeFirst() }
+        guard hex.count == 6 else { return nil }
+        return UInt32(hex, radix: 16)
     }
 }

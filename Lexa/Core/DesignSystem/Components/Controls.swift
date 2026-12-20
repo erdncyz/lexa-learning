@@ -9,6 +9,8 @@ struct ChoiceCard: View {
     var iconTint: Color = LexaColor.glass
     var cardTint: Color?
     let isSelected: Bool
+    /// Seçim hazırlanıyor (ör. dilin kelimeleri indiriliyor): işaret yerine dönen gösterge.
+    var isLoading = false
     let action: () -> Void
 
     var body: some View {
@@ -34,7 +36,13 @@ struct ChoiceCard: View {
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                RadioMark(isOn: isSelected)
+                if isLoading {
+                    ProgressView()
+                        .tint(LexaColor.accent)
+                        .frame(width: 24, height: 24)
+                } else {
+                    RadioMark(isOn: isSelected)
+                }
             }
             .multilineTextAlignment(.leading)
             .lexaCard(padding: 14, radius: LexaRadius.tile, tint: cardTint)
@@ -45,6 +53,7 @@ struct ChoiceCard: View {
         }
         .buttonStyle(PressableStyle())
         .accessibilityAddTraits(isSelected ? [.isSelected] : [])
+        .accessibilityValue(isLoading ? L10n.text("Yükleniyor") : "")
     }
 }
 

@@ -71,7 +71,7 @@ Lexa/
 ├── Features/
 │   ├── Landing/  Auth/  Onboarding/  Today/
 │   └── Explore/  Practice/  Widgets/  Profile/
-└── Resources/                words.json, fontlar, Assets, GoogleService-Info.plist
+└── Resources/                words.json, catalog.json, fontlar, Assets, GoogleService-Info.plist
 LexaWidget/                   WidgetKit eklentisi
 Shared/                       Uygulama + widget ortak kodu (renkler, WidgetSnapshot)
 ```
@@ -95,7 +95,9 @@ Hepsi ücretsizdir ve API anahtarı gerektirmez.
 
 | Kaynak | Nerede | Not |
 |---|---|---|
-| Kelime seti — [`lexa-learning.web.app/words/v1.json`](https://lexa-learning.web.app/words/v1.json) (Firebase Hosting) | Bugün, Pratik, Widget | Açılışta indirilir, cihaza kaydedilir; değişmediyse tekrar indirilmez (ETag). İnternet yokken cihazdaki kopya, o da yoksa uygulamadaki yedek (`Lexa/Resources/words.json`) kullanılır |
+| Dil/seviye kataloğu — [`lexa-learning.web.app/catalog/v1.json`](https://lexa-learning.web.app/catalog/v1.json) (Firebase Hosting) | Tüm ekranlar | Açılışta indirilir (ETag). İnternet yokken cihazdaki kopya, o da yoksa uygulamadaki yedek (`Lexa/Resources/catalog.json`) |
+| Kelime seti — `lexa-learning.web.app/words/v2/<dil>.json` (Firebase Hosting) | Bugün, Pratik, Widget | Her dil ayrı dosya. Açılışta etkin dil ve daha önce indirilen diller tazelenir; yeni dil seçilince o anda indirilir. İnternet yokken cihazdaki kopya, o da yoksa uygulamadaki yedek (`Lexa/Resources/words.json`) kullanılır |
+| Eski kelime seti — [`words/v1.json`](https://lexa-learning.web.app/words/v1.json) | 1.0.5 (13) ve öncesi | Yalnızca en/de/es ve A1–C2. Araçlar v2 dosyalarından üretir; elle düzenlenmez |
 | [Free Dictionary API](https://dictionaryapi.dev/) | Keşfet araması (İngilizce) | Okunuş, kelime türü, örnek cümle; ~0,4 sn |
 | [MyMemory](https://mymemory.translated.net/) | Keşfet araması (EN/DE/ES → TR) | Anonim kota günde ~5.000 karakter |
 | [Kaikki.org](https://kaikki.org/) | — | Gerçek zamanlı API değil; ileride `words.json`'ı büyütmek için |
@@ -103,11 +105,70 @@ Hepsi ücretsizdir ve API anahtarı gerektirmez.
 **Kelime ekleme ve düzeltme**
 
 1. Yeni kelimeleri [örnek dosyadaki](tools/words/batches/en-daily-01.json) gibi ayrı bir JSON dosyasına yaz. Her kartta seviyeyi belirt.
-2. Örneğin yeni bir İngilizce dosyası için `python3 tools/words/merge.py tools/words/batches/en-daily-02.json --lang en` çalıştır. Araç zorunlu alanları ve tekrarları kontrol eder, ardından kartlara kimlik verip onları `hosting/words/v1.json` dosyasına ekler. Mevcut kartı düzeltirken bu dosyada kimliğini koruyarak düzenle.
+2. Örneğin yeni bir İngilizce dosyası için `python3 tools/words/merge.py tools/words/batches/en-daily-02.json --lang en` çalıştır. Araç zorunlu alanları ve tekrarları kontrol eder, ardından kartlara kimlik verip onları dilin dosyasına (`hosting/words/v2/en.json`) ekler; en/de/es için eski sürümlerin okuduğu `hosting/words/v1.json`'ı da yeniden üretir. Mevcut kartı düzeltirken `v2/<dil>.json` dosyasında kimliğini koruyarak düzenle, sonra `python3 -c "import sys; sys.path.insert(0,'tools/words'); import wordset; wordset.rebuild_legacy()"` çalıştır.
 3. Çevrimdışı yedeği güncellemek için `cp hosting/words/v1.json Lexa/Resources/words.json` çalıştır.
 4. Yayına almak için `firebase deploy --only hosting` çalıştır. Kullanıcılar yeni seti bir sonraki çevrim içi açılışta alır. Uygulama içindeki yedek ise yeni sürümle dağıtılır.
 
-Dosyanın yapısı değişirse `v2.json` olarak yayınla; eski uygulama sürümleri `v1.json`'ı okumaya devam eder.
+**Yeni dil ya da seviye ekleme (sürüm gerekmez)**
+
+Diller ve seviyeler `hosting/catalog/v1.json` dosyasından gelir. 1.0.5 (13) sonrasındaki sürümler bu dosyayı açılışta okur; 1.0.5 ve öncesi okumaz, yalnızca `words/v1.json` ile en/de/es görür.
+
+Yayındaki diller:
+
+| Dil | Kod | Kelime | Seviyeler | Sınav hedefi | Yayın |
+|---|---|---|---|---|---|
+| İngilizce | `en` | 8.180 | A1–C2 | IELTS, TOEFL, YDS | ilk sürümden beri |
+| Almanca | `de` | 8.767 | A1–C2 | — | ilk sürümden beri |
+| İspanyolca | `es` | 6.563 | A1–C2 | — | ilk sürümden beri |
+| Fransızca | `fr` | 373 (A1 80, A2 80, B1 63, B2 60, C1 50, C2 40) | A1–C2 | — | 20 Aralık 2026, yalnızca Hosting |
+
+Adım adım (Fransızca böyle eklendi):
+
+1. **Kataloğa dili ekle.** `hosting/catalog/v1.json` içindeki `languages` listesine:
+   ```json
+   {
+    "code": "fr", "name": {"tr": "Fransızca", "en": "French"}, "nativeName": "Français", "flag": "🇫🇷",
+    "tint": "#B8D3EE", "speechCode": "fr-FR",
+    "levels": ["A1", "A2", "B1", "B2", "C1", "C2"], "defaultLevel": "B1",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "words": "words/v2/fr.json"
+   }
+   ```
+   İsteğe bağlı alanlar: `exams` (sınav hedefi; `ielts`, `toefl`, `yds`), `hiddenGames` (o dilde gizlenecek oyunlar, ör. alfabesi olmayan diller için `["hangman"]`), `enabled: false` (listede gösterme; seçmiş kullanıcılar kullanmaya devam eder), `minBuild` (en düşük uygulama derlemesi). `alphabet` Harf Tahmini klavyesidir; aksanlı harfler (é, ç…) yazılmaz, oyunda aksansız hâlleriyle eşleşir.
+2. **Kelimeleri seviye başına bir dosyaya yaz:** `tools/words/batches/<dil>-<seviye>-01.json` (ör. `fr-A1-01.json`). Her kartta `term` (isimler artikeliyle: "la voiture"), `meaning`, `pos`, `level`, `example`, `exampleTr`, `ipa`, `usage`, `synonyms`, `topics` ve İngilizce açıklama için `meaningEn`, `exampleEn`, `usageEn` olmalı. Örnek: [`fr-A1-01.json`](tools/words/batches/fr-A1-01.json). Her seviyede en az 15 kelime olsun (alıştırmalar daha azında komşu seviyelerle tamamlanır).
+3. **Her dosyayı denetle:** `python3 tools/words/validate.py tools/words/batches/fr-A1-01.json --lang fr --level A1`. "örnek cümlede kelime görünmüyor" uyarısı artikel ya da çekim farkından geliyorsa sorun değildir; hatalar düzeltilmeden ekleme yapılmaz.
+4. **Seviyeler arası tekrarı temizle.** Aynı kelime iki seviyede olmasın; olursa uygun olan seviyede bırak (Fransızcada 7 kelime A2'de bırakılıp B1'den çıkarıldı). `merge.py` yayındaki tekrarları zaten reddeder, bu yüzden dosyaları kolaydan zora sırayla ekle.
+5. **Ekle:** her seviye için `python3 tools/words/merge.py tools/words/batches/fr-A1-01.json --lang fr --level A1`. Kartlar `hosting/words/v2/fr.json`'a yazılır; yeni diller `words/v1.json`'a girmez.
+6. **Kataloğu ve dosyaları denetle:** `python3 tools/words/validate.py --catalog`. Hata varsa yayına alma. "uygulamadaki yedek farklı" uyarısı normaldir (bkz. 9).
+7. **Simülatörde dene (yayına almadan):** `hosting` klasörünü yerelde sun ve Debug derlemeyi bu adreslerle başlat:
+   ```bash
+   cd hosting && python3 -m http.server 8765 --bind 127.0.0.1
+   ```
+   ```bash
+   xcrun simctl launch booted com.lexa-learning.app -lexaOnboarding 0 -lexaCatalogURL http://localhost:8765/catalog/v1.json -lexaWordsHost http://localhost:8765/
+   ```
+   Dil listesinde yeni dil çıkmalı, seçince kelimeleri inmeli; seviye adımı, Bugün kartı ve Günlük Pratik o dilin kelimeleriyle açılmalı. Önceki denemelerin önbelleği karışmasın diye uygulamayı silip yeniden kurmak en temizi.
+8. **Yayına al:** `firebase deploy --only hosting`. Sonra doğrula:
+   ```bash
+   curl -s https://lexa-learning.web.app/catalog/v1.json | python3 -c "import json,sys; print([l['code'] for l in json.load(sys.stdin)['languages']])"
+   ```
+9. **Sonraki uygulama sürümünde** yayındaki kataloğu uygulamaya kopyala (internetsiz ilk açılışta da yeni dil listede olsun):
+   ```bash
+   cp hosting/catalog/v1.json Lexa/Resources/catalog.json
+   ```
+
+Seviye eklemek için `levels` listesine bir kayıt ekle (sıra kolaydan zora) ve dilin `levels` listesine kodunu yaz:
+```json
+{"code": "N5", "name": {"tr": "Başlangıç", "en": "Beginner"}, "tint": "#BAE4D6", "tintDark": "#1F3D35", "color": "#2F6F62", "promotionTarget": 150}
+```
+`tint`/`tintDark` seviye kutusunun açık/koyu zeminidir, `color` seviye noktası ve widget vurgusudur, `promotionTarget` bir üst seviyeye geçmek için gereken “Biliyorum” sayısıdır. Renk verilmezse uygulama pastel tonlardan birini seçer.
+
+Kurallar:
+- Var olan bir dilin ya da seviyenin `code` değerini değiştirme ve silme; kullanıcıların ilerlemesi bu kodlara bağlıdır. Dili gizlemek için `enabled: false` kullan.
+- Yeni diller ve yeni seviyeler `words/v1.json`'a girmez: eski sürümler bilinmeyen bir dil ya da seviye görünce dosyanın tamamını okuyamaz. Araçlar bunu kendiliğinden uygular.
+- Kelimesi indirilemeyen dil seçilemez (kartın altında uyarı çıkar); başka cihazda seçilmişse Bugün ekranında “Tekrar dene” gösterilir.
+
+Katalogun yapısı değişirse `catalog/v2.json` olarak yayınla; eski uygulama sürümleri `v1`'i okumaya devam eder.
 
 Arama önce yerel listeye bakar; tam eşleşme yoksa 400 ms sonra iki API'ye paralel istek atar ve sonucu önbelleğe alır.
 

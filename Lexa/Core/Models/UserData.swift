@@ -88,7 +88,8 @@ struct UserData: Codable, Equatable, Sendable {
 
     var notifyTimeText: String { String(format: "%02d:%02d", notifyHour, notifyMinute) }
     var effectiveLang: LearningLanguage { learnLang ?? .en }
-    var effectiveLevel: Level { level ?? .b1 }
+    /// Seçilen seviye; öğrenilen dilde yoksa (katalog değiştiyse) o dildeki en yakın seviye.
+    var effectiveLevel: Level { effectiveLang.resolve(level) }
     var effectiveRefresh: RefreshOption { refresh ?? .hourly }
     /// Kayıtta öğrenme diliyle aynı dil duruyorsa (İngilizce + İngilizce) Türkçe sayılır.
     var effectiveExplainLang: ExplanationLanguage {
@@ -145,13 +146,18 @@ struct UserData: Codable, Equatable, Sendable {
             return scoped
         }
         // Eski sürümlerde dil öneki olmadan kaydedilen bugünkü kayıt: yalnızca başka dilde kayıt yoksa geçerli.
-        let hasAnyScoped = LearningLanguage.allCases.contains { dailyPractice[Self.dailyPracticeKey(lang: $0, day: day)] != nil }
-        return hasAnyScoped ? nil : dailyPractice[day]
+        return hasScopedDailyPractice(on: day) ? nil : dailyPractice[day]
     }
 
     func hasAnyDailyPractice(on day: String) -> Bool {
         if dailyPractice[day] != nil { return true }
-        return LearningLanguage.allCases.contains { dailyPractice[Self.dailyPracticeKey(lang: $0, day: day)] != nil }
+        return hasScopedDailyPractice(on: day)
+    }
+
+    /// Herhangi bir dilde ("dil|gün") o güne ait kayıt var mı (katalogdan kalkmış diller dahil).
+    private func hasScopedDailyPractice(on day: String) -> Bool {
+        let suffix = "|" + day
+        return dailyPractice.keys.contains { $0.hasSuffix(suffix) }
     }
 
     mutating func recordDailyPractice(score: Int, lang: LearningLanguage, day: String) {

@@ -253,7 +253,7 @@ private struct GamePane: View {
         VStack(alignment: .leading, spacing: LexaSpacing.s) {
             LeaderboardCard(identity: viewModel.leaderboardIdentity) { showLeaderboard = true }
                 .padding(.bottom, LexaSpacing.xs)
-            ForEach(GameKind.allCases) { kind in
+            ForEach(viewModel.games) { kind in
                 GameRow(kind: kind, best: viewModel.gameBest(kind)) { viewModel.requestGame(kind) }
                     .disabled(!viewModel.canPlayGame)
             }

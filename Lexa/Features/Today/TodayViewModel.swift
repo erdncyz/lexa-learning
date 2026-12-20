@@ -37,6 +37,15 @@ final class TodayViewModel {
     var levelProgress: LevelProgress? { app.levelProgress() }
     var chipText: String { "\(app.data.effectiveLang.name) · \(app.data.effectiveLevel.rawValue)" }
     var flag: String { app.data.effectiveLang.flag }
+    /// Seçili dilin kelimeleri cihazda yok (başka cihazda seçilmiş yeni bir dil; indiriliyor).
+    var needsWords: Bool { app.activeLanguageNeedsWords }
+    var languageName: String { app.data.effectiveLang.name }
+    var isDownloadingWords: Bool { app.preparingLanguage == app.data.effectiveLang || !app.wordsDownloadFailed }
+
+    func retryWords() {
+        let lang = app.data.effectiveLang
+        Task { _ = await app.prepareLanguage(lang) }
+    }
 
     var syncSignature: SyncSignature {
         SyncSignature(

@@ -53,9 +53,14 @@ struct OnboardingView: View {
         case .language:
             StepHeader(title: L10n.text("Hangi dili öğrenmek istersin?"), subtitle: L10n.text("Bir dil seç, yeni kelimeler keşfetmeye başlayalım."))
             VStack(spacing: LexaSpacing.m) {
-                ForEach(LearningLanguage.allCases) { lang in
+                ForEach(viewModel.languages) { lang in
+                    let busy = viewModel.preparingLanguage
                     ChoiceCard(title: lang.name, subtitle: lang.nativeName, emoji: lang.flag, cardTint: lang.tint,
-                               isSelected: viewModel.language == lang) { viewModel.selectLanguage(lang) }
+                               isSelected: viewModel.language == lang, isLoading: busy == lang) { viewModel.selectLanguage(lang) }
+                        .disabled(busy != nil && busy != lang)
+                }
+                if let failed = viewModel.failedLanguage {
+                    LanguageDownloadNotice(language: failed)
                 }
             }
             VStack(alignment: .leading, spacing: LexaSpacing.s) {
@@ -82,7 +87,7 @@ struct OnboardingView: View {
 
         case .level:
             StepHeader(title: L10n.text("Bu dilde seviyen nedir?"), subtitle: L10n.text("Sana uygun kelimelerle başlayalım. Seviyeni daha sonra değiştirebilirsin."))
-            LevelGrid(selection: viewModel.level) { viewModel.selectLevel($0) }
+            LevelGrid(levels: viewModel.levels, selection: viewModel.level) { viewModel.selectLevel($0) }
             Label(L10n.text("Seviyendeki kelimelere “Biliyorum” dedikçe ilerlersin; hedef sayıya ulaşınca bir üst seviyeye otomatik geçersin."), systemImage: "info.circle")
                 .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
 

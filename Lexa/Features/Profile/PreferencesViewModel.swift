@@ -30,22 +30,33 @@ final class PreferencesViewModel {
         return goal == .dailyConversation ? L10n.text("Günlük konuşma") : goal == .vocabularyGrowth ? L10n.text("Kelime dağarcığı") : goal.name
     }
 
+    var languages: [LearningLanguage] { app.languageOptions }
+    var levels: [Level] { app.levelOptions(for: language) }
+    var preparingLanguage: LearningLanguage? { app.preparingLanguage }
+    var failedLanguage: LearningLanguage? { app.languageDownloadError }
+
     func setLanguage(_ lang: LearningLanguage) {
-        app.update { data in
-            data.migrateLegacyJourneyIfNeeded()
-            data.learnLang = lang
-            // Açıklama dili öğrenilen dille aynı olamaz.
-            if let explain = data.explainLang, !explain.isAvailable(for: lang) { data.explainLang = .tr }
-            data.syncLegacyJourneyDone()
-            // Almanca/İspanyolcada sınav hedefi yok.
-            if lang != .en, data.goal == .exam {
-                data.goal = nil
-                data.exam = nil
+        app.whenLanguageReady(lang) { [weak self] in
+            guard let self else { return }
+            self.app.update { data in
+                data.migrateLegacyJourneyIfNeeded()
+                // Önceki dildeki seviye, yeni dilde yoksa en yakın seviyeye uyarlanır.
+                let previousLevel = data.effectiveLevel
+                data.learnLang = lang
+                if let level = data.level, !lang.levels.contains(level) { data.level = lang.resolve(previousLevel) }
+                // Açıklama dili öğrenilen dille aynı olamaz.
+                if let explain = data.explainLang, !explain.isAvailable(for: lang) { data.explainLang = .tr }
+                data.syncLegacyJourneyDone()
+                // Sınav hedefi yalnızca o sınavı sunan dillerde taşınır.
+                if data.goal == .exam, !(data.exam.map(lang.exams.contains) ?? false) {
+                    data.goal = nil
+                    data.exam = nil
+                }
+                data.todayWordId = nil
+                data.todayWordShownAt = nil
             }
-            data.todayWordId = nil
-            data.todayWordShownAt = nil
+            self.sheet = nil
         }
-        sheet = nil
     }
 
     func setExplanation(_ language: ExplanationLanguage) {

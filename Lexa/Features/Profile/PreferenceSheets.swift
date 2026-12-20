@@ -43,9 +43,14 @@ struct PreferenceSheet: View {
     private var content: some View {
         switch sheet {
         case .language:
-            ForEach(LearningLanguage.allCases) { lang in
+            ForEach(viewModel.languages) { lang in
+                let busy = viewModel.preparingLanguage
                 ChoiceCard(title: lang.name, subtitle: lang.nativeName, emoji: lang.flag, cardTint: lang.tint,
-                           isSelected: viewModel.language == lang) { viewModel.setLanguage(lang) }
+                           isSelected: viewModel.language == lang, isLoading: busy == lang) { viewModel.setLanguage(lang) }
+                    .disabled(busy != nil && busy != lang)
+            }
+            if let failed = viewModel.failedLanguage {
+                LanguageDownloadNotice(language: failed)
             }
         case .explanation:
             ForEach(ExplanationLanguage.allCases) { option in
@@ -62,7 +67,7 @@ struct PreferenceSheet: View {
             Label(L10n.text("Kelime anlamları, örnek çevirileri ve kullanım notları bu dilde gösterilir. İngilizce açıklaması henüz hazır olmayan kelimeler Türkçe kalır."), systemImage: "info.circle")
                 .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
         case .level:
-            LevelGrid(selection: viewModel.level) { viewModel.setLevel($0) }
+            LevelGrid(levels: viewModel.levels, selection: viewModel.level) { viewModel.setLevel($0) }
             Label(L10n.text("Seviyendeki kelimelere “Biliyorum” dedikçe ilerlersin; hedef sayıya ulaşınca bir üst seviyeye otomatik geçersin."), systemImage: "info.circle")
                 .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
         case .frequency:
@@ -85,18 +90,28 @@ struct PreferenceSheet: View {
 }
 
 /// 2 sütunlu seviye ızgarası (onboarding ve tercih sayfası ortak).
+/// Seviyeler öğrenilen dile göre katalogdan gelir; sayı arttıkça ızgara uzar (sayfa kaydırılır).
 struct LevelGrid: View {
+    let levels: [Level]
     let selection: Level?
     let onSelect: (Level) -> Void
 
     var body: some View {
         LazyVGrid(columns: [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)], spacing: 14) {
-            ForEach(Level.allCases) { level in
+            ForEach(levels) { level in
                 let on = selection == level
                 Button { onSelect(level) } label: {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(level.rawValue).font(LexaFont.ui(26, weight: .bold))
-                        Text(level.name).font(LexaFont.ui(15, weight: .semibold))
+                        Text(level.rawValue)
+                            .font(LexaFont.ui(26, weight: .bold))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.6)
+                        if level.name != level.rawValue {
+                            Text(level.name)
+                                .font(LexaFont.ui(15, weight: .semibold))
+                                .lineLimit(2)
+                                .minimumScaleFactor(0.8)
+                        }
                     }
                     .foregroundStyle(LexaColor.ink)
                     .frame(maxWidth: .infinity, minHeight: 92, alignment: .leading)
@@ -108,14 +123,14 @@ struct LevelGrid: View {
                     }
                 }
                 .buttonStyle(PressableStyle())
-                .accessibilityLabel("\(level.rawValue), \(level.name)")
+                .accessibilityLabel(level.name == level.rawValue ? level.rawValue : "\(level.rawValue), \(level.name)")
                 .accessibilityAddTraits(on ? [.isSelected] : [])
             }
         }
     }
 }
 
-/// Hedef + (İngilizcede) sınav seçimi.
+/// Hedef + (sınavı olan dillerde) sınav seçimi.
 struct GoalPicker: View {
     let language: LearningLanguage
     @Binding var goal: LearningGoal?
@@ -144,7 +159,7 @@ struct GoalPicker: View {
             }
             // Alt alta: “YDS / YÖKDİL” gibi uzun adlar dar sütunlara sığmaz.
             VStack(spacing: LexaSpacing.s) {
-                ForEach(Exam.allCases) { item in
+                ForEach(language.exams) { item in
                     let on = exam == item
                     Button { exam = item } label: {
                         HStack {
@@ -164,6 +179,22 @@ struct GoalPicker: View {
         }
         .padding(.leading, LexaSpacing.l)
         .transition(.opacity.combined(with: .move(edge: .top)))
+    }
+}
+
+/// Yeni bir dilin kelimeleri indirilemediğinde seçim listesinin altında gösterilir.
+struct LanguageDownloadNotice: View {
+    let language: LearningLanguage
+
+    var body: some View {
+        Label(L10n.text("%@ kelimeleri indirilemedi. İnternet bağlantını kontrol edip dile yeniden dokun.", language.name),
+              systemImage: "wifi.exclamationmark")
+            .font(LexaFont.ui(13, weight: .semibold))
+            .foregroundStyle(LexaColor.dangerInk)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(12)
+            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(LexaColor.dangerSoft))
+            .transition(.opacity)
     }
 }
 

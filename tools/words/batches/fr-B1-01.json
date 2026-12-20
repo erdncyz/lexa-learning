@@ -1,0 +1,1227 @@
+[
+ {
+  "term": "l'avis",
+  "meaning": "fikir, görüş",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Je voudrais connaître l'avis de mon chef.",
+  "exampleTr": "Şefimin görüşünü öğrenmek istiyorum.",
+  "ipa": "/lavi/",
+  "usage": "Eril isimdir; \"à mon avis\" (bence) kalıbı çok yaygındır.",
+  "synonyms": [
+   "l'opinion",
+   "le point de vue"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "opinion, view",
+  "exampleEn": "I would like to know my boss's opinion.",
+  "usageEn": "Masculine noun; the phrase “à mon avis” (in my opinion) is very common."
+ },
+ {
+  "term": "le chômage",
+  "meaning": "işsizlik",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le chômage a baissé cette année.",
+  "exampleTr": "İşsizlik bu yıl azaldı.",
+  "ipa": "/lə ʃomaʒ/",
+  "usage": "Eril isimdir; \"être au chômage\" işsiz olmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "unemployment",
+  "exampleEn": "Unemployment fell this year.",
+  "usageEn": "Masculine noun; “être au chômage” means to be unemployed."
+ },
+ {
+  "term": "le congé",
+  "meaning": "izin, tatil",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le congé de maternité dure seize semaines.",
+  "exampleTr": "Doğum izni on altı hafta sürer.",
+  "ipa": "/lə kɔ̃ʒe/",
+  "usage": "Eril isimdir; \"être en congé\" izinde olmak, \"les congés payés\" ücretli izin demektir.",
+  "synonyms": [
+   "les vacances"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "leave, time off",
+  "exampleEn": "Maternity leave lasts sixteen weeks.",
+  "usageEn": "Masculine noun; “être en congé” means to be on leave, “les congés payés” is paid leave."
+ },
+ {
+  "term": "le stage",
+  "meaning": "staj",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le stage dure six mois dans une banque.",
+  "exampleTr": "Staj bir bankada altı ay sürüyor.",
+  "ipa": "/lə staʒ/",
+  "usage": "Eril isimdir; stajyere \"le stagiaire\" denir.",
+  "synonyms": [],
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "internship, training course",
+  "exampleEn": "The internship lasts six months at a bank.",
+  "usageEn": "Masculine noun; an intern is “le stagiaire”."
+ },
+ {
+  "term": "l'ordonnance",
+  "meaning": "reçete",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le pharmacien a lu l'ordonnance attentivement.",
+  "exampleTr": "Eczacı reçeteyi dikkatle okudu.",
+  "ipa": "/lɔʁdɔnɑ̃s/",
+  "usage": "Dişil isimdir; \"sans ordonnance\" reçetesiz demektir.",
+  "synonyms": [
+   "la prescription"
+  ],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "prescription",
+  "exampleEn": "The pharmacist read the prescription carefully.",
+  "usageEn": "Feminine noun; “sans ordonnance” means over the counter."
+ },
+ {
+  "term": "la pollution",
+  "meaning": "kirlilik",
+  "pos": "isim",
+  "level": "B1",
+  "example": "La pollution de l'air est un problème dans les grandes villes.",
+  "exampleTr": "Hava kirliliği büyük şehirlerde bir sorundur.",
+  "ipa": "/la pɔlysjɔ̃/",
+  "usage": "Dişil isimdir; fiili \"polluer\" (kirletmek) şeklindedir.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "pollution",
+  "exampleEn": "Air pollution is a problem in big cities.",
+  "usageEn": "Feminine noun; the verb is “polluer” (to pollute)."
+ },
+ {
+  "term": "l'environnement",
+  "meaning": "çevre",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Il faut protéger l'environnement.",
+  "exampleTr": "Çevreyi korumak gerekir.",
+  "ipa": "/lɑ̃viʁɔnmɑ̃/",
+  "usage": "Eril isimdir; yazımında çift \"n\" olduğuna dikkat edin.",
+  "synonyms": [
+   "la nature"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "environment",
+  "exampleEn": "We must protect the environment.",
+  "usageEn": "Masculine noun; note the double “n” in the spelling."
+ },
+ {
+  "term": "les déchets",
+  "meaning": "atık, çöp",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Les déchets sont triés avant d'être recyclés.",
+  "exampleTr": "Atıklar geri dönüştürülmeden önce ayrıştırılır.",
+  "ipa": "/le deʃɛ/",
+  "usage": "Eril isimdir ve genellikle çoğul kullanılır; \"trier ses déchets\" çöpü ayrıştırmak demektir.",
+  "synonyms": [
+   "les ordures"
+  ],
+  "topics": [
+   "doga",
+   "ev"
+  ],
+  "meaningEn": "waste, rubbish",
+  "exampleEn": "Waste is sorted before being recycled.",
+  "usageEn": "Masculine noun, usually plural; “trier ses déchets” means to sort your rubbish."
+ },
+ {
+  "term": "l'actualité",
+  "meaning": "güncel olaylar, gündem",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Je suis l'actualité tous les matins.",
+  "exampleTr": "Her sabah gündemi takip ediyorum.",
+  "ipa": "/laktɥalite/",
+  "usage": "Dişil isimdir; çoğulu \"les actualités\" televizyondaki haber bülteni anlamına da gelir.",
+  "synonyms": [
+   "les nouvelles",
+   "l'information"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "current events, the news",
+  "exampleEn": "I follow the news every morning.",
+  "usageEn": "Feminine noun; the plural “les actualités” also means the TV news."
+ },
+ {
+  "term": "l'émission",
+  "meaning": "program, yayın",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Cette émission passe le samedi soir.",
+  "exampleTr": "Bu program cumartesi akşamları yayınlanıyor.",
+  "ipa": "/lemisjɔ̃/",
+  "usage": "Dişil isimdir; televizyon ya da radyo programı için kullanılır, ayrıca gaz salımı anlamına gelir.",
+  "synonyms": [
+   "le programme"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "programme, broadcast",
+  "exampleEn": "This programme is on on Saturday evenings.",
+  "usageEn": "Feminine noun; used for TV or radio shows, and also means emission."
+ },
+ {
+  "term": "la publicité",
+  "meaning": "reklam",
+  "pos": "isim",
+  "level": "B1",
+  "example": "La publicité coupe le film toutes les vingt minutes.",
+  "exampleTr": "Reklam filmi her yirmi dakikada bir bölüyor.",
+  "ipa": "/la pyblisite/",
+  "usage": "Dişil isimdir; konuşma dilinde kısaca \"la pub\" denir.",
+  "synonyms": [
+   "la pub",
+   "l'annonce"
+  ],
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "advertising, advertisement",
+  "exampleEn": "The adverts interrupt the film every twenty minutes.",
+  "usageEn": "Feminine noun; informally shortened to “la pub”."
+ },
+ {
+  "term": "le retard",
+  "meaning": "gecikme, rötar",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le train a un retard de vingt minutes.",
+  "exampleTr": "Trenin yirmi dakika rötarı var.",
+  "ipa": "/lə ʁətaʁ/",
+  "usage": "Eril isimdir; \"être en retard\" geç kalmak demektir.",
+  "synonyms": [
+   "le délai"
+  ],
+  "topics": [
+   "seyahat",
+   "zaman"
+  ],
+  "meaningEn": "delay, lateness",
+  "exampleEn": "The train is twenty minutes late.",
+  "usageEn": "Masculine noun; “être en retard” means to be late."
+ },
+ {
+  "term": "la correspondance",
+  "meaning": "aktarma, bağlantı; yazışma",
+  "pos": "isim",
+  "level": "B1",
+  "example": "J'ai raté la correspondance à Lyon.",
+  "exampleTr": "Lyon'daki aktarmayı kaçırdım.",
+  "ipa": "/la kɔʁɛspɔ̃dɑ̃s/",
+  "usage": "Dişil isimdir; ulaşımda aktarma, mektuplaşmada yazışma anlamına gelir.",
+  "synonyms": [
+   "le changement"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "connection, transfer; correspondence",
+  "exampleEn": "I missed the connection in Lyon.",
+  "usageEn": "Feminine noun; a transport connection, or written correspondence."
+ },
+ {
+  "term": "l'hébergement",
+  "meaning": "konaklama, barınma",
+  "pos": "isim",
+  "level": "B1",
+  "example": "L'hébergement est compris dans le prix du voyage.",
+  "exampleTr": "Konaklama yolculuk ücretine dahildir.",
+  "ipa": "/lebɛʁʒəmɑ̃/",
+  "usage": "Eril isimdir; baştaki \"h\" okunmaz, bu yüzden \"l'\" ile kısalır.",
+  "synonyms": [
+   "le logement"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "accommodation, lodging",
+  "exampleEn": "Accommodation is included in the price of the trip.",
+  "usageEn": "Masculine noun; the initial “h” is silent, so the article elides to “l'”."
+ },
+ {
+  "term": "la colère",
+  "meaning": "öfke, kızgınlık",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Il a crié sous le coup de la colère.",
+  "exampleTr": "Öfkenin etkisiyle bağırdı.",
+  "ipa": "/la kɔlɛʁ/",
+  "usage": "Dişil isimdir; \"être en colère\" kızgın olmak demektir.",
+  "synonyms": [
+   "la fureur",
+   "la rage"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "anger",
+  "exampleEn": "He shouted in a fit of anger.",
+  "usageEn": "Feminine noun; “être en colère” means to be angry."
+ },
+ {
+  "term": "la fierté",
+  "meaning": "gurur",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Elle parle de son fils avec fierté.",
+  "exampleTr": "Oğlundan gururla bahsediyor.",
+  "ipa": "/la fjɛʁte/",
+  "usage": "Dişil isimdir; sıfatı \"fier\" (gururlu) şeklindedir.",
+  "synonyms": [
+   "l'orgueil"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "pride",
+  "exampleEn": "She talks about her son with pride.",
+  "usageEn": "Feminine noun; the adjective is “fier” (proud)."
+ },
+ {
+  "term": "la honte",
+  "meaning": "utanç, ayıp",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Il a rougi de honte devant toute la classe.",
+  "exampleTr": "Bütün sınıfın önünde utançtan kızardı.",
+  "ipa": "/la ɔ̃t/",
+  "usage": "Dişil isimdir; \"h\" sessiz ama bağlantı yapılmaz, \"avoir honte\" utanmak demektir.",
+  "synonyms": [
+   "la gêne"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "shame, embarrassment",
+  "exampleEn": "He blushed with shame in front of the whole class.",
+  "usageEn": "Feminine noun; aspirated “h” so no elision, “avoir honte” means to be ashamed."
+ },
+ {
+  "term": "la confiance",
+  "meaning": "güven",
+  "pos": "isim",
+  "level": "B1",
+  "example": "J'ai entièrement confiance en elle.",
+  "exampleTr": "Ona tamamen güveniyorum.",
+  "ipa": "/la kɔ̃fjɑ̃s/",
+  "usage": "Dişil isimdir; \"faire confiance à quelqu'un\" birine güvenmek demektir.",
+  "synonyms": [
+   "l'assurance"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "trust, confidence",
+  "exampleEn": "I trust her completely.",
+  "usageEn": "Feminine noun; “faire confiance à quelqu'un” means to trust someone."
+ },
+ {
+  "term": "le comportement",
+  "meaning": "davranış",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le comportement de cet élève a changé.",
+  "exampleTr": "Bu öğrencinin davranışı değişti.",
+  "ipa": "/lə kɔ̃pɔʁtəmɑ̃/",
+  "usage": "Eril isimdir; fiili \"se comporter\" (davranmak) şeklindedir.",
+  "synonyms": [
+   "la conduite",
+   "l'attitude"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "behaviour",
+  "exampleEn": "This pupil's behaviour has changed.",
+  "usageEn": "Masculine noun; the verb is “se comporter” (to behave)."
+ },
+ {
+  "term": "le citoyen",
+  "meaning": "vatandaş, yurttaş",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Chaque citoyen a le droit de voter.",
+  "exampleTr": "Her vatandaşın oy kullanma hakkı vardır.",
+  "ipa": "/lə sitwajɛ̃/",
+  "usage": "Eril isimdir; dişil biçimi \"la citoyenne\" şeklindedir.",
+  "synonyms": [
+   "l'habitant"
+  ],
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "citizen",
+  "exampleEn": "Every citizen has the right to vote.",
+  "usageEn": "Masculine noun; the feminine form is “la citoyenne”."
+ },
+ {
+  "term": "la loi",
+  "meaning": "yasa, kanun",
+  "pos": "isim",
+  "level": "B1",
+  "example": "La loi interdit de fumer dans les restaurants.",
+  "exampleTr": "Yasa restoranlarda sigara içmeyi yasaklıyor.",
+  "ipa": "/la lwa/",
+  "usage": "Dişil isimdir; \"voter une loi\" yasa çıkarmak demektir.",
+  "synonyms": [
+   "la règle"
+  ],
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "law",
+  "exampleEn": "The law forbids smoking in restaurants.",
+  "usageEn": "Feminine noun; “voter une loi” means to pass a law."
+ },
+ {
+  "term": "la banlieue",
+  "meaning": "banliyö, şehir çeperi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Ils habitent dans la banlieue de Paris.",
+  "exampleTr": "Paris'in banliyösünde oturuyorlar.",
+  "ipa": "/la bɑ̃ljø/",
+  "usage": "Dişil isimdir; \"en banlieue\" banliyöde demektir.",
+  "synonyms": [
+   "la périphérie"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "suburbs, outskirts",
+  "exampleEn": "They live in the suburbs of Paris.",
+  "usageEn": "Feminine noun; “en banlieue” means in the suburbs."
+ },
+ {
+  "term": "le propriétaire",
+  "meaning": "ev sahibi, mal sahibi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Le propriétaire a augmenté le loyer.",
+  "exampleTr": "Ev sahibi kirayı artırdı.",
+  "ipa": "/lə pʁɔpʁijetɛʁ/",
+  "usage": "Eril isimdir; kadın için \"la propriétaire\", kiracı için \"le locataire\" kullanılır.",
+  "synonyms": [
+   "le bailleur"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "owner, landlord",
+  "exampleEn": "The landlord raised the rent.",
+  "usageEn": "Masculine noun; for a woman “la propriétaire”, a tenant is “le locataire”."
+ },
+ {
+  "term": "le défi",
+  "meaning": "meydan okuma, zorlu görev",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Apprendre une langue est un vrai défi.",
+  "exampleTr": "Bir dil öğrenmek gerçek bir meydan okumadır.",
+  "ipa": "/lə defi/",
+  "usage": "Eril isimdir; \"relever un défi\" bir zorluğun üstesinden gelmek demektir.",
+  "synonyms": [
+   "le challenge"
+  ],
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "challenge",
+  "exampleEn": "Learning a language is a real challenge.",
+  "usageEn": "Masculine noun; “relever un défi” means to take up a challenge."
+ },
+ {
+  "term": "le but",
+  "meaning": "amaç, hedef; gol",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mon but est de trouver un travail à l'étranger.",
+  "exampleTr": "Amacım yurt dışında bir iş bulmak.",
+  "ipa": "/lə byt/",
+  "usage": "Eril isimdir; sondaki \"t\" genellikle okunur, futbolda gol anlamına da gelir.",
+  "synonyms": [
+   "l'objectif"
+  ],
+  "topics": [
+   "is",
+   "spor"
+  ],
+  "meaningEn": "aim, goal",
+  "exampleEn": "My aim is to find a job abroad.",
+  "usageEn": "Masculine noun; the final “t” is usually pronounced, and it also means a goal in football."
+ },
+ {
+  "term": "la tâche",
+  "meaning": "görev, iş",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Cette tâche doit être finie avant midi.",
+  "exampleTr": "Bu görevin öğleden önce bitirilmesi gerekiyor.",
+  "ipa": "/la taʃ/",
+  "usage": "Dişil isimdir; şapkasız \"la tache\" leke anlamına gelir, karıştırmayın.",
+  "synonyms": [
+   "le travail",
+   "la mission"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "task",
+  "exampleEn": "This task must be finished before noon.",
+  "usageEn": "Feminine noun; without the accent, “la tache” means a stain."
+ },
+ {
+  "term": "s'inquiéter",
+  "meaning": "endişelenmek, kaygılanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Mes parents s'inquiètent quand je rentre tard.",
+  "exampleTr": "Eve geç döndüğümde ailem endişeleniyor.",
+  "ipa": "/sɛ̃kjete/",
+  "usage": "Dönüşlü fiildir; \"s'inquiéter pour quelqu'un\" biri için endişelenmek demektir.",
+  "synonyms": [
+   "se soucier",
+   "s'en faire"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to worry",
+  "exampleEn": "My parents worry when I come home late.",
+  "usageEn": "Reflexive verb; “s'inquiéter pour quelqu'un” means to worry about someone."
+ },
+ {
+  "term": "se plaindre",
+  "meaning": "şikâyet etmek, yakınmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Les voisins se plaignent du bruit.",
+  "exampleTr": "Komşular gürültüden şikâyet ediyor.",
+  "ipa": "/sə plɛ̃dʁ/",
+  "usage": "Düzensiz dönüşlü fiildir; \"se plaindre de\" kalıbıyla kullanılır.",
+  "synonyms": [
+   "râler"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to complain",
+  "exampleEn": "The neighbours are complaining about the noise.",
+  "usageEn": "Irregular reflexive verb; used with “se plaindre de”."
+ },
+ {
+  "term": "se débrouiller",
+  "meaning": "başının çaresine bakmak, idare etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Il sait se débrouiller seul en voyage.",
+  "exampleTr": "Yolculukta tek başına idare etmeyi biliyor.",
+  "ipa": "/sə debʁuje/",
+  "usage": "Dönüşlü fiildir; \"je me débrouille en français\" Fransızcamla idare ediyorum demektir.",
+  "synonyms": [
+   "s'en sortir"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to manage, to get by",
+  "exampleEn": "He knows how to manage on his own when travelling.",
+  "usageEn": "Reflexive verb; “je me débrouille en français” means I get by in French."
+ },
+ {
+  "term": "partager",
+  "meaning": "paylaşmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Nous partageons un appartement près de la gare.",
+  "exampleTr": "İstasyonun yakınında bir daireyi paylaşıyoruz.",
+  "ipa": "/paʁtaʒe/",
+  "usage": "\"nous\" ile çekimde \"e\" korunur: \"nous partageons\".",
+  "synonyms": [
+   "diviser"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to share",
+  "exampleEn": "We share a flat near the station.",
+  "usageEn": "Keeps the “e” before “-ons”: “nous partageons”."
+ },
+ {
+  "term": "améliorer",
+  "meaning": "geliştirmek, iyileştirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Je veux améliorer mon accent.",
+  "exampleTr": "Aksanımı geliştirmek istiyorum.",
+  "ipa": "/ameljɔʁe/",
+  "usage": "Düzenli bir fiildir; \"s'améliorer\" kendiliğinden iyileşmek demektir.",
+  "synonyms": [
+   "perfectionner"
+  ],
+  "topics": [
+   "okul",
+   "is"
+  ],
+  "meaningEn": "to improve",
+  "exampleEn": "I want to improve my accent.",
+  "usageEn": "Regular verb; “s'améliorer” means to get better."
+ },
+ {
+  "term": "éviter",
+  "meaning": "kaçınmak, sakınmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Il faut éviter les heures de pointe.",
+  "exampleTr": "Yoğun saatlerden kaçınmak gerekir.",
+  "ipa": "/evite/",
+  "usage": "\"éviter de + mastar\" bir şeyi yapmaktan kaçınmak anlamındadır.",
+  "synonyms": [
+   "échapper à"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to avoid",
+  "exampleEn": "You should avoid rush hour.",
+  "usageEn": "“éviter de” plus an infinitive means to avoid doing something."
+ },
+ {
+  "term": "convaincre",
+  "meaning": "ikna etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Elle a réussi à convaincre son patron.",
+  "exampleTr": "Patronunu ikna etmeyi başardı.",
+  "ipa": "/kɔ̃vɛ̃kʁ/",
+  "usage": "Düzensiz fiildir; geçmiş zaman ortacı \"convaincu\" şeklindedir.",
+  "synonyms": [
+   "persuader"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to convince",
+  "exampleEn": "She managed to convince her boss.",
+  "usageEn": "Irregular verb; the past participle is “convaincu”."
+ },
+ {
+  "term": "embaucher",
+  "meaning": "işe almak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Le restaurant va embaucher deux serveurs.",
+  "exampleTr": "Restoran iki garson işe alacak.",
+  "ipa": "/ɑ̃boʃe/",
+  "usage": "Düzenli fiildir; isim hâli \"l'embauche\" (işe alım) şeklindedir.",
+  "synonyms": [
+   "recruter",
+   "engager"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to hire",
+  "exampleEn": "The restaurant is going to hire two waiters.",
+  "usageEn": "Regular verb; the noun is “l'embauche” (hiring)."
+ },
+ {
+  "term": "licencier",
+  "meaning": "işten çıkarmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "L'usine va licencier cent employés.",
+  "exampleTr": "Fabrika yüz çalışanı işten çıkaracak.",
+  "ipa": "/lisɑ̃sje/",
+  "usage": "Düzenli fiildir; \"être licencié\" işten çıkarılmak demektir.",
+  "synonyms": [
+   "renvoyer",
+   "virer"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to dismiss, to lay off",
+  "exampleEn": "The factory is going to lay off a hundred employees.",
+  "usageEn": "Regular verb; “être licencié” means to be laid off."
+ },
+ {
+  "term": "rembourser",
+  "meaning": "geri ödemek, parasını iade etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Le magasin m'a remboursé sans problème.",
+  "exampleTr": "Mağaza paramı sorunsuz iade etti.",
+  "ipa": "/ʁɑ̃buʁse/",
+  "usage": "Düzenli fiildir; borç ödemek ve para iadesi için kullanılır.",
+  "synonyms": [
+   "rendre"
+  ],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to refund, to pay back",
+  "exampleEn": "The shop refunded me without any problem.",
+  "usageEn": "Regular verb; used for repaying debts and for refunds."
+ },
+ {
+  "term": "prévoir",
+  "meaning": "öngörmek, planlamak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "La météo prévoit de la pluie pour demain.",
+  "exampleTr": "Hava durumu yarın için yağmur öngörüyor.",
+  "ipa": "/pʁevwaʁ/",
+  "usage": "Düzensiz fiildir; \"voir\" gibi çekimlenir ama gelecek zamanı \"je prévoirai\" şeklindedir.",
+  "synonyms": [
+   "anticiper",
+   "planifier"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "to forecast, to plan",
+  "exampleEn": "The weather forecast predicts rain for tomorrow.",
+  "usageEn": "Irregular verb; conjugated like “voir” but its future is “je prévoirai”."
+ },
+ {
+  "term": "se rendre compte",
+  "meaning": "farkına varmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Il est difficile de se rendre compte du danger.",
+  "exampleTr": "Tehlikenin farkına varmak zordur.",
+  "ipa": "/sə ʁɑ̃dʁ kɔ̃t/",
+  "usage": "Dönüşlü fiil kalıbıdır; \"se rendre compte de quelque chose\" şeklinde kullanılır.",
+  "synonyms": [
+   "s'apercevoir",
+   "réaliser"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to realise",
+  "exampleEn": "It is hard to realise the danger.",
+  "usageEn": "Reflexive phrase; used as “se rendre compte de quelque chose”."
+ },
+ {
+  "term": "supporter",
+  "meaning": "katlanmak, dayanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Je ne peux plus supporter ce bruit.",
+  "exampleTr": "Bu gürültüye artık katlanamıyorum.",
+  "ipa": "/sypɔʁte/",
+  "usage": "Yanıltıcı bir fiildir: \"desteklemek\" değil \"katlanmak\" demektir; desteklemek için \"soutenir\" kullanılır.",
+  "synonyms": [
+   "tolérer",
+   "endurer"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to bear, to stand",
+  "exampleEn": "I can't stand this noise any more.",
+  "usageEn": "False friend: it means to tolerate, not to support; use “soutenir” for support."
+ },
+ {
+  "term": "gaspiller",
+  "meaning": "israf etmek, boşa harcamak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Il ne faut pas gaspiller l'eau.",
+  "exampleTr": "Suyu israf etmemek gerekir.",
+  "ipa": "/ɡaspije/",
+  "usage": "Düzenli fiildir; isim hâli \"le gaspillage\" (israf) şeklindedir.",
+  "synonyms": [
+   "gâcher"
+  ],
+  "topics": [
+   "doga",
+   "ev"
+  ],
+  "meaningEn": "to waste",
+  "exampleEn": "We must not waste water.",
+  "usageEn": "Regular verb; the noun is “le gaspillage” (waste)."
+ },
+ {
+  "term": "recycler",
+  "meaning": "geri dönüştürmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Nous recyclons le verre et le papier.",
+  "exampleTr": "Camı ve kâğıdı geri dönüştürüyoruz.",
+  "ipa": "/ʁəsikle/",
+  "usage": "Düzenli fiildir; isim hâli \"le recyclage\" şeklindedir.",
+  "synonyms": [
+   "réutiliser"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to recycle",
+  "exampleEn": "We recycle glass and paper.",
+  "usageEn": "Regular verb; the noun is “le recyclage”."
+ },
+ {
+  "term": "s'habituer",
+  "meaning": "alışmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Je commence à m'habituer à la vie à Paris.",
+  "exampleTr": "Paris'teki hayata alışmaya başlıyorum.",
+  "ipa": "/sabitɥe/",
+  "usage": "Dönüşlü fiildir; \"s'habituer à\" kalıbıyla kullanılır.",
+  "synonyms": [
+   "s'adapter"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to get used to",
+  "exampleEn": "I'm starting to get used to life in Paris.",
+  "usageEn": "Reflexive verb; used with “s'habituer à”."
+ },
+ {
+  "term": "atteindre",
+  "meaning": "ulaşmak, erişmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Nous avons enfin pu atteindre le sommet.",
+  "exampleTr": "Sonunda zirveye ulaşabildik.",
+  "ipa": "/atɛ̃dʁ/",
+  "usage": "Düzensiz fiildir; geçmiş zaman ortacı \"atteint\" olup \"atteindre un objectif\" sık geçer.",
+  "synonyms": [
+   "parvenir à",
+   "arriver à"
+  ],
+  "topics": [
+   "is",
+   "spor"
+  ],
+  "meaningEn": "to reach, to achieve",
+  "exampleEn": "We were finally able to reach the summit.",
+  "usageEn": "Irregular verb; past participle “atteint”, often in “atteindre un objectif”."
+ },
+ {
+  "term": "emprunter",
+  "meaning": "ödünç almak; (yol) kullanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "J'ai emprunté ce livre à la bibliothèque.",
+  "exampleTr": "Bu kitabı kütüphaneden ödünç aldım.",
+  "ipa": "/ɑ̃pʁœ̃te/",
+  "usage": "\"emprunter à\" birinden ödünç almak, karşıtı \"prêter\" ise ödünç vermektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to borrow",
+  "exampleEn": "I borrowed this book from the library.",
+  "usageEn": "“emprunter à” means to borrow from; the opposite is “prêter” (to lend)."
+ },
+ {
+  "term": "annuler",
+  "meaning": "iptal etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Le vol a été annulé à cause de la neige.",
+  "exampleTr": "Uçuş kar yüzünden iptal edildi.",
+  "ipa": "/anyle/",
+  "usage": "Düzenli fiildir; isim hâli \"l'annulation\" şeklindedir.",
+  "synonyms": [
+   "supprimer"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to cancel",
+  "exampleEn": "The flight was cancelled because of the snow.",
+  "usageEn": "Regular verb; the noun is “l'annulation”."
+ },
+ {
+  "term": "épuisé",
+  "meaning": "bitkin, tükenmiş; (ürün) tükenmiş",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Après le déménagement, j'étais épuisé.",
+  "exampleTr": "Taşınmadan sonra bitkin düşmüştüm.",
+  "ipa": "/epɥize/",
+  "usage": "Dişili \"épuisée\" olur; bir ürün için \"stokta kalmamış\" anlamı da taşır.",
+  "synonyms": [
+   "crevé",
+   "exténué"
+  ],
+  "topics": [
+   "duygular",
+   "saglik"
+  ],
+  "meaningEn": "exhausted; sold out",
+  "exampleEn": "After the move, I was exhausted.",
+  "usageEn": "Feminine “épuisée”; for a product it also means sold out."
+ },
+ {
+  "term": "déçu",
+  "meaning": "hayal kırıklığına uğramış",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Je suis déçu par la fin du film.",
+  "exampleTr": "Filmin sonu beni hayal kırıklığına uğrattı.",
+  "ipa": "/desy/",
+  "usage": "\"décevoir\" fiilinin ortacıdır; dişili \"déçue\" şeklindedir.",
+  "synonyms": [
+   "désappointé"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "disappointed",
+  "exampleEn": "I am disappointed by the end of the film.",
+  "usageEn": "Past participle of “décevoir”; feminine “déçue”."
+ },
+ {
+  "term": "fier",
+  "meaning": "gururlu",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Je suis fier de toi.",
+  "exampleTr": "Seninle gurur duyuyorum.",
+  "ipa": "/fjɛʁ/",
+  "usage": "Sondaki \"r\" okunur; dişili \"fière\" olup \"être fier de\" kalıbıyla kullanılır.",
+  "synonyms": [
+   "orgueilleux"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "proud",
+  "exampleEn": "I am proud of you.",
+  "usageEn": "The final “r” is pronounced; feminine “fière”, used with “être fier de”."
+ },
+ {
+  "term": "honnête",
+  "meaning": "dürüst",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Pour être honnête, je n'ai pas aimé ce livre.",
+  "exampleTr": "Dürüst olmak gerekirse bu kitabı beğenmedim.",
+  "ipa": "/ɔnɛt/",
+  "usage": "Baştaki \"h\" okunmaz; eril ve dişil biçimi aynıdır.",
+  "synonyms": [
+   "franc",
+   "sincère"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "honest",
+  "exampleEn": "To be honest, I didn't like this book.",
+  "usageEn": "The initial “h” is silent; same form for masculine and feminine."
+ },
+ {
+  "term": "efficace",
+  "meaning": "etkili, verimli",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Ce médicament est très efficace contre la toux.",
+  "exampleTr": "Bu ilaç öksürüğe karşı çok etkili.",
+  "ipa": "/efikas/",
+  "usage": "Eril ve dişil biçimi aynıdır; isim hâli \"l'efficacité\" şeklindedir.",
+  "synonyms": [
+   "performant",
+   "utile"
+  ],
+  "topics": [
+   "is",
+   "saglik"
+  ],
+  "meaningEn": "effective, efficient",
+  "exampleEn": "This medicine is very effective against coughs.",
+  "usageEn": "Same form for both genders; the noun is “l'efficacité”."
+ },
+ {
+  "term": "bruyant",
+  "meaning": "gürültülü",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Notre rue est très bruyante le soir.",
+  "exampleTr": "Sokağımız akşamları çok gürültülü.",
+  "ipa": "/bʁɥijɑ̃/",
+  "usage": "Dişili \"bruyante\" olur; \"le bruit\" (gürültü) isminden gelir.",
+  "synonyms": [
+   "tapageur"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "noisy",
+  "exampleEn": "Our street is very noisy in the evening.",
+  "usageEn": "Feminine “bruyante”; derived from “le bruit” (noise)."
+ },
+ {
+  "term": "fiable",
+  "meaning": "güvenilir",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Cette voiture est fiable et économique.",
+  "exampleTr": "Bu araba güvenilir ve ekonomik.",
+  "ipa": "/fjabl/",
+  "usage": "Eşyalar, kaynaklar ve kişiler için kullanılır; eril ve dişil biçimi aynıdır.",
+  "synonyms": [
+   "sûr",
+   "solide"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "reliable",
+  "exampleEn": "This car is reliable and economical.",
+  "usageEn": "Used for things, sources and people; same form for both genders."
+ },
+ {
+  "term": "durable",
+  "meaning": "kalıcı, dayanıklı, sürdürülebilir",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Le développement durable protège les ressources naturelles.",
+  "exampleTr": "Sürdürülebilir kalkınma doğal kaynakları korur.",
+  "ipa": "/dyʁabl/",
+  "usage": "Çevre konularında \"le développement durable\" kalıbıyla çok geçer.",
+  "synonyms": [
+   "solide",
+   "permanent"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "lasting, durable, sustainable",
+  "exampleEn": "Sustainable development protects natural resources.",
+  "usageEn": "Very common in “le développement durable” (sustainable development)."
+ },
+ {
+  "term": "étonnant",
+  "meaning": "şaşırtıcı",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "C'est étonnant qu'il ne soit pas venu.",
+  "exampleTr": "Gelmemiş olması şaşırtıcı.",
+  "ipa": "/etɔnɑ̃/",
+  "usage": "Dişili \"étonnante\" olur; \"il est étonnant que\" yapısından sonra subjonctif gelir.",
+  "synonyms": [
+   "surprenant"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "surprising, astonishing",
+  "exampleEn": "It's surprising that he didn't come.",
+  "usageEn": "Feminine “étonnante”; “il est étonnant que” takes the subjunctive."
+ },
+ {
+  "term": "disponible",
+  "meaning": "müsait, mevcut, uygun",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Le médecin n'est pas disponible avant lundi.",
+  "exampleTr": "Doktor pazartesiden önce müsait değil.",
+  "ipa": "/dispɔnibl/",
+  "usage": "Hem kişiler (müsait) hem ürünler (stokta) için kullanılır.",
+  "synonyms": [
+   "libre"
+  ],
+  "topics": [
+   "is",
+   "alisveris"
+  ],
+  "meaningEn": "available",
+  "exampleEn": "The doctor isn't available before Monday.",
+  "usageEn": "Used for people (free) and products (in stock)."
+ },
+ {
+  "term": "jaloux",
+  "meaning": "kıskanç",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Son frère est jaloux de sa réussite.",
+  "exampleTr": "Kardeşi onun başarısını kıskanıyor.",
+  "ipa": "/ʒalu/",
+  "usage": "Dişili \"jalouse\" olur; \"être jaloux de\" birini kıskanmak demektir.",
+  "synonyms": [
+   "envieux"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "jealous",
+  "exampleEn": "His brother is jealous of his success.",
+  "usageEn": "Feminine “jalouse”; “être jaloux de” means to be jealous of."
+ },
+ {
+  "term": "sensible",
+  "meaning": "hassas, duyarlı",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "C'est un enfant très sensible.",
+  "exampleTr": "Çok hassas bir çocuk.",
+  "ipa": "/sɑ̃sibl/",
+  "usage": "Yanıltıcı kelimedir: \"mantıklı\" değil \"hassas\" demektir; mantıklı için \"raisonnable\" kullanılır.",
+  "synonyms": [
+   "émotif",
+   "délicat"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "sensitive",
+  "exampleEn": "He is a very sensitive child.",
+  "usageEn": "False friend: it means sensitive, not sensible; use “raisonnable” for sensible."
+ },
+ {
+  "term": "têtu",
+  "meaning": "inatçı",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Mon grand-père est têtu comme une mule.",
+  "exampleTr": "Dedem katır gibi inatçıdır.",
+  "ipa": "/tety/",
+  "usage": "Dişili \"têtue\" olur; \"la tête\" (baş) kelimesinden türemiştir.",
+  "synonyms": [
+   "obstiné",
+   "entêté"
+  ],
+  "topics": [
+   "aile",
+   "duygular"
+  ],
+  "meaningEn": "stubborn",
+  "exampleEn": "My grandfather is as stubborn as a mule.",
+  "usageEn": "Feminine “têtue”; derived from “la tête” (head)."
+ },
+ {
+  "term": "cependant",
+  "meaning": "ancak, bununla birlikte",
+  "pos": "zarf",
+  "level": "B1",
+  "example": "Le projet est intéressant, cependant il coûte trop cher.",
+  "exampleTr": "Proje ilginç, ancak çok pahalı.",
+  "ipa": "/səpɑ̃dɑ̃/",
+  "usage": "\"mais\" kelimesinin daha resmî karşılığıdır, yazı dilinde sık kullanılır.",
+  "synonyms": [
+   "pourtant",
+   "toutefois"
+  ],
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "however",
+  "exampleEn": "The project is interesting; however, it costs too much.",
+  "usageEn": "A more formal equivalent of “mais”, common in writing."
+ },
+ {
+  "term": "d'ailleurs",
+  "meaning": "zaten, üstelik",
+  "pos": "zarf",
+  "level": "B1",
+  "example": "Je n'ai pas faim, d'ailleurs j'ai déjà mangé.",
+  "exampleTr": "Aç değilim, zaten yemek yedim.",
+  "ipa": "/dajœʁ/",
+  "usage": "Bir fikri destekleyen ek bilgi eklemek için kullanılır.",
+  "synonyms": [
+   "du reste",
+   "en plus"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "besides, moreover",
+  "exampleEn": "I'm not hungry; besides, I've already eaten.",
+  "usageEn": "Adds a supporting piece of information."
+ },
+ {
+  "term": "pourtant",
+  "meaning": "yine de, oysa",
+  "pos": "zarf",
+  "level": "B1",
+  "example": "Il a échoué, pourtant il avait beaucoup travaillé.",
+  "exampleTr": "Başarısız oldu, oysa çok çalışmıştı.",
+  "ipa": "/puʁtɑ̃/",
+  "usage": "Beklenene ters düşen bir durumu vurgular.",
+  "synonyms": [
+   "cependant",
+   "néanmoins"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "yet, even so",
+  "exampleEn": "He failed, yet he had worked hard.",
+  "usageEn": "Highlights something contrary to expectation."
+ },
+ {
+  "term": "avoir du mal à",
+  "meaning": "zorlanmak, güçlük çekmek",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "J'ai du mal à dormir quand il fait chaud.",
+  "exampleTr": "Hava sıcak olunca uyumakta zorlanıyorum.",
+  "ipa": "/avwaʁ dy mal a/",
+  "usage": "Ardından mastar gelir: \"avoir du mal à comprendre\" anlamakta zorlanmak.",
+  "synonyms": [
+   "avoir de la peine à"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to have trouble doing, to struggle to",
+  "exampleEn": "I have trouble sleeping when it's hot.",
+  "usageEn": "Followed by an infinitive: “avoir du mal à comprendre” (to struggle to understand)."
+ },
+ {
+  "term": "en avoir marre",
+  "meaning": "bıkmak, gına gelmek",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "J'en ai marre de ce bruit tous les soirs.",
+  "exampleTr": "Her akşam bu gürültüden bıktım.",
+  "ipa": "/ɑ̃n‿avwaʁ maʁ/",
+  "usage": "Gündelik konuşma diline aittir; \"en avoir marre de\" kalıbıyla kullanılır.",
+  "synonyms": [
+   "en avoir assez"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to be fed up",
+  "exampleEn": "I'm fed up with this noise every evening.",
+  "usageEn": "Informal; used as “en avoir marre de”."
+ }
+]

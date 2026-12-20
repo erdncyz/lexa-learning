@@ -1,30 +1,30 @@
 import Foundation
 
-/// Kelime veri seti. Asıl kaynak Firebase Hosting'deki `words/v1.json` (bkz. `WordSync`);
-/// en son indirilen kopya cihazda tutulur. Hiç indirilmediyse uygulamadaki yedek
-/// (`Resources/words.json`) kullanılır. Böylece Bugün, Pratik ve Widget internetsiz de çalışır.
+/// Kelime veri seti. Asıl kaynak Firebase Hosting'deki dil başına dosyalar (`words/v2/<dil>.json`,
+/// yolu katalogda; bkz. `WordSync`); en son indirilen kopyalar cihazda tutulur. Hiç indirilmediyse
+/// uygulamadaki yedek (`Resources/words.json`) kullanılır. Böylece Bugün, Pratik ve Widget internetsiz de çalışır.
 final class WordRepository: Sendable {
     let all: [Word]
     private let byId: [String: Word]
+    /// Kelimesi bulunan diller.
+    let languages: Set<LearningLanguage>
     /// `all` içindeki anlamların dili.
     let explanation: ExplanationLanguage
 
-    /// Cihazdaki son kopya → yoksa uygulamadaki yedek.
+    /// Cihazdaki son kopyalar → yoksa uygulamadaki yedek.
     convenience init(bundle: Bundle = .main) {
-        self.init(words: WordSync.cachedWords() ?? Self.bundled(bundle))
+        self.init(words: WordSync.localWords(bundle: bundle))
     }
 
     init(words: [Word], explanation: ExplanationLanguage = .tr) {
         self.explanation = explanation
         all = words
         byId = Dictionary(words.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        languages = Set(words.map(\.lang))
     }
 
-    private static func bundled(_ bundle: Bundle) -> [Word] {
-        guard let url = bundle.url(forResource: "words", withExtension: "json"),
-              let data = try? Data(contentsOf: url) else { return [] }
-        return (try? JSONDecoder().decode([Word].self, from: data)) ?? []
-    }
+    /// Bu dilde gösterilebilecek kelime var mı (yeni eklenen dil henüz indirilmemiş olabilir).
+    func hasWords(for lang: LearningLanguage) -> Bool { languages.contains(lang) }
 
     /// Aynı kelimeler, anlam ve açıklamaları seçilen dilde (yalnızca Türkçe kaynaktan çağrılır).
     func explained(in language: ExplanationLanguage) -> WordRepository {
@@ -142,43 +142,125 @@ private extension WordRepository {
 }
 
 /// Kelime setini Firebase Hosting'den indirir ve cihaza kaydeder.
-/// ETag ile yalnızca dosya değiştiyse indirilir (değişmediyse sunucu 304 döner).
+/// Her dil ayrı dosyadır; ETag ile yalnızca dosya değiştiyse indirilir (değişmediyse sunucu 304 döner).
+/// `words/v1.json` (tüm diller tek dosya) yalnızca eski sürümler için yayında kalır.
 enum WordSync {
-    /// Şema değişirse yeni sürüm (v2…) yayınlanır; eski uygulamalar v1'i okumaya devam eder.
-    static let url = URL(string: "https://lexa-learning.web.app/words/v1.json")!
-
-    private static let etagKey = "lexa.words.etag"
-
-    private static var cacheURL: URL {
-        let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
-        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-        return dir.appendingPathComponent("lexa-words-v1.json")
+    static var host: URL {
+        #if DEBUG
+        // QA: `-lexaWordsHost http://localhost:8000/` kelime dosyalarını oradan indirir.
+        if let text = UserDefaults.standard.string(forKey: "lexaWordsHost"), let custom = URL(string: text) { return custom }
+        #endif
+        return URL(string: "https://lexa-learning.web.app/")!
     }
 
-    static func cachedWords() -> [Word]? {
-        guard let data = try? Data(contentsOf: cacheURL),
-              let words = try? JSONDecoder().decode([Word].self, from: data),
-              !words.isEmpty else { return nil }
+    private static let legacyEtagKey = "lexa.words.etag"
+    private static func etagKey(_ lang: LearningLanguage) -> String { "lexa.words.v2.etag.\(lang.rawValue)" }
+
+    private static var supportDir: URL {
+        let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir
+    }
+
+    /// Önceki sürümlerin indirdiği tek dosyalık set (yedekten yeni olabilir).
+    private static var legacyCacheURL: URL { supportDir.appendingPathComponent("lexa-words-v1.json") }
+
+    private static var cacheDir: URL {
+        let dir = supportDir.appendingPathComponent("lexa-words-v2", isDirectory: true)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir
+    }
+
+    private static func cacheURL(_ lang: LearningLanguage) -> URL {
+        // Kod dosya adına güvenli hâle getirilir (katalogdan gelir).
+        let safe = lang.rawValue.filter { $0.isLetter || $0.isNumber || $0 == "-" || $0 == "_" }
+        return cacheDir.appendingPathComponent("\(safe.isEmpty ? "x" : safe).json")
+    }
+
+    static func decode(_ data: Data) -> [Word] {
+        (try? JSONDecoder().decode(Lossy<Word>.self, from: data).items) ?? []
+    }
+
+    private static func bundled(_ bundle: Bundle) -> [Word] {
+        guard let url = bundle.url(forResource: "words", withExtension: "json"),
+              let data = try? Data(contentsOf: url) else { return [] }
+        return decode(data)
+    }
+
+    /// İndirilmiş dil dosyaları (dil koduna göre).
+    private static func cachedLanguages() -> [LearningLanguage: [Word]] {
+        let files = (try? FileManager.default.contentsOfDirectory(at: cacheDir, includingPropertiesForKeys: nil)) ?? []
+        var result: [LearningLanguage: [Word]] = [:]
+        for file in files where file.pathExtension == "json" {
+            guard let lang = LearningLanguage(rawValue: file.deletingPathExtension().lastPathComponent),
+                  let data = try? Data(contentsOf: file) else { continue }
+            let words = decode(data).filter { $0.lang == lang }
+            if !words.isEmpty { result[lang] = words }
+        }
+        return result
+    }
+
+    /// Cihazdaki en güncel set: yedek (ya da eski tek dosya) + indirilen dil dosyaları.
+    static func localWords(bundle: Bundle = .main) -> [Word] {
+        let legacy = (try? Data(contentsOf: legacyCacheURL)).map(decode) ?? []
+        var words = legacy.isEmpty ? bundled(bundle) : legacy
+        let downloaded = cachedLanguages()
+        if !downloaded.isEmpty {
+            words.removeAll { downloaded[$0.lang] != nil }
+            for lang in downloaded.keys.sorted(by: { $0.rawValue < $1.rawValue }) {
+                words += downloaded[lang] ?? []
+            }
+        }
         return words
     }
 
-    /// Yeni bir set indirildiyse onu döner; değişiklik yoksa ya da hata olursa nil.
-    static func refresh() async -> [Word]? {
+    /// Daha önce indirilmiş diller (açılışta onlar da tazelenir).
+    static func downloadedLanguages() -> [LearningLanguage] {
+        cachedLanguages().keys.sorted { $0.rawValue < $1.rawValue }
+    }
+
+    /// Verilen dillerin dosyalarını tazeler. En az biri değiştiyse cihazdaki güncel seti döner;
+    /// değişiklik yoksa ya da hata olursa nil.
+    static func refresh(_ languages: [LearningLanguage]) async -> [Word]? {
         #if DEBUG
         // QA: cihazdaki kelime dosyasını (ör. deneme verisi) indirilen setle ezme.
         if UserDefaults.standard.bool(forKey: "lexaOfflineWords") { return nil }
         #endif
-        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 15)
-        if cachedWords() != nil, let etag = UserDefaults.standard.string(forKey: etagKey) {
+        var changed = false
+        var seen = Set<LearningLanguage>()
+        for lang in languages where seen.insert(lang).inserted {
+            if await download(lang) == .updated { changed = true }
+        }
+        return changed ? localWords() : nil
+    }
+
+    enum Outcome { case updated, unchanged, failed }
+
+    /// Tek dilin dosyasını indirir. Katalogda dosya yolu yoksa `.unchanged`.
+    @discardableResult
+    static func download(_ lang: LearningLanguage) async -> Outcome {
+        guard let path = lang.wordsPath?.trimmingCharacters(in: CharacterSet(charactersIn: "/ ")), !path.isEmpty,
+              let url = URL(string: path, relativeTo: host)?.absoluteURL,
+              url.host == host.host else { return .unchanged }
+        let file = cacheURL(lang)
+        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30)
+        if FileManager.default.fileExists(atPath: file.path), let etag = UserDefaults.standard.string(forKey: etagKey(lang)) {
             request.setValue(etag, forHTTPHeaderField: "If-None-Match")
         }
         guard let (data, response) = try? await URLSession.shared.data(for: request),
-              let http = response as? HTTPURLResponse, http.statusCode == 200,
-              let words = try? JSONDecoder().decode([Word].self, from: data),
-              !words.isEmpty else { return nil }
-        try? data.write(to: cacheURL, options: .atomic)
-        UserDefaults.standard.set(http.value(forHTTPHeaderField: "ETag"), forKey: etagKey)
-        return words
+              let http = response as? HTTPURLResponse else { return .failed }
+        if http.statusCode == 304 { return .unchanged }
+        guard http.statusCode == 200 else { return .failed }
+        // Yalnızca bu dilin kelimeleri alınır; boş ya da okunamayan dosya cihazdakini ezmez.
+        let words = decode(data).filter { $0.lang == lang }
+        guard !words.isEmpty, let clean = try? JSONEncoder().encode(words) else { return .failed }
+        do {
+            try clean.write(to: file, options: .atomic)
+        } catch {
+            return .failed
+        }
+        UserDefaults.standard.set(http.value(forHTTPHeaderField: "ETag"), forKey: etagKey(lang))
+        return .updated
     }
 }
 

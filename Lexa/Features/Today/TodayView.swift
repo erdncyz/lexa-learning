@@ -18,7 +18,24 @@ struct TodayView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: LexaSpacing.l) {
                 header
-                if let word = viewModel.word {
+                if viewModel.needsWords {
+                    if viewModel.isDownloadingWords {
+                        EmptyStateCard(
+                            title: L10n.text("%@ kelimeleri hazırlanıyor…", viewModel.languageName),
+                            message: L10n.text("Kelimeler bir kez indirilir, sonra internetsiz de çalışır.")
+                        )
+                        .overlay(alignment: .topTrailing) {
+                            ProgressView().tint(LexaColor.accent).padding(LexaSpacing.l)
+                        }
+                    } else {
+                        EmptyStateCard(
+                            title: L10n.text("%@ kelimeleri indirilemedi", viewModel.languageName),
+                            message: L10n.text("İnternet bağlantını kontrol edip tekrar dene."),
+                            actionTitle: L10n.text("Tekrar dene"),
+                            action: viewModel.retryWords
+                        )
+                    }
+                } else if let word = viewModel.word {
                     TipView(LexaTip.swipeWord, arrowEdge: .bottom)
                     WordCard(word: word, isSaved: viewModel.isSaved, status: viewModel.status,
                              onSave: viewModel.toggleSave, onSpeak: viewModel.speak,

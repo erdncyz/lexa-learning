@@ -185,10 +185,18 @@ struct HelpView: View {
         FAQ(id: "how", question: L10n.text("LEXA nasıl çalışır?"), answer: L10n.text("Her gün bir kelimeyle karşılaşırsın. Keşfet’te kelime kaydedip kendi desteni oluşturabilir, Pratik’te günlük test ve alıştırmalarla tekrar edebilirsin. Widget, seçtiğin kelimeyi kilit veya ana ekranda da gösterir.")),
         FAQ(id: "widget", question: L10n.text("Widget’ı nasıl ekleyebilirim?"), answer: L10n.text("Widget’lar sekmesinde Nasıl Eklenir? adımlarını izle. Kilit ekranı ve ana ekran için ayrı adımlar vardır. iOS yenilemeyi pil ve sistem yüküne göre erteleyebilir; seçtiğin süre bir hedeftir, kelime her zaman tam o dakikada değişmeyebilir.")),
         FAQ(id: "refresh", question: L10n.text("Kelimeler ne sıklıkla değişir?"), answer: L10n.text("Sıklığı Widget Ayarları’ndan seçersin: 30 dakika, 1 saat, 3 saat veya 1 gün. iOS bu yenilemeyi sınırlayabildiği için kelime, seçtiğin aralıktan biraz geç de değişebilir.")),
-        FAQ(id: "lang", question: L10n.text("Öğrenme dilimi değiştirebilir miyim?"), answer: L10n.text("Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin. İngilizce, Almanca ve İspanyolca, Widget’lar ekranıyla aynı kaydı kullanır. Almanca veya İspanyolcaya geçince sınav amacı taşınmaz.")),
+        FAQ(id: "lang", question: L10n.text("Öğrenme dilimi değiştirebilir miyim?"), answer: L10n.text("Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin (%@). Widget’lar ekranı da aynı seçimi kullanır. Sınav hedefi olmayan bir dile geçince sınav amacı taşınmaz.", Self.languageList)),
         FAQ(id: "saved", question: L10n.text("Kaydettiğim kelimeleri nerede bulabilirim?"), answer: L10n.text("Kaydettiğin kelimeler Keşfet’teki Kelimelerim bölümündedir. Kendi oluşturduğun desteler Destelerim altında durur.")),
         FAQ(id: "notify", question: L10n.text("Günün kelimesi bildirimlerini nasıl açabilirim?"), answer: L10n.text("Profil’den Bildirimler’e girip Bildirimler anahtarını aç. Saati Bildirim Saati kartından seçersin. Telefonun bildirim izni kapalıysa anahtar açık görünmez."))
     ]
+
+    /// Katalogdaki sunulan diller, arayüz dilinde liste olarak ("İngilizce, Almanca ve İspanyolca").
+    private static var languageList: String {
+        let formatter = ListFormatter()
+        formatter.locale = AppLanguage.current.locale
+        let names = LearningLanguage.selectable().map(\.name)
+        return formatter.string(from: names) ?? names.joined(separator: ", ")
+    }
 
     @State private var open: Set<String> = []
 

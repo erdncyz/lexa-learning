@@ -309,6 +309,12 @@ final class PracticeViewModel {
     }
     var canPlayGame: Bool { drillPool.count >= 6 }
 
+    /// Öğrenilen dilde sunulan oyunlar (katalogda gizlenenler hariç).
+    var games: [GameKind] {
+        _ = app.catalogRevision
+        return app.data.effectiveLang.games
+    }
+
     /// Son oyunlarda sorulan kelimeler; yeni oyunda (havuz yettiği sürece) tekrar gelmez.
     /// Uygulama kapanıp açılınca da hatırlanır (aynı kelimeler tekrar başa gelmesin).
     @ObservationIgnored private var recentGameWords: [String] = UserDefaults.standard.stringArray(forKey: PracticeViewModel.recentGameWordsKey) ?? [] {

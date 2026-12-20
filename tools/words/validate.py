@@ -5,7 +5,7 @@ Kullanım:
     python3 tools/words/validate.py tools/words/batches/en-ACAD-01.json --lang en   # seviye kelimede
 
 Kontroller: zorunlu alanlar dolu, tür/seviye geçerli, okunuş /…/ biçiminde,
-parti içinde ve yayındaki sette (hosting/words/v1.json) tekrar yok.
+parti içinde ve yayındaki sette (hosting/words/v2/<dil>.json) tekrar yok; dil ve seviye katalogda var.
 Örnek cümlede kelimenin geçmemesi yalnızca uyarıdır (çekimli hâller olabilir).
 
 İngilizce açıklamalar (meaningEn / usageEn / exampleEn):
@@ -14,13 +14,18 @@ parti içinde ve yayındaki sette (hosting/words/v1.json) tekrar yok.
     python3 tools/words/validate.py --coverage
         yayındaki setin kendisini denetler ve dil başına doluluk raporu verir.
 Türkçe karakter ya da Türkçe sözcük içeren İngilizce değerler uyarı olarak raporlanır.
+
+Dil/seviye kataloğu (hosting/catalog/v1.json) ve kelime dosyaları:
+    python3 tools/words/validate.py --catalog
 """
 import argparse, json, pathlib, re, sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-LIVE = ROOT / "hosting/words/v1.json"
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import wordset  # noqa: E402
+
+ROOT = wordset.ROOT
 POS = {"isim", "fiil", "sıfat", "zarf", "edat", "bağlaç", "zamir", "ünlem", "ifade"}
-LEVELS = {"A1", "A2", "B1", "B2", "C1", "C2"}
+LEVELS = set(wordset.level_codes())
 REQUIRED = ["term", "meaning", "pos", "ipa", "example", "exampleTr", "usage"]
 EXAMS = {"IELTS", "TOEFL", "YDS", "GRE", "SAT"}
 EN_FIELDS = ["meaningEn", "exampleEn", "usageEn"]
@@ -74,7 +79,7 @@ def finish(header, errors, warnings):
 
 def check_explanations(path):
     """kimlik -> {meaningEn, usageEn, exampleEn} dosyasını yayındaki setle karşılaştırır."""
-    live = {w["id"]: w for w in json.loads(LIVE.read_text(encoding="utf-8"))}
+    live = {w["id"]: w for w in wordset.load_all()}
     data = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     errors, warnings = [], []
     if not isinstance(data, dict):
@@ -92,7 +97,7 @@ def check_explanations(path):
 def check_coverage():
     """Yayındaki setteki İngilizce açıklamaları denetler, dil başına doluluk raporu verir."""
     errors, warnings, stats = [], [], {}
-    for w in json.loads(LIVE.read_text(encoding="utf-8")):
+    for w in wordset.load_all():
         s = stats.setdefault(w["lang"], {"toplam": 0, "dolu": 0})
         s["toplam"] += 1
         if any(f in w for f in EN_FIELDS):
@@ -109,18 +114,27 @@ def main():
     ap.add_argument("--lang")
     ap.add_argument("--explanations", metavar="DOSYA", help="kimlik -> İngilizce alanlar dosyasını denetle")
     ap.add_argument("--coverage", action="store_true", help="yayındaki setin İngilizce açıklamalarını denetle")
+    ap.add_argument("--catalog", action="store_true", help="dil/seviye kataloğunu ve kelime dosyalarını denetle")
     ap.add_argument("--level", choices=sorted(LEVELS), help="Partideki tüm kelimelerin seviyesi; yoksa her kelimede 'level' olmalı")
     a = ap.parse_args()
     if a.explanations:
         return check_explanations(a.explanations)
     if a.coverage:
         return check_coverage()
+    if a.catalog:
+        errors, warnings = wordset.check_catalog()
+        app_copy = wordset.read_json(wordset.BUNDLED_CATALOG) if wordset.BUNDLED_CATALOG.exists() else None
+        if app_copy is not None and app_copy != wordset.catalog():
+            warnings.append("uygulamadaki yedek (Lexa/Resources/catalog.json) yayındakinden farklı; sonraki sürümde kopyala")
+        finish(f"Katalog · {len(wordset.language_codes())} dil · {len(LEVELS)} seviye", errors, warnings)
+    if a.lang and a.lang not in wordset.language_codes():
+        sys.exit(f"'{a.lang}' katalogda yok. Önce hosting/catalog/v1.json'a dili ekle.")
     if not a.batch or not a.lang:
         ap.error("parti dosyası ve --lang gerekli")
 
     batch = json.loads(pathlib.Path(a.batch).read_text(encoding="utf-8"))
     live = set()
-    for entry in json.loads(LIVE.read_text(encoding="utf-8")):
+    for entry in wordset.load_all():
         live.update((entry["id"], f"{entry['lang']}:{entry['term'].lower()}"))
     errors, warnings, seen = [], [], set()
 

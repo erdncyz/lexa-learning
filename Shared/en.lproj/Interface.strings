@@ -104,7 +104,13 @@
 "E-posta adresini yaz." = "Enter your email address.";
 "E-posta veya şifre hatalı." = "Incorrect email or password.";
 "En az iki harf yazarak ara." = "Enter at least two letters to search.";
-"Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin. İngilizce, Almanca ve İspanyolca, Widget’lar ekranıyla aynı kaydı kullanır. Almanca veya İspanyolcaya geçince sınav amacı taşınmaz." = "Yes. Select English, German or Spanish under Learning Preferences in Profile. The Widgets tab uses the same setting. Switching to German or Spanish clears your exam goal.";
+"Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin (%@). Widget’lar ekranı da aynı seçimi kullanır. Sınav hedefi olmayan bir dile geçince sınav amacı taşınmaz." = "Yes. Change it under Learning Preferences in Profile (%@). The Widgets tab uses the same setting. Switching to a language without exam prep clears your exam goal.";
+"Yükleniyor" = "Loading";
+"İnternet bağlantını kontrol edip tekrar dene." = "Check your internet connection and try again.";
+"%@ kelimeleri indirilemedi. İnternet bağlantını kontrol edip dile yeniden dokun." = "Couldn’t download %@ words. Check your internet connection and tap the language again.";
+"%@ kelimeleri hazırlanıyor…" = "Getting %@ words ready…";
+"Kelimeler bir kez indirilir, sonra internetsiz de çalışır." = "Words are downloaded once, then work offline too.";
+"%@ kelimeleri indirilemedi" = "Couldn’t download %@ words";
 "Eşleşmeler tamam." = "All pairs matched.";
 "Eş anlamlılar" = "Synonyms";
 "Fiil" = "Verb";

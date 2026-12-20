@@ -46,14 +46,24 @@ final class OnboardingViewModel {
         app.words.todayPool(lang: app.data.effectiveLang, level: app.data.effectiveLevel).first ?? .preview
     }
 
+    var languages: [LearningLanguage] { app.languageOptions }
+    var levels: [Level] { app.levelOptions(for: app.data.effectiveLang) }
+    var preparingLanguage: LearningLanguage? { app.preparingLanguage }
+    var failedLanguage: LearningLanguage? { app.languageDownloadError }
+
     func selectLanguage(_ lang: LearningLanguage) {
-        app.update { data in
-            data.learnLang = lang
-            // Açıklama dili öğrenilen dille aynı olamaz; çakışan seçim bırakılır.
-            if let explain = data.explainLang, !explain.isAvailable(for: lang) { data.explainLang = nil }
-            if lang != .en, data.goal == .exam {
-                data.goal = nil
-                data.exam = nil
+        app.whenLanguageReady(lang) { [app] in
+            app.update { data in
+                data.learnLang = lang
+                // Açıklama dili öğrenilen dille aynı olamaz; çakışan seçim bırakılır.
+                if let explain = data.explainLang, !explain.isAvailable(for: lang) { data.explainLang = nil }
+                // Sınav hedefi yalnızca o sınavı sunan dillerde kalır.
+                if data.goal == .exam, !(data.exam.map(lang.exams.contains) ?? false) {
+                    data.goal = nil
+                    data.exam = nil
+                }
+                // Seçili seviye bu dilde yoksa bırakılır (seviye adımında yeniden seçilir).
+                if let level = data.level, !lang.levels.contains(level) { data.level = nil }
             }
         }
     }

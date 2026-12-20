@@ -152,9 +152,19 @@ private struct HangmanBoard: View {
         String(c).folding(options: [.diacriticInsensitive], locale: nil).lowercased()
     }
 
+    /// Dilin alfabesi (katalogdan). Kelimede alfabede olmayan bir harf varsa klavyeye eklenir,
+    /// böylece her kelime çözülebilir kalır.
     private var keys: [String] {
-        var letters = "abcdefghijklmnopqrstuvwxyz".map(String.init)
-        if lang == .de || word.term.contains("ß") { letters.append("ß") }
+        var letters: [String] = []
+        var seen = Set<String>()
+        for letter in lang.alphabet.map({ $0.folding(options: [.diacriticInsensitive], locale: nil).lowercased() })
+            where !letter.isEmpty && seen.insert(letter).inserted {
+            letters.append(letter)
+        }
+        if word.term.contains("ß"), seen.insert("ß").inserted { letters.append("ß") }
+        for letter in needed.sorted() where seen.insert(letter).inserted {
+            letters.append(letter)
+        }
         return letters
     }
 
