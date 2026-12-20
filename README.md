@@ -120,7 +120,7 @@ Yayındaki diller:
 | İngilizce | `en` | 8.180 | A1–C2 | IELTS, TOEFL, YDS | ilk sürümden beri |
 | Almanca | `de` | 8.767 | A1–C2 | — | ilk sürümden beri |
 | İspanyolca | `es` | 6.563 | A1–C2 | — | ilk sürümden beri |
-| Fransızca | `fr` | 373 (A1 80, A2 80, B1 63, B2 60, C1 50, C2 40) | A1–C2 | — | 20 Aralık 2026, yalnızca Hosting |
+| Fransızca | `fr` | 3.661 (A1 540, A2 686, B1 1.006, B2 824, C1 565, C2 40) | A1–C2 | — | 20 Aralık 2026, yalnızca Hosting; 3.288 kelime [Lexique 3](http://www.lexique.org/) sıklık listesinden (`fr-lexique-*.json`) |
 
 Adım adım (Fransızca böyle eklendi):
 
