@@ -42,12 +42,34 @@ extension AppState {
                     $0.dailyPractice[DateKey.string(Date())] = 4
                 }
                 $0.setJourneyDone(defaults.object(forKey: "lexaJourneyDone") != nil ? defaults.integer(forKey: "lexaJourneyDone") : 2)
-                $0.decks = [Deck(name: "Seyahat", wordIds: ["en:ticket", "en:luggage", "en:itinerary"])]
+                $0.decks = [Deck(name: L10n.text("Seyahat"), wordIds: ["en:ticket", "en:luggage", "en:itinerary", "en:journey", "en:passport"])]
                 if let raw = defaults.string(forKey: "lexaExplain") {
                     $0.explainLang = ExplanationLanguage(rawValue: raw)
                 }
                 if let raw = defaults.string(forKey: "lexaLang"), let lang = LearningLanguage(rawValue: raw) {
                     $0.learnLang = lang
+                }
+                if defaults.bool(forKey: "lexaRichDemo") {
+                    // Mağaza görselleri için daha dolu örnek veri (öğrenme diline göre).
+                    let german = $0.learnLang == .de
+                    func ids(_ en: [String], _ de: [String]) -> [String] { german ? de.map { "de:" + $0 } : en.map { "en:" + $0 } }
+                    $0.saved = ids(["thrive", "journey", "resilient", "negotiate", "reluctant", "tremendous",
+                                    "amazed", "leisure", "deadline", "behave", "layer", "breakfast"],
+                                   ["die reise", "die erfahrung", "zuverlässig", "verhandeln", "neugierig", "die gelegenheit",
+                                    "überraschen", "die geduld", "die frist", "entscheiden", "gelingen", "verständlich"])
+                    $0.learning = ids(["deadline", "summarize", "fuel", "thirst", "specifically", "negotiate", "layer"],
+                                      ["die frist", "zusammenfassen", "die bewerbung", "der termin", "verhandeln", "gelingen", "die geduld"])
+                    $0.known = ids(["breakfast", "ticket"], ["die fahrkarte", "der koffer"])
+                    $0.decks = [Deck(name: L10n.text("Seyahat"), wordIds: ids(["ticket", "luggage", "itinerary", "journey", "passport"],
+                                                                               ["die reise", "die fahrkarte", "der koffer", "der pass", "der flughafen"])),
+                                Deck(name: L10n.text("İş İngilizcesi"), wordIds: ids(["deadline", "negotiate", "summarize", "resilient"],
+                                                                                     ["die frist", "verhandeln", "zusammenfassen", "der termin"])),
+                                Deck(name: L10n.text("Sınav Hazırlığı"), wordIds: ids(["tremendous", "reluctant", "specifically", "thrive", "layer", "behave"],
+                                                                                      ["die gelegenheit", "neugierig", "zuverlässig", "entscheiden", "gelingen", "die geduld"]))]
+                    if german { $0.decks[1].name = L10n.text("İş Almancası") }
+                    for day in 1...6 {
+                        $0.dailyPractice[DateKey.string(Date().addingTimeInterval(-Double(day) * 86400))] = 5
+                    }
                 }
                 if let raw = defaults.string(forKey: "lexaExam"), let exam = Exam(rawValue: raw) {
                     $0.goal = .exam

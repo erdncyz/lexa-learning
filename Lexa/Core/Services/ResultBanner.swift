@@ -77,6 +77,8 @@ final class LexaAds {
 
     func allows(_ placement: AdPlacement) -> Bool {
         #if DEBUG
+        // Mağaza görselleri: `-lexaNoAds YES` tüm reklam alanlarını kapatır.
+        if UserDefaults.standard.bool(forKey: "lexaNoAds") { return false }
         // QA: `-lexaBannerTest YES` Firestore ayarı olmadan Google'ın test banner'larını açar.
         if Self.bannerTest, [.today, .explore, .quiz, .result, .game].contains(placement) { return true }
         #endif

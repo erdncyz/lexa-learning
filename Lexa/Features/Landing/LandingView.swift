@@ -10,6 +10,14 @@ struct LandingView: View {
     private let slideCount = 4
     private var isPad: Bool { sizeClass == .regular }
 
+    /// Kilit ekranı örneği. İngilizce arayüzde Almanca kelime İngilizce anlamıyla gösterilir.
+    private var sampleWord: Word {
+        if AppLanguage.current.code == "en", let word = app.words.word(id: "de:gelingen") {
+            return word.explained(in: .en)
+        }
+        return app.words.word(id: "en:thrive") ?? .preview
+    }
+
     var body: some View {
         ZStack {
             LandingBackground()
@@ -18,7 +26,7 @@ struct LandingView: View {
                 TabView(selection: $page) {
                     slide(title: L10n.text("Kilit ekranında yeni bir kelime."),
                           lead: L10n.text("Seçtiğin dilde yeni kelimeler keşfet, öğrenmeyi günlük hayatının bir parçası haline getir.")) {
-                        LockScreenSample(word: app.words.word(id: "en:thrive") ?? .preview)
+                        LockScreenSample(word: sampleWord)
                     }.tag(0)
                     slide(title: L10n.text("Kelimeler hep ana ekranında."),
                           lead: L10n.text("Widget'ını ana ekranına ekle, seçtiğin dilde yeni kelimeler gün boyu seninle olsun.")) {
@@ -404,24 +412,30 @@ private struct SampleAppIcon: View {
 }
 
 private struct DictionarySample: View {
+    /// İngilizce arayüzde (İngilizce açıklama İngilizce öğrenmede yok) Almanca örnek gösterilir.
+    private var english: Bool { AppLanguage.current.code == "en" }
+    private var term: String { english ? "entdecken" : "explore" }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack { Image(systemName: "magnifyingglass"); Text("explore") }
+            HStack { Image(systemName: "magnifyingglass"); Text(term) }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .modifier(GlassDark())
             VStack(alignment: .leading, spacing: 4) {
                 HStack {
-                    Text("explore").font(LexaFont.display(32))
+                    Text(term).font(LexaFont.display(32))
                     Spacer()
                     Label(L10n.text("Kaydet"), systemImage: "bookmark").font(LexaFont.ui(13, weight: .semibold))
                 }
-                Text("/ɪkˈsplɔːr/").font(LexaFont.ui(13)).opacity(0.7)
-                Text("keşfetmek, araştırmak").font(LexaFont.ui(16, weight: .semibold))
-                Text("\"Explore new possibilities.\"").font(LexaFont.displayItalic(15)).opacity(0.75)
+                Text(english ? "/ɛntˈdɛkn̩/" : "/ɪkˈsplɔːr/").font(LexaFont.ui(13)).opacity(0.7)
+                Text(english ? "to discover" : "keşfetmek, araştırmak").font(LexaFont.ui(16, weight: .semibold))
+                Text(english ? "\"Man kann eine neue Stadt entdecken.\"" : "\"Explore new possibilities.\"")
+                    .font(LexaFont.displayItalic(15)).opacity(0.75)
             }
             .modifier(GlassDark())
             HStack(spacing: 8) {
-                ForEach([("bloom", "çiçeklenmek"), ("thrive", "gelişmek"), ("explore", "keşfetmek")], id: \.0) { w, m in
+                ForEach(english ? [("blühen", "to bloom"), ("gelingen", "to succeed"), ("erkunden", "to explore")]
+                                : [("bloom", "çiçeklenmek"), ("thrive", "gelişmek"), ("explore", "keşfetmek")], id: \.0) { w, m in
                     VStack(alignment: .leading) {
                         Text(w).font(LexaFont.display(17))
                         Text(m).font(.system(size: 11)).opacity(0.7)
