@@ -97,30 +97,46 @@ private struct LockScreenRectangularWord: View {
             // Sistemin standart, duvar kağıdına uyum sağlayan yarı saydam buzlu zemini.
             AccessoryWidgetBackground()
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
-            VStack(alignment: .leading, spacing: 0) {
-                Text(word.word)
-                    .font(.custom("Newsreader", size: 20).weight(.bold))
-                    .foregroundStyle(.primary)
-                    .widgetAccentable()
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.6)
-                if let ipa = word.ipa, !ipa.isEmpty {
-                    Text(ipa)
-                        .font(.system(size: 12, weight: .medium))
-                        .foregroundStyle(.secondary)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
+            // Kısa kelimede: kelime + IPA + anlam, her biri tek satır.
+            // Uzun ifadede (ör. "Más despacio, por favor") IPA'ya yer kalmaz: IPA düşer,
+            // ifade iki satıra sarar, anlam alttaki satırda kalır. ViewThatFits ilk sığanı seçer.
+            ViewThatFits(in: .horizontal) {
+                VStack(alignment: .leading, spacing: 0) {
+                    wordText(size: 20, lines: 1)
+                    if let ipa = word.ipa, !ipa.isEmpty {
+                        Text(ipa)
+                            .font(.system(size: 12, weight: .medium))
+                            .foregroundStyle(.secondary)
+                            .lineLimit(1)
+                    }
+                    meaningText(lines: 1)
                 }
-                Text(word.meaning)
-                    .font(.system(size: 14, weight: .semibold))
-                    .foregroundStyle(.primary)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.75)
+                VStack(alignment: .leading, spacing: 0) {
+                    wordText(size: 17, lines: 2)
+                        .minimumScaleFactor(0.75)
+                    meaningText(lines: 1)
+                        .minimumScaleFactor(0.75)
+                }
             }
             .padding(.horizontal, 8)
             .padding(.vertical, 2)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         }
+    }
+
+    private func wordText(size: CGFloat, lines: Int) -> some View {
+        Text(word.word)
+            .font(.custom("Newsreader", size: size).weight(.bold))
+            .foregroundStyle(.primary)
+            .widgetAccentable()
+            .lineLimit(lines)
+    }
+
+    private func meaningText(lines: Int) -> some View {
+        Text(word.meaning)
+            .font(.system(size: 14, weight: .semibold))
+            .foregroundStyle(.primary)
+            .lineLimit(lines)
     }
 }
 
