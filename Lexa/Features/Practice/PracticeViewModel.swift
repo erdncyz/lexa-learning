@@ -4,7 +4,7 @@ import Observation
 @MainActor
 @Observable
 final class PracticeViewModel {
-    enum Pane: Hashable { case daily, drills }
+    enum Pane: Hashable { case daily, drills, game }
 
     struct WeekDay: Identifiable {
         let id: String
@@ -29,6 +29,11 @@ final class PracticeViewModel {
 
     var pane: Pane = .daily
     var activeSession: QuizSessionViewModel?
+    var activeGame: WordGameModel? {
+        didSet { if activeGame == nil { refreshGameBests() } }
+    }
+    /// Oyun başına rekorlar (oyun ekranı kapanınca tazelenir).
+    private(set) var gameBests: [GameKind: Int] = [:]
     private(set) var notifiedDailyWordId: String?
     private(set) var dailyWordNotice: String?
 
@@ -48,12 +53,41 @@ final class PracticeViewModel {
         self.app = app
         #if DEBUG
         if UserDefaults.standard.string(forKey: "lexaDemo") == "drills" { pane = .drills }
+        if UserDefaults.standard.string(forKey: "lexaDemo") == "game" {
+            pane = .game
+            if UserDefaults.standard.bool(forKey: "lexaPlay") {
+                let kind = UserDefaults.standard.string(forKey: "lexaGame").flatMap(GameKind.init(rawValue:)) ?? .slingshot
+                Task { @MainActor [weak self] in
+                    // Test banner'ı açıkken oyun banner'ının yüklenmesine süre tanınır
+                    // (`-lexaBannerWait 0`: beklemeden açar, reklam hazır olmadan açılışı dener).
+                    GameBannerCache.shared.preload()
+                    if LexaAds.bannerTest {
+                        let defaults = UserDefaults.standard
+                        let wait = defaults.object(forKey: "lexaBannerWait") != nil ? defaults.double(forKey: "lexaBannerWait") : 3
+                        try? await Task.sleep(for: .seconds(wait))
+                    }
+                    self?.startGame(kind)
+                }
+            }
+        }
         if UserDefaults.standard.string(forKey: "lexaDemo") == "practice",
            UserDefaults.standard.bool(forKey: "lexaResult") {
-            let question = QuizQuestion.multipleChoice(.init(prompt: "cozy", answer: "rahat", options: ["rahat"], speakable: false))
-            let demo = QuizSessionViewModel(kind: .daily, questions: Array(repeating: question, count: 5)) { _, _ in }
-            for _ in 0..<demo.total {
-                demo.pick(0)
+            // Gerçek kelimelerle tamamen doğru cevaplanmış günlük pratik (sonuçtaki "Biliyorum" önerisi görünsün).
+            var questions = QuizBuilder.daily(pool: drillPool, known: Set(app.data.known))
+            if questions.isEmpty {
+                questions = Array(repeating: .multipleChoice(.init(prompt: "cozy", answer: "rahat", options: ["rahat"], speakable: false)), count: 5)
+            }
+            let demo = QuizSessionViewModel(kind: .daily, questions: questions) { _, _ in }
+            for question in questions {
+                switch question {
+                case .multipleChoice(let q):
+                    demo.pick(q.options.firstIndex(of: q.answer) ?? 0)
+                case .match(let q):
+                    for i in q.pairs.indices {
+                        demo.selectWord(i)
+                        if let position = q.meaningOrder.firstIndex(of: i) { demo.selectMeaning(at: position) }
+                    }
+                }
                 demo.advance()
             }
             activeSession = demo
@@ -109,13 +143,28 @@ final class PracticeViewModel {
     func startDaily() {
         guard !isDoneToday else { return }
         let pool = drillPool
-        let questions = QuizBuilder.daily(pool: pool)
+        let questions = QuizBuilder.daily(pool: pool, known: Set(app.data.known), focus: Set(app.data.learning))
         guard !questions.isEmpty else { return }
         let key = todayKey
         let lang = app.data.effectiveLang
         activeSession = QuizSessionViewModel(kind: .daily, questions: questions) { [weak app] correct, _ in
             app?.update { $0.recordDailyPractice(score: correct, lang: lang, day: key) }
         }
+    }
+
+    // MARK: Sonuçta "Biliyorum" önerisi
+
+    /// Oturumda doğru bilinen ve henüz "Biliyorum" denmemiş kelimeler.
+    func knownCandidates(in session: QuizSessionViewModel) -> [Word] {
+        let known = Set(app.data.known)
+        return session.masteredWordIds
+            .filter { !known.contains($0) }
+            .compactMap { app.word(id: $0) }
+    }
+
+    func markKnown(_ words: [Word], in session: QuizSessionViewModel) {
+        let count = app.markKnown(words)
+        session.knownOffer = count > 0 ? .added(count) : .skipped
     }
 
     // MARK: Günün kelimesi (bildirimle gelen; widget kelimesinden ayrı)
@@ -194,6 +243,25 @@ final class PracticeViewModel {
         return max(Self.minimumSteps, wordSteps)
     }
 
+    /// Yol, bu kadar adımlık bölümlere ayrılır; ekranda yalnızca açılmış bölümler ve bir sonraki bölüm görünür.
+    static let stepsPerUnit = 10
+
+    /// Toplam bölüm sayısı (seçili seviyenin kelime havuzuna göre değişir).
+    var unitCount: Int { (journeyCount + Self.stepsPerUnit - 1) / Self.stepsPerUnit }
+    /// Kullanıcının şu an bulunduğu bölüm (0 tabanlı).
+    var currentUnit: Int { min(journeyDone / Self.stepsPerUnit, max(0, unitCount - 1)) }
+    /// Bir bölümdeki adım aralığı.
+    func unitSteps(_ unit: Int) -> Range<Int> {
+        let start = unit * Self.stepsPerUnit
+        return start..<min(start + Self.stepsPerUnit, journeyCount)
+    }
+    /// Yolda tanıtılan kelime sayısı.
+    var learnedWordCount: Int { min(journeyDone * Self.wordsPerStep, drillPool.count) }
+    /// Yolun ait olduğu seviye/sınav etiketi (ör. "B1" veya "IELTS").
+    var journeyTag: String { app.data.effectiveExam?.tag ?? app.data.effectiveLevel.rawValue }
+    var journeyTagName: String { app.data.effectiveExam?.name ?? app.data.effectiveLevel.name }
+    var journeyTagColor: String { app.data.effectiveLevel.rawValue }
+
     enum StepStatus { case done, active, locked }
 
     func status(of step: Int) -> StepStatus {
@@ -230,6 +298,83 @@ final class PracticeViewModel {
         }
         sessionRef = session
         activeSession = session
+    }
+
+    // MARK: Sapan oyunu
+
+    func gameBest(_ kind: GameKind) -> Int { gameBests[kind] ?? WordGameModel.storedBest(kind) }
+
+    private func refreshGameBests() {
+        gameBests = Dictionary(uniqueKeysWithValues: GameKind.allCases.map { ($0, WordGameModel.storedBest($0)) })
+    }
+    var canPlayGame: Bool { drillPool.count >= 6 }
+
+    /// Son oyunlarda sorulan kelimeler; yeni oyunda (havuz yettiği sürece) tekrar gelmez.
+    @ObservationIgnored private var recentGameWords: [String] = []
+
+    /// Liderlik tablosunda görünen kimlik (misafirde anonim tablo oturumu).
+    var leaderboardIdentity: Leaderboard.Identity? { Leaderboard.shared.identity(for: app) }
+
+    var displayName: String { Leaderboard.displayName(app) ?? "" }
+
+    /// Adı olmayan kullanıcıya oyuna girmeden önce ad sorulur (liderlik tablosu için).
+    var namePromptGame: GameKind?
+
+    func requestGame(_ kind: GameKind) {
+        if Leaderboard.displayName(app) == nil {
+            namePromptGame = kind
+        } else {
+            startGame(kind)
+        }
+    }
+
+    /// Ad kaydedilir, tabloya katılınır ve bekleyen oyun açılır.
+    func saveName(_ name: String, then kind: GameKind?) {
+        app.update { $0.displayName = name }
+        Task { await Leaderboard.shared.nameSaved(app, join: true) }
+        if let kind {
+            // Ad sayfası kapanırken oyun ekranı açılsın.
+            Task { @MainActor in
+                try? await Task.sleep(for: .milliseconds(450))
+                self.startGame(kind)
+            }
+        }
+    }
+
+    func prepareLeaderboard() async {
+        if app.isGuest { await Leaderboard.shared.prepareGuest() }
+    }
+
+    func startGame(_ kind: GameKind = .slingshot) {
+        let pool = drillPool
+        let learned = journeyDone * Self.wordsPerStep
+        let make = { [weak self] () -> [WordGameModel.Question] in
+            let recent = Set(self?.recentGameWords ?? [])
+            // Her turda güncel listeler okunur: oyun içinde "Biliyorum" denen kelime bir sonraki turda gelmez.
+            let known = Set(self?.app.data.known ?? [])
+            let focus = Set(self?.app.data.learning ?? [])
+            let questions = QuizBuilder.game(pool: pool, learnedCount: learned, count: WordGameModel.questionCount, exclude: recent, known: known, focus: focus)
+            if let self {
+                self.recentGameWords = Array((self.recentGameWords + questions.map(\.wordId)).suffix(WordGameModel.questionCount * 4))
+            }
+            return questions
+        }
+        let game = WordGameModel(
+            kind: kind,
+            makeQuestions: make,
+            speak: { [weak self] text in self?.speak(text) },
+            isSaved: { [weak app] id in app?.data.saved.contains(id) ?? false },
+            toggleSave: { [weak app] id in
+                guard let app, let word = app.word(id: id) else { return }
+                app.toggleSaved(word)
+            }
+        )
+        guard game.total > 0 else { return }
+        game.leaderboardIdentity = leaderboardIdentity
+        game.onFinish = { [weak self] points in
+            Leaderboard.shared.submit(points, identity: self?.leaderboardIdentity)
+        }
+        activeGame = game
     }
 
     func canContinue(after step: Int) -> Bool {

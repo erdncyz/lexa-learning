@@ -136,7 +136,7 @@ firebase deploy --only firestore,auth --project lexa-learning
 
 ## Firebase Cloud Messaging
 
-Profil → Bildirimler → LEXA duyuruları bu cihaz için isteğe bağlıdır. Günün kelimesi hatırlatıcısı cihazda zamanlanmaya devam eder. Duyurular açılınca iOS bildirim izni ve APNs kaydı alınır. Uygulama Firebase Messaging’e kaydolur ve `lexa_announcements` konusuna abone olur. Kurulum kimliği Firestore’a yazılmaz.
+Profil → Bildirimler → LEXA duyuruları bu cihaza özeldir. Ayrı izin istenmez: iOS bildirim izni verilmişse ve kullanıcı bu ayara hiç dokunmadıysa duyurular otomatik açılır (günün kelimesi kapalı olsa da). Elle kapatılan tercih korunur. Günün kelimesi hatırlatıcısı cihazda zamanlanmaya devam eder. Duyurular açılınca APNs kaydı alınır, uygulama Firebase Messaging’e kaydolur ve `lexa_announcements` konusuna abone olur. Giriş yapmış kullanıcıda kurulum kimliği (FID) `users/{uid}.pushInstallations` alanına yazılır; kişiye özel bildirim bu kimlikle gönderilir.
 
 - Apple uygulama kimliği `com.lexa-learning.app` için Push Notifications açık olmalı. [Firebase Cloud Messaging ayarlarında](https://console.firebase.google.com/project/lexa-learning/settings/cloudmessaging) iOS uygulamasının test ve üretim ortamlarına uygun APNs kimlik doğrulama anahtarını kontrol et. Özel anahtarı depoya ekleme.
 - Duyurular için Firebase konsolunda hedef olarak `lexa_announcements` konusunu seç. Konu herkese açıktır. Kişisel veri gönderme.

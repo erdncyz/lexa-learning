@@ -13,6 +13,8 @@ enum QuizQuestion: Identifiable, Equatable {
         let options: [String]
         /// Kelime kartındaki dil (seslendirme için)
         let speakable: Bool
+        /// Sorulan kelimenin kimliği (sonuçta "Biliyorum" önerisi için)
+        var wordId: String? = nil
     }
 
     struct Match: Equatable {
@@ -21,6 +23,8 @@ enum QuizQuestion: Identifiable, Equatable {
         let pairs: [(String, String)]
         /// Anlam sütununun karıştırılmış sırası (pairs indeksleri)
         let meaningOrder: [Int]
+        /// `pairs` ile aynı sırada kelime kimlikleri
+        var wordIds: [String] = []
 
         static func == (lhs: Match, rhs: Match) -> Bool { lhs.id == rhs.id }
     }

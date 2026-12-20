@@ -34,6 +34,7 @@ final class TodayViewModel {
     var level: Level { app.data.effectiveLevel }
     var exam: Exam? { app.data.effectiveExam }
     var nextAvailableLevel: Level? { app.nextAvailableLevel() }
+    var levelProgress: LevelProgress? { app.levelProgress() }
     var chipText: String { "\(app.data.effectiveLang.name) · \(app.data.effectiveLevel.rawValue)" }
     var flag: String { app.data.effectiveLang.flag }
 

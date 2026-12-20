@@ -147,7 +147,7 @@ final class AppRatingPrompt {
     #endif
 
     private var isBlockedByOverlay: Bool {
-        if OpeningAds.shared.waiting || OpeningAds.shared.isPresenting { return true }
+        if OpeningAds.shared.waiting || OpeningAds.shared.isPresenting || OpeningAds.shared.splashVisible { return true }
         if AppRouter.shared.showDailyWord { return true }
         let activeScene = UIApplication.shared.connectedScenes
             .compactMap { $0 as? UIWindowScene }

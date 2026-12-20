@@ -1,4 +1,5 @@
 import FirebaseAnalytics
+import FirebaseFirestore
 import Foundation
 import Observation
 
@@ -379,8 +380,13 @@ final class AppState {
         Analytics.logEvent(isNewAccount ? AnalyticsEventSignUp : AnalyticsEventLogin,
                            parameters: [AnalyticsParameterMethod: String(describing: authUser.provider)])
         let sid = beginSession()
+        let wasGuest = isGuest
         user = authUser
         isGuest = false
+        if wasGuest {
+            // Misafirin tablo kayıtları silinir; cihazdaki puanları hesaba geçer.
+            Task { await Leaderboard.shared.guestBecameAccount(uid: authUser.uid) }
+        }
         syncError = nil
         syncBlocked = false
         inFlightPatch = nil
@@ -537,6 +543,11 @@ final class AppState {
         syncBlocked = true
 
         do {
+            // Liderlik tablosundaki ad ve puanlar da kaldırılır. Kurallar henüz yayınlanmadıysa
+            // (izin yok) tabloda kayıt da olamaz; bu durumda silme engellenmez.
+            do {
+                try await Leaderboard.shared.removeAll(uid: uid)
+            } catch let error as NSError where error.domain == FirestoreErrorDomain && error.code == FirestoreErrorCode.permissionDenied.rawValue {}
             try await repository.delete(uid: uid)
         } catch {
             throw AuthFailure.message(L10n.text("Verilerin silinemedi. İnternetini kontrol edip tekrar dene."))
@@ -758,6 +769,22 @@ final class AppState {
         }
     }
 
+    /// Genel havuzdaki seviye ilerlemesi; sınav paketi aktifken `nil` (paket kendi bitişiyle ilerler).
+    func levelProgress(in userData: UserData? = nil) -> LevelProgress? {
+        let source = userData ?? data
+        guard source.effectiveExam == nil else { return nil }
+        let level = source.effectiveLevel
+        let levelWords = words.levelWords(lang: source.effectiveLang, level: level)
+        guard !levelWords.isEmpty else { return nil }
+        let known = Set(source.known)
+        return LevelProgress(
+            level: level,
+            known: levelWords.filter { known.contains($0.id) }.count,
+            target: min(level.promotionTarget, levelWords.count),
+            next: nextAvailableLevel(after: level, in: source)
+        )
+    }
+
     func advanceLevel(to next: Level) {
         let previous = data.effectiveLevel
         guard next != previous else { return }
@@ -832,8 +859,67 @@ final class AppState {
     // MARK: - Kelime kararları (Bugün ve Pratik ortak)
 
     func setDecision(_ decision: TodayViewModel.Decision, for word: Word) {
+        guard let outcome = applyDecision(decision, for: word) else { return }
+        if !announce(outcome) {
+            showToast(ToastMessage(
+                title: decision == .known ? L10n.text("Biliyorum olarak işaretlendi") : L10n.text("Öğreneceklerim'e eklendi"),
+                detail: word.term,
+                symbol: decision == .known ? "checkmark.circle" : "book",
+                tone: decision == .known ? .mint : .lilac
+            ))
+        }
+    }
+
+    /// Pratik sonucundaki seçili kelimeleri tek seferde "Biliyorum" olarak işaretler;
+    /// seviye atlama veya paket bitişi olursa o, yoksa tek bir özet bildirimi gösterilir.
+    @discardableResult
+    func markKnown(_ words: [Word]) -> Int {
+        var count = 0
+        var milestone: DecisionOutcome?
+        for word in words {
+            guard let outcome = applyDecision(.known, for: word) else { continue }
+            count += 1
+            if outcome.promoted != nil || outcome.completedExamPack != nil { milestone = outcome }
+        }
+        guard count > 0 else { return 0 }
+        if let milestone, announce(milestone) { return count }
+        showToast(ToastMessage(
+            title: count == 1 ? L10n.text("Biliyorum olarak işaretlendi") : L10n.text("%@ kelime Biliyorum olarak işaretlendi", "\(count)"),
+            detail: count == 1 ? words.first(where: { data.known.contains($0.id) })?.term : nil,
+            symbol: "checkmark.circle",
+            tone: .mint
+        ))
+        return count
+    }
+
+    private struct DecisionOutcome {
+        var promoted: (from: Level, to: Level)?
+        var completedExamPack: (exam: Exam, level: Level)?
+    }
+
+    /// Seviye atlama / paket bitişi bildirimi gösterildiyse `true`.
+    private func announce(_ outcome: DecisionOutcome) -> Bool {
+        if let promoted = outcome.promoted {
+            showLevelUpToast(from: promoted.from, to: promoted.to)
+            return true
+        }
+        if let completedExamPack = outcome.completedExamPack {
+            showToast(ToastMessage(
+                title: L10n.text("%@ (%@) paketi tamamlandı!", completedExamPack.exam.name, completedExamPack.level.rawValue),
+                detail: L10n.text("Genel kelimelere dönebilir veya bir sonraki seviyeye geçebilirsin."),
+                symbol: "sparkles",
+                tone: .mint,
+                duration: 3.5
+            ))
+            return true
+        }
+        return false
+    }
+
+    /// Kararı kaydeder; karar zaten aynıysa `nil`.
+    private func applyDecision(_ decision: TodayViewModel.Decision, for word: Word) -> DecisionOutcome? {
         let current: TodayViewModel.Decision? = data.known.contains(word.id) ? .known : data.learning.contains(word.id) ? .learn : nil
-        guard current != decision else { return }
+        guard current != decision else { return nil }
         var promoted: (from: Level, to: Level)?
         var completedExamPack: (exam: Exam, level: Level)?
         update { data in
@@ -846,9 +932,12 @@ final class AppState {
                 let pool = words.todayPool(lang: data.effectiveLang, level: currentLevel, exam: activeExam)
                 let knownBefore = Set(data.known)
                 let hadRemaining = pool.contains { !knownBefore.contains($0.id) }
+                let progressBefore = levelProgress(in: data)
                 data.known.append(word.id)
                 let isExhausted = hadRemaining && !pool.contains(where: { $0.id != word.id && !knownBefore.contains($0.id) })
-                if isExhausted {
+                // Genel havuzda seviye hedefi bu kelimeyle doluyorsa da bir üst seviyeye geçilir.
+                let reachedTarget = progressBefore.map { !$0.isReached && (levelProgress(in: data)?.isReached ?? false) } ?? false
+                if isExhausted || reachedTarget {
                     if let activeExam {
                         // Sınav paketi bitişi genel dil seviyesini otomatik yükseltmez; kullanıcıya seçenek sunulur.
                         completedExamPack = (activeExam, currentLevel)
@@ -865,24 +954,7 @@ final class AppState {
                 data.learning.append(word.id)
             }
         }
-        if let promoted {
-            showLevelUpToast(from: promoted.from, to: promoted.to)
-        } else if let completedExamPack {
-            showToast(ToastMessage(
-                title: L10n.text("%@ (%@) paketi tamamlandı!", completedExamPack.exam.name, completedExamPack.level.rawValue),
-                detail: L10n.text("Genel kelimelere dönebilir veya bir sonraki seviyeye geçebilirsin."),
-                symbol: "sparkles",
-                tone: .mint,
-                duration: 3.5
-            ))
-        } else {
-            showToast(ToastMessage(
-                title: decision == .known ? L10n.text("Biliyorum olarak işaretlendi") : L10n.text("Öğreneceklerim'e eklendi"),
-                detail: word.term,
-                symbol: decision == .known ? "checkmark.circle" : "book",
-                tone: decision == .known ? .mint : .lilac
-            ))
-        }
+        return DecisionOutcome(promoted: promoted, completedExamPack: completedExamPack)
     }
 
     private func showLevelUpToast(from previous: Level, to next: Level) {

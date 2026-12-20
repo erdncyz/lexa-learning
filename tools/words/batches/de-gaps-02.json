@@ -1,0 +1,924 @@
+[
+ {
+  "term": "Grüß Gott",
+  "meaning": "Merhaba / İyi günler (Güney Almanya, Avusturya)",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/ɡʁyːs ˈɡɔt/",
+  "example": "Grüß Gott, kann ich Ihnen helfen?",
+  "exampleTr": "Merhaba, size yardımcı olabilir miyim?",
+  "usage": "Bavyera ve Avusturya'da “Guten Tag” yerine kullanılan selamlaşmadır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "hello, good day (southern Germany, Austria)",
+  "exampleEn": "Hello, can I help you?",
+  "usageEn": "A greeting used instead of “Guten Tag” in Bavaria and Austria."
+ },
+ {
+  "term": "Na und?",
+  "meaning": "Ne olmuş yani?",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/na ˈʔʊnt/",
+  "example": "Ich bin zu spät gekommen. – Na und?",
+  "exampleTr": "Geç kaldım. – Ne olmuş yani?",
+  "usage": "Umursamazlık bildirir; tonuna göre kaba kaçabilir. Konuşma dilidir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "So what?",
+  "exampleEn": "I came too late. – So what?",
+  "usageEn": "Shows indifference and can sound rude depending on tone. Colloquial."
+ },
+ {
+  "term": "Zum Wohl",
+  "meaning": "Şerefe (kibar)",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/tsʊm ˈvoːl/",
+  "example": "Zum Wohl, auf einen schönen Abend!",
+  "exampleTr": "Şerefe, güzel bir akşama!",
+  "usage": "“Prost!”tan daha kibar bir kadeh kaldırma sözüdür, özellikle şarapla kullanılır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "Cheers (polite toast)",
+  "exampleEn": "Cheers, to a lovely evening!",
+  "usageEn": "A more polite toast than “Prost!”, used especially with wine."
+ },
+ {
+  "term": "der Spitzer",
+  "meaning": "kalemtıraş",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/deːɐ̯ ˈʃpɪtsɐ/",
+  "example": "Hast du einen Spitzer für meinen Bleistift?",
+  "exampleTr": "Kalemim için kalemtıraşın var mı?",
+  "usage": "“Spitzen” sivriltmek demektir. Resmî adı “der Anspitzer”dir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "pencil sharpener",
+  "exampleEn": "Do you have a sharpener for my pencil?",
+  "usageEn": "“Spitzen” means to sharpen. The formal name is “der Anspitzer”."
+ },
+ {
+  "term": "der Textmarker",
+  "meaning": "fosforlu kalem",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈtɛkstˌmaʁkɐ/",
+  "example": "Ich markiere die wichtigen Wörter mit einem Textmarker.",
+  "exampleTr": "Önemli kelimeleri fosforlu kalemle işaretliyorum.",
+  "usage": "Metinde önemli yerleri işaretlemek için kullanılır. Fiili “markieren”dir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "highlighter",
+  "exampleEn": "I mark the important words with a highlighter.",
+  "usageEn": "Used to mark important parts of a text. The verb is “markieren”."
+ },
+ {
+  "term": "der Korkenzieher",
+  "meaning": "tirbuşon",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈkɔʁkn̩ˌtsiːɐ/",
+  "example": "Ohne Korkenzieher können wir den Wein nicht öffnen.",
+  "exampleTr": "Tirbuşon olmadan şarabı açamayız.",
+  "usage": "“Korken” mantar tıpa, “ziehen” çekmek demektir.",
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "corkscrew",
+  "exampleEn": "We can't open the wine without a corkscrew.",
+  "usageEn": "“Korken” means cork and “ziehen” means to pull."
+ },
+ {
+  "term": "der Schnuller",
+  "meaning": "emzik",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈʃnʊlɐ/",
+  "example": "Das Baby schläft nur mit Schnuller ein.",
+  "exampleTr": "Bebek sadece emzikle uyuyor.",
+  "usage": "Bebeklerin emdiği emziktir. Biberon ise “die Babyflasche”dır.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "dummy, pacifier",
+  "exampleEn": "The baby only falls asleep with a dummy.",
+  "usageEn": "It is the baby's pacifier. A baby bottle is “die Babyflasche”."
+ },
+ {
+  "term": "das Kinderbett",
+  "meaning": "çocuk yatağı, bebek karyolası",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈkɪndɐˌbɛt/",
+  "example": "Haben Sie im Hotel ein Kinderbett für uns?",
+  "exampleTr": "Otelde bizim için bir bebek karyolanız var mı?",
+  "usage": "Otel rezervasyonlarında sık sorulur.",
+  "topics": [
+   "aile",
+   "seyahat"
+  ],
+  "meaningEn": "cot, child's bed",
+  "exampleEn": "Do you have a cot for us at the hotel?",
+  "usageEn": "Often asked about when booking a hotel."
+ },
+ {
+  "term": "seufzen",
+  "meaning": "iç çekmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ˈzɔʏ̯ftsn̩/",
+  "example": "Er seufzte und schaute aus dem Fenster.",
+  "exampleTr": "İç çekti ve pencereden dışarı baktı.",
+  "usage": "Üzüntü, yorgunluk veya rahatlama belirtir. İsmi “der Seufzer”dir.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to sigh",
+  "exampleEn": "He sighed and looked out of the window.",
+  "usageEn": "Expresses sadness, tiredness or relief. The noun is “der Seufzer”."
+ },
+ {
+  "term": "staunen",
+  "meaning": "hayret etmek, şaşırmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ˈʃtaʊ̯nən/",
+  "example": "Die Kinder staunen über den großen Elefanten.",
+  "exampleTr": "Çocuklar büyük file hayranlıkla bakıyor.",
+  "usage": "“Über etwas staunen” kalıbıyla kullanılır. Hayranlık içeren şaşkınlıktır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to be amazed, to marvel",
+  "exampleEn": "The children marvel at the big elephant.",
+  "usageEn": "Used with “über etwas staunen”. It is surprise mixed with admiration."
+ },
+ {
+  "term": "der Bezirk",
+  "meaning": "semt, ilçe",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ bəˈtsɪʁk/",
+  "example": "In welchem Bezirk wohnst du?",
+  "exampleTr": "Hangi semtte oturuyorsun?",
+  "usage": "Büyük şehirlerin idari bölgesidir, ör. Berlin'de “Bezirk Kreuzberg”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "district, borough",
+  "exampleEn": "Which district do you live in?",
+  "usageEn": "An administrative area of a large city, e.g. “Bezirk Kreuzberg” in Berlin."
+ },
+ {
+  "term": "der Schnittlauch",
+  "meaning": "frenk soğanı",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈʃnɪtˌlaʊ̯x/",
+  "example": "Ich streue etwas Schnittlauch auf das Brot.",
+  "exampleTr": "Ekmeğin üstüne biraz frenk soğanı serpiyorum.",
+  "usage": "Almanya'da ekmek, yumurta ve çorbada sık kullanılan yeşilliktir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "chives",
+  "exampleEn": "I sprinkle some chives on the bread.",
+  "usageEn": "A herb often used in Germany on bread, eggs and soup."
+ },
+ {
+  "term": "der Kleber",
+  "meaning": "yapıştırıcı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈkleːbɐ/",
+  "example": "Ich brauche Kleber für mein Bastelprojekt.",
+  "exampleTr": "El işi projem için yapıştırıcıya ihtiyacım var.",
+  "usage": "Fiili “kleben”dir. Stick yapıştırıcıya “der Klebestift” denir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "glue",
+  "exampleEn": "I need glue for my craft project.",
+  "usageEn": "The verb is “kleben”. A glue stick is “der Klebestift”."
+ },
+ {
+  "term": "sich einloggen",
+  "meaning": "(hesaba) giriş yapmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/zɪç ˈaɪ̯nˌlɔɡn̩/",
+  "example": "Ich kann mich nicht in mein Konto einloggen.",
+  "exampleTr": "Hesabıma giriş yapamıyorum.",
+  "usage": "Ayrılabilen ve dönüşlü fiildir: “Ich logge mich ein.” Karşıtı “sich ausloggen”dir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to log in",
+  "exampleEn": "I can't log in to my account.",
+  "usageEn": "A separable reflexive verb: “Ich logge mich ein.” The opposite is “sich ausloggen”."
+ },
+ {
+  "term": "die Kommode",
+  "meaning": "çekmeceli dolap, şifonyer",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː kɔˈmoːdə/",
+  "example": "Die Socken liegen in der Kommode.",
+  "exampleTr": "Çoraplar çekmeceli dolapta.",
+  "usage": "Alçak, çekmeceli mobilyadır; Türkçedeki “komodin”den daha büyüktür.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "chest of drawers",
+  "exampleEn": "The socks are in the chest of drawers.",
+  "usageEn": "A low piece of furniture with drawers; larger than a bedside table."
+ },
+ {
+  "term": "das Duschgel",
+  "meaning": "duş jeli",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈduːʃˌɡeːl/",
+  "example": "Das Duschgel riecht nach Zitrone.",
+  "exampleTr": "Duş jeli limon kokuyor.",
+  "usage": "Fiili “duschen”dir. Şampuan “das Shampoo”dur.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "shower gel",
+  "exampleEn": "The shower gel smells of lemon.",
+  "usageEn": "The verb is “duschen”. Shampoo is “das Shampoo”."
+ },
+ {
+  "term": "der Tacker",
+  "meaning": "zımba (makinesi)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈtakɐ/",
+  "example": "Kannst du mir mal den Tacker geben?",
+  "exampleTr": "Bana zımbayı verebilir misin?",
+  "usage": "Kâğıtları tel ile birleştirir. Delgeç ise “der Locher”dir.",
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "stapler",
+  "exampleEn": "Can you pass me the stapler?",
+  "usageEn": "It joins papers with staples. A hole punch is “der Locher”."
+ },
+ {
+  "term": "Lass uns gehen",
+  "meaning": "Hadi gidelim",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/las ʊns ˈɡeːən/",
+  "example": "Es ist schon spät, lass uns gehen.",
+  "exampleTr": "Geç oldu, hadi gidelim.",
+  "usage": "Öneri bildirir. Birden fazla kişiye “Lasst uns gehen” denir; kısaca “Gehen wir!” da kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "Let's go",
+  "exampleEn": "It's already late, let's go.",
+  "usageEn": "Makes a suggestion. To several people say “Lasst uns gehen”; “Gehen wir!” is also common."
+ },
+ {
+  "term": "die Viertelstunde",
+  "meaning": "çeyrek saat, on beş dakika",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˌfɪʁtl̩ˈʃtʊndə/",
+  "example": "Der Bus kommt in einer Viertelstunde.",
+  "exampleTr": "Otobüs on beş dakika içinde geliyor.",
+  "usage": "“Viertel” çeyrek, “Stunde” saat demektir. Yarım saat “eine halbe Stunde”dir.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "quarter of an hour",
+  "exampleEn": "The bus comes in a quarter of an hour.",
+  "usageEn": "“Viertel” means quarter and “Stunde” means hour. Half an hour is “eine halbe Stunde”."
+ },
+ {
+  "term": "nachmittags",
+  "meaning": "öğleden sonraları",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/ˈnaːxmɪˌtaːks/",
+  "example": "Nachmittags gehe ich oft spazieren.",
+  "exampleTr": "Öğleden sonraları sık sık yürüyüşe çıkarım.",
+  "usage": "Küçük harfle yazılır ve “her öğleden sonra” anlamı taşır. İsmi “der Nachmittag”tır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "in the afternoon(s)",
+  "exampleEn": "In the afternoons I often go for a walk.",
+  "usageEn": "Written in lower case and means every afternoon. The noun is “der Nachmittag”."
+ },
+ {
+  "term": "vormittags",
+  "meaning": "öğleden önceleri",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/ˈfoːɐ̯mɪˌtaːks/",
+  "example": "Vormittags arbeite ich im Büro.",
+  "exampleTr": "Öğleden önceleri ofiste çalışırım.",
+  "usage": "Küçük harfle yazılır. İsmi “der Vormittag”tır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "in the morning(s), before noon",
+  "exampleEn": "In the mornings I work in the office.",
+  "usageEn": "Written in lower case. The noun is “der Vormittag”."
+ },
+ {
+  "term": "der Rasierer",
+  "meaning": "tıraş makinesi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ʁaˈziːʁɐ/",
+  "example": "Ich habe meinen Rasierer im Hotel vergessen.",
+  "exampleTr": "Tıraş makinemi otelde unuttum.",
+  "usage": "Fiili “sich rasieren”dir. Elektrikli olanına “der Elektrorasierer” denir.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "razor, shaver",
+  "exampleEn": "I left my razor at the hotel.",
+  "usageEn": "The verb is “sich rasieren”. An electric one is “der Elektrorasierer”."
+ },
+ {
+  "term": "der Restmüll",
+  "meaning": "evsel çöp (geri dönüşümsüz)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈʁɛstˌmʏl/",
+  "example": "Die Windeln kommen in den Restmüll.",
+  "exampleTr": "Bezler geri dönüşümsüz çöpe gider.",
+  "usage": "Almanya'da çöp ayrıştırılır; geri dönüştürülemeyen her şey “Restmüll”e atılır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "general waste, residual waste",
+  "exampleEn": "Nappies go in the general waste.",
+  "usageEn": "Waste is sorted in Germany; everything that can't be recycled goes in the “Restmüll”."
+ },
+ {
+  "term": "der Biomüll",
+  "meaning": "organik çöp",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈbiːoˌmʏl/",
+  "example": "Kartoffelschalen gehören in den Biomüll.",
+  "exampleTr": "Patates kabukları organik çöpe atılır.",
+  "usage": "Yemek artıkları ve bitki atıkları için kahverengi çöp kutusu kullanılır.",
+  "topics": [
+   "ev",
+   "doga"
+  ],
+  "meaningEn": "organic waste, compost bin waste",
+  "exampleEn": "Potato peelings go in the organic waste.",
+  "usageEn": "A brown bin is used for food scraps and garden waste."
+ },
+ {
+  "term": "das Altpapier",
+  "meaning": "atık kâğıt",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/das ˈaltpaˌpiːɐ̯/",
+  "example": "Die alten Zeitungen bringe ich zum Altpapier.",
+  "exampleTr": "Eski gazeteleri atık kâğıda götürüyorum.",
+  "usage": "Kâğıt ve kartonlar genellikle mavi kutuya atılır.",
+  "topics": [
+   "ev",
+   "doga"
+  ],
+  "meaningEn": "waste paper (for recycling)",
+  "exampleEn": "I take the old newspapers to the paper recycling.",
+  "usageEn": "Paper and cardboard usually go in the blue bin."
+ },
+ {
+  "term": "die Mülltrennung",
+  "meaning": "çöp ayrıştırma",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈmʏlˌtʁɛnʊŋ/",
+  "example": "Mülltrennung ist in Deutschland sehr wichtig.",
+  "exampleTr": "Almanya'da çöp ayrıştırma çok önemlidir.",
+  "usage": "“Müll” çöp, “trennen” ayırmak demektir. Ev sahipleri buna dikkat eder.",
+  "topics": [
+   "ev",
+   "doga"
+  ],
+  "meaningEn": "waste separation, recycling",
+  "exampleEn": "Waste separation is very important in Germany.",
+  "usageEn": "“Müll” means rubbish and “trennen” means to separate. Landlords pay attention to it."
+ },
+ {
+  "term": "der Sperrmüll",
+  "meaning": "hacimli atık (eski mobilya vb.)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈʃpɛʁˌmʏl/",
+  "example": "Das alte Sofa stellen wir zum Sperrmüll.",
+  "exampleTr": "Eski kanepeyi hacimli atığa çıkarıyoruz.",
+  "usage": "Büyük eşyalar belediyeden randevu alınarak bırakılır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "bulky waste (old furniture etc.)",
+  "exampleEn": "We are putting the old sofa out for bulky waste collection.",
+  "usageEn": "Large items are collected by appointment with the city."
+ },
+ {
+  "term": "die Haustür",
+  "meaning": "sokak kapısı, bina giriş kapısı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈhaʊ̯sˌtyːɐ̯/",
+  "example": "Die Haustür ist abends abgeschlossen.",
+  "exampleTr": "Bina kapısı akşamları kilitli.",
+  "usage": "Binanın dış kapısıdır. Dairenin kapısı “die Wohnungstür”dür.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "front door (of a building)",
+  "exampleEn": "The front door is locked in the evenings.",
+  "usageEn": "The outer door of a building. The flat's own door is “die Wohnungstür”."
+ },
+ {
+  "term": "der Bettbezug",
+  "meaning": "nevresim",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈbɛtbəˌtsuːk/",
+  "example": "Ich wechsle jede Woche den Bettbezug.",
+  "exampleTr": "Her hafta nevresimi değiştiriyorum.",
+  "usage": "Yorgan kılıfıdır. Çarşaf “das Laken” ya da “das Bettlaken”dir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "duvet cover",
+  "exampleEn": "I change the duvet cover every week.",
+  "usageEn": "It is the cover for a duvet. A sheet is “das Laken” or “das Bettlaken”."
+ },
+ {
+  "term": "das Badetuch",
+  "meaning": "banyo havlusu, plaj havlusu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈbaːdəˌtuːx/",
+  "example": "Vergiss dein Badetuch nicht!",
+  "exampleTr": "Havlunu unutma!",
+  "usage": "Büyük havludur; küçük havlu “das Handtuch”tur.",
+  "topics": [
+   "ev",
+   "seyahat"
+  ],
+  "meaningEn": "bath towel, beach towel",
+  "exampleEn": "Don't forget your towel!",
+  "usageEn": "A large towel; a smaller one is “das Handtuch”."
+ },
+ {
+  "term": "die Unterwäsche",
+  "meaning": "iç çamaşırı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈʊntɐˌvɛʃə/",
+  "example": "Ich packe genug Unterwäsche für eine Woche ein.",
+  "exampleTr": "Bir haftaya yetecek kadar iç çamaşırı koyuyorum.",
+  "usage": "Tekil ve sayılamayan bir isimdir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "underwear",
+  "exampleEn": "I'm packing enough underwear for a week.",
+  "usageEn": "A singular, uncountable noun."
+ },
+ {
+  "term": "die Strumpfhose",
+  "meaning": "külotlu çorap",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈʃtʁʊmpfˌhoːzə/",
+  "example": "Im Winter trägt sie eine dicke Strumpfhose.",
+  "exampleTr": "Kışın kalın külotlu çorap giyiyor.",
+  "usage": "“Strumpf” çorap, “Hose” pantolon demektir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "tights, pantyhose",
+  "exampleEn": "In winter she wears thick tights.",
+  "usageEn": "“Strumpf” means stocking and “Hose” means trousers."
+ },
+ {
+  "term": "die Sandale",
+  "meaning": "sandalet",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː zanˈdaːlə/",
+  "example": "Im Sommer trage ich gern Sandalen.",
+  "exampleTr": "Yazın sandalet giymeyi severim.",
+  "usage": "Genellikle çoğul “die Sandalen” kullanılır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "sandal",
+  "exampleEn": "In summer I like wearing sandals.",
+  "usageEn": "Usually used in the plural “die Sandalen”."
+ },
+ {
+  "term": "der Turnschuh",
+  "meaning": "spor ayakkabısı",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/deːɐ̯ ˈtʊʁnˌʃuː/",
+  "example": "Für den Sportunterricht brauchst du Turnschuhe.",
+  "exampleTr": "Beden eğitimi dersi için spor ayakkabısına ihtiyacın var.",
+  "usage": "Genellikle çoğul “die Turnschuhe” kullanılır. Günlük dilde “Sneaker” da denir.",
+  "topics": [
+   "spor",
+   "alisveris"
+  ],
+  "meaningEn": "trainer, sneaker",
+  "exampleEn": "You need trainers for PE class.",
+  "usageEn": "Usually plural “die Turnschuhe”. People also say “Sneaker”."
+ },
+ {
+  "term": "gestreift",
+  "meaning": "çizgili",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ɡəˈʃtʁaɪ̯ft/",
+  "example": "Er trägt ein gestreiftes Hemd.",
+  "exampleTr": "Çizgili bir gömlek giyiyor.",
+  "usage": "“Der Streifen” çizgi demektir. Giysi tarif ederken kullanılır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "striped",
+  "exampleEn": "He is wearing a striped shirt.",
+  "usageEn": "“Der Streifen” means stripe. Used to describe clothes."
+ },
+ {
+  "term": "kariert",
+  "meaning": "kareli, ekose",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/kaˈʁiːɐ̯t/",
+  "example": "Ich schreibe auf kariertem Papier.",
+  "exampleTr": "Kareli kâğıda yazıyorum.",
+  "usage": "Hem kareli defter hem ekose kumaş için kullanılır. Çizgili defter “liniert”tir.",
+  "topics": [
+   "alisveris",
+   "okul"
+  ],
+  "meaningEn": "checked, squared",
+  "exampleEn": "I write on squared paper.",
+  "usageEn": "Used for squared paper and checked fabric. Lined paper is “liniert”."
+ },
+ {
+  "term": "gepunktet",
+  "meaning": "puantiyeli, benekli",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ɡəˈpʊŋktət/",
+  "example": "Sie hat ein gepunktetes Kleid gekauft.",
+  "exampleTr": "Puantiyeli bir elbise aldı.",
+  "usage": "“Der Punkt” nokta demektir. Desen tarif ederken kullanılır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "polka-dotted, spotted",
+  "exampleEn": "She bought a polka-dot dress.",
+  "usageEn": "“Der Punkt” means dot. Used to describe patterns."
+ },
+ {
+  "term": "einfarbig",
+  "meaning": "tek renk, düz",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ˈaɪ̯nˌfaʁbɪç/",
+  "example": "Ich suche ein einfarbiges T-Shirt ohne Muster.",
+  "exampleTr": "Desensiz, tek renk bir tişört arıyorum.",
+  "usage": "Karşıtı “bunt” (renkli) veya “gemustert” (desenli)dir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "plain, single-coloured",
+  "exampleEn": "I'm looking for a plain T-shirt without a pattern.",
+  "usageEn": "The opposite is “bunt” (colourful) or “gemustert” (patterned)."
+ },
+ {
+  "term": "hellblau",
+  "meaning": "açık mavi",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈhɛlˌblaʊ̯/",
+  "example": "Das Baby hat eine hellblaue Mütze.",
+  "exampleTr": "Bebeğin açık mavi bir beresi var.",
+  "usage": "“Hell-” açık, “dunkel-” koyu ton yapar: “hellgrün, dunkelrot”.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "light blue",
+  "exampleEn": "The baby has a light blue hat.",
+  "usageEn": "“Hell-” makes a light shade and “dunkel-” a dark one: “hellgrün, dunkelrot”."
+ },
+ {
+  "term": "dunkelblau",
+  "meaning": "lacivert, koyu mavi",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈdʊŋkl̩ˌblaʊ̯/",
+  "example": "Er trägt einen dunkelblauen Anzug.",
+  "exampleTr": "Lacivert bir takım elbise giyiyor.",
+  "usage": "“Dunkel” koyu demektir. Diğer renklerle de birleşir: “dunkelgrün”.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "dark blue, navy",
+  "exampleEn": "He is wearing a navy suit.",
+  "usageEn": "“Dunkel” means dark. It combines with other colours too: “dunkelgrün”."
+ },
+ {
+  "term": "rosa",
+  "meaning": "pembe",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈʁoːza/",
+  "example": "Meine Tochter liebt rosa Kleider.",
+  "exampleTr": "Kızım pembe elbiseleri çok seviyor.",
+  "usage": "Resmî dilde çekimlenmez: “ein rosa Kleid”. Günlük dilde “pink” de denir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "pink",
+  "exampleEn": "My daughter loves pink dresses.",
+  "usageEn": "In standard German it doesn't take endings: “ein rosa Kleid”. People also say “pink”."
+ },
+ {
+  "term": "die Himbeere",
+  "meaning": "ahududu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈhɪmˌbeːʁə/",
+  "example": "Zum Nachtisch gibt es Himbeeren mit Sahne.",
+  "exampleTr": "Tatlı olarak kremalı ahududu var.",
+  "usage": "“-beere” meyve adlarında sık geçer: “Erdbeere, Heidelbeere”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "raspberry",
+  "exampleEn": "For dessert there are raspberries with cream.",
+  "usageEn": "“-beere” appears in many fruit names: “Erdbeere, Heidelbeere”."
+ },
+ {
+  "term": "der Blumenkohl",
+  "meaning": "karnabahar",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈbluːmənˌkoːl/",
+  "example": "Heute koche ich Blumenkohl mit Kartoffeln.",
+  "exampleTr": "Bugün patatesli karnabahar pişiriyorum.",
+  "usage": "“Blume” çiçek, “Kohl” lahana demektir. Brokoli “der Brokkoli”dir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "cauliflower",
+  "exampleEn": "Today I'm cooking cauliflower with potatoes.",
+  "usageEn": "“Blume” means flower and “Kohl” means cabbage. Broccoli is “der Brokkoli”."
+ },
+ {
+  "term": "die Haferflocken",
+  "meaning": "yulaf ezmesi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈhaːfɐˌflɔkn̩/",
+  "example": "Zum Frühstück esse ich Haferflocken mit Milch.",
+  "exampleTr": "Kahvaltıda sütlü yulaf ezmesi yerim.",
+  "usage": "Çoğul kullanılır. “Der Hafer” yulaf, “die Flocke” pul demektir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "oats, rolled oats",
+  "exampleEn": "For breakfast I eat oats with milk.",
+  "usageEn": "Used in the plural. “Der Hafer” means oats and “die Flocke” means flake."
+ },
+ {
+  "term": "der Sprudel",
+  "meaning": "maden suyu (gazlı su)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈʃpʁuːdl̩/",
+  "example": "Eine Flasche Sprudel, bitte.",
+  "exampleTr": "Bir şişe maden suyu, lütfen.",
+  "usage": "Özellikle güneyde kullanılır. Gazsız su “stilles Wasser”dır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "sparkling water",
+  "exampleEn": "A bottle of sparkling water, please.",
+  "usageEn": "Used especially in the south. Still water is “stilles Wasser”."
+ },
+ {
+  "term": "das Bonbon",
+  "meaning": "şeker (akide, karamela)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das bɔŋˈbɔŋ/",
+  "example": "Das Kind bekommt ein Bonbon vom Arzt.",
+  "exampleTr": "Çocuk doktordan bir şeker alıyor.",
+  "usage": "Sert şekerlemedir. Genel olarak tatlılar “die Süßigkeiten”dir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "sweet, candy (hard)",
+  "exampleEn": "The child gets a sweet from the doctor.",
+  "usageEn": "A hard sweet. Sweets in general are “die Süßigkeiten”."
+ },
+ {
+  "term": "der Kaugummi",
+  "meaning": "sakız",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈkaʊ̯ˌɡʊmi/",
+  "example": "Im Unterricht darfst du keinen Kaugummi kauen.",
+  "exampleTr": "Derste sakız çiğneyemezsin.",
+  "usage": "“Kauen” çiğnemek demektir. “Kaugummi kauen” kalıbı yaygındır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "chewing gum",
+  "exampleEn": "You're not allowed to chew gum in class.",
+  "usageEn": "“Kauen” means to chew. The phrase “Kaugummi kauen” is common."
+ },
+ {
+  "term": "die Beilage",
+  "meaning": "garnitür, yan yemek",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈbaɪ̯ˌlaːɡə/",
+  "example": "Als Beilage gibt es Reis oder Pommes.",
+  "exampleTr": "Yanında pilav ya da patates kızartması var.",
+  "usage": "Menülerde ana yemeğin yanındaki pilav, patates vb.dir. Gazetede ek anlamına da gelir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "side dish",
+  "exampleEn": "There is rice or chips as a side dish.",
+  "usageEn": "On menus it is the rice, potatoes etc. served with the main dish. It can also mean a newspaper supplement."
+ },
+ {
+  "term": "die Hauptspeise",
+  "meaning": "ana yemek",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈhaʊ̯ptˌʃpaɪ̯zə/",
+  "example": "Als Hauptspeise nehme ich das Schnitzel.",
+  "exampleTr": "Ana yemek olarak şnitzel alıyorum.",
+  "usage": "Menü sırası: “Vorspeise, Hauptspeise, Nachspeise/Nachtisch”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "main course",
+  "exampleEn": "For the main course I'll have the schnitzel.",
+  "usageEn": "Menu order: “Vorspeise, Hauptspeise, Nachspeise/Nachtisch”."
+ },
+ {
+  "term": "der Kassierer",
+  "meaning": "kasiyer",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ kaˈsiːʁɐ/",
+  "example": "Der Kassierer gibt mir das Wechselgeld.",
+  "exampleTr": "Kasiyer bana paranın üstünü veriyor.",
+  "usage": "Kadın için “die Kassiererin”. Kasa “die Kasse”dir.",
+  "topics": [
+   "alisveris",
+   "is"
+  ],
+  "meaningEn": "cashier",
+  "exampleEn": "The cashier gives me my change.",
+  "usageEn": "For a woman, “die Kassiererin”. The till is “die Kasse”."
+ },
+ {
+  "term": "der Azubi",
+  "meaning": "çırak, meslek eğitimi öğrencisi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ aˈtsuːbi/",
+  "example": "Unser neuer Azubi fängt im September an.",
+  "exampleTr": "Yeni çırağımız eylülde başlıyor.",
+  "usage": "“Auszubildender” kelimesinin kısaltmasıdır. Kadın için “die Azubi”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "apprentice, trainee",
+  "exampleEn": "Our new apprentice starts in September.",
+  "usageEn": "Short for “Auszubildender”. For a woman, “die Azubi”."
+ },
+ {
+  "term": "der Fahrgast",
+  "meaning": "yolcu (toplu taşıma)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈfaːɐ̯ˌɡast/",
+  "example": "Alle Fahrgäste müssen hier aussteigen.",
+  "exampleTr": "Tüm yolcuların burada inmesi gerekiyor.",
+  "usage": "Otobüs, tren ve takside kullanılır. Uçakta “der Passagier” denir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "passenger",
+  "exampleEn": "All passengers must get off here.",
+  "usageEn": "Used for buses, trains and taxis. On planes “der Passagier” is used."
+ },
+ {
+  "term": "der Passant",
+  "meaning": "yoldan geçen kişi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ paˈsant/",
+  "example": "Ein Passant hat den Unfall gesehen.",
+  "exampleTr": "Yoldan geçen biri kazayı görmüş.",
+  "usage": "Haberlerde sık geçer. Çoğulu “die Passanten”dir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "passer-by",
+  "exampleEn": "A passer-by saw the accident.",
+  "usageEn": "Common in the news. The plural is “die Passanten”."
+ },
+ {
+  "term": "der Beifahrer",
+  "meaning": "(araçta) yolcu koltuğundaki kişi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈbaɪ̯ˌfaːʁɐ/",
+  "example": "Der Beifahrer war nicht angeschnallt.",
+  "exampleTr": "Ön koltuktaki yolcu emniyet kemerini takmamıştı.",
+  "usage": "Sürücünün yanında oturan kişidir. Sürücü “der Fahrer”dir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "front-seat passenger",
+  "exampleEn": "The front-seat passenger wasn't wearing a seatbelt.",
+  "usageEn": "The person sitting next to the driver. The driver is “der Fahrer”."
+ },
+ {
+  "term": "der Schwiegervater",
+  "meaning": "kayınpeder",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈʃviːɡɐˌfaːtɐ/",
+  "example": "Mein Schwiegervater hilft uns beim Umzug.",
+  "exampleTr": "Kayınpederim taşınmamızda bize yardım ediyor.",
+  "usage": "“Schwieger-” evlilikle gelen akrabalığı gösterir: “Schwiegermutter, Schwiegersohn”.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "father-in-law",
+  "exampleEn": "My father-in-law is helping us move.",
+  "usageEn": "“Schwieger-” marks in-laws: “Schwiegermutter, Schwiegersohn”."
+ },
+ {
+  "term": "das Enkelkind",
+  "meaning": "torun",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈɛŋkl̩ˌkɪnt/",
+  "example": "Meine Eltern haben fünf Enkelkinder.",
+  "exampleTr": "Annemle babamın beş torunu var.",
+  "usage": "Cinsiyet belirtmeden torun demektir: “der Enkel, die Enkelin”.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "grandchild",
+  "exampleEn": "My parents have five grandchildren.",
+  "usageEn": "A gender-neutral word for grandchild: “der Enkel, die Enkelin”."
+ },
+ {
+  "term": "das Kleinkind",
+  "meaning": "küçük çocuk (1-3 yaş)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/das ˈklaɪ̯nˌkɪnt/",
+  "example": "Das Spielzeug ist nicht für Kleinkinder geeignet.",
+  "exampleTr": "Oyuncak küçük çocuklar için uygun değil.",
+  "usage": "Bebeklikten sonra, okul öncesinden önceki dönemi anlatır.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "toddler, small child",
+  "exampleEn": "The toy is not suitable for small children.",
+  "usageEn": "Refers to the stage after babyhood and before preschool."
+ }
+]

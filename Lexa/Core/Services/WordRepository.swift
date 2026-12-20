@@ -50,6 +50,11 @@ final class WordRepository: Sendable {
         return rich.sorted { abs(($0.level?.index ?? 0) - level.index) < abs(($1.level?.index ?? 0) - level.index) }
     }
 
+    /// Seviye ilerlemesinde sayılan kelimeler: dildeki, tam olarak bu seviyedeki zengin içerikli kelimeler.
+    func levelWords(lang: LearningLanguage, level: Level) -> [Word] {
+        all.filter { $0.lang == lang && $0.level == level && $0.example != nil }
+    }
+
     /// Pratik ve alıştırma kelimeleri: kullanıcının seçtiği seviye. O seviyede `minimum`'dan az
     /// kelime varsa en yakın seviyeler sırayla eklenir (eşit uzaklıkta önce kolay olan).
     /// Örn. İngilizce C2 (3 kelime) → C2 + C1 + B2 + B1.

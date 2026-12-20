@@ -1,0 +1,1298 @@
+[
+  {
+    "term": "el fregadero",
+    "meaning": "eviye, mutfak lavabosu",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el fɾeɣaðˈeɾo/",
+    "example": "Deja los platos sucios en el fregadero.",
+    "exampleTr": "Kirli tabakları eviyeye bırak.",
+    "usage": "Mutfaktaki lavabodur; banyodaki lavabo “el lavabo”dur.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "kitchen sink",
+    "exampleEn": "Leave the dirty dishes in the sink.",
+    "usageEn": "The sink in the kitchen; the bathroom sink is “el lavabo”."
+  },
+  {
+    "term": "la secadora",
+    "meaning": "kurutma makinesi",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la sekaðˈoɾa/",
+    "example": "Pon las toallas en la secadora.",
+    "exampleTr": "Havluları kurutma makinesine koy.",
+    "usage": "Saç kurutma makinesi “el secador”dur, karıştırmayın.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "tumble dryer",
+    "exampleEn": "Put the towels in the dryer.",
+    "usageEn": "A hair dryer is “el secador”; do not mix them up."
+  },
+  {
+    "term": "la cucharilla",
+    "meaning": "çay kaşığı",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la kutʃaɾˈiʎa/",
+    "example": "Necesito una cucharilla para el café.",
+    "exampleTr": "Kahve için bir çay kaşığına ihtiyacım var.",
+    "usage": "“cuchara”nın küçültmesidir; “cucharita” da denir.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "teaspoon",
+    "exampleEn": "I need a teaspoon for the coffee.",
+    "usageEn": "Diminutive of “cuchara”; “cucharita” is also common."
+  },
+  {
+    "term": "los cubiertos",
+    "meaning": "çatal bıçak takımı",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/los kuβjˈeɾtos/",
+    "example": "Pon los cubiertos al lado de cada plato.",
+    "exampleTr": "Her tabağın yanına çatal bıçakları koy.",
+    "usage": "Hep çoğul kullanılır; çatal, bıçak ve kaşığın hepsini kapsar.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "cutlery",
+    "exampleEn": "Put the cutlery next to each plate.",
+    "usageEn": "Almost always plural; it covers forks, knives and spoons together."
+  },
+  {
+    "term": "la tostadora",
+    "meaning": "ekmek kızartma makinesi",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la tostaðˈoɾa/",
+    "example": "La tostadora ha quemado el pan otra vez.",
+    "exampleTr": "Ekmek kızartma makinesi ekmeği yine yaktı.",
+    "usage": "“tostar” (kızartmak) fiilinden gelir; kızarmış ekmek “la tostada”dır.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "toaster",
+    "exampleEn": "The toaster has burnt the bread again.",
+    "usageEn": "From the verb “tostar”; a slice of toast is “la tostada”."
+  },
+  {
+    "term": "la batidora",
+    "meaning": "blender, el mikseri",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la βatiðˈoɾa/",
+    "example": "Haz el batido con la batidora.",
+    "exampleTr": "Milkshake’i blenderla yap.",
+    "usage": "“batir” (çırpmak) fiilinden gelir.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "blender, hand mixer",
+    "exampleEn": "Make the milkshake with the blender.",
+    "usageEn": "From the verb “batir” (to whisk)."
+  },
+  {
+    "term": "el exprimidor",
+    "meaning": "meyve sıkacağı",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el ekspɾimiðˈoɾ/",
+    "example": "Uso el exprimidor para hacer zumo de naranja.",
+    "exampleTr": "Portakal suyu yapmak için meyve sıkacağını kullanıyorum.",
+    "usage": "“exprimir” (sıkmak) fiilinden gelir.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "juicer, citrus squeezer",
+    "exampleEn": "I use the squeezer to make orange juice.",
+    "usageEn": "From the verb “exprimir” (to squeeze)."
+  },
+  {
+    "term": "la tabla de cortar",
+    "meaning": "kesme tahtası",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la tˈaβla ðe koɾtˈaɾ/",
+    "example": "Corta la cebolla en la tabla de cortar.",
+    "exampleTr": "Soğanı kesme tahtasında doğra.",
+    "usage": "Kısaca “la tabla” da denir.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "chopping board",
+    "exampleEn": "Cut the onion on the chopping board.",
+    "usageEn": "Often shortened to “la tabla”."
+  },
+  {
+    "term": "la lejía",
+    "meaning": "çamaşır suyu",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la lexˈia/",
+    "example": "No mezcles la lejía con otros productos.",
+    "exampleTr": "Çamaşır suyunu başka ürünlerle karıştırma.",
+    "usage": "Sayılamayan isim olarak kullanılır: “un poco de lejía”.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "bleach",
+    "exampleEn": "Do not mix bleach with other products.",
+    "usageEn": "Used as an uncountable noun: “un poco de lejía”."
+  },
+  {
+    "term": "la papelera",
+    "meaning": "çöp kutusu (kâğıt için)",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la papelˈeɾa/",
+    "example": "Tira el papel a la papelera.",
+    "exampleTr": "Kâğıdı çöp kutusuna at.",
+    "usage": "Masa yanı ya da sokaktaki küçük çöp kutusudur; mutfaktaki büyük kova “el cubo de la basura”dır.",
+    "topics": [
+      "ev",
+      "okul"
+    ],
+    "meaningEn": "wastepaper basket, litter bin",
+    "exampleEn": "Throw the paper in the bin.",
+    "usageEn": "A small bin by a desk or in the street; the big kitchen bin is “el cubo de la basura”."
+  },
+  {
+    "term": "el cubo de la basura",
+    "meaning": "çöp kovası",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el kˈuβo ðe la βasˈuɾa/",
+    "example": "El cubo de la basura está lleno.",
+    "exampleTr": "Çöp kovası dolu.",
+    "usage": "Latin Amerika’da “el bote de basura” da denir.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "rubbish bin, trash can",
+    "exampleEn": "The bin is full.",
+    "usageEn": "In Latin America “el bote de basura” is also used."
+  },
+  {
+    "term": "el aire acondicionado",
+    "meaning": "klima",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el ˈajɾe akondiθjonˈaðo/",
+    "example": "¿Puedes encender el aire acondicionado?",
+    "exampleTr": "Klimayı açabilir misin?",
+    "usage": "Konuşmada kısaca “el aire” denir: “pon el aire”.",
+    "topics": [
+      "ev",
+      "seyahat"
+    ],
+    "meaningEn": "air conditioning",
+    "exampleEn": "Can you turn on the air conditioning?",
+    "usageEn": "In speech it is often just “el aire”: “pon el aire”."
+  },
+  {
+    "term": "el cojín",
+    "meaning": "kırlent, minder",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el koxˈin/",
+    "example": "El sofá tiene cuatro cojines.",
+    "exampleTr": "Kanepede dört kırlent var.",
+    "usage": "Yatakta başın altına konan yastık “la almohada”dır.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "cushion",
+    "exampleEn": "The sofa has four cushions.",
+    "usageEn": "The pillow you sleep on is “la almohada”."
+  },
+  {
+    "term": "la mesita de noche",
+    "meaning": "komodin",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la mesˈita ðe nˈotʃe/",
+    "example": "Dejo el móvil en la mesita de noche.",
+    "exampleTr": "Telefonu komodinin üstüne bırakırım.",
+    "usage": "“la mesilla” da aynı anlamdadır.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "bedside table",
+    "exampleEn": "I leave my phone on the bedside table.",
+    "usageEn": "“la mesilla” means the same."
+  },
+  {
+    "term": "el cuadro",
+    "meaning": "tablo, resim",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el kwˈaðɾo/",
+    "example": "Hemos colgado un cuadro en el salón.",
+    "exampleTr": "Salona bir tablo astık.",
+    "usage": "“de cuadros” kareli demektir: “una camisa de cuadros”.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "painting, picture",
+    "exampleEn": "We have hung a painting in the living room.",
+    "usageEn": "“de cuadros” means checked: “una camisa de cuadros”."
+  },
+  {
+    "term": "la maceta",
+    "meaning": "saksı",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la maθˈeta/",
+    "example": "Riega las macetas del balcón.",
+    "exampleTr": "Balkondaki saksıları sula.",
+    "usage": "İçindeki bitkiyle birlikte de kullanılır.",
+    "topics": [
+      "ev",
+      "doga"
+    ],
+    "meaningEn": "flowerpot",
+    "exampleEn": "Water the pots on the balcony.",
+    "usageEn": "Also used for the pot together with its plant."
+  },
+  {
+    "term": "el estante",
+    "meaning": "raf",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el estˈante/",
+    "example": "Los libros están en el estante de arriba.",
+    "exampleTr": "Kitaplar üstteki rafta.",
+    "usage": "Rafların tümünden oluşan mobilya “la estantería”dır.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "shelf",
+    "exampleEn": "The books are on the top shelf.",
+    "usageEn": "The piece of furniture made of shelves is “la estantería”."
+  },
+  {
+    "term": "el huerto",
+    "meaning": "sebze bahçesi, bostan",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el wˈeɾto/",
+    "example": "Mi abuelo cultiva tomates en su huerto.",
+    "exampleTr": "Dedem bahçesinde domates yetiştiriyor.",
+    "usage": "Çiçek bahçesi “el jardín”dir; “huerto” sebze ve meyve içindir.",
+    "topics": [
+      "ev",
+      "doga"
+    ],
+    "meaningEn": "vegetable garden",
+    "exampleEn": "My grandfather grows tomatoes in his vegetable garden.",
+    "usageEn": "A flower garden is “el jardín”; “huerto” is for vegetables and fruit."
+  },
+  {
+    "term": "hacer la cama",
+    "meaning": "yatağı toplamak",
+    "pos": "fiil",
+    "level": "A1",
+    "ipa": "/aθˈeɾ la kˈama/",
+    "example": "Haz la cama antes de salir.",
+    "exampleTr": "Çıkmadan önce yatağını topla.",
+    "usage": "“hacer” düzensizdir: “hago la cama”.",
+    "topics": [
+      "ev",
+      "gunluk"
+    ],
+    "meaningEn": "to make the bed",
+    "exampleEn": "Make your bed before going out.",
+    "usageEn": "“hacer” is irregular: “hago la cama”."
+  },
+  {
+    "term": "poner la mesa",
+    "meaning": "sofrayı kurmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/ponˈeɾ la mˈesa/",
+    "example": "¿Me ayudas a poner la mesa?",
+    "exampleTr": "Sofrayı kurmama yardım eder misin?",
+    "usage": "Karşıtı “quitar la mesa”dır.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "to set the table",
+    "exampleEn": "Will you help me set the table?",
+    "usageEn": "The opposite is “quitar la mesa”."
+  },
+  {
+    "term": "quitar la mesa",
+    "meaning": "sofrayı kaldırmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/kitˈaɾ la mˈesa/",
+    "example": "Después de cenar, mi hermano quita la mesa.",
+    "exampleTr": "Akşam yemeğinden sonra sofrayı kardeşim kaldırır.",
+    "usage": "“recoger la mesa” da aynı anlamdadır.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "to clear the table",
+    "exampleEn": "After dinner, my brother clears the table.",
+    "usageEn": "“recoger la mesa” means the same."
+  },
+  {
+    "term": "limpiar el polvo",
+    "meaning": "toz almak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/limpjˈaɾ el pˈolβo/",
+    "example": "Los sábados limpio el polvo de los muebles.",
+    "exampleTr": "Cumartesileri mobilyaların tozunu alırım.",
+    "usage": "“quitar el polvo” da denir.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "to dust",
+    "exampleEn": "On Saturdays I dust the furniture.",
+    "usageEn": "“quitar el polvo” is also used."
+  },
+  {
+    "term": "tender la ropa",
+    "meaning": "çamaşır asmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/tendˈeɾ la rˈopa/",
+    "example": "Hace sol, voy a tender la ropa.",
+    "exampleTr": "Güneş var, çamaşırları asacağım.",
+    "usage": "“tender” düzensizdir: “tiendo”. Askı ipi “el tendedero”dur.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "to hang out the washing",
+    "exampleEn": "It is sunny, I am going to hang out the washing.",
+    "usageEn": "“tender” is irregular: “tiendo”. The clothesline is “el tendedero”."
+  },
+  {
+    "term": "sacar la basura",
+    "meaning": "çöpü çıkarmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/sakˈaɾ la βasˈuɾa/",
+    "example": "¿Quién saca la basura esta noche?",
+    "exampleTr": "Bu akşam çöpü kim çıkaracak?",
+    "usage": "Çöpü dışarıdaki konteynere götürmek anlamındadır.",
+    "topics": [
+      "ev",
+      "gunluk"
+    ],
+    "meaningEn": "to take out the rubbish",
+    "exampleEn": "Who is taking out the rubbish tonight?",
+    "usageEn": "Means taking the rubbish out to the bins outside."
+  },
+  {
+    "term": "las tareas domésticas",
+    "meaning": "ev işleri",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/las taɾˈeas ðomˈestikas/",
+    "example": "Compartimos las tareas domésticas.",
+    "exampleTr": "Ev işlerini paylaşıyoruz.",
+    "usage": "“las tareas de la casa” da denir; genelde çoğul kullanılır.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "household chores",
+    "exampleEn": "We share the household chores.",
+    "usageEn": "“las tareas de la casa” is also said; usually plural."
+  },
+  {
+    "term": "el electrodoméstico",
+    "meaning": "ev aleti, beyaz eşya",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el elektɾoðomˈestiko/",
+    "example": "Los electrodomésticos nuevos gastan menos energía.",
+    "exampleTr": "Yeni ev aletleri daha az enerji harcar.",
+    "usage": "Buzdolabı, çamaşır makinesi gibi elektrikli ev aletlerini kapsar.",
+    "topics": [
+      "ev",
+      "alisveris"
+    ],
+    "meaningEn": "household appliance",
+    "exampleEn": "New appliances use less energy.",
+    "usageEn": "Covers electric appliances such as fridges and washing machines."
+  },
+  {
+    "term": "amueblado",
+    "meaning": "eşyalı, mobilyalı",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/amweβlˈaðo/",
+    "example": "Busco un piso amueblado en el centro.",
+    "exampleTr": "Merkezde eşyalı bir daire arıyorum.",
+    "usage": "Ev ilanlarında sık geçer; karşıtı “sin amueblar”.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "furnished",
+    "exampleEn": "I am looking for a furnished flat in the centre.",
+    "usageEn": "Common in housing ads; the opposite is “sin amueblar”."
+  },
+  {
+    "term": "la avería",
+    "meaning": "arıza",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la aβeɾˈia/",
+    "example": "Ha habido una avería en el ascensor.",
+    "exampleTr": "Asansörde bir arıza oldu.",
+    "usage": "Makine ve tesisatlar için kullanılır; fiili “averiarse”.",
+    "topics": [
+      "ev",
+      "seyahat"
+    ],
+    "meaningEn": "breakdown, fault",
+    "exampleEn": "There has been a fault in the lift.",
+    "usageEn": "Used for machines and installations; the verb is “averiarse”."
+  },
+  {
+    "term": "enchufar",
+    "meaning": "prize takmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/entʃufˈaɾ/",
+    "example": "Enchufa el cargador, por favor.",
+    "exampleTr": "Şarj aletini prize tak lütfen.",
+    "usage": "Karşıtı “desenchufar”. Mecazen “torpil” anlamında “enchufe” kullanılır.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "to plug in",
+    "exampleEn": "Plug in the charger, please.",
+    "usageEn": "The opposite is “desenchufar”. Figuratively “enchufe” means connections or pull."
+  },
+  {
+    "term": "la cafetera",
+    "meaning": "kahve makinesi; cezve",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la kafetˈeɾa/",
+    "example": "Pon la cafetera, que vienen visitas.",
+    "exampleTr": "Kahve makinesini çalıştır, misafir geliyor.",
+    "usage": "“poner la cafetera” kahve yapmak demektir.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "coffee maker",
+    "exampleEn": "Put the coffee on, we have visitors coming.",
+    "usageEn": "“poner la cafetera” means to make coffee."
+  },
+  {
+    "term": "la olla exprés",
+    "meaning": "düdüklü tencere",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la ˈoʎa ekspɾˈes/",
+    "example": "Las lentejas se hacen rápido en la olla exprés.",
+    "exampleTr": "Mercimek düdüklü tencerede çabuk pişer.",
+    "usage": "“olla a presión” da denir.",
+    "topics": [
+      "ev",
+      "yemek"
+    ],
+    "meaningEn": "pressure cooker",
+    "exampleEn": "Lentils cook fast in the pressure cooker.",
+    "usageEn": "“olla a presión” is also used."
+  },
+  {
+    "term": "la fiambrera",
+    "meaning": "beslenme kabı, saklama kabı",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la fjambɾˈeɾa/",
+    "example": "Llevo la comida al trabajo en una fiambrera.",
+    "exampleTr": "Yemeği işe saklama kabında götürüyorum.",
+    "usage": "Konuşmada “el táper” da çok kullanılır.",
+    "topics": [
+      "ev",
+      "yemek",
+      "is"
+    ],
+    "meaningEn": "lunch box, food container",
+    "exampleEn": "I take my lunch to work in a container.",
+    "usageEn": "In speech “el táper” is also very common."
+  },
+  {
+    "term": "la aceituna",
+    "meaning": "zeytin",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la aθejtˈuna/",
+    "example": "Nos pusieron aceitunas con la bebida.",
+    "exampleTr": "İçeceğin yanında bize zeytin verdiler.",
+    "usage": "Ağacı “el olivo”, yağı “el aceite de oliva”dır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "olive",
+    "exampleEn": "They gave us olives with our drinks.",
+    "usageEn": "The tree is “el olivo”, the oil “el aceite de oliva”."
+  },
+  {
+    "term": "la pechuga",
+    "meaning": "göğüs eti",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la petʃˈuɣa/",
+    "example": "Compra medio kilo de pechuga de pollo.",
+    "exampleTr": "Yarım kilo tavuk göğsü al.",
+    "usage": "Genelde “pechuga de pollo / de pavo” şeklinde kullanılır.",
+    "topics": [
+      "yemek",
+      "alisveris"
+    ],
+    "meaningEn": "breast (meat)",
+    "exampleEn": "Buy half a kilo of chicken breast.",
+    "usageEn": "Usually “pechuga de pollo / de pavo”."
+  },
+  {
+    "term": "la carne picada",
+    "meaning": "kıyma",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la kˈaɾne pikˈaða/",
+    "example": "Necesito carne picada para las albóndigas.",
+    "exampleTr": "Köfte için kıymaya ihtiyacım var.",
+    "usage": "“picar” (kıymak, doğramak) fiilinden gelir.",
+    "topics": [
+      "yemek",
+      "alisveris"
+    ],
+    "meaningEn": "minced meat",
+    "exampleEn": "I need minced meat for the meatballs.",
+    "usageEn": "From “picar” (to mince, to chop)."
+  },
+  {
+    "term": "la albóndiga",
+    "meaning": "köfte",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la alβˈondiɣa/",
+    "example": "Mi madre hace albóndigas con tomate.",
+    "exampleTr": "Annem domates soslu köfte yapar.",
+    "usage": "Genelde çoğul kullanılır: “albóndigas en salsa”.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "meatball",
+    "exampleEn": "My mother makes meatballs in tomato sauce.",
+    "usageEn": "Usually plural: “albóndigas en salsa”."
+  },
+  {
+    "term": "el huevo frito",
+    "meaning": "sahanda yumurta",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/el wˈeβo fɾˈito/",
+    "example": "Desayuno un huevo frito con pan.",
+    "exampleTr": "Kahvaltıda ekmekle sahanda yumurta yerim.",
+    "usage": "Bol yağda kızartılan yumurtadır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "fried egg",
+    "exampleEn": "I have a fried egg with bread for breakfast.",
+    "usageEn": "An egg fried in plenty of oil."
+  },
+  {
+    "term": "el huevo duro",
+    "meaning": "haşlanmış yumurta (katı)",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el wˈeβo ðˈuɾo/",
+    "example": "Pon un huevo duro en la ensalada.",
+    "exampleTr": "Salataya bir haşlanmış yumurta koy.",
+    "usage": "Kayısı kıvamlı haşlanmış yumurta “huevo pasado por agua”dır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "hard-boiled egg",
+    "exampleEn": "Put a hard-boiled egg in the salad.",
+    "usageEn": "A soft-boiled egg is “huevo pasado por agua”."
+  },
+  {
+    "term": "la barra de pan",
+    "meaning": "baton ekmek, somun",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/la βˈara ðe pˈan/",
+    "example": "Compra dos barras de pan, por favor.",
+    "exampleTr": "İki baton ekmek al lütfen.",
+    "usage": "İspanya’da en yaygın ekmek biçimidir; kısaca “una barra”.",
+    "topics": [
+      "yemek",
+      "alisveris"
+    ],
+    "meaningEn": "baguette, loaf of bread",
+    "exampleEn": "Buy two loaves of bread, please.",
+    "usageEn": "The most common bread in Spain; often just “una barra”."
+  },
+  {
+    "term": "la leche desnatada",
+    "meaning": "yağsız süt",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la lˈetʃe ðesnatˈaða/",
+    "example": "Tomo el café con leche desnatada.",
+    "exampleTr": "Kahvemi yağsız sütle içerim.",
+    "usage": "Tam yağlı süt “leche entera”, yarım yağlı “semidesnatada”dır.",
+    "topics": [
+      "yemek",
+      "alisveris"
+    ],
+    "meaningEn": "skimmed milk",
+    "exampleEn": "I have my coffee with skimmed milk.",
+    "usageEn": "Whole milk is “leche entera”, semi-skimmed “semidesnatada”."
+  },
+  {
+    "term": "el café con leche",
+    "meaning": "sütlü kahve",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/el kafˈe kon lˈetʃe/",
+    "example": "Desayuno un café con leche y una tostada.",
+    "exampleTr": "Kahvaltıda sütlü kahve ve kızarmış ekmek yerim.",
+    "usage": "Yarı kahve yarı sıcak süttür.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "white coffee, latte",
+    "exampleEn": "I have a white coffee and toast for breakfast.",
+    "usageEn": "Half coffee, half hot milk."
+  },
+  {
+    "term": "la infusión",
+    "meaning": "bitki çayı",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la imfusjˈon/",
+    "example": "¿Quieres una infusión de manzanilla?",
+    "exampleTr": "Papatya çayı ister misin?",
+    "usage": "Siyah çay “el té”, bitki çayları “infusión”dur.",
+    "topics": [
+      "yemek",
+      "saglik"
+    ],
+    "meaningEn": "herbal tea",
+    "exampleEn": "Would you like a camomile tea?",
+    "usageEn": "Black tea is “el té”; herbal teas are “infusión”."
+  },
+  {
+    "term": "el tinto",
+    "meaning": "kırmızı şarap",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el tˈinto/",
+    "example": "Una copa de tinto, por favor.",
+    "exampleTr": "Bir kadeh kırmızı şarap, lütfen.",
+    "usage": "“vino tinto”nun kısaltmasıdır; kırmızı için “rojo” denmez.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "red wine",
+    "exampleEn": "A glass of red, please.",
+    "usageEn": "Short for “vino tinto”; wine is never called “rojo”."
+  },
+  {
+    "term": "las legumbres",
+    "meaning": "baklagiller",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/las leɣˈumbɾes/",
+    "example": "Las legumbres son muy sanas.",
+    "exampleTr": "Baklagiller çok sağlıklıdır.",
+    "usage": "Mercimek, nohut ve fasulyeyi kapsar.",
+    "topics": [
+      "yemek",
+      "saglik"
+    ],
+    "meaningEn": "pulses, legumes",
+    "exampleEn": "Pulses are very healthy.",
+    "usageEn": "Covers lentils, chickpeas and beans."
+  },
+  {
+    "term": "los frutos secos",
+    "meaning": "kuruyemiş",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/los fɾˈutos sˈekos/",
+    "example": "Como frutos secos entre horas.",
+    "exampleTr": "Ara öğünlerde kuruyemiş yerim.",
+    "usage": "Ceviz, badem gibi yemişlerdir; kuru meyve “fruta deshidratada”dır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "nuts",
+    "exampleEn": "I eat nuts between meals.",
+    "usageEn": "Walnuts, almonds and so on; dried fruit is “fruta deshidratada”."
+  },
+  {
+    "term": "el mejillón",
+    "meaning": "midye",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el mexiʎˈon/",
+    "example": "Pedimos una ración de mejillones al vapor.",
+    "exampleTr": "Bir porsiyon buharda midye sipariş ettik.",
+    "usage": "Çoğulu “mejillones”.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "mussel",
+    "exampleEn": "We ordered a portion of steamed mussels.",
+    "usageEn": "Plural “mejillones”."
+  },
+  {
+    "term": "la coliflor",
+    "meaning": "karnabahar",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la koliflˈoɾ/",
+    "example": "No me gusta la coliflor hervida.",
+    "exampleTr": "Haşlanmış karnabaharı sevmiyorum.",
+    "usage": "“col” (lahana) + “flor” (çiçek) birleşimidir.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "cauliflower",
+    "exampleEn": "I do not like boiled cauliflower.",
+    "usageEn": "A compound of “col” (cabbage) + “flor” (flower)."
+  },
+  {
+    "term": "la seta",
+    "meaning": "mantar (yabani)",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la sˈeta/",
+    "example": "En otoño vamos al bosque a buscar setas.",
+    "exampleTr": "Sonbaharda mantar toplamaya ormana gideriz.",
+    "usage": "Kültür mantarı genelde “champiñón”dur.",
+    "topics": [
+      "yemek",
+      "doga"
+    ],
+    "meaningEn": "mushroom (wild)",
+    "exampleEn": "In autumn we go to the woods to look for mushrooms.",
+    "usageEn": "Button mushrooms are usually “champiñón”."
+  },
+  {
+    "term": "el puerro",
+    "meaning": "pırasa",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el pwˈero/",
+    "example": "Hago crema de puerros en invierno.",
+    "exampleTr": "Kışın pırasa çorbası yaparım.",
+    "usage": "Çoğulu “puerros”.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "leek",
+    "exampleEn": "I make leek soup in winter.",
+    "usageEn": "Plural “puerros”."
+  },
+  {
+    "term": "el arándano",
+    "meaning": "yaban mersini",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el aɾˈandano/",
+    "example": "Echo arándanos al yogur.",
+    "exampleTr": "Yoğurda yaban mersini katarım.",
+    "usage": "Kırmızısı “arándano rojo” (kızılcık türü) olarak geçer.",
+    "topics": [
+      "yemek",
+      "doga"
+    ],
+    "meaningEn": "blueberry",
+    "exampleEn": "I add blueberries to my yogurt.",
+    "usageEn": "The red kind is “arándano rojo” (cranberry)."
+  },
+  {
+    "term": "los cereales",
+    "meaning": "mısır gevreği, kahvaltılık gevrek",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/los θeɾeˈales/",
+    "example": "Los niños desayunan cereales con leche.",
+    "exampleTr": "Çocuklar kahvaltıda sütlü gevrek yer.",
+    "usage": "Tekil “cereal” tahıl anlamındadır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "breakfast cereal",
+    "exampleEn": "The children have cereal with milk for breakfast.",
+    "usageEn": "The singular “cereal” means a grain crop."
+  },
+  {
+    "term": "el entrante",
+    "meaning": "başlangıç (yemek)",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el entɾˈante/",
+    "example": "De entrante pedimos una ensalada.",
+    "exampleTr": "Başlangıç olarak bir salata istedik.",
+    "usage": "Restoran menülerinde ana yemekten önce gelen bölümdür.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "starter",
+    "exampleEn": "As a starter we ordered a salad.",
+    "usageEn": "The section before the main course on a menu."
+  },
+  {
+    "term": "el primer plato",
+    "meaning": "ilk yemek",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el pɾimˈeɾ plˈato/",
+    "example": "De primer plato tengo sopa o ensalada.",
+    "exampleTr": "İlk yemek olarak çorba ya da salatam var.",
+    "usage": "İspanyol menüsünde ikinci yemek “segundo plato”, sonra “postre” gelir.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "first course",
+    "exampleEn": "For the first course I have soup or salad.",
+    "usageEn": "In a Spanish menu the second course is “segundo plato”, then “postre”."
+  },
+  {
+    "term": "el segundo plato",
+    "meaning": "ana yemek, ikinci yemek",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el seɣˈundo plˈato/",
+    "example": "De segundo plato, pescado a la plancha.",
+    "exampleTr": "Ana yemek olarak ızgara balık.",
+    "usage": "Kısaca “de segundo” denir: “¿Qué hay de segundo?”.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "main course",
+    "exampleEn": "For the main course, grilled fish.",
+    "usageEn": "Often just “de segundo”: “¿Qué hay de segundo?”."
+  },
+  {
+    "term": "la ración",
+    "meaning": "porsiyon",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la raθjˈon/",
+    "example": "Pedimos dos raciones de calamares para compartir.",
+    "exampleTr": "Paylaşmak için iki porsiyon kalamar istedik.",
+    "usage": "Barlarda paylaşılan büyük tabaktır; küçüğü “media ración” ya da “tapa”.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "portion, serving",
+    "exampleEn": "We ordered two portions of squid to share.",
+    "usageEn": "A large sharing plate in bars; a smaller one is “media ración” or a “tapa”."
+  },
+  {
+    "term": "el menú del día",
+    "meaning": "günün menüsü",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el menˈu ðel dˈia/",
+    "example": "El menú del día cuesta doce euros.",
+    "exampleTr": "Günün menüsü on iki avro.",
+    "usage": "Öğle yemeğinde sabit fiyatlı; ilk yemek, ana yemek, tatlı ve içecek içerir.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "set lunch menu",
+    "exampleEn": "The set menu costs twelve euros.",
+    "usageEn": "A fixed-price lunch with a first course, main, dessert and drink."
+  },
+  {
+    "term": "la bebida",
+    "meaning": "içecek",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/la βeβˈiða/",
+    "example": "¿Qué quieren de bebida?",
+    "exampleTr": "İçecek olarak ne istersiniz?",
+    "usage": "“beber” (içmek) fiilinden gelir.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "drink",
+    "exampleEn": "What would you like to drink?",
+    "usageEn": "From the verb “beber” (to drink)."
+  },
+  {
+    "term": "el agua con gas",
+    "meaning": "maden suyu, soda",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/el ˈaɣwa kon ɡˈas/",
+    "example": "Una botella de agua con gas, por favor.",
+    "exampleTr": "Bir şişe maden suyu, lütfen.",
+    "usage": "Sade su “agua sin gas”tır. “agua” dişildir ama “el” alır.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "sparkling water",
+    "exampleEn": "A bottle of sparkling water, please.",
+    "usageEn": "Still water is “agua sin gas”. “agua” is feminine but takes “el”."
+  },
+  {
+    "term": "podrido",
+    "meaning": "çürük, çürümüş",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/poðɾˈiðo/",
+    "example": "Tira esa manzana, está podrida.",
+    "exampleTr": "O elmayı at, çürümüş.",
+    "usage": "“pudrirse” (çürümek) fiilinden gelir; mecazen bozuk/yozlaşmış.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "rotten",
+    "exampleEn": "Throw that apple away, it is rotten.",
+    "usageEn": "From “pudrirse” (to rot); figuratively corrupt."
+  },
+  {
+    "term": "congelado",
+    "meaning": "donmuş, dondurulmuş",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/koŋxelˈaðo/",
+    "example": "Compro verdura congelada para la semana.",
+    "exampleTr": "Hafta için dondurulmuş sebze alırım.",
+    "usage": "“los congelados” dondurulmuş gıda reyonudur.",
+    "topics": [
+      "yemek",
+      "alisveris"
+    ],
+    "meaningEn": "frozen",
+    "exampleEn": "I buy frozen vegetables for the week.",
+    "usageEn": "“los congelados” is the frozen food section."
+  },
+  {
+    "term": "asqueroso",
+    "meaning": "iğrenç",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/askeɾˈoso/",
+    "example": "Esta sopa está asquerosa.",
+    "exampleTr": "Bu çorba iğrenç.",
+    "usage": "“asco” (tiksinti) isminden gelir: “¡Qué asco!”.",
+    "topics": [
+      "yemek",
+      "duygular"
+    ],
+    "meaningEn": "disgusting",
+    "exampleEn": "This soup is disgusting.",
+    "usageEn": "From “asco” (disgust): “¡Qué asco!”."
+  },
+  {
+    "term": "picar",
+    "meaning": "doğramak; atıştırmak; sokmak; kaşınmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/pikˈaɾ/",
+    "example": "Pica la cebolla muy fina.",
+    "exampleTr": "Soğanı çok ince doğra.",
+    "usage": "Çok anlamlıdır: “algo para picar” (atıştırmalık), “me ha picado un mosquito”, “me pica la espalda”.",
+    "topics": [
+      "yemek",
+      "saglik"
+    ],
+    "meaningEn": "to chop; to snack; to sting; to itch",
+    "exampleEn": "Chop the onion very finely.",
+    "usageEn": "Many meanings: “algo para picar” (snacks), “me ha picado un mosquito”, “me pica la espalda”."
+  },
+  {
+    "term": "rallar",
+    "meaning": "rendelemek",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/raʎˈaɾ/",
+    "example": "Ralla un poco de queso por encima.",
+    "exampleTr": "Üstüne biraz peynir rendele.",
+    "usage": "Rende “el rallador”dır; “queso rallado” rendelenmiş peynir.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "to grate",
+    "exampleEn": "Grate a little cheese on top.",
+    "usageEn": "A grater is “el rallador”; “queso rallado” is grated cheese."
+  },
+  {
+    "term": "batir",
+    "meaning": "çırpmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/batˈiɾ/",
+    "example": "Bate los huevos con un tenedor.",
+    "exampleTr": "Yumurtaları çatalla çırp.",
+    "usage": "“batir un récord” rekor kırmak demektir.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "to beat, to whisk",
+    "exampleEn": "Beat the eggs with a fork.",
+    "usageEn": "“batir un récord” means to break a record."
+  },
+  {
+    "term": "untar",
+    "meaning": "sürmek (ekmeğe vb.)",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/untˈaɾ/",
+    "example": "Unto mantequilla en la tostada.",
+    "exampleTr": "Kızarmış ekmeğe tereyağı sürüyorum.",
+    "usage": "Krem ya da yağ sürmek için de kullanılır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "to spread",
+    "exampleEn": "I spread butter on my toast.",
+    "usageEn": "Also used for spreading cream or oil."
+  },
+  {
+    "term": "derretir",
+    "meaning": "eritmek",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/deretˈiɾ/",
+    "example": "Derrite el chocolate al baño maría.",
+    "exampleTr": "Çikolatayı benmari usulü erit.",
+    "usage": "Düzensizdir: “derrito”. Dönüşlü “derretirse” erimek demektir.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "to melt",
+    "exampleEn": "Melt the chocolate in a bain-marie.",
+    "usageEn": "Irregular: “derrito”. The reflexive “derretirse” means to melt (by itself)."
+  },
+  {
+    "term": "descongelar",
+    "meaning": "buzunu çözmek",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/deskoŋxelˈaɾ/",
+    "example": "Saca la carne para descongelarla.",
+    "exampleTr": "Eti çözülsün diye dışarı çıkar.",
+    "usage": "Karşıtı “congelar”dır.",
+    "topics": [
+      "yemek",
+      "ev"
+    ],
+    "meaningEn": "to defrost",
+    "exampleEn": "Take the meat out to defrost it.",
+    "usageEn": "The opposite is “congelar”."
+  },
+  {
+    "term": "a la plancha",
+    "meaning": "ızgarada, sacda pişmiş",
+    "pos": "ifade",
+    "level": "A2",
+    "ipa": "/a la plˈantʃa/",
+    "example": "Quiero el pescado a la plancha.",
+    "exampleTr": "Balığı ızgara istiyorum.",
+    "usage": "Restoranlarda sıcak sacda yağsız pişirmeyi anlatır.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "grilled (on a hotplate)",
+    "exampleEn": "I would like the fish grilled.",
+    "usageEn": "In restaurants it means cooked on a hot plate with little oil."
+  },
+  {
+    "term": "al horno",
+    "meaning": "fırında",
+    "pos": "ifade",
+    "level": "A2",
+    "ipa": "/al ˈoɾno/",
+    "example": "De segundo hay pollo al horno.",
+    "exampleTr": "Ana yemek olarak fırında tavuk var.",
+    "usage": "Yemek adlarında sık geçer: “patatas al horno”.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "baked, roasted",
+    "exampleEn": "For the main course there is roast chicken.",
+    "usageEn": "Common in dish names: “patatas al horno”."
+  },
+  {
+    "term": "poco hecho",
+    "meaning": "az pişmiş",
+    "pos": "ifade",
+    "level": "B1",
+    "ipa": "/pˈoko ˈetʃo/",
+    "example": "El filete lo quiero poco hecho.",
+    "exampleTr": "Bonfileyi az pişmiş istiyorum.",
+    "usage": "Orta pişmiş “al punto”, iyi pişmiş “muy hecho”dur.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "rare (meat)",
+    "exampleEn": "I would like the steak rare.",
+    "usageEn": "Medium is “al punto”, well done “muy hecho”."
+  },
+  {
+    "term": "de postre",
+    "meaning": "tatlı olarak",
+    "pos": "ifade",
+    "level": "A2",
+    "ipa": "/de pˈostɾe/",
+    "example": "¿Qué hay de postre?",
+    "exampleTr": "Tatlı olarak ne var?",
+    "usage": "Garsonun sık sorduğu sorudur: “¿Y de postre?”.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "for dessert",
+    "exampleEn": "What is there for dessert?",
+    "usageEn": "A common waiter question: “¿Y de postre?”."
+  },
+  {
+    "term": "¿Qué me recomienda?",
+    "meaning": "Ne tavsiye edersiniz?",
+    "pos": "ifade",
+    "level": "A2",
+    "ipa": "/ke me rekomjˈenda/",
+    "example": "No sé qué pedir. ¿Qué me recomienda?",
+    "exampleTr": "Ne sipariş edeceğimi bilmiyorum. Ne tavsiye edersiniz?",
+    "usage": "Resmî hitaptır; samimi biçimi “¿Qué me recomiendas?”.",
+    "topics": [
+      "yemek",
+      "seyahat"
+    ],
+    "meaningEn": "What do you recommend?",
+    "exampleEn": "I do not know what to order. What do you recommend?",
+    "usageEn": "Formal address; the informal form is “¿Qué me recomiendas?”."
+  },
+  {
+    "term": "tener hambre",
+    "meaning": "acıkmak, aç olmak",
+    "pos": "fiil",
+    "level": "A1",
+    "ipa": "/tenˈeɾ ˈambɾe/",
+    "example": "Tengo mucha hambre, vamos a comer.",
+    "exampleTr": "Çok açım, hadi yemeğe gidelim.",
+    "usage": "“estar” değil “tener” ile kurulur; “mucha” ile pekiştirilir.",
+    "topics": [
+      "yemek",
+      "gunluk"
+    ],
+    "meaningEn": "to be hungry",
+    "exampleEn": "I am very hungry, let’s go and eat.",
+    "usageEn": "Built with “tener”, not “estar”; intensified with “mucha”."
+  },
+  {
+    "term": "tener sed",
+    "meaning": "susamak, susamış olmak",
+    "pos": "fiil",
+    "level": "A1",
+    "ipa": "/tenˈeɾ sˈeð/",
+    "example": "¿Tienes sed? Hay agua en la nevera.",
+    "exampleTr": "Susadın mı? Buzdolabında su var.",
+    "usage": "“estar” değil “tener” ile kurulur: “tengo mucha sed”.",
+    "topics": [
+      "yemek",
+      "gunluk"
+    ],
+    "meaningEn": "to be thirsty",
+    "exampleEn": "Are you thirsty? There is water in the fridge.",
+    "usageEn": "Built with “tener”, not “estar”: “tengo mucha sed”."
+  },
+  {
+    "term": "hacer la compra",
+    "meaning": "market alışverişi yapmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/aθˈeɾ la kˈompɾa/",
+    "example": "Hago la compra los sábados por la mañana.",
+    "exampleTr": "Market alışverişini cumartesi sabahları yaparım.",
+    "usage": "Gıda alışverişi içindir; genel alışveriş “ir de compras”.",
+    "topics": [
+      "alisveris",
+      "ev"
+    ],
+    "meaningEn": "to do the grocery shopping",
+    "exampleEn": "I do the shopping on Saturday mornings.",
+    "usageEn": "For food shopping; shopping for fun is “ir de compras”."
+  },
+  {
+    "term": "estar a dieta",
+    "meaning": "diyet yapmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/estˈaɾ a ðjˈeta/",
+    "example": "No quiero postre, estoy a dieta.",
+    "exampleTr": "Tatlı istemiyorum, diyetteyim.",
+    "usage": "“hacer dieta” da denir.",
+    "topics": [
+      "yemek",
+      "saglik"
+    ],
+    "meaningEn": "to be on a diet",
+    "exampleEn": "I do not want dessert, I am on a diet.",
+    "usageEn": "“hacer dieta” is also used."
+  },
+  {
+    "term": "el pan integral",
+    "meaning": "kepekli ekmek",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el pˈan inteɣɾˈal/",
+    "example": "Prefiero el pan integral.",
+    "exampleTr": "Kepekli ekmeği tercih ederim.",
+    "usage": "“integral” tam tahıllı demektir: “arroz integral”.",
+    "topics": [
+      "yemek",
+      "saglik"
+    ],
+    "meaningEn": "wholemeal bread",
+    "exampleEn": "I prefer wholemeal bread.",
+    "usageEn": "“integral” means wholegrain: “arroz integral”."
+  },
+  {
+    "term": "frito",
+    "meaning": "kızarmış, kızartılmış",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/fɾˈito/",
+    "example": "No como mucha comida frita.",
+    "exampleTr": "Çok kızartma yemem.",
+    "usage": "“freír” fiilinin düzensiz ortacıdır.",
+    "topics": [
+      "yemek"
+    ],
+    "meaningEn": "fried",
+    "exampleEn": "I do not eat much fried food.",
+    "usageEn": "The irregular past participle of “freír”."
+  }
+]

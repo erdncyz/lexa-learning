@@ -5,6 +5,8 @@ import Foundation
 /// Tek doküman yaklaşımı Firebase ücretsiz (Spark) kotasını en az okuma/yazma ile kullanır.
 struct UserData: Codable, Equatable, Sendable {
     var displayName: String?
+    /// Profilde seçilen karakter (`ProfileAvatar.id`). Yoksa varsayılan simge/baş harf.
+    var avatar: String?
 
     // Onboarding
     var onboarded = false
@@ -51,6 +53,7 @@ struct UserData: Codable, Equatable, Sendable {
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         displayName = try c.decodeIfPresent(String.self, forKey: .displayName)
+        avatar = try? c.decodeIfPresent(String.self, forKey: .avatar)
         onboarded = try c.decodeIfPresent(Bool.self, forKey: .onboarded) ?? false
         learnLang = try c.decodeIfPresent(LearningLanguage.self, forKey: .learnLang)
         level = try c.decodeIfPresent(Level.self, forKey: .level)
@@ -160,7 +163,7 @@ struct UserData: Codable, Equatable, Sendable {
 /// Çıkış/çevrim dışı durumda veri kaybını önler ve çoklu cihaz değişikliklerini birleştirir.
 struct UserDataPatch: Codable, Equatable, Sendable {
     enum ScalarField: String, Codable, Hashable, Sendable {
-        case displayName, onboarded, learnLang, level, goal, exam, refresh, explainLang
+        case displayName, avatar, onboarded, learnLang, level, goal, exam, refresh, explainLang
         case notifyOn, notifyHour, notifyMinute
         case todayWordId, todayWordShownAt
         case journeyDone, widgetMode
@@ -170,6 +173,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
     var dirtyScalars: Set<ScalarField> = []
 
     var displayName: String?
+    var avatar: String?
     var onboarded = false
     var learnLang: LearningLanguage?
     var level: Level?
@@ -238,6 +242,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
 
     mutating func recordDiff(from old: UserData, to new: UserData) {
         if old.displayName != new.displayName { dirtyScalars.insert(.displayName); displayName = new.displayName }
+        if old.avatar != new.avatar { dirtyScalars.insert(.avatar); avatar = new.avatar }
         if old.onboarded != new.onboarded { dirtyScalars.insert(.onboarded); onboarded = new.onboarded }
         if old.learnLang != new.learnLang { dirtyScalars.insert(.learnLang); learnLang = new.learnLang }
         if old.level != new.level { dirtyScalars.insert(.level); level = new.level }
@@ -305,6 +310,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
             combined.dirtyScalars.insert(field)
             switch field {
             case .displayName: combined.displayName = newer.displayName
+            case .avatar: combined.avatar = newer.avatar
             case .onboarded: combined.onboarded = newer.onboarded
             case .learnLang: combined.learnLang = newer.learnLang
             case .level: combined.level = newer.level
@@ -366,6 +372,7 @@ struct UserDataPatch: Codable, Equatable, Sendable {
         for field in dirtyScalars {
             switch field {
             case .displayName: result.displayName = displayName
+            case .avatar: result.avatar = avatar
             case .onboarded: result.onboarded = onboarded
             case .learnLang: result.learnLang = learnLang
             case .level: result.level = level

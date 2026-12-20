@@ -7,7 +7,7 @@ import Foundation
 ///     xcrun simctl launch <cihaz> com.lexa-learning.app -lexaOnboarding
 ///
 /// `-lexaDemo <sekme>`: misafir + örnek verilerle doğrudan sekmeyi açar
-/// (today, explore, practice, drills, widgets, profile).
+/// (today, explore, practice, drills, game, widgets, profile). `-lexaPlay YES` (+ `game`): sapan oyununu açar; `-lexaAim YES` mermiyi gerili tutar; `-lexaRewardTest YES` ödüllü test reklamını açar; `-lexaBannerTest YES` test banner'larını açar; `-lexaGame basketball|balloon|penalty|fruit` hangi oyunun açılacağını seçer.
 /// `-lexaOnboarding <adım>`: kurulum akışını açar (0–4).
 /// `-lexaExam ielts|toefl|yds` (+ `-lexaDemo`): öğrenme amacını o sınav yapar.
 /// `-lexaExplain tr|en` (+ `-lexaDemo`): açıklama dili. `-lexaLang en|de|es` (+ `-lexaDemo`): öğrenme dili.
@@ -62,7 +62,7 @@ extension AppState {
             if defaults.bool(forKey: "lexaDailyWord") { AppRouter.shared.showDailyWord = true }
             switch tab {
             case "explore": selectedTab = .explore
-            case "practice", "drills", "done": selectedTab = .practice
+            case "practice", "drills", "game", "done": selectedTab = .practice
             case "widgets": selectedTab = .widgets
             case "profile": selectedTab = .profile
             default: selectedTab = .today

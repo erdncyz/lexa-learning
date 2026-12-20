@@ -1,0 +1,1208 @@
+[
+  {
+    "term": "la cazadora",
+    "meaning": "mont, kısa ceket",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la kaθaðˈoɾa/",
+    "example": "Llévate la cazadora, que hace fresco.",
+    "exampleTr": "Montunu al, hava serin.",
+    "usage": "Bel hizasında kısa ceketlerdir: “cazadora vaquera”.",
+    "topics": [
+      "alisveris"
+    ],
+    "meaningEn": "jacket (short, casual)",
+    "exampleEn": "Take your jacket, it is chilly.",
+    "usageEn": "A short casual jacket: “cazadora vaquera” is a denim jacket."
+  },
+  {
+    "term": "la sudadera",
+    "meaning": "sweatshirt, eşofman üstü",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la suðaðˈeɾa/",
+    "example": "Me pongo una sudadera para ir al gimnasio.",
+    "exampleTr": "Spor salonuna giderken sweatshirt giyerim.",
+    "usage": "Kapüşonlusu “sudadera con capucha”dır.",
+    "topics": [
+      "alisveris",
+      "spor"
+    ],
+    "meaningEn": "sweatshirt",
+    "exampleEn": "I put on a sweatshirt to go to the gym.",
+    "usageEn": "A hoodie is “sudadera con capucha”."
+  },
+  {
+    "term": "la ropa interior",
+    "meaning": "iç çamaşırı",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la rˈopa inteɾjˈoɾ/",
+    "example": "Mete ropa interior para tres días en la maleta.",
+    "exampleTr": "Bavula üç günlük iç çamaşırı koy.",
+    "usage": "Sayılamayan isimdir; tekil kullanılır.",
+    "topics": [
+      "alisveris",
+      "seyahat"
+    ],
+    "meaningEn": "underwear",
+    "exampleEn": "Pack underwear for three days in the suitcase.",
+    "usageEn": "Uncountable; used in the singular."
+  },
+  {
+    "term": "el sujetador",
+    "meaning": "sutyen",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el suxetaðˈoɾ/",
+    "example": "Necesito un sujetador deportivo.",
+    "exampleTr": "Bir spor sütyenine ihtiyacım var.",
+    "usage": "Latin Amerika’da “el brasier” ya da “el corpiño” denir.",
+    "topics": [
+      "alisveris"
+    ],
+    "meaningEn": "bra",
+    "exampleEn": "I need a sports bra.",
+    "usageEn": "In Latin America “el brasier” or “el corpiño” is used."
+  },
+  {
+    "term": "los vaqueros",
+    "meaning": "kot pantolon",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/los βakˈeɾos/",
+    "example": "Hoy llevo vaqueros y una camiseta.",
+    "exampleTr": "Bugün kot pantolon ve tişört giyiyorum.",
+    "usage": "Çoğul kullanılır; tekil “vaquero” kovboy demektir.",
+    "topics": [
+      "alisveris"
+    ],
+    "meaningEn": "jeans",
+    "exampleEn": "Today I am wearing jeans and a T-shirt.",
+    "usageEn": "Used in the plural; the singular “vaquero” means cowboy."
+  },
+  {
+    "term": "las gafas de sol",
+    "meaning": "güneş gözlüğü",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/las ɣˈafas ðe sˈol/",
+    "example": "No olvides las gafas de sol.",
+    "exampleTr": "Güneş gözlüğünü unutma.",
+    "usage": "Hep çoğul kullanılır: “unas gafas de sol”.",
+    "topics": [
+      "seyahat",
+      "alisveris"
+    ],
+    "meaningEn": "sunglasses",
+    "exampleEn": "Do not forget your sunglasses.",
+    "usageEn": "Always plural: “unas gafas de sol”."
+  },
+  {
+    "term": "quitarse",
+    "meaning": "(üstünden) çıkarmak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/kitˈaɾse/",
+    "example": "Quítate los zapatos al entrar.",
+    "exampleTr": "İçeri girerken ayakkabılarını çıkar.",
+    "usage": "Giysi için kullanılır; karşıtı “ponerse”dir.",
+    "topics": [
+      "gunluk",
+      "ev"
+    ],
+    "meaningEn": "to take off (clothes)",
+    "exampleEn": "Take your shoes off when you come in.",
+    "usageEn": "Used for clothes; the opposite is “ponerse”."
+  },
+  {
+    "term": "abrocharse",
+    "meaning": "iliklemek, bağlamak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/aβɾotʃˈaɾse/",
+    "example": "Abróchense los cinturones, por favor.",
+    "exampleTr": "Lütfen emniyet kemerlerinizi bağlayın.",
+    "usage": "Düğme, fermuar ya da emniyet kemeri için kullanılır.",
+    "topics": [
+      "seyahat",
+      "gunluk"
+    ],
+    "meaningEn": "to fasten, to button up",
+    "exampleEn": "Please fasten your seat belts.",
+    "usageEn": "Used for buttons, zips and seat belts."
+  },
+  {
+    "term": "de manga corta",
+    "meaning": "kısa kollu",
+    "pos": "ifade",
+    "level": "A2",
+    "ipa": "/de mˈaŋɡa kˈoɾta/",
+    "example": "Hace calor, ponte una camiseta de manga corta.",
+    "exampleTr": "Hava sıcak, kısa kollu bir tişört giy.",
+    "usage": "Uzun kollu “de manga larga”dır.",
+    "topics": [
+      "alisveris"
+    ],
+    "meaningEn": "short-sleeved",
+    "exampleEn": "It is hot, put on a short-sleeved T-shirt.",
+    "usageEn": "Long-sleeved is “de manga larga”."
+  },
+  {
+    "term": "de rayas",
+    "meaning": "çizgili",
+    "pos": "ifade",
+    "level": "A2",
+    "ipa": "/de rˈajas/",
+    "example": "Llevaba una camisa de rayas azules.",
+    "exampleTr": "Mavi çizgili bir gömlek giyiyordu.",
+    "usage": "“a rayas” da denir; kareli “de cuadros”, puantiyeli “de lunares”.",
+    "topics": [
+      "alisveris"
+    ],
+    "meaningEn": "striped",
+    "exampleEn": "He was wearing a blue striped shirt.",
+    "usageEn": "“a rayas” is also used; checked is “de cuadros”, polka-dot “de lunares”."
+  },
+  {
+    "term": "manchar",
+    "meaning": "lekelemek",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/mantʃˈaɾ/",
+    "example": "Has manchado la camisa de tomate.",
+    "exampleTr": "Gömleğe domates bulaştırdın.",
+    "usage": "Leke “la mancha”dır; “mancharse” lekelenmek.",
+    "topics": [
+      "ev"
+    ],
+    "meaningEn": "to stain",
+    "exampleEn": "You have got tomato on your shirt.",
+    "usageEn": "A stain is “la mancha”; “mancharse” is to get stained."
+  },
+  {
+    "term": "hijo único",
+    "meaning": "tek çocuk",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/ˈixo ˈuniko/",
+    "example": "Soy hija única, no tengo hermanos.",
+    "exampleTr": "Tek çocuğum, kardeşim yok.",
+    "usage": "Kız için “hija única” olur.",
+    "topics": [
+      "aile"
+    ],
+    "meaningEn": "only child",
+    "exampleEn": "I am an only child, I have no brothers or sisters.",
+    "usageEn": "For a girl it is “hija única”."
+  },
+  {
+    "term": "el bisabuelo",
+    "meaning": "büyük dede",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el βisaβwˈelo/",
+    "example": "Mi bisabuelo vivió cien años.",
+    "exampleTr": "Büyük dedem yüz yıl yaşadı.",
+    "usage": "“bis-” bir kuşak öncesini gösterir; “bisnieto” torunun çocuğu.",
+    "topics": [
+      "aile"
+    ],
+    "meaningEn": "great-grandfather",
+    "exampleEn": "My great-grandfather lived to a hundred.",
+    "usageEn": "“bis-” adds one generation; “bisnieto” is a great-grandchild."
+  },
+  {
+    "term": "divorciado",
+    "meaning": "boşanmış",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/diβoɾθjˈaðo/",
+    "example": "Mis padres están divorciados.",
+    "exampleTr": "Annemle babam boşanmış.",
+    "usage": "“estar” ile kullanılır; fiili “divorciarse”.",
+    "topics": [
+      "aile"
+    ],
+    "meaningEn": "divorced",
+    "exampleEn": "My parents are divorced.",
+    "usageEn": "Used with “estar”; the verb is “divorciarse”."
+  },
+  {
+    "term": "separarse",
+    "meaning": "ayrılmak (çiftler)",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/sepaɾˈaɾse/",
+    "example": "Se separaron después de diez años.",
+    "exampleTr": "On yıl sonra ayrıldılar.",
+    "usage": "Boşanmadan önceki ayrılık için de kullanılır; “separado” ayrı yaşayan.",
+    "topics": [
+      "aile",
+      "duygular"
+    ],
+    "meaningEn": "to separate, to split up",
+    "exampleEn": "They separated after ten years.",
+    "usageEn": "Also for a separation before divorce; “separado” means separated."
+  },
+  {
+    "term": "embarazada",
+    "meaning": "hamile",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/embaɾaθˈaða/",
+    "example": "Mi hermana está embarazada de seis meses.",
+    "exampleTr": "Ablam altı aylık hamile.",
+    "usage": "“estar” ile kullanılır. Dikkat: utanmış anlamına gelmez, o “avergonzada”dır.",
+    "topics": [
+      "aile",
+      "saglik"
+    ],
+    "meaningEn": "pregnant",
+    "exampleEn": "My sister is six months pregnant.",
+    "usageEn": "Used with “estar”. Careful: it does not mean embarrassed, which is “avergonzada”."
+  },
+  {
+    "term": "el embarazo",
+    "meaning": "hamilelik",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el embaɾˈaθo/",
+    "example": "Tuvo un embarazo sin problemas.",
+    "exampleTr": "Sorunsuz bir hamilelik geçirdi.",
+    "usage": "“embarazada” sıfatıyla aynı köktendir.",
+    "topics": [
+      "aile",
+      "saglik"
+    ],
+    "meaningEn": "pregnancy",
+    "exampleEn": "She had a trouble-free pregnancy.",
+    "usageEn": "Same root as the adjective “embarazada”."
+  },
+  {
+    "term": "criar",
+    "meaning": "yetiştirmek, büyütmek",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/kɾiˈaɾ/",
+    "example": "Mis abuelos me criaron en el pueblo.",
+    "exampleTr": "Beni köyde dedemle ninem büyüttü.",
+    "usage": "Çocuk ve hayvan için kullanılır; “crianza” yetiştirme.",
+    "topics": [
+      "aile",
+      "doga"
+    ],
+    "meaningEn": "to raise, to bring up",
+    "exampleEn": "My grandparents raised me in the village.",
+    "usageEn": "Used for children and animals; “crianza” is upbringing."
+  },
+  {
+    "term": "jubilado",
+    "meaning": "emekli",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/xuβilˈaðo/",
+    "example": "Mi padre está jubilado desde el año pasado.",
+    "exampleTr": "Babam geçen yıldan beri emekli.",
+    "usage": "İsim olarak da kullanılır: “los jubilados”. Fiili “jubilarse”.",
+    "topics": [
+      "aile",
+      "is"
+    ],
+    "meaningEn": "retired",
+    "exampleEn": "My father has been retired since last year.",
+    "usageEn": "Also a noun: “los jubilados”. The verb is “jubilarse”."
+  },
+  {
+    "term": "el aniversario",
+    "meaning": "yıl dönümü",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el aniβeɾsˈaɾjo/",
+    "example": "Hoy es nuestro aniversario de boda.",
+    "exampleTr": "Bugün evlilik yıl dönümümüz.",
+    "usage": "Doğum günü için “cumpleaños” kullanılır.",
+    "topics": [
+      "aile",
+      "zaman"
+    ],
+    "meaningEn": "anniversary",
+    "exampleEn": "Today is our wedding anniversary.",
+    "usageEn": "For a birthday use “cumpleaños”."
+  },
+  {
+    "term": "parecerse",
+    "meaning": "benzemek",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/paɾeθˈeɾse/",
+    "example": "Te pareces mucho a tu madre.",
+    "exampleTr": "Annene çok benziyorsun.",
+    "usage": "“parecerse a alguien” kalıbıyla kullanılır; “me parezco”.",
+    "topics": [
+      "aile"
+    ],
+    "meaningEn": "to look like, to resemble",
+    "exampleEn": "You look a lot like your mother.",
+    "usageEn": "Used as “parecerse a alguien”; “me parezco”."
+  },
+  {
+    "term": "la rata",
+    "meaning": "sıçan",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/la rˈata/",
+    "example": "Vimos una rata en el metro.",
+    "exampleTr": "Metroda bir sıçan gördük.",
+    "usage": "Fare “el ratón”dur.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "rat",
+    "exampleEn": "We saw a rat in the underground.",
+    "usageEn": "A mouse is “el ratón”."
+  },
+  {
+    "term": "ladrar",
+    "meaning": "havlamak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/laðɾˈaɾ/",
+    "example": "El perro del vecino ladra toda la noche.",
+    "exampleTr": "Komşunun köpeği bütün gece havlıyor.",
+    "usage": "Atasözü: “Perro ladrador, poco mordedor”.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "to bark",
+    "exampleEn": "The neighbour’s dog barks all night.",
+    "usageEn": "Proverb: “Perro ladrador, poco mordedor”."
+  },
+  {
+    "term": "morder",
+    "meaning": "ısırmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/moɾðˈeɾ/",
+    "example": "¿Tu perro muerde?",
+    "exampleTr": "Köpeğin ısırır mı?",
+    "usage": "Düzensizdir: “muerdo”. Isırık “el mordisco”.",
+    "topics": [
+      "doga",
+      "saglik"
+    ],
+    "meaningEn": "to bite",
+    "exampleEn": "Does your dog bite?",
+    "usageEn": "Irregular: “muerdo”. A bite is “el mordisco”."
+  },
+  {
+    "term": "el ala",
+    "meaning": "kanat",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el ˈala/",
+    "example": "El pájaro tiene un ala rota.",
+    "exampleTr": "Kuşun bir kanadı kırık.",
+    "usage": "Dişildir ama vurgulu “a” ile başladığı için “el” alır; çoğulu “las alas”.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "wing",
+    "exampleEn": "The bird has a broken wing.",
+    "usageEn": "Feminine but takes “el” because it starts with a stressed “a”; plural “las alas”."
+  },
+  {
+    "term": "la picadura",
+    "meaning": "böcek sokması",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la pikaðˈuɾa/",
+    "example": "Tengo una picadura de mosquito en el brazo.",
+    "exampleTr": "Kolumda sivrisinek ısırığı var.",
+    "usage": "“picar” (sokmak) fiilinden gelir.",
+    "topics": [
+      "saglik",
+      "doga"
+    ],
+    "meaningEn": "sting, insect bite",
+    "exampleEn": "I have a mosquito bite on my arm.",
+    "usageEn": "From “picar” (to sting)."
+  },
+  {
+    "term": "la semilla",
+    "meaning": "tohum",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la semˈiʎa/",
+    "example": "Plantamos semillas de girasol.",
+    "exampleTr": "Ayçiçeği tohumu ektik.",
+    "usage": "Meyve çekirdeği genelde “la pepita” ya da “el hueso”dur.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "seed",
+    "exampleEn": "We planted sunflower seeds.",
+    "usageEn": "A fruit pip is usually “la pepita” or “el hueso”."
+  },
+  {
+    "term": "llover",
+    "meaning": "yağmur yağmak",
+    "pos": "fiil",
+    "level": "A1",
+    "ipa": "/ʎoβˈeɾ/",
+    "example": "Llueve mucho en el norte de España.",
+    "exampleTr": "İspanya’nın kuzeyinde çok yağmur yağar.",
+    "usage": "Sadece üçüncü tekil şahısta çekimlenir: “llueve, llovió”.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "to rain",
+    "exampleEn": "It rains a lot in the north of Spain.",
+    "usageEn": "Only used in the third person singular: “llueve, llovió”."
+  },
+  {
+    "term": "nevar",
+    "meaning": "kar yağmak",
+    "pos": "fiil",
+    "level": "A1",
+    "ipa": "/neβˈaɾ/",
+    "example": "Ayer nevó en la sierra.",
+    "exampleTr": "Dün dağlarda kar yağdı.",
+    "usage": "Düzensizdir ve sadece üçüncü tekil kullanılır: “nieva”.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "to snow",
+    "exampleEn": "Yesterday it snowed in the mountains.",
+    "usageEn": "Irregular and only in the third person singular: “nieva”."
+  },
+  {
+    "term": "despejado",
+    "meaning": "açık (gökyüzü)",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/despexˈaðo/",
+    "example": "Mañana estará despejado.",
+    "exampleTr": "Yarın hava açık olacak.",
+    "usage": "Bulutsuz hava için kullanılır; karşıtı “nublado”.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "clear (sky)",
+    "exampleEn": "Tomorrow it will be clear.",
+    "usageEn": "Used for a cloudless sky; the opposite is “nublado”."
+  },
+  {
+    "term": "caluroso",
+    "meaning": "sıcak (hava, gün)",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/kaluɾˈoso/",
+    "example": "Fue un verano muy caluroso.",
+    "exampleTr": "Çok sıcak bir yazdı.",
+    "usage": "Hava ve mevsim için kullanılır; bir şeyin sıcaklığı için “caliente”.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "hot (weather)",
+    "exampleEn": "It was a very hot summer.",
+    "usageEn": "Used for weather and seasons; for the temperature of things use “caliente”."
+  },
+  {
+    "term": "templado",
+    "meaning": "ılık, ılıman",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/templˈaðo/",
+    "example": "Canarias tiene un clima templado todo el año.",
+    "exampleTr": "Kanarya Adaları’nın iklimi bütün yıl ılımandır.",
+    "usage": "Su ve yiyecek için “ılık” anlamında da kullanılır.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "mild, lukewarm",
+    "exampleEn": "The Canaries have a mild climate all year.",
+    "usageEn": "Also means lukewarm for water and food."
+  },
+  {
+    "term": "la ola de calor",
+    "meaning": "sıcak hava dalgası",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la ˈola ðe kalˈoɾ/",
+    "example": "La ola de calor durará toda la semana.",
+    "exampleTr": "Sıcak hava dalgası bütün hafta sürecek.",
+    "usage": "Soğuk hava dalgası “ola de frío”dur.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "heatwave",
+    "exampleEn": "The heatwave will last all week.",
+    "usageEn": "A cold snap is “ola de frío”."
+  },
+  {
+    "term": "el pronóstico",
+    "meaning": "tahmin (hava durumu)",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el pɾonˈostiko/",
+    "example": "Según el pronóstico, mañana lloverá.",
+    "exampleTr": "Hava tahminine göre yarın yağmur yağacak.",
+    "usage": "“pronóstico del tiempo” hava tahminidir.",
+    "topics": [
+      "doga"
+    ],
+    "meaningEn": "forecast",
+    "exampleEn": "According to the forecast, it will rain tomorrow.",
+    "usageEn": "“pronóstico del tiempo” is the weather forecast."
+  },
+  {
+    "term": "anochecer",
+    "meaning": "hava kararmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/anotʃeθˈeɾ/",
+    "example": "En invierno anochece muy pronto.",
+    "exampleTr": "Kışın hava çok erken kararır.",
+    "usage": "İsim olarak akşam karanlığı demektir: “al anochecer”.",
+    "topics": [
+      "zaman",
+      "doga"
+    ],
+    "meaningEn": "to get dark",
+    "exampleEn": "In winter it gets dark very early.",
+    "usageEn": "As a noun it means dusk: “al anochecer”."
+  },
+  {
+    "term": "la silla de ruedas",
+    "meaning": "tekerlekli sandalye",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la sˈiʎa ðe rwˈeðas/",
+    "example": "El edificio está adaptado para sillas de ruedas.",
+    "exampleTr": "Bina tekerlekli sandalyeye uygun.",
+    "usage": "Kelimesi kelimesine “tekerlekli sandalye”dir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "wheelchair",
+    "exampleEn": "The building is wheelchair accessible.",
+    "usageEn": "Literally “chair with wheels”."
+  },
+  {
+    "term": "vacunarse",
+    "meaning": "aşı olmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/bakunˈaɾse/",
+    "example": "Me vacuno de la gripe cada otoño.",
+    "exampleTr": "Her sonbahar grip aşısı olurum.",
+    "usage": "“vacunarse de/contra algo” kalıbıyla kullanılır.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to get vaccinated",
+    "exampleEn": "I get the flu jab every autumn.",
+    "usageEn": "Used as “vacunarse de/contra algo”."
+  },
+  {
+    "term": "el análisis de sangre",
+    "meaning": "kan tahlili",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el anˈalisis ðe sˈaŋɡɾe/",
+    "example": "Tengo que hacerme un análisis de sangre en ayunas.",
+    "exampleTr": "Aç karnına kan tahlili yaptırmam gerekiyor.",
+    "usage": "“hacerse un análisis” tahlil yaptırmak demektir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "blood test",
+    "exampleEn": "I have to have a blood test on an empty stomach.",
+    "usageEn": "“hacerse un análisis” means to have a test done."
+  },
+  {
+    "term": "la radiografía",
+    "meaning": "röntgen",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la raðjoɣɾafˈia/",
+    "example": "Le hicieron una radiografía del brazo.",
+    "exampleTr": "Koluna röntgen çektiler.",
+    "usage": "“hacer una radiografía” röntgen çekmek demektir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "X-ray",
+    "exampleEn": "They X-rayed his arm.",
+    "usageEn": "“hacer una radiografía” means to take an X-ray."
+  },
+  {
+    "term": "toser",
+    "meaning": "öksürmek",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/tosˈeɾ/",
+    "example": "Llevo toda la noche tosiendo.",
+    "exampleTr": "Bütün gece öksürüyorum.",
+    "usage": "Öksürük “la tos”tur.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to cough",
+    "exampleEn": "I have been coughing all night.",
+    "usageEn": "A cough is “la tos”."
+  },
+  {
+    "term": "estornudar",
+    "meaning": "hapşırmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/estoɾnuðˈaɾ/",
+    "example": "Cuando alguien estornuda, decimos “¡Jesús!”.",
+    "exampleTr": "Biri hapşırınca “Çok yaşa!” deriz.",
+    "usage": "Hapşırık “el estornudo”dur.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to sneeze",
+    "exampleEn": "When someone sneezes, we say “¡Jesús!”.",
+    "usageEn": "A sneeze is “el estornudo”."
+  },
+  {
+    "term": "el dolor de cabeza",
+    "meaning": "baş ağrısı",
+    "pos": "isim",
+    "level": "A1",
+    "ipa": "/el dolˈoɾ ðe kaβˈeθa/",
+    "example": "Tengo dolor de cabeza desde esta mañana.",
+    "exampleTr": "Bu sabahtan beri başım ağrıyor.",
+    "usage": "“me duele la cabeza” da denir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "headache",
+    "exampleEn": "I have had a headache since this morning.",
+    "usageEn": "“me duele la cabeza” is also used."
+  },
+  {
+    "term": "el dolor de garganta",
+    "meaning": "boğaz ağrısı",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el dolˈoɾ ðe ɣaɾɣˈanta/",
+    "example": "Con este dolor de garganta no puedo hablar.",
+    "exampleTr": "Bu boğaz ağrısıyla konuşamıyorum.",
+    "usage": "“me duele la garganta” da denir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "sore throat",
+    "exampleEn": "With this sore throat I cannot talk.",
+    "usageEn": "“me duele la garganta” is also used."
+  },
+  {
+    "term": "marearse",
+    "meaning": "başı dönmek; midesi bulanmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/maɾeˈaɾse/",
+    "example": "Me mareo cuando viajo en barco.",
+    "exampleTr": "Gemiyle yolculuk ederken midem bulanıyor.",
+    "usage": "Baş dönmesi “el mareo”dur.",
+    "topics": [
+      "saglik",
+      "seyahat"
+    ],
+    "meaningEn": "to get dizzy; to get travel-sick",
+    "exampleEn": "I get seasick when I travel by boat.",
+    "usageEn": "Dizziness is “el mareo”."
+  },
+  {
+    "term": "las náuseas",
+    "meaning": "mide bulantısı",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/las nˈawseas/",
+    "example": "El medicamento puede producir náuseas.",
+    "exampleTr": "İlaç mide bulantısı yapabilir.",
+    "usage": "Genelde çoğul kullanılır: “tener náuseas”.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "nausea",
+    "exampleEn": "The medicine may cause nausea.",
+    "usageEn": "Usually plural: “tener náuseas”."
+  },
+  {
+    "term": "herido",
+    "meaning": "yaralı",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/eɾˈiðo/",
+    "example": "Hubo dos heridos en el accidente.",
+    "exampleTr": "Kazada iki yaralı vardı.",
+    "usage": "İsim olarak da kullanılır: “los heridos”. Yara “la herida”.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "injured, wounded",
+    "exampleEn": "There were two injured people in the accident.",
+    "usageEn": "Also a noun: “los heridos”. A wound is “la herida”."
+  },
+  {
+    "term": "hinchado",
+    "meaning": "şişmiş, şiş",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/intʃˈaðo/",
+    "example": "Tengo el tobillo hinchado.",
+    "exampleTr": "Ayak bileğim şişmiş.",
+    "usage": "Fiili “hincharse”; şişlik “la hinchazón”.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "swollen",
+    "exampleEn": "My ankle is swollen.",
+    "usageEn": "The verb is “hincharse”; swelling is “la hinchazón”."
+  },
+  {
+    "term": "la quemadura",
+    "meaning": "yanık",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la kemaðˈuɾa/",
+    "example": "Ponte crema en la quemadura.",
+    "exampleTr": "Yanığa krem sür.",
+    "usage": "Güneş yanığı “quemadura solar”dır.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "burn",
+    "exampleEn": "Put some cream on the burn.",
+    "usageEn": "Sunburn is “quemadura solar”."
+  },
+  {
+    "term": "cortarse",
+    "meaning": "(bir yerini) kesmek",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/koɾtˈaɾse/",
+    "example": "Me he cortado el dedo con el cuchillo.",
+    "exampleTr": "Bıçakla parmağımı kestim.",
+    "usage": "Saç kestirmek için de kullanılır: “cortarse el pelo”.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to cut oneself",
+    "exampleEn": "I have cut my finger with the knife.",
+    "usageEn": "Also for a haircut: “cortarse el pelo”."
+  },
+  {
+    "term": "sangrar",
+    "meaning": "kanamak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/saŋɡɾˈaɾ/",
+    "example": "Te sangra la nariz.",
+    "exampleTr": "Burnun kanıyor.",
+    "usage": "Kan “la sangre”dir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to bleed",
+    "exampleEn": "Your nose is bleeding.",
+    "usageEn": "Blood is “la sangre”."
+  },
+  {
+    "term": "el cansancio",
+    "meaning": "yorgunluk",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el kansˈanθjo/",
+    "example": "Siento mucho cansancio últimamente.",
+    "exampleTr": "Son zamanlarda çok yorgunluk hissediyorum.",
+    "usage": "“cansado” (yorgun) sıfatıyla aynı köktendir.",
+    "topics": [
+      "saglik",
+      "duygular"
+    ],
+    "meaningEn": "tiredness",
+    "exampleEn": "I have been feeling very tired lately.",
+    "usageEn": "Same root as the adjective “cansado” (tired)."
+  },
+  {
+    "term": "urgencias",
+    "meaning": "acil servis",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/uɾxˈenθjas/",
+    "example": "Lo llevaron a urgencias de madrugada.",
+    "exampleTr": "Onu sabaha karşı acile götürdüler.",
+    "usage": "Hastane bölümü olarak çoğul ve artikelsiz kullanılır.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "emergency department, A&E",
+    "exampleEn": "They took him to A&E in the early hours.",
+    "usageEn": "As a hospital department it is plural and used without an article."
+  },
+  {
+    "term": "la baja médica",
+    "meaning": "hastalık izni, rapor",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la βˈaxa mˈeðika/",
+    "example": "Estoy de baja médica por una operación.",
+    "exampleTr": "Bir ameliyat yüzünden raporluyum.",
+    "usage": "“estar de baja” raporlu olmak demektir.",
+    "topics": [
+      "saglik",
+      "is"
+    ],
+    "meaningEn": "sick leave",
+    "exampleEn": "I am on sick leave because of an operation.",
+    "usageEn": "“estar de baja” means to be on sick leave."
+  },
+  {
+    "term": "el centro de salud",
+    "meaning": "sağlık ocağı, aile sağlığı merkezi",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el θˈentɾo ðe salˈuð/",
+    "example": "Pide cita en el centro de salud.",
+    "exampleTr": "Sağlık ocağından randevu al.",
+    "usage": "İspanya’da aile hekimlerinin çalıştığı yerdir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "health centre",
+    "exampleEn": "Make an appointment at the health centre.",
+    "usageEn": "In Spain it is where family doctors work."
+  },
+  {
+    "term": "el cirujano",
+    "meaning": "cerrah",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el θiɾuxˈano/",
+    "example": "El cirujano dice que la operación ha ido bien.",
+    "exampleTr": "Cerrah ameliyatın iyi geçtiğini söylüyor.",
+    "usage": "Cerrahi “la cirugía”dır.",
+    "topics": [
+      "saglik",
+      "is"
+    ],
+    "meaningEn": "surgeon",
+    "exampleEn": "The surgeon says the operation went well.",
+    "usageEn": "Surgery is “la cirugía”."
+  },
+  {
+    "term": "operar",
+    "meaning": "ameliyat etmek",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/opeɾˈaɾ/",
+    "example": "Mañana me operan de la rodilla.",
+    "exampleTr": "Yarın dizimden ameliyat oluyorum.",
+    "usage": "“operarse de algo” ameliyat olmak demektir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to operate on",
+    "exampleEn": "Tomorrow they are operating on my knee.",
+    "usageEn": "“operarse de algo” means to have an operation."
+  },
+  {
+    "term": "contagiar",
+    "meaning": "bulaştırmak",
+    "pos": "fiil",
+    "level": "B1",
+    "ipa": "/kontaxjˈaɾ/",
+    "example": "No me des un beso, que te contagio.",
+    "exampleTr": "Beni öpme, sana bulaştırırım.",
+    "usage": "“contagiarse” kapmak demektir; “contagioso” bulaşıcı.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to infect, to pass on",
+    "exampleEn": "Do not kiss me, I will give it to you.",
+    "usageEn": "“contagiarse” means to catch; “contagioso” means contagious."
+  },
+  {
+    "term": "adelgazar",
+    "meaning": "kilo vermek, zayıflamak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/aðelɣaθˈaɾ/",
+    "example": "He adelgazado cinco kilos.",
+    "exampleTr": "Beş kilo verdim.",
+    "usage": "Karşıtı “engordar”dır.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to lose weight",
+    "exampleEn": "I have lost five kilos.",
+    "usageEn": "The opposite is “engordar”."
+  },
+  {
+    "term": "engordar",
+    "meaning": "kilo almak, şişmanlamak",
+    "pos": "fiil",
+    "level": "A2",
+    "ipa": "/eŋɡoɾðˈaɾ/",
+    "example": "En Navidad siempre engordo.",
+    "exampleTr": "Noel’de hep kilo alırım.",
+    "usage": "“gordo” (şişman) sıfatından gelir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "to put on weight",
+    "exampleEn": "I always put on weight at Christmas.",
+    "usageEn": "From the adjective “gordo” (fat)."
+  },
+  {
+    "term": "el pulso",
+    "meaning": "nabız",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el pˈulso/",
+    "example": "La enfermera le tomó el pulso.",
+    "exampleTr": "Hemşire nabzını ölçtü.",
+    "usage": "“tomar el pulso” nabız ölçmek; “a pulso” elle, güçle demektir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "pulse",
+    "exampleEn": "The nurse took his pulse.",
+    "usageEn": "“tomar el pulso” means to take the pulse; “a pulso” means by hand."
+  },
+  {
+    "term": "la tensión arterial",
+    "meaning": "tansiyon",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la tensjˈon aɾteɾjˈal/",
+    "example": "Tengo la tensión arterial un poco alta.",
+    "exampleTr": "Tansiyonum biraz yüksek.",
+    "usage": "Günlük dilde kısaca “la tensión” denir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "blood pressure",
+    "exampleEn": "My blood pressure is a bit high.",
+    "usageEn": "In everyday speech just “la tensión”."
+  },
+  {
+    "term": "sordo",
+    "meaning": "sağır",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/sˈoɾðo/",
+    "example": "Mi abuelo está un poco sordo.",
+    "exampleTr": "Dedem biraz sağır.",
+    "usage": "Kör “ciego”, dilsiz “mudo”dur.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "deaf",
+    "exampleEn": "My grandfather is a bit deaf.",
+    "usageEn": "Blind is “ciego”, mute is “mudo”."
+  },
+  {
+    "term": "ciego",
+    "meaning": "kör",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/θjˈeɣo/",
+    "example": "Es ciego de nacimiento.",
+    "exampleTr": "Doğuştan kör.",
+    "usage": "İsim olarak da kullanılır: “un ciego”.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "blind",
+    "exampleEn": "He has been blind since birth.",
+    "usageEn": "Also a noun: “un ciego”."
+  },
+  {
+    "term": "rizado",
+    "meaning": "kıvırcık",
+    "pos": "sıfat",
+    "level": "A2",
+    "ipa": "/riθˈaðo/",
+    "example": "Tiene el pelo rizado y castaño.",
+    "exampleTr": "Saçları kıvırcık ve kumral.",
+    "usage": "Düz saç “pelo liso”dur.",
+    "topics": [
+      "saglik",
+      "aile"
+    ],
+    "meaningEn": "curly",
+    "exampleEn": "She has curly brown hair.",
+    "usageEn": "Straight hair is “pelo liso”."
+  },
+  {
+    "term": "pálido",
+    "meaning": "solgun, soluk",
+    "pos": "sıfat",
+    "level": "B1",
+    "ipa": "/pˈaliðo/",
+    "example": "Estás muy pálido, ¿te encuentras bien?",
+    "exampleTr": "Çok solgunsun, iyi misin?",
+    "usage": "Renkler için “soluk” anlamında da kullanılır.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "pale",
+    "exampleEn": "You are very pale, are you all right?",
+    "usageEn": "Also used for pale colours."
+  },
+  {
+    "term": "el pecho",
+    "meaning": "göğüs",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el pˈetʃo/",
+    "example": "Siento un dolor en el pecho.",
+    "exampleTr": "Göğsümde bir ağrı hissediyorum.",
+    "usage": "“dar el pecho” emzirmek demektir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "chest; breast",
+    "exampleEn": "I feel a pain in my chest.",
+    "usageEn": "“dar el pecho” means to breastfeed."
+  },
+  {
+    "term": "el papel higiénico",
+    "meaning": "tuvalet kâğıdı",
+    "pos": "isim",
+    "level": "A2",
+    "ipa": "/el papˈel ixjˈeniko/",
+    "example": "Se ha acabado el papel higiénico.",
+    "exampleTr": "Tuvalet kâğıdı bitti.",
+    "usage": "Kâğıt mendil “el pañuelo de papel”dir.",
+    "topics": [
+      "ev",
+      "alisveris"
+    ],
+    "meaningEn": "toilet paper",
+    "exampleEn": "We have run out of toilet paper.",
+    "usageEn": "A tissue is “el pañuelo de papel”."
+  },
+  {
+    "term": "cepillarse los dientes",
+    "meaning": "dişlerini fırçalamak",
+    "pos": "fiil",
+    "level": "A1",
+    "ipa": "/θepiʎˈaɾse los ðjˈentes/",
+    "example": "Cepíllate los dientes antes de dormir.",
+    "exampleTr": "Yatmadan önce dişlerini fırçala.",
+    "usage": "“lavarse los dientes” da denir.",
+    "topics": [
+      "ev",
+      "saglik",
+      "gunluk"
+    ],
+    "meaningEn": "to brush one’s teeth",
+    "exampleEn": "Brush your teeth before going to sleep.",
+    "usageEn": "“lavarse los dientes” is also used."
+  },
+  {
+    "term": "el chupete",
+    "meaning": "emzik",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el tʃupˈete/",
+    "example": "El bebé no duerme sin el chupete.",
+    "exampleTr": "Bebek emziksiz uyumuyor.",
+    "usage": "“chupar” (emmek) fiilinden gelir.",
+    "topics": [
+      "aile"
+    ],
+    "meaningEn": "dummy, pacifier",
+    "exampleEn": "The baby does not sleep without the dummy.",
+    "usageEn": "From “chupar” (to suck)."
+  },
+  {
+    "term": "el biberón",
+    "meaning": "biberon",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el βiβeɾˈon/",
+    "example": "Prepara el biberón del bebé.",
+    "exampleTr": "Bebeğin biberonunu hazırla.",
+    "usage": "Çoğulu “biberones”.",
+    "topics": [
+      "aile"
+    ],
+    "meaningEn": "baby bottle",
+    "exampleEn": "Prepare the baby’s bottle.",
+    "usageEn": "Plural “biberones”."
+  },
+  {
+    "term": "la arruga",
+    "meaning": "kırışıklık",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/la arˈuɣa/",
+    "example": "Esta crema es para las arrugas.",
+    "exampleTr": "Bu krem kırışıklıklar için.",
+    "usage": "Giysideki kırışıklık için de kullanılır; “arrugado” buruşuk.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "wrinkle, crease",
+    "exampleEn": "This cream is for wrinkles.",
+    "usageEn": "Also used for creases in clothes; “arrugado” means creased."
+  },
+  {
+    "term": "el pulgar",
+    "meaning": "başparmak",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/el pulɣˈaɾ/",
+    "example": "Me he pillado el pulgar con la puerta.",
+    "exampleTr": "Başparmağımı kapıya sıkıştırdım.",
+    "usage": "Ayak başparmağı “el dedo gordo”dur.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "thumb",
+    "exampleEn": "I caught my thumb in the door.",
+    "usageEn": "The big toe is “el dedo gordo”."
+  },
+  {
+    "term": "el infarto",
+    "meaning": "kalp krizi",
+    "pos": "isim",
+    "level": "B2",
+    "ipa": "/el imfˈaɾto/",
+    "example": "Mi abuelo sufrió un infarto el año pasado.",
+    "exampleTr": "Dedem geçen yıl kalp krizi geçirdi.",
+    "usage": "Mecazen “de infarto” nefes kesici demektir.",
+    "topics": [
+      "saglik"
+    ],
+    "meaningEn": "heart attack",
+    "exampleEn": "My grandfather had a heart attack last year.",
+    "usageEn": "Figuratively “de infarto” means breathtaking."
+  },
+  {
+    "term": "las medias",
+    "meaning": "külotlu çorap",
+    "pos": "isim",
+    "level": "B1",
+    "ipa": "/las mˈeðjas/",
+    "example": "En invierno llevo medias con la falda.",
+    "exampleTr": "Kışın eteğin altına külotlu çorap giyerim.",
+    "usage": "Kısa çorap “los calcetines”dir.",
+    "topics": [
+      "alisveris"
+    ],
+    "meaningEn": "tights, stockings",
+    "exampleEn": "In winter I wear tights with my skirt.",
+    "usageEn": "Socks are “los calcetines”."
+  }
+]

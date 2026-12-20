@@ -121,7 +121,29 @@ enum Level: String, Codable, CaseIterable, Identifiable, Comparable, Sendable {
 
     var index: Int { Level.allCases.firstIndex(of: self) ?? 0 }
 
+    /// Bir üst seviyeye geçmek için bu seviyede “Biliyorum” denmesi gereken kelime sayısı.
+    /// Seviyedeki kelime sayısı bundan azsa hepsi yeterlidir.
+    var promotionTarget: Int {
+        switch self {
+        case .a1: 150
+        case .a2: 200
+        case .b1: 250
+        case .b2, .c1, .c2: 300
+        }
+    }
+
     static func < (lhs: Level, rhs: Level) -> Bool { lhs.index < rhs.index }
+}
+
+/// Genel kelime havuzunda mevcut seviyedeki ilerleme (Bugün başlığında gösterilir).
+struct LevelProgress: Equatable {
+    let level: Level
+    let known: Int
+    let target: Int
+    let next: Level?
+
+    var fraction: Double { target > 0 ? min(1, Double(known) / Double(target)) : 0 }
+    var isReached: Bool { known >= target }
 }
 
 enum LearningGoal: String, Codable, CaseIterable, Identifiable, Sendable {

@@ -63,6 +63,8 @@ struct PreferenceSheet: View {
                 .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
         case .level:
             LevelGrid(selection: viewModel.level) { viewModel.setLevel($0) }
+            Label(L10n.text("Seviyendeki kelimelere “Biliyorum” dedikçe ilerlersin; hedef sayıya ulaşınca bir üst seviyeye otomatik geçersin."), systemImage: "info.circle")
+                .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
         case .frequency:
             ForEach(RefreshOption.allCases) { option in
                 ChoiceCard(title: option.name, subtitle: option.subtitle, symbol: option.symbol, iconTint: option.tint,
@@ -162,5 +164,168 @@ struct GoalPicker: View {
         }
         .padding(.leading, LexaSpacing.l)
         .transition(.opacity.combined(with: .move(edge: .top)))
+    }
+}
+
+// MARK: - Profil avatarı
+
+/// Profilde seçilebilen karakter: emoji, uygulama pastel tonlarından bir arka plan üstünde çizilir.
+struct ProfileAvatar: Identifiable, Hashable {
+    enum Category: String, CaseIterable, Identifiable {
+        case animals, birds, sea, fantasy
+        var id: String { rawValue }
+        var title: String {
+            switch self {
+            case .animals: L10n.text("Sevimli Hayvanlar")
+            case .birds: L10n.text("Kuşlar ve Böcekler")
+            case .sea: L10n.text("Deniz Canlıları")
+            case .fantasy: L10n.text("Maskotlar")
+            }
+        }
+    }
+
+    enum Tone: CaseIterable { case mint, blue, lavender, pink, peach, cream
+        var color: Color {
+            switch self {
+            case .mint: LexaColor.mint
+            case .blue: LexaColor.blue
+            case .lavender: LexaColor.lavender
+            case .pink: LexaColor.pink
+            case .peach: LexaColor.peach
+            case .cream: LexaColor.cream
+            }
+        }
+    }
+
+    let id: String
+    let emoji: String
+    let tone: Tone
+    let category: Category
+
+    var tint: Color { tone.color }
+
+    static func find(_ id: String?) -> ProfileAvatar? {
+        guard let id else { return nil }
+        return all.first { $0.id == id }
+    }
+
+    static func options(in category: Category) -> [ProfileAvatar] {
+        all.filter { $0.category == category }
+    }
+
+    static let all: [ProfileAvatar] = {
+        let groups: [(Category, [(String, String)])] = [
+            (.animals, [("cat", "🐱"), ("dog", "🐶"), ("fox", "🦊"), ("panda", "🐼"), ("koala", "🐨"), ("bear", "🐻"),
+                        ("rabbit", "🐰"), ("tiger", "🐯"), ("lion", "🦁"), ("hamster", "🐹"), ("monkey", "🐵"), ("pig", "🐷"),
+                        ("frog", "🐸"), ("cow", "🐮"), ("mouse", "🐭"), ("hedgehog", "🦔")]),
+            (.birds, [("owl", "🦉"), ("penguin", "🐧"), ("chick", "🐥"), ("parrot", "🦜"), ("flamingo", "🦩"), ("swan", "🦢"),
+                      ("bee", "🐝"), ("butterfly", "🦋"), ("ladybug", "🐞"), ("snail", "🐌"), ("turtle", "🐢"), ("sloth", "🦥")]),
+            (.sea, [("octopus", "🐙"), ("whale", "🐳"), ("dolphin", "🐬"), ("fish", "🐠"), ("puffer", "🐡"), ("crab", "🦀"),
+                    ("seal", "🦭"), ("shrimp", "🦐"), ("squid", "🦑"), ("otter", "🦦"), ("shark", "🦈"), ("jellyfish", "🪼")]),
+            (.fantasy, [("unicorn", "🦄"), ("dragon", "🐲"), ("dino", "🦖"), ("alien", "👽"), ("robot", "🤖"), ("ghost", "👻"),
+                        ("monster", "👾"), ("teddy", "🧸"), ("mushroom", "🍄"), ("cactus", "🌵"), ("star", "🌟"), ("rainbow", "🌈")]),
+        ]
+        var out: [ProfileAvatar] = []
+        for (category, items) in groups {
+            for (id, emoji) in items {
+                out.append(ProfileAvatar(id: id, emoji: emoji, tone: Tone.allCases[out.count % Tone.allCases.count], category: category))
+            }
+        }
+        return out
+    }()
+}
+
+/// Seçili avatarı (yoksa varsayılan simge/baş harfi) daire içinde çizer.
+struct AvatarBadge: View {
+    let avatar: ProfileAvatar?
+    var initial: String? = nil
+    var size: CGFloat = 64
+
+    var body: some View {
+        ZStack {
+            if let avatar {
+                Circle().fill(avatar.tint)
+                Text(avatar.emoji).font(.system(size: size * 0.52))
+            } else {
+                Circle().fill(LexaColor.accentSoft.opacity(0.9))
+                if let initial {
+                    Text(initial).font(LexaFont.ui(size * 0.4, weight: .bold)).foregroundStyle(LexaColor.accent)
+                } else {
+                    Image(systemName: "person").font(.system(size: size * 0.375)).foregroundStyle(LexaColor.accent)
+                }
+            }
+        }
+        .overlay(Circle().strokeBorder(LexaColor.glass.opacity(0.8), lineWidth: 1))
+        .frame(width: size, height: size)
+        .accessibilityHidden(true)
+    }
+}
+
+/// Profil avatarı seçimi: kategorilere ayrılmış 4 sütunlu ızgara.
+struct AvatarPickerSheet: View {
+    let selection: String?
+    let onSelect: (String?) -> Void
+    @Environment(\.dismiss) private var dismiss
+
+    private let columns = Array(repeating: GridItem(.flexible(), spacing: 12), count: 4)
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: LexaSpacing.l) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(L10n.text("Avatarını Seç"))
+                    .font(LexaFont.ui(22, weight: .bold))
+                    .foregroundStyle(LexaColor.ink)
+                Text(L10n.text("Profilinde görünecek karakteri seç."))
+                    .font(LexaFont.ui(14))
+                    .foregroundStyle(LexaColor.ink2)
+            }
+            .padding(.top, LexaSpacing.xl)
+            ScrollView {
+                VStack(alignment: .leading, spacing: LexaSpacing.l) {
+                    ForEach(ProfileAvatar.Category.allCases) { category in
+                        VStack(alignment: .leading, spacing: LexaSpacing.s) {
+                            SectionTitle(category.title)
+                            LazyVGrid(columns: columns, spacing: 12) {
+                                ForEach(ProfileAvatar.options(in: category)) { avatar in
+                                    cell(avatar)
+                                }
+                            }
+                        }
+                    }
+                    if selection != nil {
+                        Button(L10n.text("Varsayılana Dön")) { choose(nil) }
+                            .buttonStyle(.lexaSecondary)
+                    }
+                }
+                .padding(.bottom, LexaSpacing.l)
+            }
+            .scrollIndicators(.hidden)
+        }
+        .padding(.horizontal, LexaSpacing.gutter)
+        .background(PastelBackground())
+        .presentationDetents([.large])
+        .presentationDragIndicator(.visible)
+    }
+
+    private func cell(_ avatar: ProfileAvatar) -> some View {
+        let on = selection == avatar.id
+        return Button { choose(avatar.id) } label: {
+            Circle()
+                .fill(avatar.tint)
+                .aspectRatio(1, contentMode: .fit)
+                .overlay(Text(avatar.emoji).font(.system(size: 48)).minimumScaleFactor(0.5).padding(10))
+                .overlay(Circle().strokeBorder(on ? LexaColor.accent : LexaColor.glass.opacity(0.7), lineWidth: on ? 3 : 1))
+                .overlay(alignment: .topTrailing) {
+                    if on { RadioMark(isOn: true).offset(x: 2, y: -2) }
+                }
+        }
+        .buttonStyle(PressableStyle())
+        .accessibilityLabel(Text(avatar.emoji))
+        .accessibilityAddTraits(on ? [.isSelected] : [])
+    }
+
+    private func choose(_ id: String?) {
+        onSelect(id)
+        dismiss()
     }
 }

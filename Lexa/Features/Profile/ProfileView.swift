@@ -7,6 +7,8 @@ struct ProfileView: View {
     @State private var preferences: PreferencesViewModel
     @AppStorage(PushRegistration.preference) private var announcements = false
     @State private var showAuth = false
+    @State private var showAvatarPicker = false
+    @State private var showNameEditor = false
     @State private var confirmSignOut = false
     @State private var showDeleteAccount = false
     @State private var legalPage: LegalPage?
@@ -141,6 +143,18 @@ struct ProfileView: View {
         .fullScreenCover(isPresented: $showAuth) {
             AuthFlowView(app: app, initial: .signup(keepProgress: true)) { showAuth = false }
         }
+        .sheet(isPresented: $showAvatarPicker) {
+            AvatarPickerSheet(selection: app.data.avatar) { id in
+                app.update { $0.avatar = id }
+                Task { await Leaderboard.shared.nameSaved(app, join: false) }
+            }
+        }
+        .sheet(isPresented: $showNameEditor) {
+            NameSheet(initial: Leaderboard.displayName(app) ?? "") { newName in
+                app.update { $0.displayName = newName }
+                Task { await Leaderboard.shared.nameSaved(app, join: false) }
+            }
+        }
         .sheet(isPresented: $showDeleteAccount) {
             DeleteAccountSheet(app: app)
         }
@@ -166,16 +180,30 @@ struct ProfileView: View {
 
     private var accountCard: some View {
         VStack(spacing: LexaSpacing.s) {
-            ZStack {
-                Circle().fill(LexaColor.accentSoft.opacity(0.9))
-                if app.isSignedIn {
-                    Text(initial).font(LexaFont.ui(26, weight: .bold)).foregroundStyle(LexaColor.accent)
-                } else {
-                    Image(systemName: "person").font(.system(size: 24)).foregroundStyle(LexaColor.accent)
+            Button { showAvatarPicker = true } label: {
+                AvatarBadge(avatar: ProfileAvatar.find(app.data.avatar), initial: app.isSignedIn || Leaderboard.displayName(app) != nil ? initial : nil, size: 72)
+                    .overlay(alignment: .bottomTrailing) {
+                        Image(systemName: "pencil")
+                            .font(.system(size: 11, weight: .bold))
+                            .foregroundStyle(LexaColor.onAccent)
+                            .frame(width: 24, height: 24)
+                            .background(Circle().fill(LexaColor.accent))
+                            .overlay(Circle().strokeBorder(LexaColor.surface, lineWidth: 2))
+                            .offset(x: 2, y: 2)
+                    }
+            }
+            .buttonStyle(PressableStyle())
+            .accessibilityLabel(L10n.text("Avatarını Seç"))
+            Button { showNameEditor = true } label: {
+                HStack(spacing: 6) {
+                    Text(name).font(LexaFont.ui(21, weight: .bold)).foregroundStyle(LexaColor.ink)
+                    Image(systemName: "pencil")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(LexaColor.accent)
                 }
             }
-            .frame(width: 64, height: 64)
-            Text(name).font(LexaFont.ui(21, weight: .bold)).foregroundStyle(LexaColor.ink)
+            .buttonStyle(.plain)
+            .accessibilityLabel(L10n.text("Adını düzenle: %@", name))
             Text(detail).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
             if !app.isSignedIn {
                 Button(L10n.text("Hesap Oluştur / Giriş Yap")) { showAuth = true }
@@ -200,8 +228,8 @@ struct ProfileView: View {
     }
 
     private var name: String {
-        guard app.isSignedIn else { return L10n.text("Misafir Kullanıcı") }
-        return app.data.displayName ?? app.user?.displayName ?? L10n.text("Hesabın")
+        if let saved = Leaderboard.displayName(app) { return saved }
+        return app.isSignedIn ? L10n.text("Hesabın") : L10n.text("Misafir Kullanıcı")
     }
 
     private var detail: String {

@@ -33,6 +33,9 @@ struct RootView: View {
         .onChange(of: openingAds.waiting) { _, waiting in
             if !waiting { ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase) }
         }
+        .onChange(of: openingAds.splashVisible) { _, visible in
+            if !visible { ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase) }
+        }
         .onChange(of: openingAds.isPresenting) { _, presenting in
             if !presenting { ratingPrompt.evaluate(appPhase: app.phase, scenePhase: scenePhase) }
         }
@@ -96,15 +99,6 @@ struct MainTabView: View {
                 _ = await LexaAds.shared.refreshConsent()
             }
         }
-        .overlay {
-            if OpeningAds.shared.waiting || OpeningAds.shared.isPresenting {
-                ZStack {
-                    PastelBackground()
-                    Image("LexaLogo").resizable().scaledToFit().frame(width: 88, height: 88)
-                }
-                .ignoresSafeArea()
-            }
-        }
         .onChange(of: router.showDailyWord, initial: true) { _, show in
             if show { app.selectedTab = .practice }
         }
@@ -136,5 +130,142 @@ private struct ToastHost: View {
             }
         }
         .animation(LexaMotion.spring, value: app.toast)
+    }
+}
+
+// MARK: - Açılış ekranı
+
+/// Açılış animasyonu. İlk karesi sistem açılış ekranının (Info.plist › UILaunchScreen)
+/// birebir kopyasıdır: aynı renk varlığı (`LaunchBackground`) ve aynı boş logo karosu
+/// (`LaunchTile`) doğal boyutunda, tam ekranın ortasında. Sonra karonun üstüne L harfi
+/// çizilir, gerçek logo belirir ve altında "Lexa Learning" yazısı yükselir.
+struct LaunchSplash: View {
+    var onFinished: () -> Void = {}
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var drawn: CGFloat = 0
+    @State private var logo = false
+    @State private var title = false
+    @State private var pop = false
+
+    /// `LaunchTile` görselinin nokta boyutu (1x/2x/3x: 96/192/288 px).
+    private static let tile: CGFloat = 96
+
+    var body: some View {
+        ZStack {
+            Color("LaunchBackground")
+            ZStack {
+                Image("LaunchTile")
+                LaunchLetterL()
+                    .trim(from: 0, to: drawn)
+                    .stroke(
+                        LinearGradient(colors: [Color(hex: 0x2A7F87), Color(hex: 0x145F68)],
+                                       startPoint: .top, endPoint: .bottom),
+                        style: StrokeStyle(lineWidth: Self.tile * 64 / 390, lineCap: .round, lineJoin: .round)
+                    )
+                    .frame(width: Self.tile, height: Self.tile)
+                    .opacity(logo ? 0 : 1)
+                Image("LexaLogo")
+                    .resizable()
+                    .frame(width: Self.tile, height: Self.tile)
+                    .opacity(logo ? 1 : 0)
+            }
+            .scaleEffect(pop ? 1.05 : 1)
+            .overlay(alignment: .top) {
+                Text(verbatim: "Lexa Learning")
+                    .font(LexaFont.display(26))
+                    .foregroundStyle(LexaColor.ink)
+                    .fixedSize()
+                    .offset(y: Self.tile + 22 + (title ? 0 : 10))
+                    .opacity(title ? 1 : 0)
+            }
+        }
+        .ignoresSafeArea()
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: "Lexa Learning"))
+        .task { await play() }
+    }
+
+    private func play() async {
+        if reduceMotion {
+            drawn = 1
+            withAnimation(.easeOut(duration: 0.3)) { logo = true; title = true }
+            try? await Task.sleep(for: .milliseconds(400))
+            onFinished()
+            return
+        }
+        try? await Task.sleep(for: .milliseconds(150))
+        withAnimation(.easeInOut(duration: 0.7)) { drawn = 1 }
+        try? await Task.sleep(for: .milliseconds(650))
+        withAnimation(.easeOut(duration: 0.3)) { logo = true; pop = true }
+        withAnimation(.spring(response: 0.5, dampingFraction: 0.8).delay(0.08)) { title = true }
+        try? await Task.sleep(for: .milliseconds(320))
+        withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) { pop = false }
+        try? await Task.sleep(for: .milliseconds(380))
+        onFinished()
+    }
+}
+
+/// Logodaki L harfinin orta çizgisi (390 px'lik logo karosu ölçeğinde ölçüldü).
+private struct LaunchLetterL: Shape {
+    func path(in rect: CGRect) -> Path {
+        let s = rect.width / 390
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX + 138 * s, y: rect.minY + 116 * s))
+        path.addLine(to: CGPoint(x: rect.minX + 138 * s, y: rect.minY + 268 * s))
+        path.addLine(to: CGPoint(x: rect.minX + 270 * s, y: rect.minY + 268 * s))
+        return path
+    }
+}
+
+/// Soğuk açılışta tek, kesintisiz splash. Açılış animasyonu bitene, uygulama durumu hazır
+/// olana ve açılış reklamı kararı verilene kadar kalır; sonra bir kez yumuşakça kaybolur.
+/// Reklam gösterilirse animasyon bittikten sonra açılır ve splash, reklam ekranı kapladığı
+/// anda animasyonsuz kaldırılır; reklam kapanınca doğrudan ana ekran görünür.
+struct LaunchSplashOverlay: View {
+    let app: AppState?
+    @State private var visible = true
+    @State private var introDone = false
+    private let ads = OpeningAds.shared
+
+    /// Reklam takılırsa bile splash bu süreden uzun kalmaz.
+    private static let safetyLimit: Duration = OpeningAds.coldStartTimeout + .seconds(2)
+
+    private var settled: Bool {
+        guard introDone, let app, app.phase != .launching else { return false }
+        return !ads.holdsLaunch
+    }
+
+    var body: some View {
+        ZStack {
+            if visible {
+                LaunchSplash {
+                    introDone = true
+                    ads.introFinished()
+                }
+                .transition(.opacity)
+            }
+        }
+        .allowsHitTesting(visible)
+        .onAppear { ads.introStarted() }
+        .onChange(of: settled, initial: true) { _, settled in
+            if settled { finish() }
+        }
+        .task {
+            try? await Task.sleep(for: Self.safetyLimit)
+            ads.introFinished()
+            finish()
+        }
+    }
+
+    private func finish() {
+        guard visible else { return }
+        defer { ads.splashEnded() }
+        if ads.coversScreen {
+            var transaction = Transaction()
+            transaction.disablesAnimations = true
+            withTransaction(transaction) { visible = false }
+        } else {
+            withAnimation(.easeOut(duration: 0.35)) { visible = false }
+        }
     }
 }

@@ -1,0 +1,1427 @@
+[
+ {
+  "term": "el revisor",
+  "meaning": "(trende) bilet kontrolörü",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el reβiˈsoɾ/",
+  "example": "El revisor nos pidió los billetes.",
+  "exampleTr": "Kontrolör biletlerimizi istedi.",
+  "usage": "Tren ve otobüste bilet kontrol eden görevli. Dişil: “la revisora”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "ticket inspector",
+  "exampleEn": "The ticket inspector asked for our tickets.",
+  "usageEn": "The official who checks tickets on trains and buses. Feminine: “la revisora”."
+ },
+ {
+  "term": "el autocar",
+  "meaning": "şehirlerarası otobüs",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el awtoˈkaɾ/",
+  "example": "Fuimos a Granada en autocar.",
+  "exampleTr": "Granada'ya şehirlerarası otobüsle gittik.",
+  "usage": "İspanya'da şehir içi otobüs “el autobús”, şehirlerarası ya da tur otobüsü “el autocar”dır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "coach, long-distance bus",
+  "exampleEn": "We went to Granada by coach.",
+  "usageEn": "In Spain a city bus is “el autobús”; a long-distance or tour bus is “el autocar”."
+ },
+ {
+  "term": "la parada de taxis",
+  "meaning": "taksi durağı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la paˈɾaða ðe ˈtaksis/",
+  "example": "Hay una parada de taxis delante de la estación.",
+  "exampleTr": "İstasyonun önünde bir taksi durağı var.",
+  "usage": "Otobüs durağı “la parada de autobús”tür.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "taxi rank",
+  "exampleEn": "There is a taxi rank in front of the station.",
+  "usageEn": "A bus stop is “la parada de autobús”."
+ },
+ {
+  "term": "el carril bici",
+  "meaning": "bisiklet yolu",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el kaˈril ˈβiθi/",
+  "example": "Ahora hay carril bici en toda la avenida.",
+  "exampleTr": "Artık caddenin tamamında bisiklet yolu var.",
+  "usage": "“El carril” şerit demektir; “bici” = bisiklet.",
+  "topics": [
+   "seyahat",
+   "spor"
+  ],
+  "meaningEn": "cycle lane, bike lane",
+  "exampleEn": "Now there is a bike lane along the whole avenue.",
+  "usageEn": "“El carril” means lane; “bici” is short for bicycle."
+ },
+ {
+  "term": "el patinete",
+  "meaning": "scooter, patinet",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el patiˈnete/",
+  "example": "Va al trabajo en patinete eléctrico.",
+  "exampleTr": "İşe elektrikli scooterla gidiyor.",
+  "usage": "Günümüzde genelde “patinete eléctrico” şeklinde geçer.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "scooter, kick scooter",
+  "exampleEn": "He goes to work on an electric scooter.",
+  "usageEn": "Nowadays mostly in the phrase “patinete eléctrico”."
+ },
+ {
+  "term": "la hora punta",
+  "meaning": "trafiğin yoğun olduğu saat, iş çıkış saati",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈoɾa ˈpunta/",
+  "example": "Evita el metro en hora punta.",
+  "exampleTr": "Yoğun saatte metrodan kaçın.",
+  "usage": "Latin Amerika'da “la hora pico” denir.",
+  "topics": [
+   "seyahat",
+   "zaman"
+  ],
+  "meaningEn": "rush hour",
+  "exampleEn": "Avoid the metro at rush hour.",
+  "usageEn": "In Latin America it is “la hora pico”."
+ },
+ {
+  "term": "el pinchazo",
+  "meaning": "lastik patlaması; iğne batması",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el pinˈtʃaθo/",
+  "example": "Tuvimos un pinchazo en la autopista.",
+  "exampleTr": "Otoyolda lastiğimiz patladı.",
+  "usage": "Fiili “pinchar”: delmek; “se me ha pinchado una rueda”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "puncture, flat tyre",
+  "exampleEn": "We had a flat tyre on the motorway.",
+  "usageEn": "The verb is “pinchar”: “se me ha pinchado una rueda” = I've got a flat tyre."
+ },
+ {
+  "term": "la señal de tráfico",
+  "meaning": "trafik işareti",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la seˈɲal de ˈtɾafiko/",
+  "example": "No vi la señal de tráfico y me pusieron una multa.",
+  "exampleTr": "Trafik işaretini görmedim ve ceza yedim.",
+  "usage": "“La señal” tek başına “işaret, sinyal” demektir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "traffic sign, road sign",
+  "exampleEn": "I didn't see the road sign and got a fine.",
+  "usageEn": "“La señal” alone means sign or signal."
+ },
+ {
+  "term": "el límite de velocidad",
+  "meaning": "hız sınırı",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈlimite ðe βeloθiˈðað/",
+  "example": "El límite de velocidad en ciudad es de cincuenta.",
+  "exampleTr": "Şehir içinde hız sınırı elli.",
+  "usage": "“Superar el límite de velocidad” = hız sınırını aşmak.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "speed limit",
+  "exampleEn": "The speed limit in town is fifty.",
+  "usageEn": "“Superar el límite de velocidad” = to break the speed limit."
+ },
+ {
+  "term": "la oficina de turismo",
+  "meaning": "turizm danışma bürosu",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la ofiˈθina ðe tuˈɾismo/",
+  "example": "En la oficina de turismo nos dieron un plano.",
+  "exampleTr": "Turizm danışma bürosunda bize bir şehir haritası verdiler.",
+  "usage": "Turistlere bilgi ve harita verilen yer.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "tourist information office",
+  "exampleEn": "At the tourist office they gave us a map.",
+  "usageEn": "Where tourists get information and maps."
+ },
+ {
+  "term": "el guía",
+  "meaning": "(tur) rehberi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈɣia/",
+  "example": "El guía nos explicó la historia del castillo.",
+  "exampleTr": "Rehber bize kalenin tarihini anlattı.",
+  "usage": "Kişi için “el/la guía”, kitap için “la guía” (rehber kitap) kullanılır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "guide (person)",
+  "exampleEn": "The guide explained the history of the castle to us.",
+  "usageEn": "“El/la guía” is the person; “la guía” is also a guidebook."
+ },
+ {
+  "term": "la visita guiada",
+  "meaning": "rehberli tur",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la βiˈsita ɣiˈaða/",
+  "example": "La visita guiada al museo dura una hora.",
+  "exampleTr": "Müzedeki rehberli tur bir saat sürüyor.",
+  "usage": "Müze ve tarihî yerlerde sık sunulur.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "guided tour",
+  "exampleEn": "The guided tour of the museum lasts an hour.",
+  "usageEn": "Often offered at museums and historic sites."
+ },
+ {
+  "term": "la tienda de campaña",
+  "meaning": "çadır",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈtjenda ðe kamˈpaɲa/",
+  "example": "Montamos la tienda de campaña junto al río.",
+  "exampleTr": "Çadırı nehrin kenarına kurduk.",
+  "usage": "“Montar la tienda” = çadır kurmak. “La tienda” tek başına dükkân demektir.",
+  "topics": [
+   "seyahat",
+   "doga"
+  ],
+  "meaningEn": "tent",
+  "exampleEn": "We put up the tent next to the river.",
+  "usageEn": "“Montar la tienda” = to pitch the tent. “La tienda” alone means shop."
+ },
+ {
+  "term": "la azafata",
+  "meaning": "hostes",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la aθaˈfata/",
+  "example": "La azafata nos pidió que nos abrocháramos el cinturón.",
+  "exampleTr": "Hostes kemerlerimizi bağlamamızı istedi.",
+  "usage": "Erkek için “el azafato”; resmî dilde “el auxiliar de vuelo”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "flight attendant, stewardess",
+  "exampleEn": "The flight attendant asked us to fasten our seatbelts.",
+  "usageEn": "Male form: “el azafato”; formally “el auxiliar de vuelo”."
+ },
+ {
+  "term": "el cinturón de seguridad",
+  "meaning": "emniyet kemeri",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el θintuˈɾon de seɣuɾiˈðað/",
+  "example": "Abróchate el cinturón de seguridad.",
+  "exampleTr": "Emniyet kemerini bağla.",
+  "usage": "“Abrocharse el cinturón” = kemeri bağlamak.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "seatbelt",
+  "exampleEn": "Fasten your seatbelt.",
+  "usageEn": "“Abrocharse el cinturón” = to fasten your seatbelt."
+ },
+ {
+  "term": "la puerta de embarque",
+  "meaning": "biniş kapısı (gate)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈpweɾta ðe emˈbaɾke/",
+  "example": "El vuelo sale por la puerta de embarque doce.",
+  "exampleTr": "Uçuş on iki numaralı biniş kapısından kalkıyor.",
+  "usage": "Havalimanı anonslarında sık geçer.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "boarding gate",
+  "exampleEn": "The flight leaves from gate twelve.",
+  "usageEn": "Common in airport announcements."
+ },
+ {
+  "term": "embarcar",
+  "meaning": "(uçağa, gemiye) binmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/embaɾˈkaɾ/",
+  "example": "Los pasajeros ya pueden embarcar.",
+  "exampleTr": "Yolcular artık uçağa binebilir.",
+  "usage": "İsmi “el embarque”: biniş.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to board",
+  "exampleEn": "Passengers may now board.",
+  "usageEn": "The noun is “el embarque”: boarding."
+ },
+ {
+  "term": "el equipaje de mano",
+  "meaning": "el bagajı, kabin bagajı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ekiˈpaxe ðe ˈmano/",
+  "example": "Solo llevo equipaje de mano.",
+  "exampleTr": "Sadece el bagajım var.",
+  "usage": "Bavul teslimi için “facturar el equipaje” denir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "hand luggage, carry-on",
+  "exampleEn": "I'm only taking hand luggage.",
+  "usageEn": "Checking in a suitcase is “facturar el equipaje”."
+ },
+ {
+  "term": "retrasarse",
+  "meaning": "gecikmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/retɾaˈsaɾse/",
+  "example": "El tren se ha retrasado media hora.",
+  "exampleTr": "Tren yarım saat gecikti.",
+  "usage": "İsmi “el retraso”; “llevar retraso” = gecikmeli olmak.",
+  "topics": [
+   "seyahat",
+   "zaman"
+  ],
+  "meaningEn": "to be delayed, to be late",
+  "exampleEn": "The train has been delayed by half an hour.",
+  "usageEn": "The noun is “el retraso”; “llevar retraso” = to be running late."
+ },
+ {
+  "term": "cancelar",
+  "meaning": "iptal etmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/kanθeˈlaɾ/",
+  "example": "Han cancelado el vuelo por la niebla.",
+  "exampleTr": "Sis yüzünden uçuşu iptal ettiler.",
+  "usage": "Rezervasyon, uçuş, randevu için kullanılır; ismi “la cancelación”.",
+  "topics": [
+   "seyahat",
+   "is"
+  ],
+  "meaningEn": "to cancel",
+  "exampleEn": "They have cancelled the flight because of the fog.",
+  "usageEn": "Used for bookings, flights and appointments; the noun is “la cancelación”."
+ },
+ {
+  "term": "el albergue",
+  "meaning": "hostel, pansiyon",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el alˈβeɾɣe/",
+  "example": "Dormimos en un albergue juvenil.",
+  "exampleTr": "Bir gençlik hostelinde kaldık.",
+  "usage": "“Albergue juvenil” = gençlik hosteli. Camino de Santiago'da da sık geçer.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "hostel",
+  "exampleEn": "We slept in a youth hostel.",
+  "usageEn": "“Albergue juvenil” = youth hostel. Also common on the Camino de Santiago."
+ },
+ {
+  "term": "el permiso de conducir",
+  "meaning": "sürücü belgesi, ehliyet",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el peɾˈmiso ðe konduˈθiɾ/",
+  "example": "Me saqué el permiso de conducir a los dieciocho.",
+  "exampleTr": "On sekiz yaşında ehliyetimi aldım.",
+  "usage": "Günlük dilde “el carné de conducir” da denir; “sacarse el carné” = ehliyet almak.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "driving licence",
+  "exampleEn": "I got my driving licence at eighteen.",
+  "usageEn": "Colloquially also “el carné de conducir”; “sacarse el carné” = to get your licence."
+ },
+ {
+  "term": "el pasajero",
+  "meaning": "yolcu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el pasaˈxeɾo/",
+  "example": "Todos los pasajeros deben mostrar el billete.",
+  "exampleTr": "Bütün yolcular biletlerini göstermeli.",
+  "usage": "Dişil: “la pasajera”. Araçtaki yolcu için kullanılır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "passenger",
+  "exampleEn": "All passengers must show their ticket.",
+  "usageEn": "Feminine: “la pasajera”. Used for people travelling in a vehicle."
+ },
+ {
+  "term": "girar",
+  "meaning": "dönmek, döndürmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/xiˈɾaɾ/",
+  "example": "Gire a la derecha en el semáforo.",
+  "exampleTr": "Trafik ışığında sağa dönün.",
+  "usage": "Yol tariflerinde “doblar” ile birlikte en sık fiil.",
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to turn",
+  "exampleEn": "Turn right at the traffic lights.",
+  "usageEn": "With “doblar”, the most common verb in giving directions."
+ },
+ {
+  "term": "el trayecto",
+  "meaning": "güzergâh; yolculuk mesafesi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el tɾaˈʝekto/",
+  "example": "El trayecto de casa al trabajo dura media hora.",
+  "exampleTr": "Evden işe yol yarım saat sürüyor.",
+  "usage": "İki nokta arasındaki yol ya da yolculuk süresi.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "journey, route",
+  "exampleEn": "The journey from home to work takes half an hour.",
+  "usageEn": "The route or trip between two points."
+ },
+ {
+  "term": "hacer transbordo",
+  "meaning": "aktarma yapmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/aˈθeɾ tɾansˈβoɾðo/",
+  "example": "Para ir al aeropuerto hay que hacer transbordo en Sol.",
+  "exampleTr": "Havalimanına gitmek için Sol'da aktarma yapmak gerekiyor.",
+  "usage": "Metro ve trende hat değiştirmek için kullanılır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to change (trains/lines)",
+  "exampleEn": "To get to the airport you have to change at Sol.",
+  "usageEn": "Used for changing lines on the metro or train."
+ },
+ {
+  "term": "el cercanías",
+  "meaning": "banliyö treni",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el θeɾkaˈnias/",
+  "example": "Cojo el cercanías todos los días para ir a Madrid.",
+  "exampleTr": "Madrid'e gitmek için her gün banliyö trenine biniyorum.",
+  "usage": "İspanya'da büyük şehirleri çevreye bağlayan tren; sözcük tekil ve çoğulda aynıdır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "commuter train",
+  "exampleEn": "I take the commuter train to Madrid every day.",
+  "usageEn": "In Spain, the train linking big cities to their suburbs; same form in singular and plural."
+ },
+ {
+  "term": "la matrícula",
+  "meaning": "(okul) kaydı, kayıt ücreti; plaka",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la maˈtɾikula/",
+  "example": "El plazo de matrícula termina en septiembre.",
+  "exampleTr": "Kayıt süresi eylülde bitiyor.",
+  "usage": "Okulda “kayıt”, arabada “plaka” demektir. Fiili “matricularse”.",
+  "topics": [
+   "okul",
+   "seyahat"
+  ],
+  "meaningEn": "enrolment, registration fee; number plate",
+  "exampleEn": "The enrolment period ends in September.",
+  "usageEn": "At school: enrolment; on a car: the number plate. The verb is “matricularse”."
+ },
+ {
+  "term": "la licenciatura",
+  "meaning": "lisans (diploması), lisans eğitimi",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la liθenθjaˈtuɾa/",
+  "example": "Tiene una licenciatura en Derecho.",
+  "exampleTr": "Hukuk lisansı var.",
+  "usage": "İspanya'da bugün resmî adı “el grado”dur ama sözcük hâlâ yaygındır.",
+  "topics": [
+   "okul",
+   "akademik"
+  ],
+  "meaningEn": "(bachelor's) degree",
+  "exampleEn": "She has a degree in Law.",
+  "usageEn": "In Spain the official name is now “el grado”, but the word is still common."
+ },
+ {
+  "term": "el máster",
+  "meaning": "yüksek lisans",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈmasteɾ/",
+  "example": "Después del grado quiero hacer un máster en el extranjero.",
+  "exampleTr": "Lisanstan sonra yurt dışında yüksek lisans yapmak istiyorum.",
+  "usage": "“Hacer un máster” = yüksek lisans yapmak.",
+  "topics": [
+   "okul",
+   "akademik"
+  ],
+  "meaningEn": "master's degree",
+  "exampleEn": "After my degree I want to do a master's abroad.",
+  "usageEn": "“Hacer un máster” = to do a master's degree."
+ },
+ {
+  "term": "el trabajo de fin de grado",
+  "meaning": "bitirme tezi/projesi",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el tɾaˈβaxo ðe fin de ˈɣɾaðo/",
+  "example": "Estoy escribiendo el trabajo de fin de grado sobre energía solar.",
+  "exampleTr": "Bitirme tezimi güneş enerjisi üzerine yazıyorum.",
+  "usage": "Kısaltması “el TFG”; yüksek lisansta “el TFM”.",
+  "topics": [
+   "okul",
+   "akademik"
+  ],
+  "meaningEn": "final-year dissertation, bachelor's thesis",
+  "exampleEn": "I'm writing my final-year dissertation on solar energy.",
+  "usageEn": "Abbreviated “el TFG”; at master's level “el TFM”."
+ },
+ {
+  "term": "la residencia de estudiantes",
+  "meaning": "öğrenci yurdu",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la resiˈðenθja ðe estuˈðjantes/",
+  "example": "El primer año viví en una residencia de estudiantes.",
+  "exampleTr": "İlk yıl bir öğrenci yurdunda kaldım.",
+  "usage": "Kısaca “la resi” ya da “la residencia” denir; huzurevi de “residencia” olabilir.",
+  "topics": [
+   "okul",
+   "ev"
+  ],
+  "meaningEn": "student residence, hall of residence",
+  "exampleEn": "In my first year I lived in a student residence.",
+  "usageEn": "Often just “la residencia” or “la resi”; “residencia” can also mean a care home."
+ },
+ {
+  "term": "el bachillerato",
+  "meaning": "lise (son iki yıl)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el βatʃiʎeɾaˈto/",
+  "example": "Después del bachillerato hizo la selectividad.",
+  "exampleTr": "Liseden sonra üniversite sınavına girdi.",
+  "usage": "İspanya'da 16–18 yaş arası üniversiteye hazırlık eğitimi.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "(upper) secondary school, sixth form",
+  "exampleEn": "After upper secondary school she took the university entrance exam.",
+  "usageEn": "In Spain, the two pre-university years (ages 16–18)."
+ },
+ {
+  "term": "la selectividad",
+  "meaning": "üniversite giriş sınavı",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la selektiβiˈðað/",
+  "example": "Saqué muy buena nota en selectividad.",
+  "exampleTr": "Üniversite sınavında çok iyi not aldım.",
+  "usage": "Resmî adı değişse de (EBAU, PAU) günlük dilde bu ad kullanılır.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "university entrance exam",
+  "exampleEn": "I got a very good mark in the university entrance exam.",
+  "usageEn": "Official names change (EBAU, PAU), but this is the everyday name."
+ },
+ {
+  "term": "la tutoría",
+  "meaning": "danışmanlık saati, rehberlik dersi",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la tutoˈɾia/",
+  "example": "El profesor tiene tutorías los martes por la tarde.",
+  "exampleTr": "Hocanın salı öğleden sonraları ofis saati var.",
+  "usage": "Üniversitede hocanın öğrenci kabul saati; okulda rehberlik saati.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "tutorial, office hours",
+  "exampleEn": "The lecturer has office hours on Tuesday afternoons.",
+  "usageEn": "At university: a lecturer's office hours; at school: form-tutor time."
+ },
+ {
+  "term": "el sacapuntas",
+  "meaning": "kalemtıraş",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el sakaˈpuntas/",
+  "example": "¿Me dejas el sacapuntas?",
+  "exampleTr": "Kalemtıraşını bana verir misin?",
+  "usage": "Tekil ve çoğulu aynıdır: “los sacapuntas”.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "pencil sharpener",
+  "exampleEn": "Can I borrow your pencil sharpener?",
+  "usageEn": "Same form in singular and plural: “los sacapuntas”."
+ },
+ {
+  "term": "la grapadora",
+  "meaning": "zımba (makinesi)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ɣɾapaˈðoɾa/",
+  "example": "Necesito la grapadora para unir estas hojas.",
+  "exampleTr": "Bu sayfaları birleştirmek için zımbaya ihtiyacım var.",
+  "usage": "Zımba teli “la grapa”, zımbalamak “grapar”.",
+  "topics": [
+   "okul",
+   "is"
+  ],
+  "meaningEn": "stapler",
+  "exampleEn": "I need the stapler to fasten these sheets together.",
+  "usageEn": "A staple is “la grapa”; to staple is “grapar”."
+ },
+ {
+  "term": "el compañero de clase",
+  "meaning": "sınıf arkadaşı",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el kompaˈɲeɾo ðe ˈklase/",
+  "example": "Estudio para el examen con un compañero de clase.",
+  "exampleTr": "Sınava bir sınıf arkadaşımla çalışıyorum.",
+  "usage": "Dişil: “la compañera de clase”.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "classmate",
+  "exampleEn": "I'm studying for the exam with a classmate.",
+  "usageEn": "Feminine: “la compañera de clase”."
+ },
+ {
+  "term": "la redacción",
+  "meaning": "kompozisyon; yazım",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la reðakˈθjon/",
+  "example": "Los deberes son escribir una redacción sobre las vacaciones.",
+  "exampleTr": "Ödev, tatil üzerine bir kompozisyon yazmak.",
+  "usage": "Okulda “kompozisyon”, iş yerinde “metni yazma” anlamındadır.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "composition, essay; writing",
+  "exampleEn": "The homework is to write an essay about the holidays.",
+  "usageEn": "At school: an essay or composition; at work: the drafting of a text."
+ },
+ {
+  "term": "la bibliografía",
+  "meaning": "kaynakça",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la βiβljoɣɾaˈfia/",
+  "example": "No olvides incluir la bibliografía al final del trabajo.",
+  "exampleTr": "Ödevin sonuna kaynakçayı eklemeyi unutma.",
+  "usage": "Akademik ödevlerde kullanılan kaynakların listesi.",
+  "topics": [
+   "okul",
+   "akademik"
+  ],
+  "meaningEn": "bibliography, references",
+  "exampleEn": "Don't forget to include the bibliography at the end of the paper.",
+  "usageEn": "The list of sources used in academic work."
+ },
+ {
+  "term": "graduarse",
+  "meaning": "mezun olmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ɡɾaˈðwaɾse/",
+  "example": "Se graduó en Medicina el año pasado.",
+  "exampleTr": "Geçen yıl tıptan mezun oldu.",
+  "usage": "Dönüşlü kullanılır; ismi “la graduación”.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to graduate",
+  "exampleEn": "She graduated in Medicine last year.",
+  "usageEn": "Used reflexively; the noun is “la graduación”."
+ },
+ {
+  "term": "el sobresaliente",
+  "meaning": "pekiyi (en yüksek not)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el soβɾesaˈljente/",
+  "example": "Saqué un sobresaliente en matemáticas.",
+  "exampleTr": "Matematikten pekiyi aldım.",
+  "usage": "İspanya'da 9–10 arası not. Sıralama: suspenso, aprobado, bien, notable, sobresaliente.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "excellent, top grade",
+  "exampleEn": "I got a top grade in maths.",
+  "usageEn": "In Spain a mark of 9–10. Scale: suspenso, aprobado, bien, notable, sobresaliente."
+ },
+ {
+  "term": "la nota media",
+  "meaning": "not ortalaması",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈnota ˈmeðja/",
+  "example": "Necesitas una nota media de ocho para la beca.",
+  "exampleTr": "Burs için sekiz not ortalaması gerekiyor.",
+  "usage": "Kısaca “la media” da denir: “tengo un siete de media”.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "grade point average, average mark",
+  "exampleEn": "You need an average mark of eight for the scholarship.",
+  "usageEn": "Also just “la media”: “tengo un siete de media”."
+ },
+ {
+  "term": "repetir curso",
+  "meaning": "sınıfta kalmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/repeˈtiɾ ˈkuɾso/",
+  "example": "Si suspende tres asignaturas, tendrá que repetir curso.",
+  "exampleTr": "Üç dersten kalırsa sınıfı tekrar etmek zorunda kalacak.",
+  "usage": "“Repetir” tek başına “tekrarlamak” demektir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to repeat a year",
+  "exampleEn": "If he fails three subjects, he will have to repeat the year.",
+  "usageEn": "“Repetir” alone means to repeat."
+ },
+ {
+  "term": "la guardería",
+  "meaning": "kreş",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ɣwaɾðeˈɾia/",
+  "example": "Llevo a mi hija a la guardería antes de trabajar.",
+  "exampleTr": "İşe gitmeden önce kızımı kreşe götürüyorum.",
+  "usage": "Okul öncesi küçük çocuklar için bakım yeri.",
+  "topics": [
+   "okul",
+   "aile"
+  ],
+  "meaningEn": "nursery, day care",
+  "exampleEn": "I take my daughter to nursery before work.",
+  "usageEn": "Care for small children before school age."
+ },
+ {
+  "term": "la escuela primaria",
+  "meaning": "ilkokul",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la esˈkwela pɾiˈmaɾja/",
+  "example": "Mi hijo está en la escuela primaria.",
+  "exampleTr": "Oğlum ilkokulda.",
+  "usage": "Günlük dilde “el colegio” ya da “primaria” da denir.",
+  "topics": [
+   "okul",
+   "aile"
+  ],
+  "meaningEn": "primary school",
+  "exampleEn": "My son is at primary school.",
+  "usageEn": "Colloquially also “el colegio” or just “primaria”."
+ },
+ {
+  "term": "memorizar",
+  "meaning": "ezberlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/memoɾiˈθaɾ/",
+  "example": "Tengo que memorizar estos verbos para mañana.",
+  "exampleTr": "Yarına kadar bu fiilleri ezberlemem lazım.",
+  "usage": "Günlük dilde “aprender de memoria” da denir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to memorise",
+  "exampleEn": "I have to memorise these verbs for tomorrow.",
+  "usageEn": "Colloquially also “aprender de memoria”."
+ },
+ {
+  "term": "el disco duro",
+  "meaning": "sabit disk",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈdisko ˈðuɾo/",
+  "example": "Guardo las fotos en un disco duro externo.",
+  "exampleTr": "Fotoğrafları harici bir sabit diskte saklıyorum.",
+  "usage": "“Disco duro externo” = harici disk.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "hard drive",
+  "exampleEn": "I keep the photos on an external hard drive.",
+  "usageEn": "“Disco duro externo” = external hard drive."
+ },
+ {
+  "term": "desconectar",
+  "meaning": "bağlantıyı kesmek; kafa dinlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/deskonekˈtaɾ/",
+  "example": "En vacaciones necesito desconectar del trabajo.",
+  "exampleTr": "Tatilde işten uzaklaşıp kafa dinlemem lazım.",
+  "usage": "Cihazlar için “fişten çekmek”, mecazen “kafa dinlemek”.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "to disconnect; to switch off (relax)",
+  "exampleEn": "On holiday I need to switch off from work.",
+  "usageEn": "Literally to unplug; figuratively to switch off and relax."
+ },
+ {
+  "term": "iniciar sesión",
+  "meaning": "oturum açmak, giriş yapmak",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/iniθjaɾ seˈsjon/",
+  "example": "Para comprar tienes que iniciar sesión.",
+  "exampleTr": "Satın almak için giriş yapman gerekiyor.",
+  "usage": "Çıkış yapmak “cerrar sesión”dır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to log in",
+  "exampleEn": "To buy you have to log in.",
+  "usageEn": "To log out is “cerrar sesión”."
+ },
+ {
+  "term": "el seguidor",
+  "meaning": "takipçi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el seɣiˈðoɾ/",
+  "example": "Esa cantante tiene millones de seguidores.",
+  "exampleTr": "O şarkıcının milyonlarca takipçisi var.",
+  "usage": "Sosyal medyada ve spor takımları için kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "follower",
+  "exampleEn": "That singer has millions of followers.",
+  "usageEn": "Used for social media and for supporters of teams."
+ },
+ {
+  "term": "la captura de pantalla",
+  "meaning": "ekran görüntüsü",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la kapˈtuɾa ðe panˈtaʎa/",
+  "example": "Hice una captura de pantalla del mensaje.",
+  "exampleTr": "Mesajın ekran görüntüsünü aldım.",
+  "usage": "“Hacer una captura” = ekran görüntüsü almak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "screenshot",
+  "exampleEn": "I took a screenshot of the message.",
+  "usageEn": "“Hacer una captura” = to take a screenshot."
+ },
+ {
+  "term": "la copia de seguridad",
+  "meaning": "yedek (kopya)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈkopja ðe seɣuɾiˈðað/",
+  "example": "Haz una copia de seguridad antes de actualizar el móvil.",
+  "exampleTr": "Telefonu güncellemeden önce yedek al.",
+  "usage": "“Hacer una copia de seguridad” = yedeklemek.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "backup",
+  "exampleEn": "Make a backup before updating your phone.",
+  "usageEn": "“Hacer una copia de seguridad” = to back up."
+ },
+ {
+  "term": "el pirata informático",
+  "meaning": "bilgisayar korsanı",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el piˈɾata infoɾˈmatiko/",
+  "example": "Un pirata informático robó los datos de los clientes.",
+  "exampleTr": "Bir bilgisayar korsanı müşteri verilerini çaldı.",
+  "usage": "Günlük dilde İngilizce “hacker” da kullanılır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "hacker",
+  "exampleEn": "A hacker stole the customers' data.",
+  "usageEn": "The English word “hacker” is also used."
+ },
+ {
+  "term": "la base de datos",
+  "meaning": "veri tabanı",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la ˈβase ðe ˈðatos/",
+  "example": "Tu dirección está en nuestra base de datos.",
+  "exampleTr": "Adresiniz veri tabanımızda kayıtlı.",
+  "usage": "Bilgisayarda düzenli bilgi topluluğu.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "database",
+  "exampleEn": "Your address is in our database.",
+  "usageEn": "An organised collection of data on a computer."
+ },
+ {
+  "term": "la inteligencia artificial",
+  "meaning": "yapay zekâ",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la inteliˈxenθja aɾtifiˈθjal/",
+  "example": "La inteligencia artificial está cambiando muchos trabajos.",
+  "exampleTr": "Yapay zekâ birçok mesleği değiştiriyor.",
+  "usage": "Kısaltması “la IA”.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "artificial intelligence",
+  "exampleEn": "Artificial intelligence is changing many jobs.",
+  "usageEn": "Abbreviated “la IA”."
+ },
+ {
+  "term": "la videollamada",
+  "meaning": "görüntülü arama",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la βiðeoʎaˈmaða/",
+  "example": "Hago una videollamada con mi familia cada domingo.",
+  "exampleTr": "Her pazar ailemle görüntülü konuşuyorum.",
+  "usage": "“Hacer una videollamada” = görüntülü arama yapmak.",
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "video call",
+  "exampleEn": "I make a video call to my family every Sunday.",
+  "usageEn": "“Hacer una videollamada” = to make a video call."
+ },
+ {
+  "term": "la llamada perdida",
+  "meaning": "cevapsız arama",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ʎaˈmaða peɾˈðiða/",
+  "example": "Tengo tres llamadas perdidas de mi madre.",
+  "exampleTr": "Annemden üç cevapsız aramam var.",
+  "usage": "“Hacer una llamada perdida” = çaldırıp kapatmak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "missed call",
+  "exampleEn": "I have three missed calls from my mother.",
+  "usageEn": "“Hacer una llamada perdida” = to ring and hang up on purpose."
+ },
+ {
+  "term": "la cobertura",
+  "meaning": "(telefon) çekim, kapsama alanı",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la koβeɾˈtuɾa/",
+  "example": "En la montaña no hay cobertura.",
+  "exampleTr": "Dağda telefon çekmiyor.",
+  "usage": "“No tengo cobertura” = telefonum çekmiyor. Sigortada “teminat” anlamına da gelir.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "(phone) signal, coverage",
+  "exampleEn": "There's no signal in the mountains.",
+  "usageEn": "“No tengo cobertura” = I have no signal. In insurance it means cover."
+ },
+ {
+  "term": "el mando a distancia",
+  "meaning": "uzaktan kumanda",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈmando a ðisˈtanθja/",
+  "example": "¿Dónde está el mando a distancia de la tele?",
+  "exampleTr": "Televizyonun kumandası nerede?",
+  "usage": "Günlük dilde kısaca “el mando” denir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "remote control",
+  "exampleEn": "Where is the TV remote control?",
+  "usageEn": "Usually shortened to “el mando”."
+ },
+ {
+  "term": "el telediario",
+  "meaning": "(televizyonda) haber bülteni",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el teleˈðjaɾjo/",
+  "example": "Vemos el telediario mientras cenamos.",
+  "exampleTr": "Akşam yemeği yerken haberleri izliyoruz.",
+  "usage": "İspanya'da TV haberlerinin adı; “las noticias” da denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "TV news (bulletin)",
+  "exampleEn": "We watch the news while we have dinner.",
+  "usageEn": "The usual name for TV news in Spain; also “las noticias”."
+ },
+ {
+  "term": "el presentador",
+  "meaning": "(program) sunucu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el pɾesentaˈðoɾ/",
+  "example": "El presentador del programa es muy gracioso.",
+  "exampleTr": "Programın sunucusu çok komik.",
+  "usage": "Dişil: “la presentadora”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "presenter, host",
+  "exampleEn": "The presenter of the show is very funny.",
+  "usageEn": "Feminine: “la presentadora”."
+ },
+ {
+  "term": "la rueda de prensa",
+  "meaning": "basın toplantısı",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la ˈrweða ðe ˈpɾensa/",
+  "example": "El entrenador dio una rueda de prensa después del partido.",
+  "exampleTr": "Teknik direktör maçtan sonra basın toplantısı yaptı.",
+  "usage": "“Dar una rueda de prensa” = basın toplantısı düzenlemek.",
+  "topics": [
+   "is",
+   "spor"
+  ],
+  "meaningEn": "press conference",
+  "exampleEn": "The coach gave a press conference after the match.",
+  "usageEn": "“Dar una rueda de prensa” = to hold a press conference."
+ },
+ {
+  "term": "la red social",
+  "meaning": "sosyal ağ, sosyal medya",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la reð soˈθjal/",
+  "example": "Paso demasiado tiempo en las redes sociales.",
+  "exampleTr": "Sosyal medyada çok fazla zaman geçiriyorum.",
+  "usage": "Çoğunlukla çoğul kullanılır: “las redes sociales”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "social network, social media",
+  "exampleEn": "I spend too much time on social media.",
+  "usageEn": "Mostly plural: “las redes sociales”."
+ },
+ {
+  "term": "el buscador",
+  "meaning": "arama motoru",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el buskaˈðoɾ/",
+  "example": "Escribe el nombre del restaurante en el buscador.",
+  "exampleTr": "Restoranın adını arama motoruna yaz.",
+  "usage": "Fiili “buscar” (aramak) sözcüğünden gelir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "search engine",
+  "exampleEn": "Type the restaurant's name into the search engine.",
+  "usageEn": "From the verb “buscar” (to search)."
+ },
+ {
+  "term": "el correo electrónico",
+  "meaning": "e-posta",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el koˈreo elekˈtɾoniko/",
+  "example": "Te mando la información por correo electrónico.",
+  "exampleTr": "Bilgileri sana e-postayla gönderiyorum.",
+  "usage": "Günlük dilde “el correo” ya da “el email” da denir.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "email",
+  "exampleEn": "I'll send you the information by email.",
+  "usageEn": "Colloquially also “el correo” or “el email”."
+ },
+ {
+  "term": "el archivo adjunto",
+  "meaning": "(e-postada) ek dosya",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el aɾˈtʃiβo aðˈxunto/",
+  "example": "No puedo abrir el archivo adjunto.",
+  "exampleTr": "Ek dosyayı açamıyorum.",
+  "usage": "Kısaca “el adjunto” da denir; “adjuntar” = eklemek.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "attachment",
+  "exampleEn": "I can't open the attachment.",
+  "usageEn": "Also just “el adjunto”; “adjuntar” = to attach."
+ },
+ {
+  "term": "la publicidad",
+  "meaning": "reklam (sektörü), tanıtım",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la puβliθiˈðað/",
+  "example": "Hay demasiada publicidad en la televisión.",
+  "exampleTr": "Televizyonda çok fazla reklam var.",
+  "usage": "Genel olarak reklam; tek bir reklam “el anuncio”dur.",
+  "topics": [
+   "is",
+   "alisveris"
+  ],
+  "meaningEn": "advertising",
+  "exampleEn": "There is too much advertising on television.",
+  "usageEn": "Advertising in general; a single advert is “el anuncio”."
+ },
+ {
+  "term": "pulsar",
+  "meaning": "(tuşa, düğmeye) basmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/pulˈsaɾ/",
+  "example": "Pulse el botón verde para continuar.",
+  "exampleTr": "Devam etmek için yeşil düğmeye basın.",
+  "usage": "Talimatlarda “apretar” yerine kullanılan resmî sözcük.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to press (a button/key)",
+  "exampleEn": "Press the green button to continue.",
+  "usageEn": "The formal word used in instructions instead of “apretar”."
+ },
+ {
+  "term": "el jugador",
+  "meaning": "oyuncu",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el xuɣaˈðoɾ/",
+  "example": "Es el mejor jugador del equipo.",
+  "exampleTr": "Takımın en iyi oyuncusu o.",
+  "usage": "Dişil: “la jugadora”. Fiili “jugar”.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "player",
+  "exampleEn": "He is the best player on the team.",
+  "usageEn": "Feminine: “la jugadora”. The verb is “jugar”."
+ },
+ {
+  "term": "el aficionado",
+  "meaning": "taraftar; amatör, meraklı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el afiθjoˈnaðo/",
+  "example": "Miles de aficionados esperaban al equipo.",
+  "exampleTr": "Binlerce taraftar takımı bekliyordu.",
+  "usage": "“Ser aficionado a” = bir şeye meraklı olmak. Dişil: “la aficionada”.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "fan, supporter; amateur",
+  "exampleEn": "Thousands of fans were waiting for the team.",
+  "usageEn": "“Ser aficionado a” = to be keen on something. Feminine: “la aficionada”."
+ },
+ {
+  "term": "marcar",
+  "meaning": "(gol) atmak; (numara) çevirmek; işaretlemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/maɾˈkaɾ/",
+  "example": "Nuestro delantero marcó dos goles en la final.",
+  "exampleTr": "Forvetimiz finalde iki gol attı.",
+  "usage": "“Marcar un gol” = gol atmak; “marcar un número” = numara çevirmek.",
+  "topics": [
+   "spor",
+   "gunluk"
+  ],
+  "meaningEn": "to score; to dial; to mark",
+  "exampleEn": "Our striker scored two goals in the final.",
+  "usageEn": "“Marcar un gol” = to score a goal; “marcar un número” = to dial a number."
+ },
+ {
+  "term": "la victoria",
+  "meaning": "zafer, galibiyet",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la βikˈtoɾja/",
+  "example": "El equipo celebró la victoria en la calle.",
+  "exampleTr": "Takım galibiyeti sokakta kutladı.",
+  "usage": "Zıttı “la derrota” (yenilgi).",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "victory, win",
+  "exampleEn": "The team celebrated the win in the street.",
+  "usageEn": "The opposite is “la derrota” (defeat)."
+ },
+ {
+  "term": "el marcador",
+  "meaning": "skor tabelası; skor",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el maɾkaˈðoɾ/",
+  "example": "El marcador está dos a uno.",
+  "exampleTr": "Skor iki bir.",
+  "usage": "Maçın anlık skorunu da anlatır.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "scoreboard; score",
+  "exampleEn": "The score is two-one.",
+  "usageEn": "Also means the current score of a match."
+ },
+ {
+  "term": "la tarjeta amarilla",
+  "meaning": "sarı kart",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la taɾˈxeta amaˈɾiʎa/",
+  "example": "El árbitro le sacó tarjeta amarilla.",
+  "exampleTr": "Hakem ona sarı kart gösterdi.",
+  "usage": "“Sacar tarjeta” = kart göstermek; kırmızı kart “la tarjeta roja”.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "yellow card",
+  "exampleEn": "The referee showed him a yellow card.",
+  "usageEn": "“Sacar tarjeta” = to show a card; a red card is “la tarjeta roja”."
+ },
+ {
+  "term": "lesionarse",
+  "meaning": "sakatlanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/lesjoˈnaɾse/",
+  "example": "Se lesionó la rodilla jugando al fútbol.",
+  "exampleTr": "Futbol oynarken dizini sakatladı.",
+  "usage": "İsmi “la lesión” (sakatlık).",
+  "topics": [
+   "spor",
+   "saglik"
+  ],
+  "meaningEn": "to get injured",
+  "exampleEn": "He injured his knee playing football.",
+  "usageEn": "The noun is “la lesión” (injury)."
+ },
+ {
+  "term": "estirar",
+  "meaning": "germek, esnetmek; esneme yapmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/estiˈɾaɾ/",
+  "example": "Es importante estirar después de correr.",
+  "exampleTr": "Koştuktan sonra esneme yapmak önemli.",
+  "usage": "Sporda “esneme hareketi yapmak”; “estirar las piernas” = bacak açmak (yürümek).",
+  "topics": [
+   "spor",
+   "saglik"
+  ],
+  "meaningEn": "to stretch",
+  "exampleEn": "It's important to stretch after running.",
+  "usageEn": "In sport: to do stretches; “estirar las piernas” = to stretch your legs."
+ },
+ {
+  "term": "bucear",
+  "meaning": "dalmak, dalış yapmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/buθeˈaɾ/",
+  "example": "En verano nos gusta bucear en el Mediterráneo.",
+  "exampleTr": "Yazın Akdeniz'de dalmayı seviyoruz.",
+  "usage": "İsmi “el buceo” (dalış).",
+  "topics": [
+   "spor",
+   "doga"
+  ],
+  "meaningEn": "to dive, to snorkel",
+  "exampleEn": "In summer we like diving in the Mediterranean.",
+  "usageEn": "The noun is “el buceo” (diving)."
+ },
+ {
+  "term": "el esquí",
+  "meaning": "kayak (sporu)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el esˈki/",
+  "example": "Cada invierno vamos a la sierra a practicar esquí.",
+  "exampleTr": "Her kış kayak yapmak için dağa gidiyoruz.",
+  "usage": "Fiili “esquiar”; kayak takımı “los esquís”.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "skiing; ski",
+  "exampleEn": "Every winter we go to the mountains to ski.",
+  "usageEn": "The verb is “esquiar”; the skis are “los esquís”."
+ },
+ {
+  "term": "la escalada",
+  "meaning": "tırmanış (sporu)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la eskaˈlaða/",
+  "example": "La escalada en roca exige mucha fuerza.",
+  "exampleTr": "Kaya tırmanışı çok güç gerektirir.",
+  "usage": "Fiili “escalar”.",
+  "topics": [
+   "spor",
+   "doga"
+  ],
+  "meaningEn": "climbing",
+  "exampleEn": "Rock climbing requires a lot of strength.",
+  "usageEn": "The verb is “escalar”."
+ },
+ {
+  "term": "el juego de mesa",
+  "meaning": "masa oyunu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈxweɣo ðe ˈmesa/",
+  "example": "Los domingos jugamos a juegos de mesa en familia.",
+  "exampleTr": "Pazarları ailece masa oyunları oynuyoruz.",
+  "usage": "Satranç, Monopoly gibi oyunlar.",
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "board game",
+  "exampleEn": "On Sundays we play board games as a family.",
+  "usageEn": "Games like chess or Monopoly."
+ },
+ {
+  "term": "el tiempo libre",
+  "meaning": "boş zaman",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el ˈtjempo ˈliβɾe/",
+  "example": "¿Qué haces en tu tiempo libre?",
+  "exampleTr": "Boş zamanında ne yaparsın?",
+  "usage": "Hobiler hakkında konuşurken en sık soru.",
+  "topics": [
+   "gunluk",
+   "zaman"
+  ],
+  "meaningEn": "free time, spare time",
+  "exampleEn": "What do you do in your free time?",
+  "usageEn": "The most common question when talking about hobbies."
+ },
+ {
+  "term": "el ocio",
+  "meaning": "boş vakit, eğlence",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈoθjo/",
+  "example": "La ciudad tiene una gran oferta de ocio.",
+  "exampleTr": "Şehirde çok sayıda eğlence seçeneği var.",
+  "usage": "Boş zaman etkinliklerinin genel adı; “zona de ocio” = eğlence bölgesi.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "leisure",
+  "exampleEn": "The city offers a wide range of leisure activities.",
+  "usageEn": "The general word for leisure; “zona de ocio” = entertainment area."
+ },
+ {
+  "term": "la jardinería",
+  "meaning": "bahçecilik, bahçıvanlık",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la xaɾðineˈɾia/",
+  "example": "Desde que se jubiló, se dedica a la jardinería.",
+  "exampleTr": "Emekli olduğundan beri bahçecilikle uğraşıyor.",
+  "usage": "Hobi olarak bahçe işleri.",
+  "topics": [
+   "ev",
+   "doga"
+  ],
+  "meaningEn": "gardening",
+  "exampleEn": "Since he retired he has devoted himself to gardening.",
+  "usageEn": "Garden work as a hobby."
+ },
+ {
+  "term": "coser",
+  "meaning": "dikmek (dikiş)",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/koˈseɾ/",
+  "example": "Mi abuela me enseñó a coser.",
+  "exampleTr": "Bana dikiş dikmeyi büyükannem öğretti.",
+  "usage": "“Cocer” (pişirmek) ile karıştırmayın; telaffuzları İspanya'da farklıdır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to sew",
+  "exampleEn": "My grandmother taught me to sew.",
+  "usageEn": "Don't confuse it with “cocer” (to cook); they sound different in Spain."
+ },
+ {
+  "term": "la caña de pescar",
+  "meaning": "olta",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈkaɲa ðe pesˈkaɾ/",
+  "example": "Se llevó la caña de pescar al lago.",
+  "exampleTr": "Oltasını göle götürdü.",
+  "usage": "“La caña” tek başına “kamış” ya da “küçük bira” anlamına gelir.",
+  "topics": [
+   "spor",
+   "doga"
+  ],
+  "meaningEn": "fishing rod",
+  "exampleEn": "He took his fishing rod to the lake.",
+  "usageEn": "“La caña” alone can mean a reed or a small beer."
+ },
+ {
+  "term": "la obra de teatro",
+  "meaning": "tiyatro oyunu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈoβɾa ðe teˈatɾo/",
+  "example": "Anoche vimos una obra de teatro muy divertida.",
+  "exampleTr": "Dün akşam çok eğlenceli bir tiyatro oyunu izledik.",
+  "usage": "Kısaca “la obra” da denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "play (theatre)",
+  "exampleEn": "Last night we saw a very funny play.",
+  "usageEn": "Also just “la obra”."
+ }
+]

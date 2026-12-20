@@ -83,6 +83,8 @@ struct OnboardingView: View {
         case .level:
             StepHeader(title: L10n.text("Bu dilde seviyen nedir?"), subtitle: L10n.text("Sana uygun kelimelerle başlayalım. Seviyeni daha sonra değiştirebilirsin."))
             LevelGrid(selection: viewModel.level) { viewModel.selectLevel($0) }
+            Label(L10n.text("Seviyendeki kelimelere “Biliyorum” dedikçe ilerlersin; hedef sayıya ulaşınca bir üst seviyeye otomatik geçersin."), systemImage: "info.circle")
+                .font(LexaFont.ui(13)).foregroundStyle(LexaColor.ink2)
 
         case .goal:
             StepHeader(title: L10n.text("Ne için öğreniyorsun?"), subtitle: L10n.text("Hedefine uygun kelimelerle öğrenme deneyimini kişiselleştirelim."))

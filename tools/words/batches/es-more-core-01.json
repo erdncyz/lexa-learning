@@ -1,0 +1,1311 @@
+[
+ {
+  "term": "apetecer",
+  "meaning": "canı istemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/apeteˈθeɾ/",
+  "example": "¿Te apetece un café?",
+  "exampleTr": "Canın bir kahve istiyor mu?",
+  "usage": "“gustar” gibi kullanılır: “me apetece” = canım istiyor. Teklif yaparken çok yaygındır.",
+  "topics": [
+   "gunluk",
+   "yemek"
+  ],
+  "meaningEn": "to feel like, to fancy",
+  "exampleEn": "Do you feel like a coffee?",
+  "usageEn": "Works like “gustar”: “me apetece” = I feel like it. Very common when making offers."
+ },
+ {
+  "term": "atreverse",
+  "meaning": "cesaret etmek, -meye cüret etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/atɾeˈβeɾse/",
+  "example": "No me atrevo a decírselo.",
+  "exampleTr": "Ona söylemeye cesaret edemiyorum.",
+  "usage": "Dönüşlüdür ve “a + mastar” ile kullanılır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to dare",
+  "exampleEn": "I don't dare to tell him.",
+  "usageEn": "Reflexive, used with “a + infinitive”."
+ },
+ {
+  "term": "portarse",
+  "meaning": "davranmak, uslu durmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/poɾˈtaɾse/",
+  "example": "Los niños se han portado muy bien hoy.",
+  "exampleTr": "Çocuklar bugün çok uslu durdu.",
+  "usage": "Genellikle “bien/mal” ile: “portarse bien” = uslu durmak.",
+  "topics": [
+   "aile",
+   "gunluk"
+  ],
+  "meaningEn": "to behave",
+  "exampleEn": "The children have behaved very well today.",
+  "usageEn": "Usually with “bien/mal”: “portarse bien” = to behave well."
+ },
+ {
+  "term": "burlarse",
+  "meaning": "alay etmek, dalga geçmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/buɾˈlaɾse/",
+  "example": "No te burles de tu hermano.",
+  "exampleTr": "Kardeşinle dalga geçme.",
+  "usage": "“burlarse de alguien” biçiminde kullanılır.",
+  "topics": [
+   "duygular",
+   "okul"
+  ],
+  "meaningEn": "to make fun of, to mock",
+  "exampleEn": "Don't make fun of your brother.",
+  "usageEn": "Used as “burlarse de alguien”."
+ },
+ {
+  "term": "comprometerse",
+  "meaning": "söz vermek, kendini adamak; nişanlanmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/kompɾomeˈteɾse/",
+  "example": "El gobierno se ha comprometido a bajar los impuestos.",
+  "exampleTr": "Hükümet vergileri düşürme sözü verdi.",
+  "usage": "“comprometerse a + mastar” = bir şeyi yapmayı taahhüt etmek. İlişkide “nişanlanmak” anlamı da vardır.",
+  "topics": [
+   "is",
+   "aile"
+  ],
+  "meaningEn": "to commit oneself; to get engaged",
+  "exampleEn": "The government has committed to lowering taxes.",
+  "usageEn": "“comprometerse a + infinitive” = to commit to doing something. In relationships it also means to get engaged."
+ },
+ {
+  "term": "encargarse",
+  "meaning": "üstlenmek, ilgilenmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/eŋkaɾˈɣaɾse/",
+  "example": "Yo me encargo de las bebidas.",
+  "exampleTr": "İçecekleri ben hallederim.",
+  "usage": "“encargarse de algo” = bir işin sorumluluğunu almak.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to take care of, to be in charge of",
+  "exampleEn": "I'll take care of the drinks.",
+  "usageEn": "“encargarse de algo” = to take responsibility for a task."
+ },
+ {
+  "term": "ocuparse",
+  "meaning": "ilgilenmek, meşgul olmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/okuˈpaɾse/",
+  "example": "¿Quién se ocupa de los niños por la tarde?",
+  "exampleTr": "Öğleden sonra çocuklarla kim ilgileniyor?",
+  "usage": "“ocuparse de” ile kullanılır; “encargarse de” ile yakın anlamlıdır.",
+  "topics": [
+   "is",
+   "aile"
+  ],
+  "meaningEn": "to deal with, to look after",
+  "exampleEn": "Who looks after the children in the afternoon?",
+  "usageEn": "Used with “de”; close in meaning to “encargarse de”."
+ },
+ {
+  "term": "aburrirse",
+  "meaning": "sıkılmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/aβuˈriɾse/",
+  "example": "Me aburro mucho en las reuniones largas.",
+  "exampleTr": "Uzun toplantılarda çok sıkılıyorum.",
+  "usage": "Sıkılan kişi için dönüşlü kullanılır; “aburrido” sıfatı “estar” ile sıkılmış, “ser” ile sıkıcı demektir.",
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to get bored",
+  "exampleEn": "I get very bored in long meetings.",
+  "usageEn": "Reflexive for the person who is bored; the adjective “aburrido” means bored with “estar” and boring with “ser”."
+ },
+ {
+  "term": "asustarse",
+  "meaning": "korkmak, ürkmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/asusˈtaɾse/",
+  "example": "Me asusté al oír un ruido en la cocina.",
+  "exampleTr": "Mutfakta bir ses duyunca korktum.",
+  "usage": "Ani korkuyu anlatır; korkutan şey için “asustar” kullanılır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to get scared, to be frightened",
+  "exampleEn": "I got scared when I heard a noise in the kitchen.",
+  "usageEn": "Describes a sudden fright; for the thing that frightens, use “asustar”."
+ },
+ {
+  "term": "avergonzarse",
+  "meaning": "utanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aβeɾɣonˈθaɾse/",
+  "example": "Se avergüenza de haber mentido.",
+  "exampleTr": "Yalan söylediği için utanıyor.",
+  "usage": "Düzensizdir: “me avergüenzo”. Günlük dilde “dar vergüenza” daha yaygındır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to be ashamed",
+  "exampleEn": "He is ashamed of having lied.",
+  "usageEn": "Irregular: “me avergüenzo”. In everyday speech “dar vergüenza” is more common."
+ },
+ {
+  "term": "convertirse",
+  "meaning": "dönüşmek, -e dönüşmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/kombeɾˈtiɾse/",
+  "example": "La ciudad se ha convertido en un destino turístico.",
+  "exampleTr": "Şehir bir turizm merkezine dönüştü.",
+  "usage": "“convertirse en + isim” ile kullanılır; köklü bir değişimi anlatır.",
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "to become, to turn into",
+  "exampleEn": "The city has become a tourist destination.",
+  "usageEn": "Used with “en + noun”; describes a fundamental change."
+ },
+ {
+  "term": "llevarse bien",
+  "meaning": "iyi geçinmek, anlaşmak",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/ʎeˈβaɾse ˈβjen/",
+  "example": "Me llevo muy bien con mis compañeros de piso.",
+  "exampleTr": "Ev arkadaşlarımla çok iyi anlaşıyorum.",
+  "usage": "“llevarse bien/mal con alguien” = biriyle iyi/kötü geçinmek.",
+  "topics": [
+   "aile",
+   "duygular"
+  ],
+  "meaningEn": "to get on well",
+  "exampleEn": "I get on very well with my flatmates.",
+  "usageEn": "“llevarse bien/mal con alguien” = to get on well/badly with someone."
+ },
+ {
+  "term": "marcharse",
+  "meaning": "gitmek, ayrılmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/maɾˈtʃaɾse/",
+  "example": "Ya es tarde, me marcho a casa.",
+  "exampleTr": "Geç oldu, ben eve gidiyorum.",
+  "usage": "Bir yerden ayrılmayı vurgular; “irse” ile eş anlamlıdır.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "to leave, to go away",
+  "exampleEn": "It's late now, I'm going home.",
+  "usageEn": "Stresses leaving a place; synonymous with “irse”."
+ },
+ {
+  "term": "conformarse",
+  "meaning": "yetinmek, razı olmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/komfoɾˈmaɾse/",
+  "example": "No me conformo con un aprobado; quiero sacar buena nota.",
+  "exampleTr": "Geçer notla yetinmiyorum; iyi not almak istiyorum.",
+  "usage": "“conformarse con algo” = elindekiyle yetinmek.",
+  "topics": [
+   "duygular",
+   "okul"
+  ],
+  "meaningEn": "to settle for, to make do with",
+  "exampleEn": "I'm not settling for a pass; I want a good mark.",
+  "usageEn": "“conformarse con algo” = to be content with what one has."
+ },
+ {
+  "term": "rendirse",
+  "meaning": "pes etmek, teslim olmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/renˈdiɾse/",
+  "example": "No te rindas, ya casi lo tienes.",
+  "exampleTr": "Pes etme, neredeyse başardın.",
+  "usage": "Düzensizdir (e>i): “me rindo”.",
+  "topics": [
+   "duygular",
+   "spor"
+  ],
+  "meaningEn": "to give up, to surrender",
+  "exampleEn": "Don't give up, you've almost got it.",
+  "usageEn": "Irregular (e>i): “me rindo”."
+ },
+ {
+  "term": "empeñarse",
+  "meaning": "diretmek, -de ısrar etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/empeˈɲaɾse/",
+  "example": "Se empeñó en pagar la cena.",
+  "exampleTr": "Akşam yemeğini ödemekte ısrar etti.",
+  "usage": "“empeñarse en + mastar” biçiminde kullanılır.",
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to insist on, to be determined to",
+  "exampleEn": "He insisted on paying for dinner.",
+  "usageEn": "Used as “empeñarse en + infinitive”."
+ },
+ {
+  "term": "fijarse en",
+  "meaning": "dikkat etmek, fark etmek",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/fiˈxaɾse en/",
+  "example": "¿Te has fijado en el color del cielo?",
+  "exampleTr": "Gökyüzünün rengine dikkat ettin mi?",
+  "usage": "Konuşmada “fíjate” = baksana, düşünsene anlamında da kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to notice, to pay attention to",
+  "exampleEn": "Have you noticed the colour of the sky?",
+  "usageEn": "In speech, “fíjate” also means “just look” or “imagine”."
+ },
+ {
+  "term": "negarse a",
+  "meaning": "reddetmek, -mekten kaçınmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/neˈɣaɾse a/",
+  "example": "Se negó a firmar el contrato.",
+  "exampleTr": "Sözleşmeyi imzalamayı reddetti.",
+  "usage": "Arkasından mastar gelir. Düzensizdir: “me niego”.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to refuse to",
+  "exampleEn": "He refused to sign the contract.",
+  "usageEn": "Followed by an infinitive. Irregular: “me niego”."
+ },
+ {
+  "term": "animarse",
+  "meaning": "heveslenmek, karar vermek; neşelenmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aniˈmaɾse/",
+  "example": "¿Te animas a venir al cine esta noche?",
+  "exampleTr": "Bu akşam sinemaya gelmeye var mısın?",
+  "usage": "“animarse a + mastar” = bir şeyi yapmaya gönüllü olmak; davet ederken sık kullanılır.",
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "to feel up to, to decide to; to cheer up",
+  "exampleEn": "Are you up for coming to the cinema tonight?",
+  "usageEn": "“animarse a + infinitive” = to be up for doing something; common in invitations."
+ },
+ {
+  "term": "disculparse",
+  "meaning": "özür dilemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/diskulˈpaɾse/",
+  "example": "Se disculpó por llegar tarde.",
+  "exampleTr": "Geç kaldığı için özür diledi.",
+  "usage": "“disculparse por algo” biçiminde kullanılır; resmî üslupta tercih edilir.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "to apologise",
+  "exampleEn": "He apologised for arriving late.",
+  "usageEn": "Used as “disculparse por algo”; preferred in formal style."
+ },
+ {
+  "term": "relajarse",
+  "meaning": "rahatlamak, gevşemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/relaˈxaɾse/",
+  "example": "Los domingos me relajo leyendo en el sofá.",
+  "exampleTr": "Pazar günleri koltukta kitap okuyarak rahatlarım.",
+  "usage": "Dönüşlüdür; “relájate” = rahatla.",
+  "topics": [
+   "saglik",
+   "gunluk"
+  ],
+  "meaningEn": "to relax",
+  "exampleEn": "On Sundays I relax by reading on the sofa.",
+  "usageEn": "Reflexive; “relájate” = relax."
+ },
+ {
+  "term": "recuperarse",
+  "meaning": "iyileşmek, kendine gelmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/rekupeˈɾaɾse/",
+  "example": "Ya se ha recuperado de la operación.",
+  "exampleTr": "Ameliyattan sonra artık iyileşti.",
+  "usage": "“recuperarse de algo” biçiminde; hastalık ya da kötü bir olay sonrası için kullanılır.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to recover",
+  "exampleEn": "She has already recovered from the operation.",
+  "usageEn": "Used as “recuperarse de algo”, after an illness or a bad event."
+ },
+ {
+  "term": "mojarse",
+  "meaning": "ıslanmak; (mecaz) taraf tutmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/moˈxaɾse/",
+  "example": "Me mojé porque no llevaba paraguas.",
+  "exampleTr": "Şemsiyem olmadığı için ıslandım.",
+  "usage": "Mecazen “fikrini açıkça söylemek, risk almak” demektir: “No quiere mojarse”.",
+  "topics": [
+   "doga",
+   "gunluk"
+  ],
+  "meaningEn": "to get wet; (fig.) to take a stand",
+  "exampleEn": "I got wet because I didn't have an umbrella.",
+  "usageEn": "Figuratively it means to commit to an opinion: “No quiere mojarse”."
+ },
+ {
+  "term": "desnudarse",
+  "meaning": "soyunmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/desnuˈðaɾse/",
+  "example": "El médico le pidió que se desnudara de cintura para arriba.",
+  "exampleTr": "Doktor ondan belden yukarısını soyunmasını istedi.",
+  "usage": "Sıfat hâli “desnudo” = çıplak.",
+  "topics": [
+   "saglik",
+   "ev"
+  ],
+  "meaningEn": "to undress",
+  "exampleEn": "The doctor asked him to undress from the waist up.",
+  "usageEn": "The adjective is “desnudo” = naked."
+ },
+ {
+  "term": "darse prisa",
+  "meaning": "acele etmek",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/ˈdaɾse ˈpɾisa/",
+  "example": "Date prisa, que perdemos el tren.",
+  "exampleTr": "Acele et, treni kaçıracağız.",
+  "usage": "Emir kipi “¡date prisa!” çok yaygındır.",
+  "topics": [
+   "gunluk",
+   "zaman"
+  ],
+  "meaningEn": "to hurry up",
+  "exampleEn": "Hurry up, we're going to miss the train.",
+  "usageEn": "The imperative “¡date prisa!” is very common."
+ },
+ {
+  "term": "opinar",
+  "meaning": "düşünmek, fikri olmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/opiˈnaɾ/",
+  "example": "¿Qué opinas de la nueva ley?",
+  "exampleTr": "Yeni yasa hakkında ne düşünüyorsun?",
+  "usage": "“opinar de/sobre algo”; “opino que…” = bence… .",
+  "topics": [
+   "akademik",
+   "gunluk"
+  ],
+  "meaningEn": "to think, to have an opinion",
+  "exampleEn": "What do you think about the new law?",
+  "usageEn": "“opinar de/sobre algo”; “opino que…” = in my opinion…"
+ },
+ {
+  "term": "afirmar",
+  "meaning": "ileri sürmek, doğrulamak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/afiɾˈmaɾ/",
+  "example": "El ministro afirmó que la economía mejoraría.",
+  "exampleTr": "Bakan ekonominin düzeleceğini ileri sürdü.",
+  "usage": "Haber ve akademik dilde “decir”in daha resmî karşılığıdır.",
+  "topics": [
+   "akademik",
+   "is"
+  ],
+  "meaningEn": "to state, to claim",
+  "exampleEn": "The minister stated that the economy would improve.",
+  "usageEn": "A more formal alternative to “decir” in news and academic language."
+ },
+ {
+  "term": "señalar",
+  "meaning": "işaret etmek, belirtmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/seɲaˈlaɾ/",
+  "example": "El informe señala varios problemas graves.",
+  "exampleTr": "Rapor birkaç ciddi soruna dikkat çekiyor.",
+  "usage": "Hem parmakla göstermek hem de bir noktayı vurgulamak anlamında kullanılır.",
+  "topics": [
+   "akademik",
+   "is"
+  ],
+  "meaningEn": "to point out, to point at",
+  "exampleEn": "The report points out several serious problems.",
+  "usageEn": "Means both to point with a finger and to highlight a point."
+ },
+ {
+  "term": "destacar",
+  "meaning": "öne çıkmak; vurgulamak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/destaˈkaɾ/",
+  "example": "Quiero destacar el esfuerzo de todo el equipo.",
+  "exampleTr": "Tüm ekibin emeğini vurgulamak istiyorum.",
+  "usage": "Geçişsiz olarak “öne çıkmak, sivrilmek”: “Destaca en matemáticas”.",
+  "topics": [
+   "akademik",
+   "is"
+  ],
+  "meaningEn": "to stand out; to highlight",
+  "exampleEn": "I want to highlight the effort of the whole team.",
+  "usageEn": "Intransitively it means to stand out: “Destaca en matemáticas”."
+ },
+ {
+  "term": "coincidir",
+  "meaning": "aynı fikirde olmak; denk gelmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/koinθiˈðiɾ/",
+  "example": "Coincido contigo en que hay que cambiar el plan.",
+  "exampleTr": "Planı değiştirmek gerektiği konusunda seninle aynı fikirdeyim.",
+  "usage": "Tartışmada “coincidir con alguien en algo”; zaman için “denk gelmek” anlamı da var.",
+  "topics": [
+   "akademik",
+   "gunluk"
+  ],
+  "meaningEn": "to agree; to coincide",
+  "exampleEn": "I agree with you that we need to change the plan.",
+  "usageEn": "In discussions “coincidir con alguien en algo”; also means to coincide in time."
+ },
+ {
+  "term": "suponer",
+  "meaning": "varsaymak, sanmak; gerektirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/supoˈneɾ/",
+  "example": "Supongo que llegarán sobre las diez.",
+  "exampleTr": "Sanırım saat on civarında gelirler.",
+  "usage": "“poner” gibi çekimlenir: “supongo”. “Supone un gran esfuerzo” = büyük çaba gerektirir.",
+  "topics": [
+   "akademik",
+   "gunluk"
+  ],
+  "meaningEn": "to suppose; to involve",
+  "exampleEn": "I suppose they'll arrive around ten.",
+  "usageEn": "Conjugated like “poner”: “supongo”. “Supone un gran esfuerzo” = it involves a big effort."
+ },
+ {
+  "term": "dudar",
+  "meaning": "şüphe etmek, tereddüt etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/duˈðaɾ/",
+  "example": "Dudo que venga a la fiesta.",
+  "exampleTr": "Partiye geleceğinden şüpheliyim.",
+  "usage": "“dudar que” sonrası dilek kipi gelir; “dudar entre” = arasında kararsız kalmak.",
+  "topics": [
+   "akademik",
+   "duygular"
+  ],
+  "meaningEn": "to doubt, to hesitate",
+  "exampleEn": "I doubt he'll come to the party.",
+  "usageEn": "“dudar que” takes the subjunctive; “dudar entre” = to be torn between."
+ },
+ {
+  "term": "procurar",
+  "meaning": "gayret etmek, -meye çalışmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/pɾokuˈɾaɾ/",
+  "example": "Procura no llegar tarde mañana.",
+  "exampleTr": "Yarın geç kalmamaya çalış.",
+  "usage": "“intentar”dan daha özenli bir çabayı anlatır; arkasından mastar gelir.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "to try to, to make sure to",
+  "exampleEn": "Try not to be late tomorrow.",
+  "usageEn": "Suggests more careful effort than “intentar”; followed by an infinitive."
+ },
+ {
+  "term": "soportar",
+  "meaning": "katlanmak, dayanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/sopoɾˈtaɾ/",
+  "example": "No soporto el ruido de las motos.",
+  "exampleTr": "Motosiklet gürültüsüne dayanamıyorum.",
+  "usage": "Olumsuz cümlede “hiç sevmemek” anlamı güçlüdür. İngilizce “support” anlamı yoktur.",
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to stand, to bear",
+  "exampleEn": "I can't stand the noise of motorbikes.",
+  "usageEn": "Strong in negative sentences meaning to dislike strongly. It does not mean “support”."
+ },
+ {
+  "term": "resultar",
+  "meaning": "ortaya çıkmak, ... olduğu anlaşılmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/resulˈtaɾ/",
+  "example": "El examen resultó más fácil de lo esperado.",
+  "exampleTr": "Sınav beklenenden kolay çıktı.",
+  "usage": "Sıfatla birlikte “-dığı ortaya çıkmak”; “me resulta difícil” = bana zor geliyor.",
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "to turn out, to prove to be",
+  "exampleEn": "The exam turned out easier than expected.",
+  "usageEn": "With an adjective it means to turn out; “me resulta difícil” = I find it hard."
+ },
+ {
+  "term": "tratarse de",
+  "meaning": "söz konusu olmak, ... ile ilgili olmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/tɾaˈtaɾse ðe/",
+  "example": "No se trata de dinero, sino de respeto.",
+  "exampleTr": "Mesele para değil, saygı.",
+  "usage": "Hep üçüncü tekil şahısta ve öznesiz kullanılır: “se trata de…”.",
+  "topics": [
+   "akademik",
+   "gunluk"
+  ],
+  "meaningEn": "to be about, to be a matter of",
+  "exampleEn": "It isn't about money, but about respect.",
+  "usageEn": "Always used impersonally in the third person singular: “se trata de…”."
+ },
+ {
+  "term": "depender de",
+  "meaning": "bağlı olmak",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/depenˈdeɾ ðe/",
+  "example": "Depende del tiempo que haga mañana.",
+  "exampleTr": "Yarın havanın nasıl olacağına bağlı.",
+  "usage": "Kısa yanıt olarak tek başına “depende” = duruma göre.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to depend on",
+  "exampleEn": "It depends on what the weather is like tomorrow.",
+  "usageEn": "As a short answer, “depende” alone means “it depends”."
+ },
+ {
+  "term": "confiar en",
+  "meaning": "güvenmek",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/komˈfjaɾ en/",
+  "example": "Confío en ti para organizar la fiesta.",
+  "exampleTr": "Partiyi organize etme konusunda sana güveniyorum.",
+  "usage": "İsim hâli “la confianza” = güven.",
+  "topics": [
+   "duygular",
+   "is"
+  ],
+  "meaningEn": "to trust, to rely on",
+  "exampleEn": "I trust you to organise the party.",
+  "usageEn": "The noun is “la confianza” = trust."
+ },
+ {
+  "term": "fiarse de",
+  "meaning": "güvenmek, inanmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/ˈfjaɾse ðe/",
+  "example": "No me fío de ese vendedor.",
+  "exampleTr": "O satıcıya güvenmiyorum.",
+  "usage": "Günlük dilde ve daha çok olumsuz cümlede kullanılır.",
+  "topics": [
+   "duygular",
+   "alisveris"
+  ],
+  "meaningEn": "to trust",
+  "exampleEn": "I don't trust that salesman.",
+  "usageEn": "Colloquial, mostly in negative sentences."
+ },
+ {
+  "term": "contar con",
+  "meaning": "güvenmek, hesaba katmak; sahip olmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/konˈtaɾ kon/",
+  "example": "Puedes contar con nosotros para la mudanza.",
+  "exampleTr": "Taşınma için bize güvenebilirsin.",
+  "usage": "Resmî dilde “sahip olmak” demektir: “El hotel cuenta con piscina”.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "to count on; to have",
+  "exampleEn": "You can count on us for the move.",
+  "usageEn": "In formal language it means to have: “El hotel cuenta con piscina”."
+ },
+ {
+  "term": "fracasar",
+  "meaning": "başarısız olmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/fɾakaˈsaɾ/",
+  "example": "El proyecto fracasó por falta de dinero.",
+  "exampleTr": "Proje para yetersizliği yüzünden başarısız oldu.",
+  "usage": "İsim hâli “el fracaso” = başarısızlık.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to fail",
+  "exampleEn": "The project failed due to lack of money.",
+  "usageEn": "The noun is “el fracaso” = failure."
+ },
+ {
+  "term": "amenazar",
+  "meaning": "tehdit etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/amenaˈθaɾ/",
+  "example": "Amenazó con dejar el trabajo si no le subían el sueldo.",
+  "exampleTr": "Maaşına zam yapılmazsa işi bırakmakla tehdit etti.",
+  "usage": "“amenazar con + mastar/isim” biçiminde kullanılır.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to threaten",
+  "exampleEn": "He threatened to quit if they didn't raise his salary.",
+  "usageEn": "Used as “amenazar con + infinitive/noun”."
+ },
+ {
+  "term": "castigar",
+  "meaning": "cezalandırmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/kastiˈɣaɾ/",
+  "example": "Sus padres lo castigaron sin salir el fin de semana.",
+  "exampleTr": "Ailesi onu hafta sonu dışarı çıkmama cezası verdi.",
+  "usage": "“castigar sin + isim/mastar” = bir şeyden mahrum bırakarak cezalandırmak.",
+  "topics": [
+   "aile",
+   "okul"
+  ],
+  "meaningEn": "to punish",
+  "exampleEn": "His parents grounded him for the weekend.",
+  "usageEn": "“castigar sin + noun/infinitive” = to punish by taking something away."
+ },
+ {
+  "term": "animar",
+  "meaning": "cesaretlendirmek, neşelendirmek; tezahürat yapmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aniˈmaɾ/",
+  "example": "Mis amigos me animaron a presentarme al concurso.",
+  "exampleTr": "Arkadaşlarım yarışmaya katılmam için beni cesaretlendirdi.",
+  "usage": "“animar a alguien a + mastar”. Maçta takımı desteklemek için de kullanılır.",
+  "topics": [
+   "duygular",
+   "spor"
+  ],
+  "meaningEn": "to encourage, to cheer up; to cheer on",
+  "exampleEn": "My friends encouraged me to enter the contest.",
+  "usageEn": "“animar a alguien a + infinitive”. Also used for cheering on a team."
+ },
+ {
+  "term": "consolar",
+  "meaning": "teselli etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/konsoˈlaɾ/",
+  "example": "Intentó consolarla después de la mala noticia.",
+  "exampleTr": "Kötü haberden sonra onu teselli etmeye çalıştı.",
+  "usage": "Düzensizdir: “consuelo”. İsim hâli “el consuelo”.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to comfort, to console",
+  "exampleEn": "He tried to comfort her after the bad news.",
+  "usageEn": "Irregular: “consuelo”. The noun is “el consuelo”."
+ },
+ {
+  "term": "saludar",
+  "meaning": "selamlamak, selam vermek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/saluˈðaɾ/",
+  "example": "Me saludó desde el otro lado de la calle.",
+  "exampleTr": "Caddenin karşı tarafından bana selam verdi.",
+  "usage": "Mektup sonunda “Un saludo” = selamlar.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to greet, to say hello",
+  "exampleEn": "She said hello to me from across the street.",
+  "usageEn": "At the end of a message, “Un saludo” = best regards."
+ },
+ {
+  "term": "pedir perdón",
+  "meaning": "özür dilemek, af dilemek",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/peˈðiɾ peɾˈðon/",
+  "example": "Te pido perdón por lo que dije.",
+  "exampleTr": "Söylediklerim için senden özür dilerim.",
+  "usage": "“disculparse”tan daha duygusal ve kişiseldir.",
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to apologise, to ask for forgiveness",
+  "exampleEn": "I apologise for what I said.",
+  "usageEn": "More emotional and personal than “disculparse”."
+ },
+ {
+  "term": "engañar",
+  "meaning": "kandırmak, aldatmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/eŋgaˈɲaɾ/",
+  "example": "Nos engañaron con el precio del piso.",
+  "exampleTr": "Dairenin fiyatında bizi kandırdılar.",
+  "usage": "İlişkide “aldatmak” anlamına da gelir.",
+  "topics": [
+   "duygular",
+   "alisveris"
+  ],
+  "meaningEn": "to deceive, to cheat",
+  "exampleEn": "They cheated us on the price of the flat.",
+  "usageEn": "In relationships it also means to cheat on someone."
+ },
+ {
+  "term": "traicionar",
+  "meaning": "ihanet etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/tɾaiθjoˈnaɾ/",
+  "example": "Sentí que mi mejor amigo me había traicionado.",
+  "exampleTr": "En yakın arkadaşımın bana ihanet ettiğini hissettim.",
+  "usage": "İsim hâli “la traición” = ihanet.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to betray",
+  "exampleEn": "I felt my best friend had betrayed me.",
+  "usageEn": "The noun is “la traición” = betrayal."
+ },
+ {
+  "term": "envidiar",
+  "meaning": "kıskanmak, imrenmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/embiˈðjaɾ/",
+  "example": "Envidio tu capacidad para los idiomas.",
+  "exampleTr": "Dillerdeki yeteneğine imreniyorum.",
+  "usage": "Birinin sahip olduğu şeyi istemek; ilişkideki kıskançlık “tener celos”tur.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to envy",
+  "exampleEn": "I envy your talent for languages.",
+  "usageEn": "Wanting what someone else has; jealousy in relationships is “tener celos”."
+ },
+ {
+  "term": "extrañar",
+  "meaning": "özlemek; şaşırtmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ekstɾaˈɲaɾ/",
+  "example": "Extraño mucho a mi familia.",
+  "exampleTr": "Ailemi çok özlüyorum.",
+  "usage": "Latin Amerika'da “özlemek”; İspanya'da daha çok “echar de menos” denir. “Me extraña” = bana tuhaf geliyor.",
+  "topics": [
+   "aile",
+   "duygular"
+  ],
+  "meaningEn": "to miss; to surprise",
+  "exampleEn": "I miss my family a lot.",
+  "usageEn": "In Latin America it means to miss; in Spain “echar de menos” is more usual. “Me extraña” = it surprises me."
+ },
+ {
+  "term": "vacilar",
+  "meaning": "tereddüt etmek; (argo) dalga geçmek",
+  "pos": "fiil",
+  "level": "C1",
+  "ipa": "/baθiˈlaɾ/",
+  "example": "Contestó sin vacilar.",
+  "exampleTr": "Tereddüt etmeden cevap verdi.",
+  "usage": "İspanya'da günlük dilde “vacilar a alguien” = biriyle şakalaşmak, dalga geçmek.",
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to hesitate; (slang) to tease",
+  "exampleEn": "He answered without hesitating.",
+  "usageEn": "In colloquial Spain, “vacilar a alguien” = to tease someone."
+ },
+ {
+  "term": "retrasar",
+  "meaning": "ertelemek, geciktirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/retɾaˈsaɾ/",
+  "example": "Han retrasado la reunión una hora.",
+  "exampleTr": "Toplantıyı bir saat ertelediler.",
+  "usage": "Dönüşlü “retrasarse” = gecikmek. İsim hâli “el retraso” = gecikme.",
+  "topics": [
+   "zaman",
+   "is"
+  ],
+  "meaningEn": "to delay, to postpone",
+  "exampleEn": "They have delayed the meeting by an hour.",
+  "usageEn": "Reflexive “retrasarse” = to be late. The noun is “el retraso” = delay."
+ },
+ {
+  "term": "adelantar",
+  "meaning": "öne almak; sollamak; ilerlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aðelanˈtaɾ/",
+  "example": "Hemos adelantado el viaje al viernes.",
+  "exampleTr": "Yolculuğu cumaya öne aldık.",
+  "usage": "Trafikte “sollamak”, saatte “ileri almak” anlamındadır.",
+  "topics": [
+   "zaman",
+   "seyahat"
+  ],
+  "meaningEn": "to bring forward; to overtake; to make progress",
+  "exampleEn": "We have brought the trip forward to Friday.",
+  "usageEn": "In traffic it means to overtake; for clocks, to put forward."
+ },
+ {
+  "term": "trasnochar",
+  "meaning": "gece geç yatmak, sabahlamak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/tɾasnoˈtʃaɾ/",
+  "example": "Si trasnochas hoy, mañana estarás cansado.",
+  "exampleTr": "Bu gece geç yatarsan yarın yorgun olursun.",
+  "usage": "“madrugar” fiilinin karşıtı gibi düşünülebilir.",
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "to stay up late",
+  "exampleEn": "If you stay up late tonight, you'll be tired tomorrow.",
+  "usageEn": "Think of it as the opposite of “madrugar”."
+ },
+ {
+  "term": "enfermar",
+  "meaning": "hastalanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/emfeɾˈmaɾ/",
+  "example": "Enfermó durante el viaje y tuvo que volver.",
+  "exampleTr": "Yolculuk sırasında hastalandı ve geri dönmek zorunda kaldı.",
+  "usage": "Günlük dilde “ponerse enfermo” daha yaygındır.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to fall ill",
+  "exampleEn": "He fell ill during the trip and had to come back.",
+  "usageEn": "In everyday speech “ponerse enfermo” is more common."
+ },
+ {
+  "term": "curarse",
+  "meaning": "iyileşmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/kuˈɾaɾse/",
+  "example": "La herida se curó en pocos días.",
+  "exampleTr": "Yara birkaç günde iyileşti.",
+  "usage": "Geçişli “curar” = tedavi etmek, iyileştirmek.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to heal, to get better",
+  "exampleEn": "The wound healed in a few days.",
+  "usageEn": "Transitive “curar” = to cure, to treat."
+ },
+ {
+  "term": "avanzar",
+  "meaning": "ilerlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aβanˈθaɾ/",
+  "example": "Las obras avanzan muy despacio.",
+  "exampleTr": "İnşaat çok yavaş ilerliyor.",
+  "usage": "İsim hâli “el avance” = ilerleme.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to advance, to move forward",
+  "exampleEn": "The building work is progressing very slowly.",
+  "usageEn": "The noun is “el avance” = progress."
+ },
+ {
+  "term": "retroceder",
+  "meaning": "geri çekilmek, geri gitmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/retɾoθeˈðeɾ/",
+  "example": "El coche retrocedió unos metros.",
+  "exampleTr": "Araba birkaç metre geri gitti.",
+  "usage": "Mecazen “geri adım atmak” anlamında da kullanılır.",
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to go back, to retreat",
+  "exampleEn": "The car moved back a few metres.",
+  "usageEn": "Figuratively also means to back down."
+ },
+ {
+  "term": "exigir",
+  "meaning": "talep etmek, şart koşmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/eksiˈxiɾ/",
+  "example": "El puesto exige experiencia previa.",
+  "exampleTr": "Pozisyon önceden deneyim gerektiriyor.",
+  "usage": "Yazımda g>j: “exijo”. Sıfat “exigente” = talepkâr.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to demand, to require",
+  "exampleEn": "The position requires previous experience.",
+  "usageEn": "Spelling change g>j: “exijo”. The adjective “exigente” = demanding."
+ },
+ {
+  "term": "reñir",
+  "meaning": "azarlamak; kavga etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/reˈɲiɾ/",
+  "example": "La profesora nos riñó por hablar en clase.",
+  "exampleTr": "Öğretmen sınıfta konuştuğumuz için bizi azarladı.",
+  "usage": "Düzensizdir (e>i): “riño”. Günlük dilde “regañar” da kullanılır.",
+  "topics": [
+   "okul",
+   "aile"
+  ],
+  "meaningEn": "to scold; to quarrel",
+  "exampleEn": "The teacher told us off for talking in class.",
+  "usageEn": "Irregular (e>i): “riño”. “Regañar” is also used colloquially."
+ },
+ {
+  "term": "cotillear",
+  "meaning": "dedikodu yapmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/kotiʎeˈaɾ/",
+  "example": "Les encanta cotillear sobre los vecinos.",
+  "exampleTr": "Komşular hakkında dedikodu yapmayı çok seviyorlar.",
+  "usage": "İspanya'da günlük dildir; “cotilla” = dedikoducu kişi.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to gossip",
+  "exampleEn": "They love gossiping about the neighbours.",
+  "usageEn": "Colloquial in Spain; “cotilla” = a gossip."
+ },
+ {
+  "term": "obedecer",
+  "meaning": "itaat etmek, söz dinlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/oβeðeˈθeɾ/",
+  "example": "El perro obedece todas mis órdenes.",
+  "exampleTr": "Köpek tüm komutlarıma itaat ediyor.",
+  "usage": "Birinci tekil “obedezco”. Karşıtı “desobedecer”.",
+  "topics": [
+   "aile",
+   "okul"
+  ],
+  "meaningEn": "to obey",
+  "exampleEn": "The dog obeys all my commands.",
+  "usageEn": "First person “obedezco”. The opposite is “desobedecer”."
+ },
+ {
+  "term": "susurrar",
+  "meaning": "fısıldamak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/susuˈraɾ/",
+  "example": "Me susurró la respuesta al oído.",
+  "exampleTr": "Cevabı kulağıma fısıldadı.",
+  "usage": "İsim hâli “el susurro” = fısıltı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to whisper",
+  "exampleEn": "She whispered the answer in my ear.",
+  "usageEn": "The noun is “el susurro” = whisper."
+ },
+ {
+  "term": "temblar",
+  "meaning": "titremek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/temˈblaɾ/",
+  "example": "Estaba tan nervioso que me temblaban las manos.",
+  "exampleTr": "O kadar gergindim ki ellerim titriyordu.",
+  "usage": "Düzensizdir: “tiemblo”. Deprem için de kullanılır: “ha temblado la tierra”.",
+  "topics": [
+   "duygular",
+   "saglik"
+  ],
+  "meaningEn": "to tremble, to shake",
+  "exampleEn": "I was so nervous my hands were shaking.",
+  "usageEn": "Irregular: “tiemblo”. Also used for earthquakes: “ha temblado la tierra”."
+ },
+ {
+  "term": "bostezar",
+  "meaning": "esnemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/bosteˈθaɾ/",
+  "example": "No paraba de bostezar en la reunión.",
+  "exampleTr": "Toplantıda esnemeyi durduramıyordu.",
+  "usage": "İsim hâli “el bostezo” = esneme.",
+  "topics": [
+   "saglik",
+   "gunluk"
+  ],
+  "meaningEn": "to yawn",
+  "exampleEn": "He couldn't stop yawning in the meeting.",
+  "usageEn": "The noun is “el bostezo” = yawn."
+ },
+ {
+  "term": "roncar",
+  "meaning": "horlamak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/roŋˈkaɾ/",
+  "example": "Mi compañero de habitación ronca toda la noche.",
+  "exampleTr": "Oda arkadaşım bütün gece horluyor.",
+  "usage": "Yazımda c>qu: “ronqué”.",
+  "topics": [
+   "saglik",
+   "ev"
+  ],
+  "meaningEn": "to snore",
+  "exampleEn": "My roommate snores all night.",
+  "usageEn": "Spelling change c>qu: “ronqué”."
+ },
+ {
+  "term": "notar",
+  "meaning": "fark etmek, hissetmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/noˈtaɾ/",
+  "example": "Noto que estás preocupado.",
+  "exampleTr": "Endişeli olduğunu fark ediyorum.",
+  "usage": "“se nota” = belli oluyor. Not almak anlamı yoktur; o “anotar”dır.",
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "to notice, to feel",
+  "exampleEn": "I can tell you're worried.",
+  "usageEn": "“se nota” = it shows. It does not mean to take notes; that is “anotar”."
+ },
+ {
+  "term": "percibir",
+  "meaning": "algılamak, sezmek; (para) almak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/peɾθiˈβiɾ/",
+  "example": "Percibí cierta tensión en el ambiente.",
+  "exampleTr": "Ortamda belli bir gerginlik sezdim.",
+  "usage": "Resmî dilde maaş almak için de kullanılır: “percibir un salario”.",
+  "topics": [
+   "akademik",
+   "is"
+  ],
+  "meaningEn": "to perceive; to receive (payment)",
+  "exampleEn": "I sensed some tension in the air.",
+  "usageEn": "In formal language it also means to receive pay: “percibir un salario”."
+ },
+ {
+  "term": "fallar",
+  "meaning": "başarısız olmak, bozulmak; hayal kırıklığına uğratmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/faˈʎaɾ/",
+  "example": "Me ha fallado la memoria.",
+  "exampleTr": "Hafızam beni yanılttı.",
+  "usage": "“fallar a alguien” = birini yüzüstü bırakmak. İsim “el fallo” = hata, arıza.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to fail, to let down",
+  "exampleEn": "My memory let me down.",
+  "usageEn": "“fallar a alguien” = to let someone down. The noun “el fallo” = error, fault."
+ },
+ {
+  "term": "anotar",
+  "meaning": "not almak, kaydetmek; (sayı) atmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/anoˈtaɾ/",
+  "example": "Anota mi número de teléfono.",
+  "exampleTr": "Telefon numaramı not al.",
+  "usage": "Sporda sayı ya da gol atmak anlamında da kullanılır.",
+  "topics": [
+   "okul",
+   "spor"
+  ],
+  "meaningEn": "to write down, to note; to score",
+  "exampleEn": "Write down my phone number.",
+  "usageEn": "In sport it also means to score."
+ },
+ {
+  "term": "sudar",
+  "meaning": "terlemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/suˈðaɾ/",
+  "example": "Sudo mucho cuando hace calor.",
+  "exampleTr": "Hava sıcak olduğunda çok terlerim.",
+  "usage": "İsim hâli “el sudor” = ter.",
+  "topics": [
+   "saglik",
+   "spor"
+  ],
+  "meaningEn": "to sweat",
+  "exampleEn": "I sweat a lot when it's hot.",
+  "usageEn": "The noun is “el sudor” = sweat."
+ },
+ {
+  "term": "acabar con",
+  "meaning": "bitirmek, son vermek",
+  "pos": "ifade",
+  "level": "B2",
+  "ipa": "/akaˈβaɾ kon/",
+  "example": "Hay que acabar con la corrupción.",
+  "exampleTr": "Yolsuzluğa son vermek gerek.",
+  "usage": "Bir sorunu tamamen ortadan kaldırmayı anlatır; kişi için “birinin canına okumak” da olabilir.",
+  "topics": [
+   "akademik",
+   "gunluk"
+  ],
+  "meaningEn": "to put an end to, to finish off",
+  "exampleEn": "We must put an end to corruption.",
+  "usageEn": "Means to eliminate a problem completely; with a person it can mean to wear them out."
+ },
+ {
+  "term": "consistir en",
+  "meaning": "-den oluşmak, ibaret olmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/konsisˈtiɾ en/",
+  "example": "El trabajo consiste en atender a los clientes.",
+  "exampleTr": "İş müşterilerle ilgilenmekten ibaret.",
+  "usage": "“en” edatıyla kullanılır; “consistir de” yanlıştır.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to consist of, to involve",
+  "exampleEn": "The job involves attending to customers.",
+  "usageEn": "Used with “en”; “consistir de” is incorrect."
+ },
+ {
+  "term": "quedar en",
+  "meaning": "sözleşmek, kararlaştırmak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/keˈðaɾ en/",
+  "example": "Quedamos en vernos a las ocho en la plaza.",
+  "exampleTr": "Saat sekizde meydanda buluşmak üzere sözleştik.",
+  "usage": "“quedar en + mastar” = bir şeyi yapmak üzere anlaşmak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to agree to, to arrange to",
+  "exampleEn": "We agreed to meet at eight in the square.",
+  "usageEn": "“quedar en + infinitive” = to agree to do something."
+ },
+ {
+  "term": "ponerse a",
+  "meaning": "-meye başlamak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/poˈneɾse a/",
+  "example": "Se puso a llover de repente.",
+  "exampleTr": "Birden yağmur yağmaya başladı.",
+  "usage": "Arkasından mastar gelir; “empezar a”ya göre daha ani bir başlangıcı anlatır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to start to, to begin",
+  "exampleEn": "It suddenly started to rain.",
+  "usageEn": "Followed by an infinitive; suggests a more sudden start than “empezar a”."
+ },
+ {
+  "term": "echarse a",
+  "meaning": "birden -meye başlamak",
+  "pos": "ifade",
+  "level": "B2",
+  "ipa": "/eˈtʃaɾse a/",
+  "example": "Al oír la noticia, se echó a llorar.",
+  "exampleTr": "Haberi duyunca ağlamaya başladı.",
+  "usage": "Genellikle “llorar, reír, correr” fiilleriyle kullanılır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to burst into, to start suddenly",
+  "exampleEn": "When she heard the news, she burst into tears.",
+  "usageEn": "Usually with “llorar, reír, correr”."
+ },
+ {
+  "term": "pasarlo bien",
+  "meaning": "iyi vakit geçirmek, eğlenmek",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/paˈsaɾlo ˈβjen/",
+  "example": "Lo pasamos genial en la fiesta.",
+  "exampleTr": "Partide harika vakit geçirdik.",
+  "usage": "Zarf değişebilir: “pasarlo mal/genial/fatal”.",
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "to have a good time",
+  "exampleEn": "We had a great time at the party.",
+  "usageEn": "The adverb can vary: “pasarlo mal/genial/fatal”."
+ }
+]

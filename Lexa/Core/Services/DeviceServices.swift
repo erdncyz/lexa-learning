@@ -31,7 +31,9 @@ final class NotificationService {
     }
 
     func requestPermission() async -> Bool {
-        (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
+        let granted = (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
+        if granted { await PushRegistration.adoptNotificationPermission() }
+        return granted
     }
 
     /// Önümüzdeki günlerin bildirimlerini kurar. İşlemler sıraya alınır; iptal sonrası eski plan eklenemez.

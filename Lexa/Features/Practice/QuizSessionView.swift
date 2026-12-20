@@ -15,6 +15,7 @@ struct QuizSessionView: View {
                     VStack(spacing: LexaSpacing.l) {
                         if session.finished {
                             QuizResultView(session: session, streak: practice.streak)
+                            KnownWordsOffer(session: session, practice: practice)
                         } else {
                             QuizProgress(session: session, streak: practice.streak)
                             question
@@ -436,5 +437,101 @@ private struct QuizResultView: View {
             let need = max(1, QuizSessionViewModel.drillPassMark - session.correct)
             return L10n.text("Geçmek için %@ doğru daha gerekiyor. Tekrar dene!", "\(need)")
         }
+    }
+}
+
+/// Sonuç ekranı: doğru bilinen kelimeleri "Biliyorum" olarak işaretleme önerisi.
+private struct KnownWordsOffer: View {
+    let session: QuizSessionViewModel
+    let practice: PracticeViewModel
+    @State private var candidates: [Word] = []
+    @State private var selection: Set<String> = []
+    @State private var loaded = false
+
+    var body: some View {
+        // Boş içerikte de `onAppear` çalışsın diye `Group` yerine kapsayıcı.
+        VStack(spacing: 0) {
+            switch session.knownOffer {
+            case .pending:
+                if !candidates.isEmpty { offer }
+            case .added(let count):
+                Label(count == 1 ? L10n.text("1 kelime bildiklerine eklendi") : L10n.text("%@ kelime bildiklerine eklendi", "\(count)"), systemImage: "checkmark.circle")
+                    .font(LexaFont.ui(15, weight: .semibold))
+                    .foregroundStyle(LexaColor.accent)
+                    .frame(maxWidth: .infinity)
+                    .padding(12)
+                    .background(RoundedRectangle(cornerRadius: 14).fill(LexaColor.accentSoft.opacity(0.8)))
+                    .transition(.opacity)
+            case .skipped:
+                EmptyView()
+            }
+        }
+        .animation(LexaMotion.base, value: session.knownOffer)
+        .onAppear {
+            guard !loaded else { return }
+            loaded = true
+            candidates = practice.knownCandidates(in: session)
+            selection = Set(candidates.map(\.id))
+        }
+    }
+
+    private var offer: some View {
+        VStack(alignment: .leading, spacing: LexaSpacing.m) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(L10n.text("Bu kelimeleri biliyor musun?"))
+                    .font(LexaFont.ui(19, weight: .semibold))
+                    .foregroundStyle(LexaColor.ink)
+                Text(L10n.text("Doğru bildiklerini Biliyorum olarak işaretle; bir daha soru olarak gelmezler."))
+                    .font(LexaFont.ui(14))
+                    .foregroundStyle(LexaColor.ink2)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            VStack(spacing: LexaSpacing.s) {
+                ForEach(candidates) { word in
+                    row(word)
+                }
+            }
+            Button(selection.isEmpty ? L10n.text("Bildiklerime ekle") : L10n.text("Bildiklerime ekle (%@)", "\(selection.count)")) {
+                let chosen = candidates.filter { selection.contains($0.id) }
+                practice.markKnown(chosen, in: session)
+            }
+            .buttonStyle(.lexaPrimary)
+            .disabled(selection.isEmpty)
+            Button(L10n.text("Şimdi değil")) { session.knownOffer = .skipped }
+                .buttonStyle(.lexaSecondary)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .lexaCard()
+    }
+
+    private func row(_ word: Word) -> some View {
+        let isOn = selection.contains(word.id)
+        return Button {
+            if isOn { selection.remove(word.id) } else { selection.insert(word.id) }
+        } label: {
+            HStack(spacing: LexaSpacing.m) {
+                Image(systemName: isOn ? "checkmark.circle.fill" : "circle")
+                    .font(.system(size: 22))
+                    .foregroundStyle(isOn ? LexaColor.accent : LexaColor.ink2)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(word.term)
+                        .font(LexaFont.display(19, weight: .medium))
+                        .foregroundStyle(LexaColor.ink)
+                    Text(word.meaning)
+                        .font(LexaFont.ui(14))
+                        .foregroundStyle(LexaColor.ink2)
+                        .lineLimit(2)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.vertical, 10)
+            .padding(.horizontal, 12)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(LexaColor.glass.opacity(isOn ? 0.75 : 0.4)))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressableStyle())
+        .accessibilityAddTraits(isOn ? [.isSelected] : [])
+        .accessibilityLabel("\(word.term), \(word.meaning)")
     }
 }

@@ -45,10 +45,14 @@
 	<string>ca-app-pub-1271900948473545/8810647207</string>
 	<key>LexaExploreBannerID</key>
 	<string>ca-app-pub-1271900948473545/3374487693</string>
+	<key>LexaGameBannerID</key>
+	<string></string>
 	<key>LexaQuizBannerID</key>
 	<string>ca-app-pub-1271900948473545/9632453481</string>
 	<key>LexaResultBannerID</key>
 	<string>ca-app-pub-1271900948473545/5401564439</string>
+	<key>LexaRewardedID</key>
+	<string></string>
 	<key>LexaTodayBannerID</key>
 	<string>ca-app-pub-1271900948473545/7497565536</string>
 	<key>SKAdNetworkItems</key>
@@ -265,7 +269,11 @@
 	<key>UILaunchScreen</key>
 	<dict>
 		<key>UIColorName</key>
-		<string></string>
+		<string>LaunchBackground</string>
+		<key>UIImageName</key>
+		<string>LaunchTile</string>
+		<key>UIImageRespectsSafeAreaInsets</key>
+		<false/>
 	</dict>
 	<key>UIRequiresFullScreen</key>
 	<true/>

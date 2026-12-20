@@ -97,6 +97,159 @@ struct TodayView: View {
                 .background(Capsule().fill(LexaColor.glass.opacity(0.65)))
             }
             ScreenTitle(title: L10n.text("Bugün"))
+            if let progress = viewModel.levelProgress {
+                LevelProgressCard(progress: progress) {
+                    withAnimation(LexaMotion.base) { viewModel.advanceToNextLevel() }
+                }
+                .padding(.top, LexaSpacing.s)
+            }
+        }
+    }
+}
+
+/// Seviyedeki ilerleme: kaç kelimeye “Biliyorum” denildi ve bir üst seviyeye ne kaldı.
+struct LevelProgressCard: View {
+    let progress: LevelProgress
+    let onAdvance: () -> Void
+
+    @State private var shownFraction: Double = 0
+    @Environment(\.colorScheme) private var colorScheme
+
+    private var isDark: Bool { colorScheme == .dark }
+    private var trackColor: Color { isDark ? Color.white.opacity(0.12) : LexaColor.ink.opacity(0.08) }
+
+    private var levelColor: Color { LexaColor.level(progress.level.rawValue) }
+    private var nextColor: Color { LexaColor.level((progress.next ?? progress.level).rawValue) }
+    private var percent: Int { Int((progress.fraction * 100).rounded()) }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .center, spacing: 10) {
+                badge
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(progress.level.name)
+                        .font(LexaFont.display(17))
+                        .foregroundStyle(LexaColor.ink)
+                        .lineLimit(1)
+                    Text(L10n.text("%@ / %@ kelime", "\(min(progress.known, progress.target))", "\(progress.target)"))
+                        .font(LexaFont.ui(12, weight: .medium))
+                        .foregroundStyle(LexaColor.ink2)
+                        .monospacedDigit()
+                }
+                Spacer(minLength: 8)
+                Text("\(percent)%")
+                    .font(LexaFont.ui(15, weight: .bold))
+                    .foregroundStyle(accentColor)
+                    .monospacedDigit()
+                    .contentTransition(.numericText())
+            }
+            HStack(spacing: 8) {
+                bar
+                if let next = progress.next { nextChip(next) }
+            }
+            footer
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 12)
+        .background(background)
+        .onAppear {
+            withAnimation(.spring(response: 0.9, dampingFraction: 0.85).delay(0.15)) { shownFraction = progress.fraction }
+        }
+        .onChange(of: progress.fraction) { _, value in
+            withAnimation(LexaMotion.spring) { shownFraction = value }
+        }
+    }
+
+    /// Seviye rengi koyu zeminde soluk kalmasın diye aydınlatılır.
+    private var accentColor: Color {
+        guard isDark else { return levelColor }
+        var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        UIColor(levelColor).getRed(&r, green: &g, blue: &b, alpha: &a)
+        let k: CGFloat = 0.45
+        return Color(red: r + (1 - r) * k, green: g + (1 - g) * k, blue: b + (1 - b) * k)
+    }
+
+    private var badge: some View {
+        Text(progress.level.rawValue)
+            .font(LexaFont.ui(13, weight: .bold))
+            .foregroundStyle(.white)
+            .frame(width: 34, height: 34)
+            .background(
+                RoundedRectangle(cornerRadius: 11, style: .continuous)
+                    .fill(LinearGradient(colors: [levelColor.opacity(0.8), levelColor], startPoint: .topLeading, endPoint: .bottomTrailing))
+            )
+            .accessibilityHidden(true)
+    }
+
+    private func nextChip(_ next: Level) -> some View {
+        HStack(spacing: 3) {
+            Image(systemName: progress.isReached ? "lock.open.fill" : "lock.fill")
+                .font(.system(size: 8, weight: .bold))
+            Text(next.rawValue)
+                .font(LexaFont.ui(11, weight: .bold))
+        }
+        .foregroundStyle(progress.isReached ? AnyShapeStyle(accentColor) : AnyShapeStyle(LexaColor.ink2))
+        .accessibilityHidden(true)
+    }
+
+    private var bar: some View {
+        GeometryReader { proxy in
+            ZStack(alignment: .leading) {
+                Capsule().fill(trackColor)
+                Capsule()
+                    .fill(LinearGradient(colors: [accentColor, isDark ? accentColor : nextColor], startPoint: .leading, endPoint: .trailing))
+                    .frame(width: max(6, proxy.size.width * shownFraction))
+            }
+        }
+        .frame(height: 6)
+        .accessibilityHidden(true)
+    }
+
+    private var background: some View {
+        let shape = RoundedRectangle(cornerRadius: LexaRadius.tile, style: .continuous)
+        return shape
+            .fill(.ultraThinMaterial)
+            .overlay {
+                shape.fill(LinearGradient(colors: [levelColor.opacity(isDark ? 0.20 : 0.10), levelColor.opacity(isDark ? 0.06 : 0.02)],
+                                          startPoint: .topLeading, endPoint: .bottomTrailing))
+            }
+            .overlay {
+                shape.strokeBorder(isDark ? Color.white.opacity(0.10) : LexaColor.glass.opacity(0.7), lineWidth: 1)
+            }
+            .shadow(color: Color(hex: 0x14171C).opacity(isDark ? 0.25 : 0.06), radius: 10, y: 4)
+    }
+
+    @ViewBuilder
+    private var footer: some View {
+        if let next = progress.next {
+            if progress.isReached {
+                Button(action: onAdvance) {
+                    Label(L10n.text("%@ seviyesine geç", next.rawValue), systemImage: "arrow.up.circle.fill")
+                        .font(LexaFont.ui(14, weight: .bold))
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 9)
+                        .background(Capsule().fill(LinearGradient(colors: [levelColor, nextColor], startPoint: .leading, endPoint: .trailing)))
+                }
+                .buttonStyle(.plain)
+            } else {
+                footerNote(L10n.text("%@ kelimeye daha “Biliyorum” dediğinde %@ seviyesine geçersin.", "\(progress.target - progress.known)", next.rawValue),
+                           symbol: "sparkles")
+            }
+        } else {
+            footerNote(L10n.text("En üst seviyedesin. Kelimeleri bildikçe ilerlemen burada görünür."), symbol: "crown.fill")
+        }
+    }
+
+    private func footerNote(_ text: String, symbol: String) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 6) {
+            Image(systemName: symbol)
+                .font(.system(size: 10, weight: .semibold))
+                .foregroundStyle(accentColor)
+            Text(text)
+                .font(LexaFont.ui(12))
+                .foregroundStyle(LexaColor.ink2)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 }

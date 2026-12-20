@@ -1,0 +1,1662 @@
+[
+ {
+  "term": "dejar",
+  "meaning": "bırakmak; izin vermek; ödünç vermek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/deˈxaɾ/",
+  "example": "Deja las llaves en la mesa.",
+  "exampleTr": "Anahtarları masaya bırak.",
+  "usage": "“dejar + mastar” = izin vermek (“Déjame pasar”); “dejar de + mastar” = -meyi bırakmak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to leave; to let; to lend",
+  "exampleEn": "Leave the keys on the table.",
+  "usageEn": "“dejar + infinitive” = to let (“Déjame pasar”); “dejar de + infinitive” = to stop doing."
+ },
+ {
+  "term": "tratar",
+  "meaning": "davranmak; ele almak; tedavi etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/tɾaˈtaɾ/",
+  "example": "Nos trataron muy bien en el hotel.",
+  "exampleTr": "Otelde bize çok iyi davrandılar.",
+  "usage": "“tratar de + mastar” = -meye çalışmak; “tratarse de” = söz konusu olmak.",
+  "topics": [
+   "gunluk",
+   "saglik"
+  ],
+  "meaningEn": "to treat; to deal with",
+  "exampleEn": "They treated us very well at the hotel.",
+  "usageEn": "“tratar de + infinitive” = to try to; “tratarse de” = to be about."
+ },
+ {
+  "term": "comenzar",
+  "meaning": "başlamak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/komenˈθaɾ/",
+  "example": "La película comienza a las nueve.",
+  "exampleTr": "Film saat dokuzda başlıyor.",
+  "usage": "“empezar” ile eş anlamlıdır, biraz daha resmîdir. Düzensiz: “comienzo”.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "to begin, to start",
+  "exampleEn": "The film begins at nine.",
+  "usageEn": "Synonymous with “empezar”, slightly more formal. Irregular: “comienzo”."
+ },
+ {
+  "term": "acabar",
+  "meaning": "bitirmek, bitmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/akaˈβaɾ/",
+  "example": "¿Cuándo acabas el trabajo?",
+  "exampleTr": "İşi ne zaman bitiriyorsun?",
+  "usage": "“acabar de + mastar” = az önce yapmış olmak; “se ha acabado la leche” = süt bitti.",
+  "topics": [
+   "gunluk",
+   "zaman"
+  ],
+  "meaningEn": "to finish, to end",
+  "exampleEn": "When do you finish work?",
+  "usageEn": "“acabar de + infinitive” = to have just done; “se ha acabado la leche” = the milk has run out."
+ },
+ {
+  "term": "partir",
+  "meaning": "bölmek, kırmak; yola çıkmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/paɾˈtiɾ/",
+  "example": "¿Partimos la tarta en ocho trozos?",
+  "exampleTr": "Pastayı sekiz parçaya bölelim mi?",
+  "usage": "“a partir de” = -den itibaren.",
+  "topics": [
+   "yemek",
+   "seyahat"
+  ],
+  "meaningEn": "to split, to cut; to depart",
+  "exampleEn": "Shall we cut the cake into eight pieces?",
+  "usageEn": "“a partir de” = from (a point on)."
+ },
+ {
+  "term": "realizar",
+  "meaning": "gerçekleştirmek, yapmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/realiˈθaɾ/",
+  "example": "La empresa realiza encuestas cada año.",
+  "exampleTr": "Şirket her yıl anket yapıyor.",
+  "usage": "Yanıltıcıdır: İngilizce “realize” (fark etmek) değildir; o “darse cuenta”.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to carry out, to do",
+  "exampleEn": "The company carries out surveys every year.",
+  "usageEn": "A false friend: it does not mean “realize” (that is “darse cuenta”)."
+ },
+ {
+  "term": "lograr",
+  "meaning": "başarmak, elde etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/loˈɣɾaɾ/",
+  "example": "Por fin logré aprobar el examen de conducir.",
+  "exampleTr": "Sonunda ehliyet sınavını geçmeyi başardım.",
+  "usage": "“lograr + mastar/isim”; “conseguir” ile eş anlamlıdır.",
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "to manage, to achieve",
+  "exampleEn": "I finally managed to pass my driving test.",
+  "usageEn": "“lograr + infinitive/noun”; synonymous with “conseguir”."
+ },
+ {
+  "term": "tocar",
+  "meaning": "dokunmak; çalmak (çalgı); sırası gelmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/toˈkaɾ/",
+  "example": "Mi hermana toca el piano.",
+  "exampleTr": "Kız kardeşim piyano çalıyor.",
+  "usage": "“te toca” = sıra sende; “me ha tocado la lotería” = piyango bana çıktı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to touch; to play (an instrument); to be someone's turn",
+  "exampleEn": "My sister plays the piano.",
+  "usageEn": "“te toca” = it's your turn; “me ha tocado la lotería” = I've won the lottery."
+ },
+ {
+  "term": "dirigir",
+  "meaning": "yönetmek; yöneltmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/diɾiˈxiɾ/",
+  "example": "Dirige una pequeña empresa familiar.",
+  "exampleTr": "Küçük bir aile şirketi yönetiyor.",
+  "usage": "Yazımda g>j: “dirijo”. “dirigirse a” = -e yönelmek, -e hitap etmek.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to manage, to direct",
+  "exampleEn": "She runs a small family business.",
+  "usageEn": "Spelling change g>j: “dirijo”. “dirigirse a” = to head for, to address."
+ },
+ {
+  "term": "utilizar",
+  "meaning": "kullanmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/utiliˈθaɾ/",
+  "example": "¿Sabes utilizar esta máquina?",
+  "exampleTr": "Bu makineyi kullanmayı biliyor musun?",
+  "usage": "“usar” ile eş anlamlıdır, biraz daha resmîdir.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to use",
+  "exampleEn": "Do you know how to use this machine?",
+  "usageEn": "Synonymous with “usar”, slightly more formal."
+ },
+ {
+  "term": "cumplir",
+  "meaning": "yerine getirmek; (yaş) doldurmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/kumˈpliɾ/",
+  "example": "Mañana cumplo treinta años.",
+  "exampleTr": "Yarın otuz yaşıma giriyorum.",
+  "usage": "Yaş için kullanılır; “cumplir una promesa” = sözünü tutmak.",
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "to turn (an age); to fulfil",
+  "exampleEn": "Tomorrow I turn thirty.",
+  "usageEn": "Used for birthdays; “cumplir una promesa” = to keep a promise."
+ },
+ {
+  "term": "desarrollar",
+  "meaning": "geliştirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/desaroˈʎaɾ/",
+  "example": "Han desarrollado una aplicación nueva.",
+  "exampleTr": "Yeni bir uygulama geliştirdiler.",
+  "usage": "İsim hâli “el desarrollo” = gelişme, kalkınma.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to develop",
+  "exampleEn": "They have developed a new app.",
+  "usageEn": "The noun is “el desarrollo” = development."
+ },
+ {
+  "term": "indicar",
+  "meaning": "göstermek, belirtmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/indiˈkaɾ/",
+  "example": "¿Me puede indicar el camino a la estación?",
+  "exampleTr": "Bana istasyona giden yolu gösterebilir misiniz?",
+  "usage": "Yol tarifinde ve resmî talimatlarda kullanılır.",
+  "topics": [
+   "seyahat",
+   "is"
+  ],
+  "meaningEn": "to indicate, to show",
+  "exampleEn": "Can you show me the way to the station?",
+  "usageEn": "Used for directions and formal instructions."
+ },
+ {
+  "term": "imaginar",
+  "meaning": "hayal etmek, düşünmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/imaxiˈnaɾ/",
+  "example": "Imagina que vives en una isla.",
+  "exampleTr": "Bir adada yaşadığını hayal et.",
+  "usage": "Dönüşlü “imaginarse” = tahmin etmek: “Me imagino que sí”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to imagine",
+  "exampleEn": "Imagine that you live on an island.",
+  "usageEn": "Reflexive “imaginarse” = to suppose: “Me imagino que sí”."
+ },
+ {
+  "term": "surgir",
+  "meaning": "ortaya çıkmak, belirmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/suɾˈxiɾ/",
+  "example": "Ha surgido un problema con el pedido.",
+  "exampleTr": "Siparişle ilgili bir sorun çıktı.",
+  "usage": "Beklenmedik durumlar için kullanılır. Yazımda g>j: “surjo”.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to arise, to come up",
+  "exampleEn": "A problem has come up with the order.",
+  "usageEn": "Used for unexpected situations. Spelling change g>j: “surjo”."
+ },
+ {
+  "term": "obtener",
+  "meaning": "elde etmek, almak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/oβteˈneɾ/",
+  "example": "Obtuvo el primer premio.",
+  "exampleTr": "Birincilik ödülünü aldı.",
+  "usage": "“tener” gibi çekimlenir: “obtengo, obtuve”. Resmî dildir.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to obtain, to get",
+  "exampleEn": "She won first prize.",
+  "usageEn": "Conjugated like “tener”: “obtengo, obtuve”. Formal register."
+ },
+ {
+  "term": "establecer",
+  "meaning": "kurmak, belirlemek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/estaβleˈθeɾ/",
+  "example": "Hay que establecer unas normas claras.",
+  "exampleTr": "Net kurallar belirlemek gerekiyor.",
+  "usage": "Birinci tekil “establezco”; “establecerse” = yerleşmek.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to establish, to set",
+  "exampleEn": "We need to set some clear rules.",
+  "usageEn": "First person “establezco”; “establecerse” = to settle."
+ },
+ {
+  "term": "apostar",
+  "meaning": "bahse girmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aposˈtaɾ/",
+  "example": "Te apuesto a que no viene.",
+  "exampleTr": "Bahse girerim gelmeyecek.",
+  "usage": "Düzensizdir: “apuesto”. “apostar por” = -e yatırım yapmak, desteklemek.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to bet",
+  "exampleEn": "I bet you he won't come.",
+  "usageEn": "Irregular: “apuesto”. “apostar por” = to back, to go for."
+ },
+ {
+  "term": "arrancar",
+  "meaning": "koparmak; (motor) çalıştırmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/araŋˈkaɾ/",
+  "example": "El coche no arranca.",
+  "exampleTr": "Araba çalışmıyor.",
+  "usage": "Yazımda c>qu: “arranqué”.",
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to pull out; to start (an engine)",
+  "exampleEn": "The car won't start.",
+  "usageEn": "Spelling change c>qu: “arranqué”."
+ },
+ {
+  "term": "asistir",
+  "meaning": "katılmak (bir etkinliğe)",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/asisˈtiɾ/",
+  "example": "Asistieron más de cien personas a la conferencia.",
+  "exampleTr": "Konferansa yüzden fazla kişi katıldı.",
+  "usage": "Yanıltıcıdır: “asistir a” = katılmak; yardım etmek anlamı ikincildir.",
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "to attend",
+  "exampleEn": "More than a hundred people attended the talk.",
+  "usageEn": "A false friend: “asistir a” = to attend; to assist is a secondary meaning."
+ },
+ {
+  "term": "atravesar",
+  "meaning": "geçmek, karşıdan karşıya geçmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/atɾaβeˈsaɾ/",
+  "example": "Atravesamos el río en barca.",
+  "exampleTr": "Nehri sandalla geçtik.",
+  "usage": "Düzensizdir: “atravieso”. Mecazen “zor bir dönemden geçmek”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to cross, to go through",
+  "exampleEn": "We crossed the river by boat.",
+  "usageEn": "Irregular: “atravieso”. Figuratively: to go through a hard time."
+ },
+ {
+  "term": "almorzar",
+  "meaning": "öğle yemeği yemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/almoɾˈθaɾ/",
+  "example": "Almorzamos a las dos.",
+  "exampleTr": "Saat ikide öğle yemeği yiyoruz.",
+  "usage": "Düzensizdir: “almuerzo”. İspanya'da “comer” daha yaygındır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "to have lunch",
+  "exampleEn": "We have lunch at two.",
+  "usageEn": "Irregular: “almuerzo”. In Spain “comer” is more common."
+ },
+ {
+  "term": "merendar",
+  "meaning": "ikindi kahvaltısı yapmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/meɾenˈdaɾ/",
+  "example": "Los niños meriendan un bocadillo.",
+  "exampleTr": "Çocuklar ikindi kahvaltısında sandviç yiyor.",
+  "usage": "Düzensizdir: “meriendo”. İsim “la merienda”.",
+  "topics": [
+   "yemek",
+   "aile"
+  ],
+  "meaningEn": "to have an afternoon snack",
+  "exampleEn": "The children have a sandwich for their afternoon snack.",
+  "usageEn": "Irregular: “meriendo”. The noun is “la merienda”."
+ },
+ {
+  "term": "chocar",
+  "meaning": "çarpmak, çarpışmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/tʃoˈkaɾ/",
+  "example": "Dos coches chocaron en el cruce.",
+  "exampleTr": "Kavşakta iki araba çarpıştı.",
+  "usage": "Mecazen “şaşırtmak”: “Me chocó su actitud”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to crash, to collide",
+  "exampleEn": "Two cars crashed at the junction.",
+  "usageEn": "Figuratively it means to shock: “Me chocó su actitud”."
+ },
+ {
+  "term": "colocar",
+  "meaning": "yerleştirmek, koymak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/koloˈkaɾ/",
+  "example": "Coloca los libros en la estantería.",
+  "exampleTr": "Kitapları rafa yerleştir.",
+  "usage": "“poner”den daha özenli yerleştirmeyi anlatır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to place, to put",
+  "exampleEn": "Put the books on the shelf.",
+  "usageEn": "Suggests more careful placing than “poner”."
+ },
+ {
+  "term": "confesar",
+  "meaning": "itiraf etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/komfeˈsaɾ/",
+  "example": "Confieso que no he leído el libro.",
+  "exampleTr": "Kitabı okumadığımı itiraf ediyorum.",
+  "usage": "Düzensizdir: “confieso”.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to confess",
+  "exampleEn": "I confess I haven't read the book.",
+  "usageEn": "Irregular: “confieso”."
+ },
+ {
+  "term": "conectar",
+  "meaning": "bağlamak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/konekˈtaɾ/",
+  "example": "Conecta el portátil al proyector.",
+  "exampleTr": "Dizüstünü projektöre bağla.",
+  "usage": "Mecazen “anlaşmak, bağ kurmak”: “Conectamos enseguida”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to connect",
+  "exampleEn": "Connect the laptop to the projector.",
+  "usageEn": "Figuratively: to click with someone: “Conectamos enseguida”."
+ },
+ {
+  "term": "contener",
+  "meaning": "içermek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/konteˈneɾ/",
+  "example": "Este producto contiene leche.",
+  "exampleTr": "Bu ürün süt içerir.",
+  "usage": "“tener” gibi çekimlenir: “contiene”.",
+  "topics": [
+   "yemek",
+   "alisveris"
+  ],
+  "meaningEn": "to contain",
+  "exampleEn": "This product contains milk.",
+  "usageEn": "Conjugated like “tener”: “contiene”."
+ },
+ {
+  "term": "contribuir",
+  "meaning": "katkıda bulunmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/kontɾiˈβwiɾ/",
+  "example": "Todos contribuimos a los gastos de la casa.",
+  "exampleTr": "Hepimiz evin masraflarına katkıda bulunuyoruz.",
+  "usage": "“contribuir a/con” ile kullanılır; “contribuyo” yazılır.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to contribute",
+  "exampleEn": "We all contribute to the household expenses.",
+  "usageEn": "Used with “a/con”; spelt “contribuyo”."
+ },
+ {
+  "term": "desaparecer",
+  "meaning": "kaybolmak, ortadan kalkmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/desapaɾeˈθeɾ/",
+  "example": "Mi cartera ha desaparecido.",
+  "exampleTr": "Cüzdanım kayboldu.",
+  "usage": "Birinci tekil “desaparezco”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to disappear",
+  "exampleEn": "My wallet has disappeared.",
+  "usageEn": "First person “desaparezco”."
+ },
+ {
+  "term": "destruir",
+  "meaning": "yok etmek, yıkmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/desˈtɾwiɾ/",
+  "example": "El terremoto destruyó varias casas.",
+  "exampleTr": "Deprem birkaç evi yıktı.",
+  "usage": "“destruyo” yazılır; isim “la destrucción”.",
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to destroy",
+  "exampleEn": "The earthquake destroyed several houses.",
+  "usageEn": "Spelt “destruyo”; the noun is “la destrucción”."
+ },
+ {
+  "term": "derramar",
+  "meaning": "dökmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/deraˈmaɾ/",
+  "example": "He derramado el café sobre el teclado.",
+  "exampleTr": "Kahveyi klavyenin üstüne döktüm.",
+  "usage": "Sıvılar için kullanılır; “derramar lágrimas” = gözyaşı dökmek.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to spill",
+  "exampleEn": "I've spilt the coffee on the keyboard.",
+  "usageEn": "Used for liquids; “derramar lágrimas” = to shed tears."
+ },
+ {
+  "term": "ensuciar",
+  "meaning": "kirletmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ensuˈθjaɾ/",
+  "example": "No ensucies el suelo con los zapatos.",
+  "exampleTr": "Ayakkabılarınla yeri kirletme.",
+  "usage": "Karşıtı “limpiar”; sıfat “sucio”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to dirty, to make dirty",
+  "exampleEn": "Don't dirty the floor with your shoes.",
+  "usageEn": "The opposite is “limpiar”; the adjective is “sucio”."
+ },
+ {
+  "term": "envolver",
+  "meaning": "sarmak, paketlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/emˈbolβeɾ/",
+  "example": "¿Me lo envuelve para regalo?",
+  "exampleTr": "Hediye paketi yapar mısınız?",
+  "usage": "Düzensizdir: “envuelvo”, geçmiş ortaç “envuelto”.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to wrap",
+  "exampleEn": "Could you gift-wrap it for me?",
+  "usageEn": "Irregular: “envuelvo”, past participle “envuelto”."
+ },
+ {
+  "term": "explotar",
+  "meaning": "patlamak; sömürmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/eksploˈtaɾ/",
+  "example": "La bombona de gas explotó.",
+  "exampleTr": "Gaz tüpü patladı.",
+  "usage": "İnsanlar için “sömürmek”: “explotar a los trabajadores”.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to explode; to exploit",
+  "exampleEn": "The gas cylinder exploded.",
+  "usageEn": "With people it means to exploit: “explotar a los trabajadores”."
+ },
+ {
+  "term": "fumar",
+  "meaning": "sigara içmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/fuˈmaɾ/",
+  "example": "Está prohibido fumar aquí.",
+  "exampleTr": "Burada sigara içmek yasak.",
+  "usage": "Tek başına “sigara içmek” anlamına gelir.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to smoke",
+  "exampleEn": "Smoking is not allowed here.",
+  "usageEn": "On its own it means to smoke (cigarettes)."
+ },
+ {
+  "term": "golpear",
+  "meaning": "vurmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ɡolpeˈaɾ/",
+  "example": "Alguien golpeó la puerta.",
+  "exampleTr": "Biri kapıya vurdu.",
+  "usage": "İsim “el golpe” = darbe, vuruş.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to hit, to knock",
+  "exampleEn": "Someone knocked on the door.",
+  "usageEn": "The noun is “el golpe” = blow, knock."
+ },
+ {
+  "term": "grabar",
+  "meaning": "kaydetmek (ses/görüntü)",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ɡɾaˈβaɾ/",
+  "example": "Grabé el concierto con el móvil.",
+  "exampleTr": "Konseri telefonla kaydettim.",
+  "usage": "Bilgisayarda dosya kaydetmek “guardar”dır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to record",
+  "exampleEn": "I recorded the concert on my phone.",
+  "usageEn": "Saving a file on a computer is “guardar”."
+ },
+ {
+  "term": "herir",
+  "meaning": "yaralamak; incitmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/eˈɾiɾ/",
+  "example": "Sus palabras me hirieron.",
+  "exampleTr": "Sözleri beni incitti.",
+  "usage": "Düzensizdir: “hiero”; sıfat “herido” = yaralı.",
+  "topics": [
+   "saglik",
+   "duygular"
+  ],
+  "meaningEn": "to injure; to hurt",
+  "exampleEn": "His words hurt me.",
+  "usageEn": "Irregular: “hiero”; the adjective “herido” = injured."
+ },
+ {
+  "term": "influir",
+  "meaning": "etkilemek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/imˈflwiɾ/",
+  "example": "El clima influye en nuestro estado de ánimo.",
+  "exampleTr": "İklim ruh hâlimizi etkiler.",
+  "usage": "“influir en” ile kullanılır; “influyo” yazılır.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "to influence",
+  "exampleEn": "The weather influences our mood.",
+  "usageEn": "Used with “en”; spelt “influyo”."
+ },
+ {
+  "term": "juntar",
+  "meaning": "birleştirmek, bir araya getirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/xunˈtaɾ/",
+  "example": "Juntamos las mesas para comer todos.",
+  "exampleTr": "Hep birlikte yemek için masaları birleştirdik.",
+  "usage": "Dönüşlü “juntarse” = bir araya gelmek, buluşmak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to put together, to join",
+  "exampleEn": "We put the tables together so we could all eat.",
+  "usageEn": "Reflexive “juntarse” = to get together."
+ },
+ {
+  "term": "jurar",
+  "meaning": "yemin etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/xuˈɾaɾ/",
+  "example": "Te juro que no lo sabía.",
+  "exampleTr": "Yemin ederim bilmiyordum.",
+  "usage": "Günlük dilde vurgu için sık kullanılır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to swear",
+  "exampleEn": "I swear I didn't know.",
+  "usageEn": "Often used in speech for emphasis."
+ },
+ {
+  "term": "lanzar",
+  "meaning": "fırlatmak; piyasaya sürmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/lanˈθaɾ/",
+  "example": "La empresa lanzará un nuevo modelo.",
+  "exampleTr": "Şirket yeni bir model piyasaya sürecek.",
+  "usage": "Yazımda z>c: “lancé”.",
+  "topics": [
+   "is",
+   "spor"
+  ],
+  "meaningEn": "to throw; to launch",
+  "exampleEn": "The company will launch a new model.",
+  "usageEn": "Spelling change z>c: “lancé”."
+ },
+ {
+  "term": "vaciar",
+  "meaning": "boşaltmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/baˈθjaɾ/",
+  "example": "Vacía el lavavajillas, por favor.",
+  "exampleTr": "Lütfen bulaşık makinesini boşalt.",
+  "usage": "Karşıtı “llenar”; “vacío” = boş.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to empty",
+  "exampleEn": "Empty the dishwasher, please.",
+  "usageEn": "The opposite is “llenar”; “vacío” = empty."
+ },
+ {
+  "term": "luchar",
+  "meaning": "savaşmak, mücadele etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/luˈtʃaɾ/",
+  "example": "Lucharon por sus derechos.",
+  "exampleTr": "Hakları için mücadele ettiler.",
+  "usage": "“luchar por/contra” ile kullanılır; isim “la lucha”.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "to fight, to struggle",
+  "exampleEn": "They fought for their rights.",
+  "usageEn": "Used with “por/contra”; the noun is “la lucha”."
+ },
+ {
+  "term": "madurar",
+  "meaning": "olgunlaşmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/maðuˈɾaɾ/",
+  "example": "Los plátanos maduran rápido con el calor.",
+  "exampleTr": "Muzlar sıcakta çabuk olgunlaşır.",
+  "usage": "Hem meyve hem insan için kullanılır; sıfat “maduro”.",
+  "topics": [
+   "yemek",
+   "duygular"
+  ],
+  "meaningEn": "to ripen, to mature",
+  "exampleEn": "Bananas ripen quickly in the heat.",
+  "usageEn": "Used for both fruit and people; the adjective is “maduro”."
+ },
+ {
+  "term": "observar",
+  "meaning": "gözlemlemek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/oβseɾˈβaɾ/",
+  "example": "Me gusta observar a la gente en el metro.",
+  "exampleTr": "Metroda insanları gözlemlemeyi severim.",
+  "usage": "“mirar”dan daha dikkatli ve uzun bakmayı anlatır.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "to observe",
+  "exampleEn": "I like watching people on the metro.",
+  "usageEn": "Suggests looking more carefully and longer than “mirar”."
+ },
+ {
+  "term": "pegar",
+  "meaning": "yapıştırmak; vurmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/peˈɣaɾ/",
+  "example": "Pega la foto en la página.",
+  "exampleTr": "Fotoğrafı sayfaya yapıştır.",
+  "usage": "“pegar a alguien” = birine vurmak; bilgisayarda “copiar y pegar” = kopyala yapıştır.",
+  "topics": [
+   "okul",
+   "gunluk"
+  ],
+  "meaningEn": "to stick; to hit",
+  "exampleEn": "Stick the photo on the page.",
+  "usageEn": "“pegar a alguien” = to hit someone; on computers “copiar y pegar” = copy and paste."
+ },
+ {
+  "term": "plantar",
+  "meaning": "dikmek (bitki)",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/planˈtaɾ/",
+  "example": "Plantamos un árbol en el jardín.",
+  "exampleTr": "Bahçeye bir ağaç diktik.",
+  "usage": "Günlük dilde “dejar plantado” = randevuya gelmeyip bekletmek.",
+  "topics": [
+   "doga",
+   "ev"
+  ],
+  "meaningEn": "to plant",
+  "exampleEn": "We planted a tree in the garden.",
+  "usageEn": "Colloquially “dejar plantado” = to stand someone up."
+ },
+ {
+  "term": "resolver",
+  "meaning": "çözmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/resolˈβeɾ/",
+  "example": "Hemos resuelto el problema.",
+  "exampleTr": "Sorunu çözdük.",
+  "usage": "Düzensizdir: “resuelvo”, geçmiş ortaç “resuelto”.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "to solve, to resolve",
+  "exampleEn": "We have solved the problem.",
+  "usageEn": "Irregular: “resuelvo”, past participle “resuelto”."
+ },
+ {
+  "term": "robar",
+  "meaning": "çalmak (hırsızlık)",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/roˈβaɾ/",
+  "example": "Me robaron el móvil en el autobús.",
+  "exampleTr": "Otobüste telefonumu çaldılar.",
+  "usage": "Müzik aleti çalmak “tocar”dır; karıştırılmamalı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to steal, to rob",
+  "exampleEn": "My phone was stolen on the bus.",
+  "usageEn": "Playing an instrument is “tocar”; don't confuse them."
+ },
+ {
+  "term": "rodear",
+  "meaning": "çevrelemek, kuşatmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/roðeˈaɾ/",
+  "example": "Un jardín precioso rodea la casa.",
+  "exampleTr": "Evi çok güzel bir bahçe çevreliyor.",
+  "usage": "“rodeado de” = ile çevrili.",
+  "topics": [
+   "doga",
+   "ev"
+  ],
+  "meaningEn": "to surround",
+  "exampleEn": "A lovely garden surrounds the house.",
+  "usageEn": "“rodeado de” = surrounded by."
+ },
+ {
+  "term": "salvar",
+  "meaning": "kurtarmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/salˈβaɾ/",
+  "example": "El perro le salvó la vida.",
+  "exampleTr": "Köpek onun hayatını kurtardı.",
+  "usage": "Bilgisayarda dosya kaydetmek için “guardar” kullanılır.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to save, to rescue",
+  "exampleEn": "The dog saved his life.",
+  "usageEn": "For saving a computer file, use “guardar”."
+ },
+ {
+  "term": "sembrar",
+  "meaning": "ekmek (tohum)",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/semˈbɾaɾ/",
+  "example": "En primavera sembramos tomates.",
+  "exampleTr": "İlkbaharda domates ekiyoruz.",
+  "usage": "Düzensizdir: “siembro”.",
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to sow",
+  "exampleEn": "In spring we sow tomatoes.",
+  "usageEn": "Irregular: “siembro”."
+ },
+ {
+  "term": "sonar",
+  "meaning": "çalmak (ses); tanıdık gelmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/soˈnaɾ/",
+  "example": "Está sonando tu teléfono.",
+  "exampleTr": "Telefonun çalıyor.",
+  "usage": "Düzensizdir: “suena”. “Me suena tu cara” = yüzün tanıdık geliyor.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to ring, to sound; to sound familiar",
+  "exampleEn": "Your phone is ringing.",
+  "usageEn": "Irregular: “suena”. “Me suena tu cara” = your face looks familiar."
+ },
+ {
+  "term": "soplar",
+  "meaning": "üflemek; (rüzgâr) esmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/soˈplaɾ/",
+  "example": "Sopla las velas y pide un deseo.",
+  "exampleTr": "Mumları üfle ve bir dilek tut.",
+  "usage": "Rüzgâr için de kullanılır: “sopla el viento”.",
+  "topics": [
+   "gunluk",
+   "doga"
+  ],
+  "meaningEn": "to blow",
+  "exampleEn": "Blow out the candles and make a wish.",
+  "usageEn": "Also used for wind: “sopla el viento”."
+ },
+ {
+  "term": "sorprender",
+  "meaning": "şaşırtmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/soɾpɾenˈdeɾ/",
+  "example": "Me sorprendió su respuesta.",
+  "exampleTr": "Cevabı beni şaşırttı.",
+  "usage": "“gustar” gibi de kullanılır: “me sorprende que…” + dilek kipi.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to surprise",
+  "exampleEn": "His answer surprised me.",
+  "usageEn": "Can work like “gustar”: “me sorprende que…” + subjunctive."
+ },
+ {
+  "term": "restar",
+  "meaning": "çıkarmak (matematik)",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/resˈtaɾ/",
+  "example": "Si a diez le restas tres, quedan siete.",
+  "exampleTr": "Ondan üç çıkarırsan yedi kalır.",
+  "usage": "Karşıtı “sumar”; “restar importancia” = önemsizleştirmek.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to subtract",
+  "exampleEn": "If you take three from ten, you get seven.",
+  "usageEn": "The opposite is “sumar”; “restar importancia” = to play down."
+ },
+ {
+  "term": "multiplicar",
+  "meaning": "çarpmak (matematik)",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/multipliˈkaɾ/",
+  "example": "Multiplica cuatro por cinco.",
+  "exampleTr": "Dördü beşle çarp.",
+  "usage": "“multiplicar por” ile kullanılır.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to multiply",
+  "exampleEn": "Multiply four by five.",
+  "usageEn": "Used with “por”."
+ },
+ {
+  "term": "dividir",
+  "meaning": "bölmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/diβiˈðiɾ/",
+  "example": "Divide la cuenta entre todos.",
+  "exampleTr": "Hesabı herkese böl.",
+  "usage": "Matematikte “dividir entre/por”.",
+  "topics": [
+   "okul",
+   "gunluk"
+  ],
+  "meaningEn": "to divide, to split",
+  "exampleEn": "Split the bill between everyone.",
+  "usageEn": "In maths “dividir entre/por”."
+ },
+ {
+  "term": "tapar",
+  "meaning": "örtmek, kapatmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/taˈpaɾ/",
+  "example": "Tapa la olla para que hierva antes.",
+  "exampleTr": "Daha çabuk kaynaması için tencerenin kapağını kapat.",
+  "usage": "İsim “la tapa” = kapak; İspanya'da ayrıca meze.",
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "to cover",
+  "exampleEn": "Cover the pot so it boils sooner.",
+  "usageEn": "The noun “la tapa” = lid; in Spain also a snack."
+ },
+ {
+  "term": "trasladar",
+  "meaning": "taşımak, nakletmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/tɾaslaˈðaɾ/",
+  "example": "Lo trasladaron a la oficina de Bilbao.",
+  "exampleTr": "Onu Bilbao ofisine tayin ettiler.",
+  "usage": "Dönüşlü “trasladarse” = taşınmak.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to move, to transfer",
+  "exampleEn": "They transferred him to the Bilbao office.",
+  "usageEn": "Reflexive “trasladarse” = to move (house, office)."
+ },
+ {
+  "term": "vigilar",
+  "meaning": "gözetlemek, göz kulak olmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/bixiˈlaɾ/",
+  "example": "¿Puedes vigilar a los niños un momento?",
+  "exampleTr": "Bir dakika çocuklara göz kulak olabilir misin?",
+  "usage": "İsim “el vigilante” = bekçi.",
+  "topics": [
+   "aile",
+   "gunluk"
+  ],
+  "meaningEn": "to keep an eye on, to watch",
+  "exampleEn": "Can you keep an eye on the children for a moment?",
+  "usageEn": "The noun “el vigilante” = security guard."
+ },
+ {
+  "term": "votar",
+  "meaning": "oy vermek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/boˈtaɾ/",
+  "example": "¿A quién vas a votar?",
+  "exampleTr": "Kime oy vereceksin?",
+  "usage": "İsim “el voto” = oy.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "to vote",
+  "exampleEn": "Who are you going to vote for?",
+  "usageEn": "The noun “el voto” = vote."
+ },
+ {
+  "term": "lamentar",
+  "meaning": "üzülmek, esef etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/lamenˈtaɾ/",
+  "example": "Lamentamos las molestias.",
+  "exampleTr": "Verdiğimiz rahatsızlıktan dolayı özür dileriz.",
+  "usage": "Resmî dilde “lo siento” yerine; “lamentarse” = yakınmak.",
+  "topics": [
+   "is",
+   "duygular"
+  ],
+  "meaningEn": "to regret, to be sorry",
+  "exampleEn": "We apologise for the inconvenience.",
+  "usageEn": "Used instead of “lo siento” in formal language; “lamentarse” = to complain."
+ },
+ {
+  "term": "adivinar",
+  "meaning": "tahmin etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/aðiβiˈnaɾ/",
+  "example": "¡Adivina quién ha venido!",
+  "exampleTr": "Bil bakalım kim geldi!",
+  "usage": "Oyunlarda ve bilmecelerde kullanılır; “la adivinanza” = bilmece.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to guess",
+  "exampleEn": "Guess who's come!",
+  "usageEn": "Used in games and riddles; “la adivinanza” = riddle."
+ },
+ {
+  "term": "la parte",
+  "meaning": "kısım, bölüm",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈpaɾte/",
+  "example": "La primera parte de la película es aburrida.",
+  "exampleTr": "Filmin ilk kısmı sıkıcı.",
+  "usage": "“en parte” = kısmen; “por todas partes” = her yerde.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "part",
+  "exampleEn": "The first part of the film is boring.",
+  "usageEn": "“en parte” = partly; “por todas partes” = everywhere."
+ },
+ {
+  "term": "la manera",
+  "meaning": "yol, biçim, tarz",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la maˈneɾa/",
+  "example": "No hay otra manera de hacerlo.",
+  "exampleTr": "Bunu yapmanın başka yolu yok.",
+  "usage": "“de esta manera” = bu şekilde; “forma” ve “modo” ile eş anlamlıdır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "way, manner",
+  "exampleEn": "There's no other way to do it.",
+  "usageEn": "“de esta manera” = this way; synonymous with “forma” and “modo”."
+ },
+ {
+  "term": "el lado",
+  "meaning": "taraf, yan",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈlaðo/",
+  "example": "Siéntate a mi lado.",
+  "exampleTr": "Yanıma otur.",
+  "usage": "“al lado de” = yanında; “por otro lado” = öte yandan.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "side",
+  "exampleEn": "Sit next to me.",
+  "usageEn": "“al lado de” = next to; “por otro lado” = on the other hand."
+ },
+ {
+  "term": "el punto",
+  "meaning": "nokta; puan",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈpunto/",
+  "example": "Has ganado diez puntos.",
+  "exampleTr": "On puan kazandın.",
+  "usage": "“en punto” = tam saatinde; “punto de vista” = bakış açısı.",
+  "topics": [
+   "gunluk",
+   "spor"
+  ],
+  "meaningEn": "point; dot",
+  "exampleEn": "You've won ten points.",
+  "usageEn": "“en punto” = on the dot; “punto de vista” = point of view."
+ },
+ {
+  "term": "el fin",
+  "meaning": "son",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el ˈfin/",
+  "example": "Te veo el fin de semana.",
+  "exampleTr": "Hafta sonu görüşürüz.",
+  "usage": "“por fin” = sonunda; “a fin de” = amacıyla.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "end",
+  "exampleEn": "See you at the weekend.",
+  "usageEn": "“por fin” = at last; “a fin de” = in order to."
+ },
+ {
+  "term": "el gobierno",
+  "meaning": "hükümet",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ɡoˈβjeɾno/",
+  "example": "El gobierno ha subido los impuestos.",
+  "exampleTr": "Hükümet vergileri artırdı.",
+  "usage": "Fiil “gobernar” = yönetmek.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "government",
+  "exampleEn": "The government has raised taxes.",
+  "usageEn": "The verb “gobernar” = to govern."
+ },
+ {
+  "term": "la guerra",
+  "meaning": "savaş",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈɡera/",
+  "example": "Mi abuelo vivió la guerra.",
+  "exampleTr": "Dedem savaşı yaşadı.",
+  "usage": "Karşıtı “la paz”.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "war",
+  "exampleEn": "My grandfather lived through the war.",
+  "usageEn": "The opposite is “la paz”."
+ },
+ {
+  "term": "la paz",
+  "meaning": "barış, huzur",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈpaθ/",
+  "example": "Déjame en paz.",
+  "exampleTr": "Beni rahat bırak.",
+  "usage": "“dejar en paz” = rahat bırakmak; çoğulu “paces”.",
+  "topics": [
+   "duygular",
+   "akademik"
+  ],
+  "meaningEn": "peace",
+  "exampleEn": "Leave me alone.",
+  "usageEn": "“dejar en paz” = to leave alone; the plural is “paces”."
+ },
+ {
+  "term": "el orden",
+  "meaning": "düzen, sıra",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈoɾðen/",
+  "example": "Pon los nombres en orden alfabético.",
+  "exampleTr": "İsimleri alfabetik sıraya koy.",
+  "usage": "Eril “el orden” = düzen; dişil “la orden” = emir.",
+  "topics": [
+   "okul",
+   "ev"
+  ],
+  "meaningEn": "order (arrangement)",
+  "exampleEn": "Put the names in alphabetical order.",
+  "usageEn": "Masculine “el orden” = order/arrangement; feminine “la orden” = command."
+ },
+ {
+  "term": "el servicio",
+  "meaning": "hizmet; tuvalet",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el seɾˈβiθjo/",
+  "example": "¿Dónde están los servicios?",
+  "exampleTr": "Tuvaletler nerede?",
+  "usage": "Restoranlarda “los servicios” = tuvalet; ayrıca “hizmet”.",
+  "topics": [
+   "seyahat",
+   "is"
+  ],
+  "meaningEn": "service; toilet",
+  "exampleEn": "Where are the toilets?",
+  "usageEn": "In restaurants “los servicios” = the toilets; also means service."
+ },
+ {
+  "term": "el derecho",
+  "meaning": "hak; hukuk",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el deˈɾetʃo/",
+  "example": "Todos tenemos derecho a opinar.",
+  "exampleTr": "Hepimizin fikir belirtme hakkı var.",
+  "usage": "“estudiar Derecho” = hukuk okumak; sıfat olarak “sağ, düz”.",
+  "topics": [
+   "akademik",
+   "is"
+  ],
+  "meaningEn": "right; law",
+  "exampleEn": "We all have the right to give our opinion.",
+  "usageEn": "“estudiar Derecho” = to study law; as an adjective it means right or straight."
+ },
+ {
+  "term": "el arte",
+  "meaning": "sanat",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈaɾte/",
+  "example": "Me interesa mucho el arte moderno.",
+  "exampleTr": "Modern sanatla çok ilgileniyorum.",
+  "usage": "Tekilde eril, çoğulda dişildir: “las bellas artes” = güzel sanatlar.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "art",
+  "exampleEn": "I'm very interested in modern art.",
+  "usageEn": "Masculine in the singular, feminine in the plural: “las bellas artes” = fine arts."
+ },
+ {
+  "term": "el modo",
+  "meaning": "yol, tarz; kip",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈmoðo/",
+  "example": "Lo hizo a su modo.",
+  "exampleTr": "Kendi tarzıyla yaptı.",
+  "usage": "“de todos modos” = her hâlükârda; dilbilgisinde “kip”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "way, mode; mood (grammar)",
+  "exampleEn": "He did it his own way.",
+  "usageEn": "“de todos modos” = anyway; in grammar it means mood."
+ },
+ {
+  "term": "el valor",
+  "meaning": "değer; cesaret",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el baˈloɾ/",
+  "example": "Hace falta mucho valor para decir la verdad.",
+  "exampleTr": "Doğruyu söylemek için çok cesaret gerekir.",
+  "usage": "İki anlamı vardır: “değer” ve “cesaret”.",
+  "topics": [
+   "duygular",
+   "is"
+  ],
+  "meaningEn": "value; courage",
+  "exampleEn": "It takes a lot of courage to tell the truth.",
+  "usageEn": "Two meanings: value and courage."
+ },
+ {
+  "term": "la atención",
+  "meaning": "dikkat, ilgi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la atenˈθjon/",
+  "example": "Presta atención a la explicación.",
+  "exampleTr": "Açıklamaya dikkat et.",
+  "usage": "“prestar atención” = dikkat etmek; “atención al cliente” = müşteri hizmetleri.",
+  "topics": [
+   "okul",
+   "is"
+  ],
+  "meaningEn": "attention",
+  "exampleEn": "Pay attention to the explanation.",
+  "usageEn": "“prestar atención” = to pay attention; “atención al cliente” = customer service."
+ },
+ {
+  "term": "el paso",
+  "meaning": "adım; geçiş",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈpaso/",
+  "example": "Está a dos pasos de aquí.",
+  "exampleTr": "Buraya iki adım mesafede.",
+  "usage": "“paso de peatones” = yaya geçidi; “paso a paso” = adım adım.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "step; passage",
+  "exampleEn": "It's just a stone's throw from here.",
+  "usageEn": "“paso de peatones” = pedestrian crossing; “paso a paso” = step by step."
+ },
+ {
+  "term": "el rey",
+  "meaning": "kral",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈrei/",
+  "example": "El rey visitó la ciudad.",
+  "exampleTr": "Kral şehri ziyaret etti.",
+  "usage": "Dişil “la reina”; “los Reyes Magos” = üç kral (6 Ocak bayramı).",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "king",
+  "exampleEn": "The king visited the city.",
+  "usageEn": "The feminine is “la reina”; “los Reyes Magos” = the Three Kings (6 January)."
+ },
+ {
+  "term": "el dios",
+  "meaning": "tanrı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈdjos/",
+  "example": "¡Dios mío, qué susto!",
+  "exampleTr": "Aman Tanrım, ne korktum!",
+  "usage": "“Dios” büyük harfle yazılır; “¡Dios mío!” = Aman Tanrım!",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "god",
+  "exampleEn": "My God, what a fright!",
+  "usageEn": "“Dios” is capitalised; “¡Dios mío!” = my God!"
+ },
+ {
+  "term": "el soldado",
+  "meaning": "asker",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el solˈdaðo/",
+  "example": "Los soldados volvieron a casa.",
+  "exampleTr": "Askerler eve döndü.",
+  "usage": "Hem kadın hem erkek için “el/la soldado”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "soldier",
+  "exampleEn": "The soldiers returned home.",
+  "usageEn": "Used for both sexes: “el/la soldado”."
+ },
+ {
+  "term": "el cuerpo",
+  "meaning": "vücut, beden",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el ˈkweɾpo/",
+  "example": "Me duele todo el cuerpo.",
+  "exampleTr": "Bütün vücudum ağrıyor.",
+  "usage": "“cuerpo de policía” = polis teşkilatı.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "body",
+  "exampleEn": "My whole body aches.",
+  "usageEn": "“cuerpo de policía” = police force."
+ },
+ {
+  "term": "la capital",
+  "meaning": "başkent",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la kapiˈtal/",
+  "example": "Madrid es la capital de España.",
+  "exampleTr": "Madrid İspanya'nın başkentidir.",
+  "usage": "Dişil = başkent; eril “el capital” = sermaye.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "capital (city)",
+  "exampleEn": "Madrid is the capital of Spain.",
+  "usageEn": "Feminine = capital city; masculine “el capital” = capital (money)."
+ },
+ {
+  "term": "los padres",
+  "meaning": "anne baba, ebeveyn",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/los ˈpaðɾes/",
+  "example": "Vivo con mis padres.",
+  "exampleTr": "Annemle babamla yaşıyorum.",
+  "usage": "“padre”nin çoğuludur ama “anne ve baba” anlamına gelir.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "parents",
+  "exampleEn": "I live with my parents.",
+  "usageEn": "The plural of “padre”, but it means mother and father."
+ },
+ {
+  "term": "la actriz",
+  "meaning": "kadın oyuncu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la akˈtɾiθ/",
+  "example": "Es una actriz muy famosa.",
+  "exampleTr": "Çok ünlü bir oyuncu.",
+  "usage": "Eril biçimi “actor”; çoğulu “actrices”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "actress",
+  "exampleEn": "She's a very famous actress.",
+  "usageEn": "The masculine is “actor”; the plural is “actrices”."
+ },
+ {
+  "term": "el frigorífico",
+  "meaning": "buzdolabı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el fɾiɣoˈɾifiko/",
+  "example": "Mete la leche en el frigorífico.",
+  "exampleTr": "Sütü buzdolabına koy.",
+  "usage": "Günlük dilde kısaca “la nevera” da denir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "fridge",
+  "exampleEn": "Put the milk in the fridge.",
+  "usageEn": "Also called “la nevera” in everyday speech."
+ },
+ {
+  "term": "el albañil",
+  "meaning": "duvarcı, inşaat ustası",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el alβaˈɲil/",
+  "example": "El albañil está arreglando la pared.",
+  "exampleTr": "Usta duvarı tamir ediyor.",
+  "usage": "İnşaatta çalışan usta için kullanılır.",
+  "topics": [
+   "is",
+   "ev"
+  ],
+  "meaningEn": "builder, bricklayer",
+  "exampleEn": "The builder is repairing the wall.",
+  "usageEn": "Used for a construction worker."
+ },
+ {
+  "term": "la falta",
+  "meaning": "eksiklik; hata; faul",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈfalta/",
+  "example": "Hay falta de profesores en la región.",
+  "exampleTr": "Bölgede öğretmen eksikliği var.",
+  "usage": "“hacer falta” = gerekmek; sporda “faul”; yazımda “falta de ortografía” = yazım hatası.",
+  "topics": [
+   "gunluk",
+   "spor"
+  ],
+  "meaningEn": "lack; mistake; foul",
+  "exampleEn": "There is a shortage of teachers in the region.",
+  "usageEn": "“hacer falta” = to be needed; in sport a foul; “falta de ortografía” = spelling mistake."
+ },
+ {
+  "term": "el fallo",
+  "meaning": "hata, arıza",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈfaʎo/",
+  "example": "Ha sido un fallo del sistema.",
+  "exampleTr": "Bu bir sistem hatasıydı.",
+  "usage": "Fiil “fallar”; hukukta “karar”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "error, fault",
+  "exampleEn": "It was a system error.",
+  "usageEn": "The verb is “fallar”; in law it means ruling."
+ },
+ {
+  "term": "el hábito",
+  "meaning": "alışkanlık",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈaβito/",
+  "example": "Leer antes de dormir es un buen hábito.",
+  "exampleTr": "Uyumadan önce okumak iyi bir alışkanlık.",
+  "usage": "“costumbre” ile yakın anlamlıdır; “h” okunmaz.",
+  "topics": [
+   "saglik",
+   "gunluk"
+  ],
+  "meaningEn": "habit",
+  "exampleEn": "Reading before bed is a good habit.",
+  "usageEn": "Close to “costumbre”; the “h” is silent."
+ },
+ {
+  "term": "la lucha",
+  "meaning": "mücadele, savaş",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈlutʃa/",
+  "example": "La lucha contra el cambio climático es urgente.",
+  "exampleTr": "İklim değişikliğiyle mücadele acil.",
+  "usage": "Sporda “güreş” anlamına da gelir.",
+  "topics": [
+   "akademik",
+   "spor"
+  ],
+  "meaningEn": "struggle, fight",
+  "exampleEn": "The fight against climate change is urgent.",
+  "usageEn": "In sport it also means wrestling."
+ },
+ {
+  "term": "la obligación",
+  "meaning": "yükümlülük, zorunluluk",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la oβliɣaˈθjon/",
+  "example": "Votar es un derecho, no una obligación.",
+  "exampleTr": "Oy vermek bir haktır, zorunluluk değil.",
+  "usage": "Fiil “obligar” = zorlamak.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "obligation",
+  "exampleEn": "Voting is a right, not an obligation.",
+  "usageEn": "The verb is “obligar” = to force."
+ },
+ {
+  "term": "el placer",
+  "meaning": "zevk, haz",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el plaˈθeɾ/",
+  "example": "Ha sido un placer conocerte.",
+  "exampleTr": "Seninle tanışmak bir zevkti.",
+  "usage": "“Es un placer” = memnuniyet duydum.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "pleasure",
+  "exampleEn": "It's been a pleasure meeting you.",
+  "usageEn": "“Es un placer” = it's a pleasure."
+ },
+ {
+  "term": "la tontería",
+  "meaning": "saçmalık",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la tonteˈɾia/",
+  "example": "No digas tonterías.",
+  "exampleTr": "Saçmalama.",
+  "usage": "“tonto” sıfatından gelir; “una tontería” = önemsiz şey.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "nonsense, silly thing",
+  "exampleEn": "Don't talk nonsense.",
+  "usageEn": "Comes from the adjective “tonto”; “una tontería” = a trifle."
+ },
+ {
+  "term": "el encuentro",
+  "meaning": "buluşma, karşılaşma",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el eŋˈkwentɾo/",
+  "example": "Fue un encuentro inesperado.",
+  "exampleTr": "Beklenmedik bir karşılaşmaydı.",
+  "usage": "Sporda “maç” anlamına da gelir.",
+  "topics": [
+   "gunluk",
+   "spor"
+  ],
+  "meaningEn": "meeting, encounter",
+  "exampleEn": "It was an unexpected encounter.",
+  "usageEn": "In sport it also means match."
+ },
+ {
+  "term": "la pelea",
+  "meaning": "kavga",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la peˈlea/",
+  "example": "Hubo una pelea a la salida del bar.",
+  "exampleTr": "Barın çıkışında bir kavga çıktı.",
+  "usage": "Fiil “pelear(se)” = kavga etmek.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fight, quarrel",
+  "exampleEn": "There was a fight outside the bar.",
+  "usageEn": "The verb is “pelear(se)” = to fight."
+ },
+ {
+  "term": "el resto",
+  "meaning": "geri kalan, kalan",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈresto/",
+  "example": "Yo me como la mitad y tú el resto.",
+  "exampleTr": "Ben yarısını yerim, sen kalanını.",
+  "usage": "“los restos” = artıklar, kalıntılar.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "rest, remainder",
+  "exampleEn": "I'll eat half and you eat the rest.",
+  "usageEn": "“los restos” = leftovers, remains."
+ }
+]

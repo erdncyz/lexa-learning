@@ -1,0 +1,1262 @@
+[
+ {
+  "term": "el turno",
+  "meaning": "vardiya; sıra",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈtuɾno/",
+  "example": "Esta semana trabajo en el turno de noche.",
+  "exampleTr": "Bu hafta gece vardiyasında çalışıyorum.",
+  "usage": "İki anlamı var: iş vardiyası ve sıra (“es mi turno” = sıra bende).",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "shift; turn",
+  "exampleEn": "This week I work the night shift.",
+  "usageEn": "Two senses: a work shift and someone's turn (“es mi turno” = it's my turn)."
+ },
+ {
+  "term": "las horas extra",
+  "meaning": "fazla mesai",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/las ˈoɾas ˈekstɾa/",
+  "example": "Este mes he hecho muchas horas extra.",
+  "exampleTr": "Bu ay çok fazla mesai yaptım.",
+  "usage": "Hep çoğul kullanılır; “hacer horas extra” = fazla mesai yapmak.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "overtime",
+  "exampleEn": "I have done a lot of overtime this month.",
+  "usageEn": "Always plural; “hacer horas extra” = to work overtime."
+ },
+ {
+  "term": "la fecha límite",
+  "meaning": "son tarih, son teslim tarihi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈfetʃa ˈlimite/",
+  "example": "La fecha límite para entregar el informe es el viernes.",
+  "exampleTr": "Raporu teslim etmek için son tarih cuma.",
+  "usage": "Resmî metinlerde “el plazo” da aynı anlamda geçer.",
+  "topics": [
+   "is",
+   "zaman"
+  ],
+  "meaningEn": "deadline",
+  "exampleEn": "The deadline to hand in the report is Friday.",
+  "usageEn": "In formal texts “el plazo” is used with the same meaning."
+ },
+ {
+  "term": "el puesto de trabajo",
+  "meaning": "iş pozisyonu, kadro",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈpwesto ðe tɾaˈβaxo/",
+  "example": "Han creado veinte puestos de trabajo nuevos.",
+  "exampleTr": "Yirmi yeni iş pozisyonu oluşturdular.",
+  "usage": "Hem belirli bir pozisyonu hem de istihdamı anlatır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "job, position",
+  "exampleEn": "They have created twenty new jobs.",
+  "usageEn": "Refers both to a specific position and to jobs in general."
+ },
+ {
+  "term": "la experiencia laboral",
+  "meaning": "iş deneyimi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ekspeˈɾjenθja laβoˈɾal/",
+  "example": "Buscan a alguien con dos años de experiencia laboral.",
+  "exampleTr": "İki yıllık iş deneyimi olan birini arıyorlar.",
+  "usage": "İş ilanlarında ve özgeçmişte sık geçer.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "work experience",
+  "exampleEn": "They are looking for someone with two years of work experience.",
+  "usageEn": "Common in job ads and CVs."
+ },
+ {
+  "term": "la carta de presentación",
+  "meaning": "ön yazı (başvuru mektubu)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈkaɾta ðe pɾesentaˈθjon/",
+  "example": "Envié mi currículum con una carta de presentación.",
+  "exampleTr": "Özgeçmişimi bir ön yazıyla gönderdim.",
+  "usage": "İş başvurusunda özgeçmişe eklenen mektup.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "cover letter",
+  "exampleEn": "I sent my CV with a cover letter.",
+  "usageEn": "The letter attached to a CV in a job application."
+ },
+ {
+  "term": "el candidato",
+  "meaning": "aday",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el kandiˈðato/",
+  "example": "Hay tres candidatos para el puesto.",
+  "exampleTr": "Pozisyon için üç aday var.",
+  "usage": "Dişil hâli “la candidata”. Seçimler için de kullanılır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "candidate",
+  "exampleEn": "There are three candidates for the position.",
+  "usageEn": "Feminine form: “la candidata”. Also used for elections."
+ },
+ {
+  "term": "el compañero de trabajo",
+  "meaning": "iş arkadaşı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el kompaˈɲeɾo ðe tɾaˈβaxo/",
+  "example": "Como con mis compañeros de trabajo todos los días.",
+  "exampleTr": "Her gün iş arkadaşlarımla yemek yerim.",
+  "usage": "Dişil hâli “la compañera de trabajo”; kısaca “el compañero” da denir.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "colleague, co-worker",
+  "exampleEn": "I eat with my co-workers every day.",
+  "usageEn": "Feminine: “la compañera de trabajo”; often shortened to “el compañero”."
+ },
+ {
+  "term": "el encargado",
+  "meaning": "sorumlu, vardiya şefi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el eŋkaɾˈɣaðo/",
+  "example": "Si tienes un problema, habla con el encargado.",
+  "exampleTr": "Bir sorunun olursa sorumluyla konuş.",
+  "usage": "Mağaza, restoran gibi yerlerde işten sorumlu kişi. Dişil: “la encargada”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "person in charge, supervisor",
+  "exampleEn": "If you have a problem, talk to the person in charge.",
+  "usageEn": "The person running a shop, restaurant, etc. Feminine: “la encargada”."
+ },
+ {
+  "term": "la jornada completa",
+  "meaning": "tam gün (çalışma)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la xoɾˈnaða komˈpleta/",
+  "example": "Trabajo a jornada completa en una empresa de seguros.",
+  "exampleTr": "Bir sigorta şirketinde tam gün çalışıyorum.",
+  "usage": "Genelde “a jornada completa” kalıbıyla kullanılır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "full-time",
+  "exampleEn": "I work full-time at an insurance company.",
+  "usageEn": "Usually in the phrase “a jornada completa”."
+ },
+ {
+  "term": "la media jornada",
+  "meaning": "yarım gün (çalışma)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈmeðja xoɾˈnaða/",
+  "example": "Mientras estudiaba, trabajaba a media jornada.",
+  "exampleTr": "Okurken yarım gün çalışıyordum.",
+  "usage": "“Trabajar a media jornada” = yarı zamanlı çalışmak.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "part-time",
+  "exampleEn": "While I was studying, I worked part-time.",
+  "usageEn": "“Trabajar a media jornada” = to work part-time."
+ },
+ {
+  "term": "fichar",
+  "meaning": "işe giriş-çıkışta kart basmak; (oyuncu) transfer etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/fiˈtʃaɾ/",
+  "example": "Tenemos que fichar al entrar y al salir.",
+  "exampleTr": "Girerken ve çıkarken kart basmak zorundayız.",
+  "usage": "Futbolda “bir oyuncuyu transfer etmek” anlamına da gelir.",
+  "topics": [
+   "is",
+   "spor"
+  ],
+  "meaningEn": "to clock in/out; to sign (a player)",
+  "exampleEn": "We have to clock in and out.",
+  "usageEn": "In football it also means to sign a player."
+ },
+ {
+  "term": "la dimisión",
+  "meaning": "istifa",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la ðimiˈsjon/",
+  "example": "El director presentó su dimisión ayer.",
+  "exampleTr": "Müdür dün istifasını verdi.",
+  "usage": "“Presentar la dimisión” = istifa etmek; fiili “dimitir”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "resignation",
+  "exampleEn": "The director handed in his resignation yesterday.",
+  "usageEn": "“Presentar la dimisión” = to resign; the verb is “dimitir”."
+ },
+ {
+  "term": "el aumento de sueldo",
+  "meaning": "maaş zammı",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el awˈmento ðe ˈsweldo/",
+  "example": "Voy a pedir un aumento de sueldo a mi jefa.",
+  "exampleTr": "Patronumdan maaş zammı isteyeceğim.",
+  "usage": "“Pedir un aumento” şeklinde kısaca da söylenir.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "pay rise, raise",
+  "exampleEn": "I'm going to ask my boss for a raise.",
+  "usageEn": "Also shortened to “pedir un aumento”."
+ },
+ {
+  "term": "la contabilidad",
+  "meaning": "muhasebe",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la kontaβiliˈðað/",
+  "example": "Mi hermana lleva la contabilidad de la tienda.",
+  "exampleTr": "Kız kardeşim dükkânın muhasebesini tutuyor.",
+  "usage": "“Llevar la contabilidad” = muhasebeyi tutmak.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "accounting, bookkeeping",
+  "exampleEn": "My sister does the shop's accounts.",
+  "usageEn": "“Llevar la contabilidad” = to keep the books."
+ },
+ {
+  "term": "el contable",
+  "meaning": "muhasebeci",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el konˈtaβle/",
+  "example": "El contable revisa las facturas cada mes.",
+  "exampleTr": "Muhasebeci faturaları her ay kontrol ediyor.",
+  "usage": "Dişil hâli “la contable”; Latin Amerika'da “el contador”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "accountant",
+  "exampleEn": "The accountant checks the invoices every month.",
+  "usageEn": "Feminine is also “la contable”; in Latin America “el contador”."
+ },
+ {
+  "term": "atender",
+  "meaning": "ilgilenmek, hizmet vermek; dikkat etmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/atenˈdeɾ/",
+  "example": "¿Ya le atienden, señora?",
+  "exampleTr": "Size bakılıyor mu hanımefendi?",
+  "usage": "Düzensizdir: “atiendo, atiendes”. Mağazada müşteriyle ilgilenmeyi anlatır.",
+  "topics": [
+   "is",
+   "alisveris"
+  ],
+  "meaningEn": "to serve, to attend to; to pay attention",
+  "exampleEn": "Are you being served, madam?",
+  "usageEn": "Irregular: “atiendo, atiendes”. Used for serving customers in shops."
+ },
+ {
+  "term": "la atención al cliente",
+  "meaning": "müşteri hizmetleri",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la atenˈθjon al ˈkljente/",
+  "example": "Llamé a atención al cliente para quejarme.",
+  "exampleTr": "Şikâyet etmek için müşteri hizmetlerini aradım.",
+  "usage": "Şirketlerin destek bölümü; çoğu zaman artikelsiz kullanılır.",
+  "topics": [
+   "is",
+   "alisveris"
+  ],
+  "meaningEn": "customer service",
+  "exampleEn": "I called customer service to complain.",
+  "usageEn": "A company's support department; often used without an article."
+ },
+ {
+  "term": "la sala de reuniones",
+  "meaning": "toplantı odası",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈsala ðe rewˈnjones/",
+  "example": "La reunión es en la sala de reuniones del tercer piso.",
+  "exampleTr": "Toplantı üçüncü kattaki toplantı odasında.",
+  "usage": "Ofis ortamında çok sık geçer.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "meeting room",
+  "exampleEn": "The meeting is in the meeting room on the third floor.",
+  "usageEn": "Very common in office settings."
+ },
+ {
+  "term": "el negocio",
+  "meaning": "iş, ticaret; işletme",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el neˈɣoθjo/",
+  "example": "Mis padres tienen un pequeño negocio de ropa.",
+  "exampleTr": "Annemle babamın küçük bir giyim işletmesi var.",
+  "usage": "“Hacer negocios” = ticaret yapmak; “un buen negocio” = kârlı bir iş.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "business",
+  "exampleEn": "My parents have a small clothing business.",
+  "usageEn": "“Hacer negocios” = to do business; “un buen negocio” = a good deal."
+ },
+ {
+  "term": "el beneficio",
+  "meaning": "kâr; fayda",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el βeneˈfiθjo/",
+  "example": "La empresa tuvo grandes beneficios el año pasado.",
+  "exampleTr": "Şirket geçen yıl büyük kâr elde etti.",
+  "usage": "Ticarette “kâr”, genel dilde “fayda” anlamındadır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "profit; benefit",
+  "exampleEn": "The company made big profits last year.",
+  "usageEn": "“Profit” in business, “benefit” in general use."
+ },
+ {
+  "term": "el socio",
+  "meaning": "ortak; üye",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈsoθjo/",
+  "example": "Abrió el restaurante con dos socios.",
+  "exampleTr": "Restoranı iki ortakla açtı.",
+  "usage": "Kulüp üyesi için de kullanılır: “socio del club”. Dişil: “la socia”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "partner; member",
+  "exampleEn": "He opened the restaurant with two partners.",
+  "usageEn": "Also a club member: “socio del club”. Feminine: “la socia”."
+ },
+ {
+  "term": "emprender",
+  "meaning": "(bir işe) girişmek, başlamak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/empɾenˈdeɾ/",
+  "example": "Decidió emprender un negocio propio.",
+  "exampleTr": "Kendi işini kurmaya karar verdi.",
+  "usage": "Hem iş kurmayı hem de bir yolculuğa/projeye başlamayı anlatır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to undertake, to start (a venture)",
+  "exampleEn": "She decided to start her own business.",
+  "usageEn": "Used for starting a business and for embarking on a journey or project."
+ },
+ {
+  "term": "el emprendedor",
+  "meaning": "girişimci",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el empɾendeˈðoɾ/",
+  "example": "Es una ciudad con muchos jóvenes emprendedores.",
+  "exampleTr": "Çok sayıda genç girişimcinin olduğu bir şehir.",
+  "usage": "Dişil: “la emprendedora”. Sıfat olarak “girişken” anlamına da gelir.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "entrepreneur",
+  "exampleEn": "It is a city with many young entrepreneurs.",
+  "usageEn": "Feminine: “la emprendedora”. As an adjective it means enterprising."
+ },
+ {
+  "term": "teletrabajar",
+  "meaning": "evden (uzaktan) çalışmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/teletɾaβaˈxaɾ/",
+  "example": "Desde la pandemia teletrabajo tres días a la semana.",
+  "exampleTr": "Pandemiden beri haftada üç gün uzaktan çalışıyorum.",
+  "usage": "İsmi “el teletrabajo”; günlük dilde “trabajar desde casa” da denir.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to work remotely",
+  "exampleEn": "Since the pandemic I work remotely three days a week.",
+  "usageEn": "The noun is “el teletrabajo”; colloquially also “trabajar desde casa”."
+ },
+ {
+  "term": "las prácticas",
+  "meaning": "staj",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/las ˈpɾaktikas/",
+  "example": "Este verano voy a hacer prácticas en un hospital.",
+  "exampleTr": "Bu yaz bir hastanede staj yapacağım.",
+  "usage": "Bu anlamda çoğul kullanılır: “hacer prácticas” = staj yapmak.",
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "internship, work placement",
+  "exampleEn": "This summer I'm going to do an internship at a hospital.",
+  "usageEn": "Plural in this sense: “hacer prácticas” = to do an internship."
+ },
+ {
+  "term": "el comprobante",
+  "meaning": "makbuz, belge",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el kompɾoˈβante/",
+  "example": "Guarde el comprobante de pago, por favor.",
+  "exampleTr": "Lütfen ödeme makbuzunu saklayın.",
+  "usage": "Bir işlemi kanıtlayan kâğıt ya da dijital belge.",
+  "topics": [
+   "alisveris",
+   "is"
+  ],
+  "meaningEn": "receipt, proof (of payment)",
+  "exampleEn": "Please keep the proof of payment.",
+  "usageEn": "A paper or digital document that proves a transaction."
+ },
+ {
+  "term": "el ticket",
+  "meaning": "(kasa) fişi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈtiket/",
+  "example": "¿Me da el ticket, por favor?",
+  "exampleTr": "Fişi verir misiniz lütfen?",
+  "usage": "İspanya'da kasa fişi için en yaygın sözcük; “el tique” diye de yazılır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "receipt (till slip)",
+  "exampleEn": "Can I have the receipt, please?",
+  "usageEn": "The most common word for a till receipt in Spain; also spelled “el tique”."
+ },
+ {
+  "term": "el cajero automático",
+  "meaning": "bankamatik, ATM",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el kaˈxeɾo awtoˈmatiko/",
+  "example": "¿Hay un cajero automático por aquí?",
+  "exampleTr": "Buralarda bankamatik var mı?",
+  "usage": "Günlük dilde kısaca “el cajero” denir.",
+  "topics": [
+   "alisveris",
+   "seyahat"
+  ],
+  "meaningEn": "cash machine, ATM",
+  "exampleEn": "Is there a cash machine around here?",
+  "usageEn": "Colloquially shortened to “el cajero”."
+ },
+ {
+  "term": "la tarjeta de crédito",
+  "meaning": "kredi kartı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la taɾˈxeta ðe ˈkɾeðito/",
+  "example": "¿Puedo pagar con tarjeta de crédito?",
+  "exampleTr": "Kredi kartıyla ödeyebilir miyim?",
+  "usage": "Banka kartı “la tarjeta de débito” olarak ayrılır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "credit card",
+  "exampleEn": "Can I pay by credit card?",
+  "usageEn": "A debit card is “la tarjeta de débito”."
+ },
+ {
+  "term": "la cuenta corriente",
+  "meaning": "vadesiz (cari) hesap",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈkwenta koˈrjente/",
+  "example": "Me ingresan el sueldo en la cuenta corriente.",
+  "exampleTr": "Maaşım vadesiz hesabıma yatırılıyor.",
+  "usage": "Günlük işlemler için kullanılan banka hesabı.",
+  "topics": [
+   "alisveris",
+   "is"
+  ],
+  "meaningEn": "current account, checking account",
+  "exampleEn": "My salary is paid into my current account.",
+  "usageEn": "The bank account used for everyday transactions."
+ },
+ {
+  "term": "ingresar",
+  "meaning": "(para) yatırmak; (hastaneye) yatırılmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/iŋɡɾeˈsaɾ/",
+  "example": "Quiero ingresar quinientos euros en mi cuenta.",
+  "exampleTr": "Hesabıma beş yüz avro yatırmak istiyorum.",
+  "usage": "Bankada para yatırmak; “ingresar en el hospital” = hastaneye yatırılmak.",
+  "topics": [
+   "alisveris",
+   "saglik"
+  ],
+  "meaningEn": "to deposit (money); to be admitted (to hospital)",
+  "exampleEn": "I want to deposit five hundred euros into my account.",
+  "usageEn": "At the bank: to pay in money; “ingresar en el hospital” = to be admitted to hospital."
+ },
+ {
+  "term": "retirar",
+  "meaning": "geri çekmek; (para) çekmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/retiˈɾaɾ/",
+  "example": "Retiré dinero del cajero antes del viaje.",
+  "exampleTr": "Yolculuktan önce bankamatikten para çektim.",
+  "usage": "Resmî dilde para çekmek; günlük dilde “sacar dinero”.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to withdraw",
+  "exampleEn": "I withdrew money from the cash machine before the trip.",
+  "usageEn": "Formal word for withdrawing money; colloquially “sacar dinero”."
+ },
+ {
+  "term": "sacar dinero",
+  "meaning": "para çekmek",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/saˈkaɾ ðiˈneɾo/",
+  "example": "Tengo que sacar dinero para pagar el taxi.",
+  "exampleTr": "Taksiyi ödemek için para çekmem lazım.",
+  "usage": "Günlük dilde bankamatikten para çekmek için kullanılır.",
+  "topics": [
+   "alisveris",
+   "gunluk"
+  ],
+  "meaningEn": "to take out money",
+  "exampleEn": "I need to take out money to pay for the taxi.",
+  "usageEn": "The everyday way to say withdraw money from a cash machine."
+ },
+ {
+  "term": "la vuelta",
+  "meaning": "para üstü; dönüş",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈβwelta/",
+  "example": "Quédese con la vuelta.",
+  "exampleTr": "Üstü kalsın.",
+  "usage": "Alışverişte “para üstü”; yolculukta “dönüş” anlamına gelir. “El cambio” da denir.",
+  "topics": [
+   "alisveris",
+   "seyahat"
+  ],
+  "meaningEn": "change (money); return",
+  "exampleEn": "Keep the change.",
+  "usageEn": "In shops it means change; when travelling, the return. “El cambio” is also used."
+ },
+ {
+  "term": "el descuento",
+  "meaning": "indirim",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el desˈkwento/",
+  "example": "Los estudiantes tienen un descuento del diez por ciento.",
+  "exampleTr": "Öğrencilere yüzde on indirim var.",
+  "usage": "“Hacer un descuento” = indirim yapmak.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "discount",
+  "exampleEn": "Students get a ten percent discount.",
+  "usageEn": "“Hacer un descuento” = to give a discount."
+ },
+ {
+  "term": "el probador",
+  "meaning": "deneme kabini",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el pɾoβaˈðoɾ/",
+  "example": "Los probadores están al fondo de la tienda.",
+  "exampleTr": "Deneme kabinleri mağazanın arkasında.",
+  "usage": "Giyim mağazalarında kıyafet denenen yer.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "fitting room, changing room",
+  "exampleEn": "The fitting rooms are at the back of the shop.",
+  "usageEn": "Where clothes are tried on in a clothes shop."
+ },
+ {
+  "term": "probarse",
+  "meaning": "(üstünde) denemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/pɾoˈβaɾse/",
+  "example": "¿Puedo probarme estos pantalones?",
+  "exampleTr": "Bu pantolonu deneyebilir miyim?",
+  "usage": "Kıyafet için dönüşlü kullanılır; düzensizdir: “me pruebo”.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to try on",
+  "exampleEn": "Can I try on these trousers?",
+  "usageEn": "Reflexive for clothes; irregular: “me pruebo”."
+ },
+ {
+  "term": "la devolución",
+  "meaning": "iade",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ðeβoluˈθjon/",
+  "example": "Tiene quince días para hacer la devolución.",
+  "exampleTr": "İade için on beş gününüz var.",
+  "usage": "Fiili “devolver”: geri vermek, iade etmek.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "return, refund",
+  "exampleEn": "You have fifteen days to make the return.",
+  "usageEn": "The verb is “devolver”: to give back, to return."
+ },
+ {
+  "term": "el IVA",
+  "meaning": "KDV (katma değer vergisi)",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el ˈiβa/",
+  "example": "El precio no incluye el IVA.",
+  "exampleTr": "Fiyata KDV dâhil değil.",
+  "usage": "“Impuesto sobre el Valor Añadido” kısaltması; “IVA incluido” = KDV dâhil.",
+  "topics": [
+   "alisveris",
+   "is"
+  ],
+  "meaningEn": "VAT (value added tax)",
+  "exampleEn": "The price does not include VAT.",
+  "usageEn": "Short for “Impuesto sobre el Valor Añadido”; “IVA incluido” = VAT included."
+ },
+ {
+  "term": "pedir prestado",
+  "meaning": "ödünç almak",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/peˈðiɾ pɾesˈtaðo/",
+  "example": "¿Te puedo pedir prestado el coche?",
+  "exampleTr": "Arabanı ödünç alabilir miyim?",
+  "usage": "Ödünç vermek “prestar”dır; karıştırmayın.",
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "to borrow",
+  "exampleEn": "Can I borrow your car?",
+  "usageEn": "To lend is “prestar”; do not mix them up."
+ },
+ {
+  "term": "el extracto",
+  "meaning": "hesap özeti, hesap dökümü",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el eksˈtɾakto/",
+  "example": "Revisa el extracto del banco cada mes.",
+  "exampleTr": "Her ay banka hesap özetini kontrol ediyor.",
+  "usage": "Bankacılıkta “extracto bancario” şeklinde de geçer.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "bank statement",
+  "exampleEn": "He checks his bank statement every month.",
+  "usageEn": "Also “extracto bancario” in banking."
+ },
+ {
+  "term": "el importe",
+  "meaning": "tutar",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el imˈpoɾte/",
+  "example": "El importe total es de cuarenta euros.",
+  "exampleTr": "Toplam tutar kırk avro.",
+  "usage": "Faturalarda ve resmî belgelerde ödenecek miktar.",
+  "topics": [
+   "alisveris",
+   "is"
+  ],
+  "meaningEn": "amount (to pay)",
+  "exampleEn": "The total amount is forty euros.",
+  "usageEn": "The sum to be paid on bills and official documents."
+ },
+ {
+  "term": "derrochar",
+  "meaning": "israf etmek, har vurup harman savurmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/deroˈtʃaɾ/",
+  "example": "No derroches el dinero en cosas que no necesitas.",
+  "exampleTr": "Parayı ihtiyacın olmayan şeylere harcayıp israf etme.",
+  "usage": "Para, enerji ya da zaman için kullanılır; zıttı “ahorrar”.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to waste, to squander",
+  "exampleEn": "Don't waste money on things you don't need.",
+  "usageEn": "Used for money, energy or time; the opposite is “ahorrar”."
+ },
+ {
+  "term": "endeudarse",
+  "meaning": "borçlanmak, borca girmek",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/endewˈðaɾse/",
+  "example": "Se endeudaron para comprar la casa.",
+  "exampleTr": "Evi almak için borca girdiler.",
+  "usage": "“La deuda” (borç) sözcüğünden türemiştir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to get into debt",
+  "exampleEn": "They got into debt to buy the house.",
+  "usageEn": "Derived from “la deuda” (debt)."
+ },
+ {
+  "term": "el suelto",
+  "meaning": "bozuk para, ufaklık",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈswelto/",
+  "example": "¿Tienes suelto para el parquímetro?",
+  "exampleTr": "Park sayacı için bozuk paran var mı?",
+  "usage": "Genelde artikelsiz kullanılır: “¿tienes suelto?”. “Dinero suelto” da denir.",
+  "topics": [
+   "alisveris",
+   "gunluk"
+  ],
+  "meaningEn": "small change, loose change",
+  "exampleEn": "Have you got change for the parking meter?",
+  "usageEn": "Usually without an article: “¿tienes suelto?”. Also “dinero suelto”."
+ },
+ {
+  "term": "la declaración de la renta",
+  "meaning": "gelir vergisi beyannamesi",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/la ðeklaɾaˈθjon de la ˈrenta/",
+  "example": "Tengo que hacer la declaración de la renta antes de junio.",
+  "exampleTr": "Hazirandan önce gelir vergisi beyannamesini vermem lazım.",
+  "usage": "Kısaca “la renta” da denir: “hacer la renta”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "income tax return",
+  "exampleEn": "I have to file my income tax return before June.",
+  "usageEn": "Also shortened to “la renta”: “hacer la renta”."
+ },
+ {
+  "term": "la caja registradora",
+  "meaning": "yazar kasa",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈkaxa rexistɾaˈðoɾa/",
+  "example": "La caja registradora no funciona y no pueden cobrar.",
+  "exampleTr": "Yazar kasa çalışmıyor, ödeme alamıyorlar.",
+  "usage": "Dükkânlarda paranın tutulduğu makine.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "cash register, till",
+  "exampleEn": "The till isn't working and they can't take payment.",
+  "usageEn": "The machine in shops where money is kept."
+ },
+ {
+  "term": "la bolsa de plástico",
+  "meaning": "plastik poşet",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈβolsa ðe ˈplastiko/",
+  "example": "Las bolsas de plástico ya no son gratis.",
+  "exampleTr": "Plastik poşetler artık ücretsiz değil.",
+  "usage": "Kasada kısaca “¿quiere bolsa?” diye sorulur.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "plastic bag",
+  "exampleEn": "Plastic bags are no longer free.",
+  "usageEn": "At the till you will often hear “¿quiere bolsa?”."
+ },
+ {
+  "term": "el mercadillo",
+  "meaning": "semt pazarı, bit pazarı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el meɾkaˈðiʎo/",
+  "example": "Los sábados hay mercadillo en la plaza.",
+  "exampleTr": "Cumartesileri meydanda semt pazarı kuruluyor.",
+  "usage": "Açık havada kurulan, haftalık pazar.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "street market, flea market",
+  "exampleEn": "On Saturdays there is a street market in the square.",
+  "usageEn": "An open-air weekly market."
+ },
+ {
+  "term": "regatear",
+  "meaning": "pazarlık etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/reɣateˈaɾ/",
+  "example": "En los mercadillos se puede regatear.",
+  "exampleTr": "Semt pazarlarında pazarlık yapılabilir.",
+  "usage": "Fiyatı düşürmek için konuşmak anlamındadır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to haggle, to bargain",
+  "exampleEn": "You can haggle at street markets.",
+  "usageEn": "Means negotiating to lower a price."
+ },
+ {
+  "term": "la ganga",
+  "meaning": "kelepir, kapış kapış fırsat",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈɡaŋɡa/",
+  "example": "¡Este abrigo a veinte euros es una ganga!",
+  "exampleTr": "Yirmi avroya bu palto tam kelepir!",
+  "usage": "Çok ucuza alınan değerli şey.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "bargain",
+  "exampleEn": "This coat for twenty euros is a bargain!",
+  "usageEn": "Something valuable bought very cheaply."
+ },
+ {
+  "term": "el carrito de la compra",
+  "meaning": "alışveriş arabası",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el kaˈrito ðe la ˈkompɾa/",
+  "example": "Coge un carrito de la compra en la entrada.",
+  "exampleTr": "Girişten bir alışveriş arabası al.",
+  "usage": "İnternet sitelerinde “sepet” anlamında da kullanılır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "shopping trolley; shopping cart",
+  "exampleEn": "Take a shopping trolley at the entrance.",
+  "usageEn": "Also the online shopping basket on websites."
+ },
+ {
+  "term": "pagar en efectivo",
+  "meaning": "nakit ödemek",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/paˈɣaɾ en efekˈtiβo/",
+  "example": "Prefiero pagar en efectivo.",
+  "exampleTr": "Nakit ödemeyi tercih ederim.",
+  "usage": "Kartla ödemek “pagar con tarjeta”dır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to pay in cash",
+  "exampleEn": "I prefer to pay in cash.",
+  "usageEn": "To pay by card is “pagar con tarjeta”."
+ },
+ {
+  "term": "el datáfono",
+  "meaning": "POS cihazı, kart makinesi",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el daˈtafono/",
+  "example": "El camarero trajo el datáfono a la mesa.",
+  "exampleTr": "Garson kart makinesini masaya getirdi.",
+  "usage": "İspanya'da kartla ödeme cihazının adı.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "card reader, card machine",
+  "exampleEn": "The waiter brought the card machine to the table.",
+  "usageEn": "The name used in Spain for the card payment terminal."
+ },
+ {
+  "term": "el donativo",
+  "meaning": "bağış",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el donaˈtiβo/",
+  "example": "Hicimos un donativo a una ONG.",
+  "exampleTr": "Bir sivil toplum kuruluşuna bağış yaptık.",
+  "usage": "Gönüllü verilen para; “la donación” daha genel bir sözcüktür.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "donation",
+  "exampleEn": "We made a donation to an NGO.",
+  "usageEn": "Money given voluntarily; “la donación” is the more general word."
+ },
+ {
+  "term": "el trámite",
+  "meaning": "resmî işlem, prosedür",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el ˈtɾamite/",
+  "example": "Los trámites para el visado tardan un mes.",
+  "exampleTr": "Vize işlemleri bir ay sürüyor.",
+  "usage": "Çoğu zaman çoğul kullanılır: “hacer trámites”.",
+  "topics": [
+   "is",
+   "seyahat"
+  ],
+  "meaningEn": "(official) procedure, formality",
+  "exampleEn": "The visa procedures take a month.",
+  "usageEn": "Often plural: “hacer trámites” = to deal with paperwork."
+ },
+ {
+  "term": "empadronarse",
+  "meaning": "ikamet kaydı yaptırmak",
+  "pos": "fiil",
+  "level": "B2",
+  "ipa": "/empaðɾoˈnaɾse/",
+  "example": "Al llegar a Madrid tuve que empadronarme en el ayuntamiento.",
+  "exampleTr": "Madrid'e gelince belediyede ikamet kaydı yaptırmam gerekti.",
+  "usage": "İspanya'da oturulan adresin belediyeye kaydı; ismi “el empadronamiento”.",
+  "topics": [
+   "ev",
+   "is"
+  ],
+  "meaningEn": "to register as a resident (with the town hall)",
+  "exampleEn": "When I arrived in Madrid I had to register at the town hall.",
+  "usageEn": "Registering your address with the local council in Spain; the noun is “el empadronamiento”."
+ },
+ {
+  "term": "la cita previa",
+  "meaning": "önceden alınan randevu",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈθita ˈpɾeβja/",
+  "example": "Para renovar el pasaporte necesitas cita previa.",
+  "exampleTr": "Pasaport yenilemek için önceden randevu alman gerekiyor.",
+  "usage": "Resmî daireler ve sağlık ocakları için kullanılır.",
+  "topics": [
+   "is",
+   "saglik"
+  ],
+  "meaningEn": "(prior) appointment",
+  "exampleEn": "To renew your passport you need an appointment.",
+  "usageEn": "Used for public offices and health centres."
+ },
+ {
+  "term": "la oficina de correos",
+  "meaning": "postane",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la ofiˈθina ðe koˈreos/",
+  "example": "Voy a la oficina de correos a enviar un paquete.",
+  "exampleTr": "Paket göndermek için postaneye gidiyorum.",
+  "usage": "Kısaca “Correos” da denir: “ir a Correos”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "post office",
+  "exampleEn": "I'm going to the post office to send a parcel.",
+  "usageEn": "Also just “Correos”: “ir a Correos”."
+ },
+ {
+  "term": "el código postal",
+  "meaning": "posta kodu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈkoðiɣo posˈtal/",
+  "example": "Escribe el código postal en el sobre.",
+  "exampleTr": "Posta kodunu zarfın üstüne yaz.",
+  "usage": "Adres formlarında sık sorulur.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "postcode, zip code",
+  "exampleEn": "Write the postcode on the envelope.",
+  "usageEn": "Often asked in address forms."
+ },
+ {
+  "term": "el destinatario",
+  "meaning": "alıcı (gönderilen kişi)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el destinaˈtaɾjo/",
+  "example": "El destinatario debe firmar al recibir el paquete.",
+  "exampleTr": "Alıcı paketi alırken imza atmalı.",
+  "usage": "Zıttı “el remitente” (gönderen).",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "recipient, addressee",
+  "exampleEn": "The recipient must sign when receiving the parcel.",
+  "usageEn": "The opposite is “el remitente” (sender)."
+ },
+ {
+  "term": "el juzgado",
+  "meaning": "mahkeme (binası)",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el xuθˈɣaðo/",
+  "example": "Tuvo que ir al juzgado como testigo.",
+  "exampleTr": "Tanık olarak mahkemeye gitmek zorunda kaldı.",
+  "usage": "Davaların görüldüğü yer; “el tribunal” daha üst mahkemeleri anlatır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "court (of law)",
+  "exampleEn": "She had to go to court as a witness.",
+  "usageEn": "Where cases are heard; “el tribunal” refers to higher courts."
+ },
+ {
+  "term": "el subsidio",
+  "meaning": "(devlet) yardım ödeneği",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el suβˈsiðjo/",
+  "example": "Cobra el subsidio de desempleo desde marzo.",
+  "exampleTr": "Marttan beri işsizlik ödeneği alıyor.",
+  "usage": "“Subsidio de desempleo” = işsizlik ödeneği.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "benefit, allowance",
+  "exampleEn": "He has been getting unemployment benefit since March.",
+  "usageEn": "“Subsidio de desempleo” = unemployment benefit."
+ },
+ {
+  "term": "caducar",
+  "meaning": "süresi dolmak; son kullanma tarihi geçmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/kaðuˈkaɾ/",
+  "example": "Mi pasaporte caduca el mes que viene.",
+  "exampleTr": "Pasaportumun süresi gelecek ay doluyor.",
+  "usage": "Belgeler ve gıdalar için kullanılır; sıfatı “caducado”.",
+  "topics": [
+   "is",
+   "yemek"
+  ],
+  "meaningEn": "to expire",
+  "exampleEn": "My passport expires next month.",
+  "usageEn": "Used for documents and food; the adjective is “caducado”."
+ },
+ {
+  "term": "vigente",
+  "meaning": "yürürlükte, geçerli",
+  "pos": "sıfat",
+  "level": "C1",
+  "ipa": "/biˈxente/",
+  "example": "La ley vigente prohíbe fumar en los bares.",
+  "exampleTr": "Yürürlükteki yasa barlarda sigara içmeyi yasaklıyor.",
+  "usage": "Yasalar, belgeler ve fiyatlar için kullanılır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "in force, valid, current",
+  "exampleEn": "The law in force bans smoking in bars.",
+  "usageEn": "Used for laws, documents and prices."
+ },
+ {
+  "term": "el impreso",
+  "meaning": "(basılı) form",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el imˈpɾeso/",
+  "example": "Rellene este impreso con letra mayúscula.",
+  "exampleTr": "Bu formu büyük harflerle doldurun.",
+  "usage": "Resmî dairelerde doldurulan kâğıt form; “el formulario” ile eş anlamlı.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "(printed) form",
+  "exampleEn": "Fill in this form in capital letters.",
+  "usageEn": "A paper form at public offices; synonymous with “el formulario”."
+ },
+ {
+  "term": "el justificante",
+  "meaning": "(belgeleyen) kâğıt, belge",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el xustifiˈkante/",
+  "example": "Necesito un justificante médico para el trabajo.",
+  "exampleTr": "İş için doktor raporu lazım.",
+  "usage": "Bir durumu kanıtlayan belge: “justificante de pago”, “justificante médico”.",
+  "topics": [
+   "is",
+   "saglik"
+  ],
+  "meaningEn": "proof, supporting document",
+  "exampleEn": "I need a doctor's note for work.",
+  "usageEn": "A document proving something: “justificante de pago”, “justificante médico”."
+ },
+ {
+  "term": "recurrir",
+  "meaning": "itiraz etmek; başvurmak",
+  "pos": "fiil",
+  "level": "C1",
+  "ipa": "/rekuˈriɾ/",
+  "example": "Voy a recurrir la multa porque es injusta.",
+  "exampleTr": "Cezaya itiraz edeceğim çünkü haksız.",
+  "usage": "Hukukta “itiraz etmek”; “recurrir a alguien” = birine başvurmak.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to appeal; to turn to",
+  "exampleEn": "I'm going to appeal the fine because it's unfair.",
+  "usageEn": "Legally: to appeal; “recurrir a alguien” = to turn to someone."
+ },
+ {
+  "term": "el papeleo",
+  "meaning": "evrak işleri, kırtasiyecilik",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el papeˈleo/",
+  "example": "Abrir una empresa en España exige mucho papeleo.",
+  "exampleTr": "İspanya'da şirket kurmak çok evrak işi gerektiriyor.",
+  "usage": "Bürokrasiden yakınırken sık kullanılır.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "paperwork, red tape",
+  "exampleEn": "Opening a company in Spain requires a lot of paperwork.",
+  "usageEn": "Often used when complaining about bureaucracy."
+ },
+ {
+  "term": "el permiso de residencia",
+  "meaning": "oturma izni",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el peɾˈmiso ðe resiˈðenθja/",
+  "example": "Por fin me han dado el permiso de residencia.",
+  "exampleTr": "Sonunda bana oturma izni verdiler.",
+  "usage": "Yabancıların ülkede yaşamak için aldığı izin.",
+  "topics": [
+   "is",
+   "seyahat"
+  ],
+  "meaningEn": "residence permit",
+  "exampleEn": "They have finally given me my residence permit.",
+  "usageEn": "The permit foreigners need to live in the country."
+ },
+ {
+  "term": "la tarjeta sanitaria",
+  "meaning": "sağlık kartı",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la taɾˈxeta saniˈtaɾja/",
+  "example": "En el centro de salud te piden la tarjeta sanitaria.",
+  "exampleTr": "Sağlık ocağında senden sağlık kartını istiyorlar.",
+  "usage": "Kamu sağlık hizmetinden yararlanmak için gösterilen kart.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "health card",
+  "exampleEn": "At the health centre they ask for your health card.",
+  "usageEn": "The card shown to use public healthcare."
+ },
+ {
+  "term": "el carné de identidad",
+  "meaning": "kimlik kartı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el kaɾˈne ðe iðentiˈðað/",
+  "example": "Para votar hay que llevar el carné de identidad.",
+  "exampleTr": "Oy kullanmak için kimlik kartı götürmek gerekir.",
+  "usage": "İspanya'da kısaca “el DNI” denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "identity card",
+  "exampleEn": "To vote you have to bring your identity card.",
+  "usageEn": "In Spain it is commonly called “el DNI”."
+ },
+ {
+  "term": "la fecha de caducidad",
+  "meaning": "son kullanma tarihi; geçerlilik sonu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ˈfetʃa ðe kaðuθiˈðað/",
+  "example": "Mira la fecha de caducidad del yogur.",
+  "exampleTr": "Yoğurdun son kullanma tarihine bak.",
+  "usage": "Gıdalarda ve belgelerde kullanılır.",
+  "topics": [
+   "alisveris",
+   "yemek"
+  ],
+  "meaningEn": "expiry date, best-before date",
+  "exampleEn": "Check the expiry date on the yoghurt.",
+  "usageEn": "Used for food and documents."
+ },
+ {
+  "term": "el estado civil",
+  "meaning": "medeni hâl",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el esˈtaðo θiˈβil/",
+  "example": "En el formulario hay que poner el estado civil.",
+  "exampleTr": "Formda medeni hâli yazmak gerekiyor.",
+  "usage": "Seçenekler: “soltero, casado, divorciado, viudo”.",
+  "topics": [
+   "aile",
+   "is"
+  ],
+  "meaningEn": "marital status",
+  "exampleEn": "On the form you have to put your marital status.",
+  "usageEn": "Options: “soltero, casado, divorciado, viudo”."
+ },
+ {
+  "term": "el nombre de pila",
+  "meaning": "(soyadı olmadan) ad, ilk ad",
+  "pos": "isim",
+  "level": "B2",
+  "ipa": "/el ˈnombɾe ðe ˈpila/",
+  "example": "Aquí todos se llaman por el nombre de pila.",
+  "exampleTr": "Burada herkes birbirine ilk adıyla hitap eder.",
+  "usage": "Soyadından ayırmak için kullanılır.",
+  "topics": [
+   "aile",
+   "gunluk"
+  ],
+  "meaningEn": "first name, given name",
+  "exampleEn": "Here everyone calls each other by their first name.",
+  "usageEn": "Used to distinguish it from the surname."
+ },
+ {
+  "term": "coger número",
+  "meaning": "sıra numarası almak",
+  "pos": "ifade",
+  "level": "B1",
+  "ipa": "/koˈxeɾ ˈnumeɾo/",
+  "example": "En la carnicería primero hay que coger número.",
+  "exampleTr": "Kasapta önce sıra numarası almak gerekiyor.",
+  "usage": "İspanya'da dükkânlarda ve resmî dairelerde sıra almak için kullanılır.",
+  "topics": [
+   "alisveris",
+   "gunluk"
+  ],
+  "meaningEn": "to take a number (in a queue)",
+  "exampleEn": "At the butcher's you first have to take a number.",
+  "usageEn": "Used in Spain in shops and public offices to get your place in the queue."
+ }
+]

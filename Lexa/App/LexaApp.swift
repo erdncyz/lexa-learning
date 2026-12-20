@@ -1,6 +1,7 @@
 import FirebaseAuth
 import FirebaseCore
 import FirebaseFirestore
+import FirebaseInstallations
 import FirebaseMessaging
 import GoogleSignIn
 import SwiftUI
@@ -35,15 +36,31 @@ final class PushRegistration {
     private var enabled = false
     private var registeredToken: Data?
 
+    /// iOS bildirim izni hem günün kelimesi hem duyurular için yeterlidir; ayrıca izin istenmez.
+    /// Kullanıcı duyurular ayarına hiç dokunmadıysa izin verilmişken duyurular açılır.
+    /// Elle kapatılan tercih (kayıtlı `false`) korunur.
+    static func adoptNotificationPermission() async {
+        guard UserDefaults.standard.object(forKey: preference) == nil else { return }
+        let status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
+        guard status == .authorized || status == .provisional || status == .ephemeral,
+              UserDefaults.standard.object(forKey: preference) == nil else { return }
+        // @AppStorage gözlemcisi değişikliği görüp kaydı başlatır.
+        UserDefaults.standard.set(true, forKey: preference)
+    }
+
     func refresh() async {
         let status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
         guard !Task.isCancelled else { return }
         let allowed = status == .authorized || status == .provisional || status == .ephemeral
+        if allowed, UserDefaults.standard.object(forKey: Self.preference) == nil {
+            UserDefaults.standard.set(true, forKey: Self.preference)
+        }
         enabled = allowed && UserDefaults.standard.bool(forKey: Self.preference)
         if enabled {
             UIApplication.shared.registerForRemoteNotifications()
             // Sonradan giriş yapılırsa veya ilk yazma başarısız olduysa tamamla.
-            if installation != nil { syncAccount() }
+            // Kimlik henüz bilinmiyorsa FCM kaydı yeniden başlatılır.
+            if installation != nil { syncAccount() } else if registeredToken != nil { syncRegistration() }
         } else if registeredToken != nil || UserDefaults.standard.bool(forKey: pendingRemoval) {
             registeredToken = nil
             UIApplication.shared.unregisterForRemoteNotifications()
@@ -58,8 +75,10 @@ final class PushRegistration {
         syncRegistration()
     }
 
+    /// Kimlik, duyurular o anda kapalı olsa da bellekte tutulur; hesaba yazma
+    /// yalnızca duyurular açık, izin verilmiş ve kullanıcı giriş yapmışken olur.
     func receivedRegistration(_ id: String?) {
-        guard enabled, let id else { return }
+        guard let id, !id.isEmpty else { return }
         installation = id
         syncAccount()
     }
@@ -77,7 +96,11 @@ final class PushRegistration {
               LocalStore.pendingDeletionUid != uid, stored != uid + id else { return }
         UserDefaults.standard.set(["uid": uid, "id": id], forKey: ownerKey)
         // Profil henüz yoksa yazma reddedilir, uygulama tekrar etkinleşince yeniden denenir.
-        if await update(uid, .arrayUnion([id])) { stored = uid + id }
+        if await update(uid, .arrayUnion([id])) {
+            stored = uid + id
+        } else {
+            NSLog("Kurulum kimliği hesaba yazılamadı; uygulama tekrar öne gelince yeniden denenecek")
+        }
     }
 
     /// Çıkış yapılırken veya duyurular kapatılırken kurulum hesaptan ayrılır.
@@ -95,7 +118,13 @@ final class PushRegistration {
     private func update(_ uid: String, _ value: FieldValue) async -> Bool {
         let (results, continuation) = AsyncStream<Bool>.makeStream()
         Firestore.firestore().collection("users").document(uid)
-            .updateData([Self.field: value]) { continuation.yield($0 == nil) }
+            .updateData([Self.field: value]) { error in
+                if let error {
+                    let code = (error as NSError).code
+                    NSLog("pushInstallations güncellenemedi (%ld): %@", code, error.localizedDescription)
+                }
+                continuation.yield(error == nil)
+            }
         let timeout = Task {
             try? await Task.sleep(for: .seconds(4))
             continuation.yield(false)
@@ -115,6 +144,10 @@ final class PushRegistration {
                 if enabled {
                     UserDefaults.standard.set(true, forKey: pendingRemoval)
                     try await messaging.register()
+                    // Geri çağrının zamanlamasına bağlı kalmamak için FID ayrıca okunur.
+                    if let id = try? await Installations.installations().installationID() {
+                        receivedRegistration(id)
+                    }
                     try await messaging.subscribe(toTopic: "lexa_announcements")
                 } else {
                     installation = nil
@@ -198,6 +231,7 @@ struct LexaApp: App {
                     PastelBackground()
                 }
             }
+            .overlay { LaunchSplashOverlay(app: app) }
             // Google giriş penceresi kapandıktan sonra sonucu uygulamaya geri verir.
             .onOpenURL { url in _ = GIDSignIn.sharedInstance.handle(url) }
             .onAppear { appearance.apply() }

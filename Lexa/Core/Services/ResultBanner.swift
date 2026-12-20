@@ -14,7 +14,11 @@ enum AdPlacement: String {
     case explore = "LexaExploreBannerID"
     case quiz = "LexaQuizBannerID"
     case result = "LexaResultBannerID"
+    /// Oyun ekranının altı (oyun alanının dışında, ayrı bir şeritte).
+    case game = "LexaGameBannerID"
     case appOpen = "LexaAppOpenID"
+    /// Ödüllü reklam: sapan oyununda canlar bitince +1 can.
+    case rewarded = "LexaRewardedID"
 }
 
 struct AdSettings: Equatable {
@@ -48,6 +52,8 @@ struct AdSettings: Equatable {
             if flag("explore_enabled") { active.insert(.explore) }
             if flag("quiz_enabled") { active.insert(.quiz) }
             if flag("result_enabled") { active.insert(.result) }
+            if flag("game_enabled") { active.insert(.game) }
+            if flag("rewarded_enabled") { active.insert(.rewarded) }
         }
         if flag("enabled"), flag("app_open_enabled"),
            let every = positiveInteger("app_open_every"),
@@ -70,8 +76,16 @@ final class LexaAds {
     var isEnabled: Bool { !settings.placements.isEmpty }
 
     func allows(_ placement: AdPlacement) -> Bool {
-        settings.placements.contains(placement)
+        #if DEBUG
+        // QA: `-lexaBannerTest YES` Firestore ayarı olmadan Google'ın test banner'larını açar.
+        if Self.bannerTest, [.today, .explore, .quiz, .result, .game].contains(placement) { return true }
+        #endif
+        return settings.placements.contains(placement)
     }
+
+    #if DEBUG
+    static var bannerTest: Bool { UserDefaults.standard.bool(forKey: "lexaBannerTest") }
+    #endif
     @ObservationIgnored private var listener: ListenerRegistration?
     private(set) var needsPrivacyOptions = false
     private var initialization: Task<Void, Never>?
@@ -154,7 +168,11 @@ final class LexaAds {
 
     func unitID(for placement: AdPlacement) -> String? {
         #if DEBUG
-        return placement == .appOpen ? "ca-app-pub-3940256099942544/5575463023" : "ca-app-pub-3940256099942544/2934735716"
+        switch placement {
+        case .appOpen: return "ca-app-pub-3940256099942544/5575463023"
+        case .rewarded: return "ca-app-pub-3940256099942544/1712485313"
+        default: return "ca-app-pub-3940256099942544/2934735716"
+        }
         #else
         let info = Bundle.main.infoDictionary
         guard let appID = info?["GADApplicationIdentifier"] as? String,
@@ -257,8 +275,13 @@ private struct BannerContent: UIViewControllerRepresentable {
             guard request == nil else { return }
             request = Task { [weak self, placement] in
                 let ads = LexaAds.shared
-                guard ads.allows(placement), let id = ads.unitID(for: placement),
-                      await ads.prepare(allowForm: placement != .quiz), ads.allows(placement),
+                guard ads.allows(placement), let id = ads.unitID(for: placement) else { return }
+                #if DEBUG
+                let ready = LexaAds.bannerTest ? (await MobileAds.shared.start(), true).1 : await ads.prepare(allowForm: placement != .quiz)
+                #else
+                let ready = await ads.prepare(allowForm: placement != .quiz)
+                #endif
+                guard ready, ads.allows(placement),
                       !Task.isCancelled, let self, view.window != nil else { return }
                 banner.adUnitID = id
                 banner.load(Request())
@@ -373,6 +396,20 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
     private(set) var waiting = false
     private(set) var isPresenting = false
     private var current: AppOpenAd?
+    /// Soğuk açılışta reklam kararı verildi mi (bekle / bekleme).
+    private(set) var coldStartResolved = false
+    /// Reklam sunum animasyonu bitti, ekranı tamamen kaplıyor.
+    private(set) var coversScreen = false
+    /// Açılış ekranı (splash) bu sürece kadar kalmalı: karar bekleniyor, reklam yükleniyor
+    /// ya da reklam henüz ekranı kaplamadı. Reklam ekranı kaplayınca splash anında kaldırılır;
+    /// böylece reklam kapanınca logo yerine doğrudan ana ekran görünür.
+    var holdsLaunch: Bool { !coldStartResolved || waiting || (isPresenting && !coversScreen) }
+    /// Açılış animasyonu oynarken reklam bekletilir, animasyon bitince gösterilir.
+    private(set) var introPlaying = false
+    /// Açılış splash'i ekranda; puanlama penceresi gibi katmanlar bunu bekler.
+    private(set) var splashVisible = true
+    /// Soğuk açılışta reklamın gelmesi için beklenecek en uzun süre.
+    static let coldStartTimeout: Duration = .seconds(4)
 
     // Son program yalnızca soğuk başlangıç ekranını planlar. Gösterim için
     // Firestore'un bu oturumda doğruladığı güncel program zorunludur.
@@ -402,7 +439,9 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
         case .background:
             counter.background()
             finishWaiting()
+            coldStartResolved = true
         case .active:
+            defer { coldStartResolved = true }
             let cold = counter.count == 0
             guard counter.activate(day: DateKey.string(Date())) else { return }
             guard !AppRouter.shared.showDailyWord, !isPresenting else { return }
@@ -414,7 +453,7 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
                     waiting = true
                     deadline = Task { [weak self] in
                         // Soğuk başlangıçta ayar doğrulaması, izin ve reklam yüklemesi sırayla tamamlanmalı.
-                        try? await Task.sleep(for: .seconds(4))
+                        try? await Task.sleep(for: Self.coldStartTimeout)
                         if !Task.isCancelled { self?.finishWaiting() }
                     }
                 }
@@ -447,7 +486,7 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
             guard !Task.isCancelled, ads.allows(.appOpen) else { return }
             cached = ad
             loadedAt = Date()
-            if waiting { presentIfReady() }
+            if waiting && !introPlaying { presentIfReady() }
         }
     }
 
@@ -460,6 +499,7 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
               let root = scene.keyWindow?.rootViewController, root.presentedViewController == nil,
               (try? ad.canPresent(from: root)) != nil else { return }
         isPresenting = true
+        coversScreen = false
         current = ad
         ad.fullScreenContentDelegate = self
         ad.present(from: root)
@@ -467,6 +507,30 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
 
     func adWillPresentFullScreenContent(_ ad: FullScreenPresentingAd) {
         counter.recordPresentation()
+        // Sunum animasyonu bitince reklam ekranı kaplar; altındaki splash o an kaldırılabilir.
+        let root = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.keyWindow?.rootViewController }.first
+        if let coordinator = root?.transitionCoordinator {
+            coordinator.animate(alongsideTransition: nil) { [weak self] _ in self?.markCovering() }
+        } else {
+            Task { [weak self] in
+                try? await Task.sleep(for: .milliseconds(600))
+                self?.markCovering()
+            }
+        }
+    }
+
+    private func markCovering() {
+        if isPresenting { coversScreen = true }
+    }
+
+    func introStarted() { introPlaying = true }
+
+    func splashEnded() { splashVisible = false }
+
+    func introFinished() {
+        guard introPlaying else { return }
+        introPlaying = false
+        if waiting && cached != nil { presentIfReady() }
     }
 
     private func finishWaiting() {
@@ -477,12 +541,94 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
     func adDidDismissFullScreenContent(_ ad: FullScreenPresentingAd) {
         current = nil
         isPresenting = false
+        coversScreen = false
         preloadIfNeeded()
     }
 
     func ad(_ ad: FullScreenPresentingAd, didFailToPresentFullScreenContentWithError error: Error) {
         current = nil
         isPresenting = false
+        coversScreen = false
         preloadIfNeeded()
+    }
+}
+
+// MARK: - Oyun banner'ı
+
+/// Oyun ekranının banner'ı oyun açılmadan (Oyun listesindeyken) yüklenir.
+/// Oyun açılırken hazırsa en baştan gösterilir; hazır değilse o el reklamsız oynanır,
+/// böylece reklam geç gelince oyun alanı kaymaz ve sahne yeniden kurulmaz.
+@MainActor
+final class GameBannerCache: NSObject, BannerViewDelegate {
+    static let shared = GameBannerCache()
+
+    private var banner: BannerView?
+    private var ready = false
+    private var loading: Task<Void, Never>?
+
+    /// Oyun listesi göründüğünde ve bir oyun kapandığında çağrılır.
+    func preload() {
+        guard !ready, loading == nil else { return }
+        let ads = LexaAds.shared
+        guard ads.allows(.game), let id = ads.unitID(for: .game) else { return }
+        loading = Task { [weak self] in
+            #if DEBUG
+            let prepared = LexaAds.bannerTest ? (await MobileAds.shared.start(), true).1 : await ads.prepare(allowForm: false)
+            #else
+            let prepared = await ads.prepare(allowForm: false)
+            #endif
+            guard let self else { return }
+            guard prepared, ads.allows(.game), !Task.isCancelled else {
+                self.loading = nil
+                return
+            }
+            let banner = self.banner ?? BannerView(adSize: AdSizeBanner)
+            banner.adUnitID = id
+            banner.delegate = self
+            self.banner = banner
+            banner.load(Request())
+        }
+    }
+
+    /// Oyun açılırken bir kez sorulur: hazır banner varsa onu verir.
+    func readyBanner() -> BannerView? {
+        guard ready, LexaAds.shared.allows(.game) else { return nil }
+        return banner
+    }
+
+    func bannerViewDidReceiveAd(_ bannerView: BannerView) {
+        ready = true
+        loading = nil
+    }
+
+    func bannerView(_ bannerView: BannerView, didFailToReceiveAdWithError error: Error) {
+        // Ekrandaki banner'ın yenilemesi başarısız olursa önceki reklam görünmeye devam eder;
+        // yalnızca henüz hiç yüklenmemişse “hazır değil” sayılır.
+        if bannerView.superview == nil { ready = false }
+        loading = nil
+        #if DEBUG
+        NSLog("AdMob game banner: %@", error.localizedDescription)
+        #endif
+    }
+}
+
+/// Önceden yüklenmiş oyun banner'ını ekrana yerleştirir.
+struct PreloadedGameBanner: UIViewControllerRepresentable {
+    let banner: BannerView
+
+    func makeUIViewController(context: Context) -> UIViewController {
+        let controller = UIViewController()
+        controller.view.backgroundColor = .clear
+        banner.removeFromSuperview()
+        banner.rootViewController = controller
+        banner.frame = CGRect(origin: .zero, size: AdSizeBanner.size)
+        controller.view.addSubview(banner)
+        return controller
+    }
+
+    func updateUIViewController(_ controller: UIViewController, context: Context) {}
+
+    static func dismantleUIViewController(_ controller: UIViewController, coordinator: ()) {
+        controller.view.subviews.forEach { $0.removeFromSuperview() }
     }
 }

@@ -1,0 +1,1939 @@
+[
+ {
+  "term": "seis",
+  "meaning": "altı",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈseis/",
+  "example": "Mi hijo tiene seis años.",
+  "exampleTr": "Oğlum altı yaşında.",
+  "usage": "Cinsiyete göre değişmez.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "six",
+  "exampleEn": "My son is six years old.",
+  "usageEn": "It does not change for gender."
+ },
+ {
+  "term": "diez",
+  "meaning": "on",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈdjeθ/",
+  "example": "La tienda abre a las diez.",
+  "exampleTr": "Dükkân saat onda açılıyor.",
+  "usage": "Çoğulu “dieces” yalnızca isim olarak kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "ten",
+  "exampleEn": "The shop opens at ten.",
+  "usageEn": "The plural “dieces” is only used as a noun."
+ },
+ {
+  "term": "once",
+  "meaning": "on bir",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈonθe/",
+  "example": "El equipo de fútbol tiene once jugadores.",
+  "exampleTr": "Futbol takımında on bir oyuncu var.",
+  "usage": "İngilizce “once” (bir kez) ile karıştırılmamalı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "eleven",
+  "exampleEn": "A football team has eleven players.",
+  "usageEn": "Don't confuse it with English “once”."
+ },
+ {
+  "term": "doce",
+  "meaning": "on iki",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈdoθe/",
+  "example": "Comemos a las doce y media.",
+  "exampleTr": "On iki buçukta yemek yiyoruz.",
+  "usage": "“una docena” = bir düzine.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "twelve",
+  "exampleEn": "We eat at half past twelve.",
+  "usageEn": "“una docena” = a dozen."
+ },
+ {
+  "term": "trece",
+  "meaning": "on üç",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈtɾeθe/",
+  "example": "Mañana es martes y trece.",
+  "exampleTr": "Yarın on üçü salı.",
+  "usage": "İspanya'da uğursuz gün “martes y trece”tir, cuma değil.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "thirteen",
+  "exampleEn": "Tomorrow is Tuesday the thirteenth.",
+  "usageEn": "In Spain the unlucky day is “martes y trece”, not Friday."
+ },
+ {
+  "term": "catorce",
+  "meaning": "on dört",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/kaˈtoɾθe/",
+  "example": "Tiene catorce años.",
+  "exampleTr": "On dört yaşında.",
+  "usage": "Yazımda “o” ile biter; “cuatro” ile karıştırılmamalı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fourteen",
+  "exampleEn": "He is fourteen years old.",
+  "usageEn": "Ends in “o”; don't confuse it with “cuatro”."
+ },
+ {
+  "term": "quince",
+  "meaning": "on beş",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈkinθe/",
+  "example": "Llego en quince minutos.",
+  "exampleTr": "On beş dakikaya geliyorum.",
+  "usage": "“quince días” = iki hafta.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fifteen",
+  "exampleEn": "I'll be there in fifteen minutes.",
+  "usageEn": "“quince días” = two weeks."
+ },
+ {
+  "term": "dieciséis",
+  "meaning": "on altı",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/djeθiˈseis/",
+  "example": "Hay dieciséis alumnos en clase.",
+  "exampleTr": "Sınıfta on altı öğrenci var.",
+  "usage": "Tek kelime ve vurgu işaretiyle yazılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "sixteen",
+  "exampleEn": "There are sixteen students in class.",
+  "usageEn": "Written as one word with an accent."
+ },
+ {
+  "term": "diecisiete",
+  "meaning": "on yedi",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/djeθiˈsjete/",
+  "example": "Mi hermana tiene diecisiete años.",
+  "exampleTr": "Kız kardeşim on yedi yaşında.",
+  "usage": "16–19 arası sayılar “dieci-” ile kurulur.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "seventeen",
+  "exampleEn": "My sister is seventeen.",
+  "usageEn": "Numbers 16–19 are formed with “dieci-”."
+ },
+ {
+  "term": "dieciocho",
+  "meaning": "on sekiz",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/djeθiˈotʃo/",
+  "example": "En España se vota a los dieciocho años.",
+  "exampleTr": "İspanya'da on sekiz yaşında oy kullanılır.",
+  "usage": "“dieci + ocho” birleşimidir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "eighteen",
+  "exampleEn": "In Spain people vote at eighteen.",
+  "usageEn": "A compound of “dieci + ocho”."
+ },
+ {
+  "term": "diecinueve",
+  "meaning": "on dokuz",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/djeθiˈnweβe/",
+  "example": "El tren sale a las diecinueve horas.",
+  "exampleTr": "Tren saat on dokuzda kalkıyor.",
+  "usage": "24 saatlik saat düzeninde sık kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "nineteen",
+  "exampleEn": "The train leaves at nineteen hundred hours.",
+  "usageEn": "Often used with the 24-hour clock."
+ },
+ {
+  "term": "treinta",
+  "meaning": "otuz",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈtɾeinta/",
+  "example": "Abril tiene treinta días.",
+  "exampleTr": "Nisan otuz gündür.",
+  "usage": "Birlerle “y” ile birleşir: “treinta y uno”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "thirty",
+  "exampleEn": "April has thirty days.",
+  "usageEn": "Joined to units with “y”: “treinta y uno”."
+ },
+ {
+  "term": "cincuenta",
+  "meaning": "elli",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/θiŋˈkwenta/",
+  "example": "Cuesta cincuenta euros.",
+  "exampleTr": "Elli avro tutuyor.",
+  "usage": "“cinco” ile ilişkilidir ama “cincuenta” yazılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fifty",
+  "exampleEn": "It costs fifty euros.",
+  "usageEn": "Related to “cinco” but spelled “cincuenta”."
+ },
+ {
+  "term": "sesenta",
+  "meaning": "altmış",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/seˈsenta/",
+  "example": "Mi padre tiene sesenta años.",
+  "exampleTr": "Babam altmış yaşında.",
+  "usage": "“setenta” (yetmiş) ile karıştırılmamalı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "sixty",
+  "exampleEn": "My father is sixty.",
+  "usageEn": "Don't confuse it with “setenta” (seventy)."
+ },
+ {
+  "term": "ochenta",
+  "meaning": "seksen",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/oˈtʃenta/",
+  "example": "La abuela tiene ochenta y dos años.",
+  "exampleTr": "Büyükanne seksen iki yaşında.",
+  "usage": "“ocho” kökünden gelir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "eighty",
+  "exampleEn": "Grandma is eighty-two.",
+  "usageEn": "Comes from “ocho”."
+ },
+ {
+  "term": "ciento",
+  "meaning": "yüz (101–199 arası)",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈθjento/",
+  "example": "El libro tiene ciento veinte páginas.",
+  "exampleTr": "Kitap yüz yirmi sayfa.",
+  "usage": "Tam 100 “cien”dir; arkasından sayı gelince “ciento” olur: “ciento uno”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "hundred (101–199)",
+  "exampleEn": "The book has a hundred and twenty pages.",
+  "usageEn": "Exactly 100 is “cien”; with a number after it, it becomes “ciento”: “ciento uno”."
+ },
+ {
+  "term": "doscientos",
+  "meaning": "iki yüz",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/dosˈθjentos/",
+  "example": "Pagué doscientas libras por el billete.",
+  "exampleTr": "Bilete iki yüz sterlin ödedim.",
+  "usage": "Dişil isimle “doscientas” olur.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "two hundred",
+  "exampleEn": "I paid two hundred pounds for the ticket.",
+  "usageEn": "With feminine nouns it becomes “doscientas”."
+ },
+ {
+  "term": "quinientos",
+  "meaning": "beş yüz",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/kiˈnjentos/",
+  "example": "Viven a quinientos metros de aquí.",
+  "exampleTr": "Buraya beş yüz metre uzakta oturuyorlar.",
+  "usage": "Düzensizdir: “cincocientos” değil “quinientos”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "five hundred",
+  "exampleEn": "They live five hundred metres from here.",
+  "usageEn": "Irregular: not “cincocientos” but “quinientos”."
+ },
+ {
+  "term": "el millón",
+  "meaning": "milyon",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el miˈʎon/",
+  "example": "La ciudad tiene un millón de habitantes.",
+  "exampleTr": "Şehrin bir milyon nüfusu var.",
+  "usage": "İsimdir; arkasından “de” gelir: “un millón de personas”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "million",
+  "exampleEn": "The city has a million inhabitants.",
+  "usageEn": "It is a noun, followed by “de”: “un millón de personas”."
+ },
+ {
+  "term": "quinto",
+  "meaning": "beşinci",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈkinto/",
+  "example": "Vivo en el quinto piso.",
+  "exampleTr": "Beşinci katta oturuyorum.",
+  "usage": "Dişili “quinta”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fifth",
+  "exampleEn": "I live on the fifth floor.",
+  "usageEn": "The feminine is “quinta”."
+ },
+ {
+  "term": "sexto",
+  "meaning": "altıncı",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈsesto/",
+  "example": "Está en sexto de primaria.",
+  "exampleTr": "İlkokul altıncı sınıfta.",
+  "usage": "Dişili “sexta”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "sixth",
+  "exampleEn": "She is in sixth year of primary school.",
+  "usageEn": "The feminine is “sexta”."
+ },
+ {
+  "term": "séptimo",
+  "meaning": "yedinci",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈseptimo/",
+  "example": "Es el séptimo día del viaje.",
+  "exampleTr": "Yolculuğun yedinci günü.",
+  "usage": "Dişili “séptima”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "seventh",
+  "exampleEn": "It's the seventh day of the trip.",
+  "usageEn": "The feminine is “séptima”."
+ },
+ {
+  "term": "octavo",
+  "meaning": "sekizinci",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/okˈtaβo/",
+  "example": "Quedó en octavo lugar.",
+  "exampleTr": "Sekizinci oldu.",
+  "usage": "Dişili “octava”; müzikte “oktav” anlamı da var.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "eighth",
+  "exampleEn": "He came eighth.",
+  "usageEn": "The feminine is “octava”; in music it also means octave."
+ },
+ {
+  "term": "noveno",
+  "meaning": "dokuzuncu",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/noˈβeno/",
+  "example": "Es su noveno libro.",
+  "exampleTr": "Bu onun dokuzuncu kitabı.",
+  "usage": "Dişili “novena”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "ninth",
+  "exampleEn": "It's her ninth book.",
+  "usageEn": "The feminine is “novena”."
+ },
+ {
+  "term": "décimo",
+  "meaning": "onuncu",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈdeθimo/",
+  "example": "Celebran su décimo aniversario.",
+  "exampleTr": "Onuncu yıl dönümlerini kutluyorlar.",
+  "usage": "Dişili “décima”; piyangoda “bilet onda biri” anlamı da var.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "tenth",
+  "exampleEn": "They are celebrating their tenth anniversary.",
+  "usageEn": "The feminine is “décima”; in the lottery it is also a tenth-share ticket."
+ },
+ {
+  "term": "quién",
+  "meaning": "kim",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈkjen/",
+  "example": "¿Quién es esa chica?",
+  "exampleTr": "O kız kim?",
+  "usage": "Soru ve ünlemde vurgu işaretiyle yazılır; çoğulu “quiénes”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "who",
+  "exampleEn": "Who is that girl?",
+  "usageEn": "Written with an accent in questions and exclamations; the plural is “quiénes”."
+ },
+ {
+  "term": "cuál",
+  "meaning": "hangisi, hangi",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈkwal/",
+  "example": "¿Cuál es tu número de teléfono?",
+  "exampleTr": "Telefon numaran ne?",
+  "usage": "Seçenekler arasından seçerken kullanılır; çoğulu “cuáles”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "which, what",
+  "exampleEn": "What is your phone number?",
+  "usageEn": "Used when choosing among options; the plural is “cuáles”."
+ },
+ {
+  "term": "dónde",
+  "meaning": "nerede",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/ˈdonde/",
+  "example": "¿Dónde vives?",
+  "exampleTr": "Nerede oturuyorsun?",
+  "usage": "Yön için “adónde” = nereye, köken için “de dónde” = nereden.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "where",
+  "exampleEn": "Where do you live?",
+  "usageEn": "For direction “adónde” = where to; for origin “de dónde” = where from."
+ },
+ {
+  "term": "tú",
+  "meaning": "sen",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈtu/",
+  "example": "¿Tú también eres de Madrid?",
+  "exampleTr": "Sen de mi Madridlisin?",
+  "usage": "Vurgulu “tú” (sen) ile vurgusuz “tu” (senin) farklıdır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "you (informal)",
+  "exampleEn": "Are you from Madrid too?",
+  "usageEn": "Accented “tú” (you) differs from unaccented “tu” (your)."
+ },
+ {
+  "term": "ella",
+  "meaning": "o (kadın)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈeʎa/",
+  "example": "Ella trabaja en un hospital.",
+  "exampleTr": "O bir hastanede çalışıyor.",
+  "usage": "Dişil üçüncü tekil zamirdir; eril karşılığı “él”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "she",
+  "exampleEn": "She works in a hospital.",
+  "usageEn": "The feminine third person pronoun; the masculine is “él”."
+ },
+ {
+  "term": "usted",
+  "meaning": "siz (nezaket)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/usˈteð/",
+  "example": "¿Cómo se llama usted?",
+  "exampleTr": "Adınız nedir?",
+  "usage": "Resmî “siz”dir ama fiil üçüncü tekil şahısta çekimlenir. Kısaltması “Ud.”.",
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "you (formal)",
+  "exampleEn": "What is your name?",
+  "usageEn": "Formal “you”, but the verb takes the third person singular. Abbreviated “Ud.”."
+ },
+ {
+  "term": "nosotros",
+  "meaning": "biz",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/noˈsotɾos/",
+  "example": "Nosotros vamos en tren.",
+  "exampleTr": "Biz trenle gidiyoruz.",
+  "usage": "Hepsi kadınsa “nosotras” olur.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "we",
+  "exampleEn": "We are going by train.",
+  "usageEn": "If all are women it becomes “nosotras”."
+ },
+ {
+  "term": "vosotros",
+  "meaning": "siz (samimi çoğul)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/boˈsotɾos/",
+  "example": "¿Vosotros venís a la fiesta?",
+  "exampleTr": "Siz partiye geliyor musunuz?",
+  "usage": "Yalnızca İspanya'da kullanılır; Latin Amerika'da “ustedes” denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "you (plural, informal)",
+  "exampleEn": "Are you all coming to the party?",
+  "usageEn": "Only used in Spain; Latin America uses “ustedes”."
+ },
+ {
+  "term": "ellos",
+  "meaning": "onlar",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈeʎos/",
+  "example": "Ellos viven en el piso de arriba.",
+  "exampleTr": "Onlar üst katta oturuyor.",
+  "usage": "Hepsi kadınsa “ellas” olur.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "they",
+  "exampleEn": "They live in the flat upstairs.",
+  "usageEn": "If all are women it becomes “ellas”."
+ },
+ {
+  "term": "ustedes",
+  "meaning": "siz (çoğul)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/usˈteðes/",
+  "example": "¿Ustedes quieren algo de beber?",
+  "exampleTr": "Bir şey içmek ister misiniz?",
+  "usage": "Fiil üçüncü çoğul şahısta çekimlenir. Latin Amerika'da samimi çoğul için de kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "you (plural, formal)",
+  "exampleEn": "Would you like something to drink?",
+  "usageEn": "The verb takes the third person plural. In Latin America it is also the informal plural."
+ },
+ {
+  "term": "mí",
+  "meaning": "ben (edattan sonra)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈmi/",
+  "example": "Este regalo es para mí.",
+  "exampleTr": "Bu hediye benim için.",
+  "usage": "Edattan sonra “yo” yerine kullanılır; vurgusuz “mi” (benim) ile karıştırılmamalı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "me (after a preposition)",
+  "exampleEn": "This present is for me.",
+  "usageEn": "Used instead of “yo” after prepositions; don't confuse it with unaccented “mi” (my)."
+ },
+ {
+  "term": "ti",
+  "meaning": "sen (edattan sonra)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈti/",
+  "example": "Lo he comprado para ti.",
+  "exampleTr": "Onu senin için aldım.",
+  "usage": "Edattan sonra “tú” yerine kullanılır; vurgu işareti almaz.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "you (after a preposition)",
+  "exampleEn": "I bought it for you.",
+  "usageEn": "Used instead of “tú” after prepositions; it takes no accent."
+ },
+ {
+  "term": "conmigo",
+  "meaning": "benimle",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/komˈmiɣo/",
+  "example": "¿Quieres venir conmigo al cine?",
+  "exampleTr": "Benimle sinemaya gelmek ister misin?",
+  "usage": "“con + mí” yerine bu biçim kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "with me",
+  "exampleEn": "Do you want to come to the cinema with me?",
+  "usageEn": "Used instead of “con + mí”."
+ },
+ {
+  "term": "contigo",
+  "meaning": "seninle",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/konˈtiɣo/",
+  "example": "Me encanta pasar tiempo contigo.",
+  "exampleTr": "Seninle vakit geçirmeye bayılıyorum.",
+  "usage": "“con + ti” yerine bu biçim kullanılır.",
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "with you",
+  "exampleEn": "I love spending time with you.",
+  "usageEn": "Used instead of “con + ti”."
+ },
+ {
+  "term": "vuestro",
+  "meaning": "sizin (samimi)",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈbwestɾo/",
+  "example": "¿Es este vuestro coche?",
+  "exampleTr": "Bu sizin arabanız mı?",
+  "usage": "Yalnızca İspanya'da; dişili “vuestra”. Latin Amerika'da “su” kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "your (plural, informal)",
+  "exampleEn": "Is this your car?",
+  "usageEn": "Only in Spain; the feminine is “vuestra”. Latin America uses “su”."
+ },
+ {
+  "term": "mío",
+  "meaning": "benim, benimki",
+  "pos": "zamir",
+  "level": "A2",
+  "ipa": "/ˈmio/",
+  "example": "Ese libro es mío.",
+  "exampleTr": "O kitap benim.",
+  "usage": "Vurgulu iyelik biçimidir; isimden sonra ya da tek başına kullanılır. Dişili “mía”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "mine",
+  "exampleEn": "That book is mine.",
+  "usageEn": "The stressed possessive, used after a noun or alone. The feminine is “mía”."
+ },
+ {
+  "term": "tuyo",
+  "meaning": "senin, seninki",
+  "pos": "zamir",
+  "level": "A2",
+  "ipa": "/ˈtuʝo/",
+  "example": "¿Es tuyo este paraguas?",
+  "exampleTr": "Bu şemsiye senin mi?",
+  "usage": "Dişili “tuya”; “un amigo tuyo” = senin bir arkadaşın.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "yours",
+  "exampleEn": "Is this umbrella yours?",
+  "usageEn": "The feminine is “tuya”; “un amigo tuyo” = a friend of yours."
+ },
+ {
+  "term": "suyo",
+  "meaning": "onun, onunki; sizinki",
+  "pos": "zamir",
+  "level": "A2",
+  "ipa": "/ˈsuʝo/",
+  "example": "La culpa no es suya.",
+  "exampleTr": "Suç onun değil.",
+  "usage": "Hem “onun” hem “sizin (usted)” anlamına gelebilir; dişili “suya”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "his, hers, theirs, yours",
+  "exampleEn": "It isn't his fault.",
+  "usageEn": "Can mean his, hers, theirs or yours (usted); the feminine is “suya”."
+ },
+ {
+  "term": "aquel",
+  "meaning": "şu, o (uzaktaki)",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/aˈkel/",
+  "example": "¿Ves aquel edificio al fondo?",
+  "exampleTr": "İleride şu binayı görüyor musun?",
+  "usage": "Hem konuşandan hem dinleyenden uzak olanı gösterir; dişili “aquella”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "that (over there)",
+  "exampleEn": "Do you see that building in the distance?",
+  "usageEn": "Points to something far from both speaker and listener; the feminine is “aquella”."
+ },
+ {
+  "term": "eso",
+  "meaning": "o, bu (şey)",
+  "pos": "zamir",
+  "level": "A1",
+  "ipa": "/ˈeso/",
+  "example": "Eso no es verdad.",
+  "exampleTr": "O doğru değil.",
+  "usage": "Nötr gösterme zamiridir; belirli bir isim yerine değil, bir durum ya da fikir yerine geçer.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "that",
+  "exampleEn": "That isn't true.",
+  "usageEn": "A neuter demonstrative; refers to a situation or idea, not a specific noun."
+ },
+ {
+  "term": "aquello",
+  "meaning": "o (uzaktaki şey/olay)",
+  "pos": "zamir",
+  "level": "A2",
+  "ipa": "/aˈkeʎo/",
+  "example": "¿Te acuerdas de aquello que pasó en el viaje?",
+  "exampleTr": "Yolculukta olan o şeyi hatırlıyor musun?",
+  "usage": "Nötrdür; zamanca ya da mekânca uzak bir şeyi anlatır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "that (thing over there or in the past)",
+  "exampleEn": "Do you remember that thing that happened on the trip?",
+  "usageEn": "Neuter; refers to something distant in time or space."
+ },
+ {
+  "term": "ninguno",
+  "meaning": "hiçbiri, hiçbir",
+  "pos": "zamir",
+  "level": "A2",
+  "ipa": "/niŋˈɡuno/",
+  "example": "Ninguno de mis amigos vino.",
+  "exampleTr": "Arkadaşlarımdan hiçbiri gelmedi.",
+  "usage": "Eril tekil isimden önce “ningún” olur; dişili “ninguna”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "none, no",
+  "exampleEn": "None of my friends came.",
+  "usageEn": "Before a masculine singular noun it becomes “ningún”; the feminine is “ninguna”."
+ },
+ {
+  "term": "cualquiera",
+  "meaning": "herhangi biri, herhangi",
+  "pos": "zamir",
+  "level": "B1",
+  "ipa": "/kwalˈkjeɾa/",
+  "example": "Cualquiera puede aprender a nadar.",
+  "exampleTr": "Herkes yüzmeyi öğrenebilir.",
+  "usage": "İsimden önce “cualquier” olur: “cualquier día”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "anyone, any",
+  "exampleEn": "Anyone can learn to swim.",
+  "usageEn": "Before a noun it becomes “cualquier”: “cualquier día”."
+ },
+ {
+  "term": "tal",
+  "meaning": "böyle, öyle",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ˈtal/",
+  "example": "Nunca he dicho tal cosa.",
+  "exampleTr": "Hiç öyle bir şey söylemedim.",
+  "usage": "“¿Qué tal?” = nasılsın?; “tal vez” = belki; “con tal de que” = yeter ki.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "such",
+  "exampleEn": "I have never said such a thing.",
+  "usageEn": "“¿Qué tal?” = how are you?; “tal vez” = maybe; “con tal de que” = provided that."
+ },
+ {
+  "term": "varios",
+  "meaning": "birkaç, çeşitli",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈbaɾjos/",
+  "example": "He estado en España varias veces.",
+  "exampleTr": "İspanya'da birkaç kez bulundum.",
+  "usage": "Hep çoğuldur; dişili “varias”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "several",
+  "exampleEn": "I have been to Spain several times.",
+  "usageEn": "Always plural; the feminine is “varias”."
+ },
+ {
+  "term": "según",
+  "meaning": "-e göre",
+  "pos": "edat",
+  "level": "A2",
+  "ipa": "/seˈɣun/",
+  "example": "Según el pronóstico, mañana lloverá.",
+  "exampleTr": "Hava tahminine göre yarın yağmur yağacak.",
+  "usage": "Kişi zamirlerinin özne biçimi gelir: “según tú”, “según ella”.",
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "according to",
+  "exampleEn": "According to the forecast, it will rain tomorrow.",
+  "usageEn": "Takes subject pronouns: “según tú”, “según ella”."
+ },
+ {
+  "term": "excepto",
+  "meaning": "hariç, dışında",
+  "pos": "edat",
+  "level": "B1",
+  "ipa": "/esˈθepto/",
+  "example": "Abrimos todos los días excepto los lunes.",
+  "exampleTr": "Pazartesi hariç her gün açığız.",
+  "usage": "“salvo” ve “menos” ile eş anlamlıdır; zamirle özne biçimi gelir: “excepto tú”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "except",
+  "exampleEn": "We are open every day except Mondays.",
+  "usageEn": "Synonymous with “salvo” and “menos”; takes subject pronouns: “excepto tú”."
+ },
+ {
+  "term": "salvo",
+  "meaning": "hariç, -den başka",
+  "pos": "edat",
+  "level": "B2",
+  "ipa": "/ˈsalβo/",
+  "example": "Todos aprobaron salvo Juan.",
+  "exampleTr": "Juan hariç herkes geçti.",
+  "usage": "Resmî dilde “excepto” yerine; “a salvo” ise “güvende” demektir.",
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "except, save",
+  "exampleEn": "Everyone passed except Juan.",
+  "usageEn": "Used instead of “excepto” in formal language; “a salvo” means safe."
+ },
+ {
+  "term": "hola",
+  "meaning": "merhaba",
+  "pos": "ünlem",
+  "level": "A1",
+  "ipa": "/ˈola/",
+  "example": "¡Hola! ¿Qué tal estás?",
+  "exampleTr": "Merhaba! Nasılsın?",
+  "usage": "Günün her saatinde kullanılan genel selamlaşmadır; “h” okunmaz.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "hello, hi",
+  "exampleEn": "Hello! How are you?",
+  "usageEn": "The general greeting at any time of day; the “h” is silent."
+ },
+ {
+  "term": "adiós",
+  "meaning": "hoşça kal, güle güle",
+  "pos": "ünlem",
+  "level": "A1",
+  "ipa": "/aˈðjos/",
+  "example": "Adiós, ¡hasta mañana!",
+  "exampleTr": "Hoşça kal, yarın görüşürüz!",
+  "usage": "Vedalaşmada kullanılır; günlük dilde “hasta luego” daha yaygındır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "goodbye",
+  "exampleEn": "Goodbye, see you tomorrow!",
+  "usageEn": "Used when parting; in everyday speech “hasta luego” is more common."
+ },
+ {
+  "term": "por favor",
+  "meaning": "lütfen",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/poɾ faˈβoɾ/",
+  "example": "Un café, por favor.",
+  "exampleTr": "Bir kahve, lütfen.",
+  "usage": "Rica ederken cümlenin başına ya da sonuna eklenir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "please",
+  "exampleEn": "A coffee, please.",
+  "usageEn": "Added at the start or end of a request."
+ },
+ {
+  "term": "disculpe",
+  "meaning": "affedersiniz",
+  "pos": "ünlem",
+  "level": "A1",
+  "ipa": "/disˈkulpe/",
+  "example": "Disculpe, ¿dónde está la parada?",
+  "exampleTr": "Affedersiniz, durak nerede?",
+  "usage": "Resmî “usted” hitabıdır; samimisi “disculpa”.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "excuse me",
+  "exampleEn": "Excuse me, where is the stop?",
+  "usageEn": "Formal (usted) form; the informal form is “disculpa”."
+ },
+ {
+  "term": "encantado",
+  "meaning": "memnun oldum; çok memnun",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/eŋkanˈtaðo/",
+  "example": "—Te presento a Ana. —Encantado.",
+  "exampleTr": "—Sana Ana'yı tanıştırayım. —Memnun oldum.",
+  "usage": "Tanışırken söylenir; kadın söylüyorsa “encantada”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "pleased to meet you; delighted",
+  "exampleEn": "“This is Ana.” “Pleased to meet you.”",
+  "usageEn": "Said when meeting someone; a woman says “encantada”."
+ },
+ {
+  "term": "cuidado",
+  "meaning": "dikkat; özen",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/kwiˈðaðo/",
+  "example": "¡Cuidado con el perro!",
+  "exampleTr": "Köpeğe dikkat!",
+  "usage": "Ünlem olarak “¡cuidado!” = dikkat!; “con cuidado” = dikkatle.",
+  "topics": [
+   "gunluk",
+   "saglik"
+  ],
+  "meaningEn": "care; watch out",
+  "exampleEn": "Beware of the dog!",
+  "usageEn": "As an exclamation “¡cuidado!” = watch out!; “con cuidado” = carefully."
+ },
+ {
+  "term": "el rato",
+  "meaning": "bir süre, kısa zaman",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈrato/",
+  "example": "Espera un rato, ahora vuelvo.",
+  "exampleTr": "Biraz bekle, şimdi dönüyorum.",
+  "usage": "“un rato” = biraz; “a ratos” = zaman zaman; “pasar un buen rato” = iyi vakit geçirmek.",
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "while, short time",
+  "exampleEn": "Wait a while, I'll be right back.",
+  "usageEn": "“un rato” = a little while; “a ratos” = at times; “pasar un buen rato” = to have a good time."
+ },
+ {
+  "term": "el miércoles",
+  "meaning": "çarşamba",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el ˈmjeɾkoles/",
+  "example": "El miércoles tengo clase de inglés.",
+  "exampleTr": "Çarşamba İngilizce dersim var.",
+  "usage": "Gün adları küçük harfle yazılır; çoğulu aynıdır: “los miércoles”.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "Wednesday",
+  "exampleEn": "On Wednesday I have an English class.",
+  "usageEn": "Day names are written in lower case; the plural is the same: “los miércoles”."
+ },
+ {
+  "term": "el domingo",
+  "meaning": "pazar",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el doˈmiŋɡo/",
+  "example": "Los domingos comemos con mis abuelos.",
+  "exampleTr": "Pazar günleri büyükannemlerle yemek yiyoruz.",
+  "usage": "“los domingos” = her pazar.",
+  "topics": [
+   "zaman",
+   "aile"
+  ],
+  "meaningEn": "Sunday",
+  "exampleEn": "On Sundays we eat with my grandparents.",
+  "usageEn": "“los domingos” = every Sunday."
+ },
+ {
+  "term": "la década",
+  "meaning": "on yıl",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la ˈdekaða/",
+  "example": "La ciudad ha cambiado mucho en la última década.",
+  "exampleTr": "Şehir son on yılda çok değişti.",
+  "usage": "“la década de los noventa” = doksanlı yıllar.",
+  "topics": [
+   "zaman",
+   "akademik"
+  ],
+  "meaningEn": "decade",
+  "exampleEn": "The city has changed a lot in the last decade.",
+  "usageEn": "“la década de los noventa” = the nineties."
+ },
+ {
+  "term": "enfrente",
+  "meaning": "karşıda",
+  "pos": "zarf",
+  "level": "A2",
+  "ipa": "/emˈfɾente/",
+  "example": "La farmacia está enfrente del banco.",
+  "exampleTr": "Eczane bankanın karşısında.",
+  "usage": "Bir yere göre: “enfrente de”.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "opposite, across",
+  "exampleEn": "The pharmacy is opposite the bank.",
+  "usageEn": "Relative to a place: “enfrente de”."
+ },
+ {
+  "term": "al lado",
+  "meaning": "yanında, bitişikte",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/al ˈlaðo/",
+  "example": "Mi casa está al lado del parque.",
+  "exampleTr": "Evim parkın yanında.",
+  "usage": "Bir yere göre: “al lado de”.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "next to, beside",
+  "exampleEn": "My house is next to the park.",
+  "usageEn": "Relative to a place: “al lado de”."
+ },
+ {
+  "term": "peor",
+  "meaning": "daha kötü; en kötü",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/peˈoɾ/",
+  "example": "Hoy el tiempo está peor que ayer.",
+  "exampleTr": "Bugün hava dünden daha kötü.",
+  "usage": "“malo” ve “mal”ın karşılaştırma biçimidir; “el peor” = en kötüsü.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "worse; worst",
+  "exampleEn": "The weather today is worse than yesterday.",
+  "usageEn": "Comparative of “malo” and “mal”; “el peor” = the worst."
+ },
+ {
+  "term": "despacio",
+  "meaning": "yavaşça, yavaş",
+  "pos": "zarf",
+  "level": "A2",
+  "ipa": "/desˈpaθjo/",
+  "example": "Habla más despacio, por favor.",
+  "exampleTr": "Lütfen daha yavaş konuş.",
+  "usage": "Karşıtı “deprisa” = hızlıca.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "slowly",
+  "exampleEn": "Speak more slowly, please.",
+  "usageEn": "The opposite is “deprisa” = quickly."
+ },
+ {
+  "term": "juntos",
+  "meaning": "birlikte",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈxuntos/",
+  "example": "Vamos juntos al concierto.",
+  "exampleTr": "Konsere birlikte gidiyoruz.",
+  "usage": "Sıfattır ve uyum yapar: “juntas”.",
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "together",
+  "exampleEn": "We're going to the concert together.",
+  "usageEn": "An adjective that agrees: “juntas”."
+ },
+ {
+  "term": "actualmente",
+  "meaning": "şu anda, günümüzde",
+  "pos": "zarf",
+  "level": "B1",
+  "ipa": "/aktwalˈmente/",
+  "example": "Actualmente vivo en Sevilla.",
+  "exampleTr": "Şu anda Sevilla'da yaşıyorum.",
+  "usage": "Yanıltıcıdır: İngilizce “actually” değil “şu sıralar” demektir; “actually” = “en realidad”.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "currently, nowadays",
+  "exampleEn": "I currently live in Seville.",
+  "usageEn": "A false friend: it does not mean “actually” (that is “en realidad”)."
+ },
+ {
+  "term": "antiguamente",
+  "meaning": "eskiden",
+  "pos": "zarf",
+  "level": "B1",
+  "ipa": "/antiɣwaˈmente/",
+  "example": "Antiguamente la gente viajaba a caballo.",
+  "exampleTr": "Eskiden insanlar at ile yolculuk ederdi.",
+  "usage": "Genellikle geçmiş zaman (imperfecto) ile kullanılır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "in the old days, formerly",
+  "exampleEn": "In the old days people travelled on horseback.",
+  "usageEn": "Usually used with the imperfect tense."
+ },
+ {
+  "term": "últimamente",
+  "meaning": "son zamanlarda",
+  "pos": "zarf",
+  "level": "B1",
+  "ipa": "/ultimaˈmente/",
+  "example": "Últimamente duermo muy mal.",
+  "exampleTr": "Son zamanlarda çok kötü uyuyorum.",
+  "usage": "Yakın geçmişten şimdiye uzanan durumlar için kullanılır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "lately",
+  "exampleEn": "Lately I've been sleeping very badly.",
+  "usageEn": "Used for situations from the recent past up to now."
+ },
+ {
+  "term": "finalmente",
+  "meaning": "sonunda, son olarak",
+  "pos": "zarf",
+  "level": "A2",
+  "ipa": "/finalˈmente/",
+  "example": "Finalmente encontramos un hotel.",
+  "exampleTr": "Sonunda bir otel bulduk.",
+  "usage": "Sıralamada “por último” ile eş anlamlıdır.",
+  "topics": [
+   "zaman",
+   "akademik"
+  ],
+  "meaningEn": "finally",
+  "exampleEn": "Finally we found a hotel.",
+  "usageEn": "In a sequence, synonymous with “por último”."
+ },
+ {
+  "term": "afortunadamente",
+  "meaning": "neyse ki, bereket versin",
+  "pos": "zarf",
+  "level": "B1",
+  "ipa": "/afoɾtunaðaˈmente/",
+  "example": "Afortunadamente, nadie resultó herido.",
+  "exampleTr": "Neyse ki kimse yaralanmadı.",
+  "usage": "“por suerte” ile eş anlamlıdır; karşıtı “desgraciadamente”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fortunately",
+  "exampleEn": "Fortunately, nobody was hurt.",
+  "usageEn": "Synonymous with “por suerte”; the opposite is “desgraciadamente”."
+ },
+ {
+  "term": "seguramente",
+  "meaning": "büyük olasılıkla, herhâlde",
+  "pos": "zarf",
+  "level": "B1",
+  "ipa": "/seɣuɾaˈmente/",
+  "example": "Seguramente llegará tarde, como siempre.",
+  "exampleTr": "Herhâlde her zamanki gibi geç kalacak.",
+  "usage": "“kesinlikle” değil “muhtemelen” demektir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "probably, most likely",
+  "exampleEn": "He'll probably be late, as always.",
+  "usageEn": "Means “probably”, not “certainly”."
+ },
+ {
+  "term": "hace",
+  "meaning": "önce (süre)",
+  "pos": "edat",
+  "level": "A1",
+  "ipa": "/ˈaθe/",
+  "example": "Llegué a España hace dos años.",
+  "exampleTr": "İki yıl önce İspanya'ya geldim.",
+  "usage": "Süreden önce gelir: “hace + süre”. “hacer” fiilinden gelir.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "ago",
+  "exampleEn": "I arrived in Spain two years ago.",
+  "usageEn": "Goes before the time period: “hace + time”. It comes from the verb “hacer”."
+ },
+ {
+  "term": "desde hace",
+  "meaning": "-den beri",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/ˈdesðe ˈaθe/",
+  "example": "Estudio español desde hace tres años.",
+  "exampleTr": "Üç yıldır İspanyolca çalışıyorum.",
+  "usage": "Şimdiki zamanla süren durumu anlatır; belirli tarih için “desde” kullanılır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "for (a period up to now)",
+  "exampleEn": "I have been studying Spanish for three years.",
+  "usageEn": "Used with the present for ongoing situations; for a specific date use “desde”."
+ },
+ {
+  "term": "dentro de",
+  "meaning": "içinde; ... sonra",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/ˈdentɾo ðe/",
+  "example": "El tren sale dentro de diez minutos.",
+  "exampleTr": "Tren on dakika sonra kalkıyor.",
+  "usage": "Gelecekteki süre için kullanılır; mekânda “içinde” demektir: “dentro de la caja”.",
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "in (time from now); inside",
+  "exampleEn": "The train leaves in ten minutes.",
+  "usageEn": "Used for time in the future; for place it means inside: “dentro de la caja”."
+ },
+ {
+  "term": "por la mañana",
+  "meaning": "sabahleyin",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/poɾ la maˈɲana/",
+  "example": "Por la mañana voy al gimnasio.",
+  "exampleTr": "Sabahları spor salonuna gidiyorum.",
+  "usage": "Aynı yapı: “por la tarde” (öğleden sonra), “por la noche” (geceleyin). Saatle “de la mañana” kullanılır.",
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "in the morning",
+  "exampleEn": "In the morning I go to the gym.",
+  "usageEn": "Same pattern: “por la tarde”, “por la noche”. With clock times use “de la mañana”."
+ },
+ {
+  "term": "esta noche",
+  "meaning": "bu gece, bu akşam",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/ˈesta ˈnotʃe/",
+  "example": "¿Qué haces esta noche?",
+  "exampleTr": "Bu akşam ne yapıyorsun?",
+  "usage": "Benzer: “esta mañana” (bu sabah), “esta tarde” (bu öğleden sonra).",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "tonight",
+  "exampleEn": "What are you doing tonight?",
+  "usageEn": "Similar: “esta mañana” (this morning), “esta tarde” (this afternoon)."
+ },
+ {
+  "term": "la semana que viene",
+  "meaning": "gelecek hafta",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/la seˈmana ke ˈβjene/",
+  "example": "La semana que viene empiezo un trabajo nuevo.",
+  "exampleTr": "Gelecek hafta yeni bir işe başlıyorum.",
+  "usage": "“la próxima semana” ile eş anlamlıdır; “el mes que viene” de aynı yapıdadır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "next week",
+  "exampleEn": "Next week I start a new job.",
+  "usageEn": "Synonymous with “la próxima semana”; “el mes que viene” follows the same pattern."
+ },
+ {
+  "term": "el año pasado",
+  "meaning": "geçen yıl",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/el ˈaɲo paˈsaðo/",
+  "example": "El año pasado fuimos a Italia.",
+  "exampleTr": "Geçen yıl İtalya'ya gittik.",
+  "usage": "Genellikle “pretérito indefinido” ile kullanılır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "last year",
+  "exampleEn": "Last year we went to Italy.",
+  "usageEn": "Usually used with the preterite."
+ },
+ {
+  "term": "menor",
+  "meaning": "daha küçük; en küçük",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/meˈnoɾ/",
+  "example": "Mi hermano menor tiene diez años.",
+  "exampleTr": "Küçük kardeşim on yaşında.",
+  "usage": "Yaş için “más pequeño” yerine; “menor de edad” = reşit olmayan.",
+  "topics": [
+   "aile",
+   "gunluk"
+  ],
+  "meaningEn": "younger; smaller",
+  "exampleEn": "My younger brother is ten.",
+  "usageEn": "Used for age instead of “más pequeño”; “menor de edad” = a minor."
+ },
+ {
+  "term": "serio",
+  "meaning": "ciddi",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈseɾjo/",
+  "example": "Es un problema muy serio.",
+  "exampleTr": "Bu çok ciddi bir sorun.",
+  "usage": "“en serio” = ciddi olarak, gerçekten mi?",
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "serious",
+  "exampleEn": "It's a very serious problem.",
+  "usageEn": "“en serio” = seriously, really?"
+ },
+ {
+  "term": "importante",
+  "meaning": "önemli",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/impoɾˈtante/",
+  "example": "Es importante beber mucha agua.",
+  "exampleTr": "Bol su içmek önemli.",
+  "usage": "“lo importante” = önemli olan.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "important",
+  "exampleEn": "It's important to drink a lot of water.",
+  "usageEn": "“lo importante” = what matters."
+ },
+ {
+  "term": "imposible",
+  "meaning": "imkânsız",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/impoˈsiβle/",
+  "example": "Es imposible terminar hoy.",
+  "exampleTr": "Bugün bitirmek imkânsız.",
+  "usage": "Karşıtı “posible”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "impossible",
+  "exampleEn": "It's impossible to finish today.",
+  "usageEn": "The opposite is “posible”."
+ },
+ {
+  "term": "igual",
+  "meaning": "aynı, eşit; belki",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/iˈɣwal/",
+  "example": "Tu camiseta es igual que la mía.",
+  "exampleTr": "Tişörtün benimkiyle aynı.",
+  "usage": "Günlük dilde zarf olarak “belki”: “Igual llueve mañana”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "the same, equal; maybe",
+  "exampleEn": "Your T-shirt is the same as mine.",
+  "usageEn": "In colloquial speech it is also an adverb meaning maybe: “Igual llueve mañana”."
+ },
+ {
+  "term": "privado",
+  "meaning": "özel",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/pɾiˈβaðo/",
+  "example": "Es un colegio privado.",
+  "exampleTr": "Bu bir özel okul.",
+  "usage": "Karşıtı “público” = devlete ait, kamusal.",
+  "topics": [
+   "okul",
+   "is"
+  ],
+  "meaningEn": "private",
+  "exampleEn": "It's a private school.",
+  "usageEn": "The opposite is “público” = public."
+ },
+ {
+  "term": "entero",
+  "meaning": "bütün, tam",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/enˈteɾo/",
+  "example": "Se comió la pizza entera.",
+  "exampleTr": "Pizzanın tamamını yedi.",
+  "usage": "“todo el día” yerine “el día entero” da denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "whole, entire",
+  "exampleEn": "He ate the whole pizza.",
+  "usageEn": "“el día entero” can be used instead of “todo el día”."
+ },
+ {
+  "term": "medio",
+  "meaning": "yarım; orta",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ˈmeðjo/",
+  "example": "Compré medio kilo de tomates.",
+  "exampleTr": "Yarım kilo domates aldım.",
+  "usage": "İsimden önce artikelsiz kullanılır: “medio kilo”, “media hora”. Zarf olarak “yarı”: “medio dormido”.",
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "half; middle",
+  "exampleEn": "I bought half a kilo of tomatoes.",
+  "usageEn": "Used before a noun without an article: “medio kilo”, “media hora”. As an adverb it means half: “medio dormido”."
+ },
+ {
+  "term": "superior",
+  "meaning": "üst, üstün",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/supeˈɾjoɾ/",
+  "example": "Las habitaciones están en el piso superior.",
+  "exampleTr": "Odalar üst katta.",
+  "usage": "Karşıtı “inferior”; “educación superior” = yükseköğretim.",
+  "topics": [
+   "akademik",
+   "ev"
+  ],
+  "meaningEn": "upper, higher, superior",
+  "exampleEn": "The bedrooms are on the upper floor.",
+  "usageEn": "The opposite is “inferior”; “educación superior” = higher education."
+ },
+ {
+  "term": "inferior",
+  "meaning": "alt, aşağı",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/imfeˈɾjoɾ/",
+  "example": "La parte inferior de la caja está rota.",
+  "exampleTr": "Kutunun alt kısmı kırık.",
+  "usage": "Karşıtı “superior”; “inferior a” = -den düşük.",
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "lower, inferior",
+  "exampleEn": "The bottom of the box is broken.",
+  "usageEn": "The opposite is “superior”; “inferior a” = lower than."
+ },
+ {
+  "term": "exterior",
+  "meaning": "dış, dışarı",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/eksteˈɾjoɾ/",
+  "example": "La habitación es exterior y tiene mucha luz.",
+  "exampleTr": "Oda dışa bakıyor ve çok ışık alıyor.",
+  "usage": "İsim olarak “el exterior” = yurt dışı, dış kısım.",
+  "topics": [
+   "ev",
+   "seyahat"
+  ],
+  "meaningEn": "outer, exterior",
+  "exampleEn": "The room faces outwards and has lots of light.",
+  "usageEn": "As a noun “el exterior” = abroad, the outside."
+ },
+ {
+  "term": "interior",
+  "meaning": "iç",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/inteˈɾjoɾ/",
+  "example": "Prefiero un piso interior, más tranquilo.",
+  "exampleTr": "İç tarafa bakan, daha sakin bir daire tercih ederim.",
+  "usage": "İsim olarak “el interior” = iç kısım; “ropa interior” = iç çamaşırı.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "inner, interior",
+  "exampleEn": "I prefer an inside flat, it's quieter.",
+  "usageEn": "As a noun “el interior” = the inside; “ropa interior” = underwear."
+ },
+ {
+  "term": "posterior",
+  "meaning": "sonraki; arka",
+  "pos": "sıfat",
+  "level": "B2",
+  "ipa": "/posteˈɾjoɾ/",
+  "example": "El asunto se tratará en una reunión posterior.",
+  "exampleTr": "Konu sonraki bir toplantıda ele alınacak.",
+  "usage": "“posterior a” = -den sonra; karşıtı “anterior”.",
+  "topics": [
+   "akademik",
+   "is"
+  ],
+  "meaningEn": "later, subsequent; rear",
+  "exampleEn": "The matter will be dealt with at a later meeting.",
+  "usageEn": "“posterior a” = after; the opposite is “anterior”."
+ },
+ {
+  "term": "fino",
+  "meaning": "ince; zarif",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ˈfino/",
+  "example": "Corta el pan en rebanadas finas.",
+  "exampleTr": "Ekmeği ince dilimler hâlinde kes.",
+  "usage": "Kişi için “kibar, zarif” anlamındadır.",
+  "topics": [
+   "yemek",
+   "gunluk"
+  ],
+  "meaningEn": "thin, fine; refined",
+  "exampleEn": "Cut the bread into thin slices.",
+  "usageEn": "Of a person it means refined, polite."
+ },
+ {
+  "term": "áspero",
+  "meaning": "pürüzlü, sert",
+  "pos": "sıfat",
+  "level": "B2",
+  "ipa": "/ˈaspeɾo/",
+  "example": "Esta toalla es muy áspera.",
+  "exampleTr": "Bu havlu çok sert.",
+  "usage": "Karşıtı “suave” = yumuşak; mecazen “kaba, sert (kişi)”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "rough, harsh",
+  "exampleEn": "This towel is very rough.",
+  "usageEn": "The opposite is “suave”; figuratively it means harsh (of a person)."
+ },
+ {
+  "term": "ordenado",
+  "meaning": "düzenli, toplu",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/oɾðeˈnaðo/",
+  "example": "Tiene la habitación siempre ordenada.",
+  "exampleTr": "Odası her zaman derli toplu.",
+  "usage": "Karşıtı “desordenado” = dağınık.",
+  "topics": [
+   "ev",
+   "gunluk"
+  ],
+  "meaningEn": "tidy",
+  "exampleEn": "His room is always tidy.",
+  "usageEn": "The opposite is “desordenado” = messy."
+ },
+ {
+  "term": "usado",
+  "meaning": "kullanılmış, ikinci el",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/uˈsaðo/",
+  "example": "Me compré un coche usado.",
+  "exampleTr": "İkinci el bir araba aldım.",
+  "usage": "“de segunda mano” ile eş anlamlıdır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "used, second-hand",
+  "exampleEn": "I bought myself a used car.",
+  "usageEn": "Synonymous with “de segunda mano”."
+ },
+ {
+  "term": "ajeno",
+  "meaning": "başkasına ait, yabancı",
+  "pos": "sıfat",
+  "level": "B2",
+  "ipa": "/aˈxeno/",
+  "example": "No toques las cosas ajenas.",
+  "exampleTr": "Başkasının eşyalarına dokunma.",
+  "usage": "“ajeno a” = -den habersiz, -e yabancı.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "someone else's, alien",
+  "exampleEn": "Don't touch other people's things.",
+  "usageEn": "“ajeno a” = unaware of, unrelated to."
+ },
+ {
+  "term": "común",
+  "meaning": "ortak; yaygın",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/koˈmun/",
+  "example": "Tenemos muchos amigos en común.",
+  "exampleTr": "Çok ortak arkadaşımız var.",
+  "usage": "“en común” = ortak; “por lo común” = genellikle.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "common, shared",
+  "exampleEn": "We have a lot of friends in common.",
+  "usageEn": "“en común” = in common; “por lo común” = usually."
+ },
+ {
+  "term": "habitual",
+  "meaning": "olağan, alışılmış",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/aβiˈtwal/",
+  "example": "Es mi restaurante habitual.",
+  "exampleTr": "Bu benim her zaman gittiğim restoran.",
+  "usage": "“como es habitual” = her zamanki gibi.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "usual, regular",
+  "exampleEn": "It's my usual restaurant.",
+  "usageEn": "“como es habitual” = as usual."
+ },
+ {
+  "term": "reciente",
+  "meaning": "yeni, son",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/reˈθjente/",
+  "example": "Según un estudio reciente, dormir poco es peligroso.",
+  "exampleTr": "Yeni bir araştırmaya göre az uyumak tehlikeli.",
+  "usage": "Zarf hâli “recientemente”; “recién” geçmiş ortaçtan önce kullanılır: “recién llegado”.",
+  "topics": [
+   "zaman",
+   "akademik"
+  ],
+  "meaningEn": "recent",
+  "exampleEn": "According to a recent study, sleeping little is dangerous.",
+  "usageEn": "The adverb is “recientemente”; “recién” goes before past participles: “recién llegado”."
+ },
+ {
+  "term": "oficial",
+  "meaning": "resmî",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ofiˈθjal/",
+  "example": "El idioma oficial de Brasil es el portugués.",
+  "exampleTr": "Brezilya'nın resmî dili Portekizce.",
+  "usage": "İsim olarak “subay” anlamına da gelir.",
+  "topics": [
+   "is",
+   "akademik"
+  ],
+  "meaningEn": "official",
+  "exampleEn": "The official language of Brazil is Portuguese.",
+  "usageEn": "As a noun it also means an officer."
+ },
+ {
+  "term": "real",
+  "meaning": "gerçek; kraliyet",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/reˈal/",
+  "example": "La película está basada en una historia real.",
+  "exampleTr": "Film gerçek bir hikâyeye dayanıyor.",
+  "usage": "İki anlamı vardır: “gerçek” ve “kraliyete ait” (“el Palacio Real”).",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "real; royal",
+  "exampleEn": "The film is based on a true story.",
+  "usageEn": "Two meanings: real and royal (“el Palacio Real”)."
+ },
+ {
+  "term": "brillante",
+  "meaning": "parlak; zeki",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/bɾiˈʎante/",
+  "example": "Es una alumna brillante.",
+  "exampleTr": "Çok parlak bir öğrenci.",
+  "usage": "Hem ışık hem zekâ için kullanılır.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "bright, brilliant",
+  "exampleEn": "She's a brilliant student.",
+  "usageEn": "Used both for light and intelligence."
+ },
+ {
+  "term": "terrible",
+  "meaning": "korkunç, berbat",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/teˈriβle/",
+  "example": "Hizo un frío terrible.",
+  "exampleTr": "Korkunç bir soğuk vardı.",
+  "usage": "Günlük dilde “çok kötü” anlamında güçlü bir sıfattır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "terrible",
+  "exampleEn": "It was terribly cold.",
+  "usageEn": "A strong everyday adjective for very bad."
+ },
+ {
+  "term": "perfecto",
+  "meaning": "mükemmel, kusursuz",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/peɾˈfekto/",
+  "example": "—¿Quedamos a las seis? —Perfecto.",
+  "exampleTr": "—Saat altıda buluşalım mı? —Harika.",
+  "usage": "Kabul ederken tek başına “tamam, harika” anlamında kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "perfect",
+  "exampleEn": "“Shall we meet at six?” “Perfect.”",
+  "usageEn": "On its own it is used to agree: great, fine."
+ },
+ {
+  "term": "excelente",
+  "meaning": "mükemmel, harika",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/eksθeˈlente/",
+  "example": "La comida estaba excelente.",
+  "exampleTr": "Yemek harikaydı.",
+  "usage": "Cinsiyete göre değişmez.",
+  "topics": [
+   "gunluk",
+   "yemek"
+  ],
+  "meaningEn": "excellent",
+  "exampleEn": "The food was excellent.",
+  "usageEn": "It does not change for gender."
+ },
+ {
+  "term": "regular",
+  "meaning": "orta, vasat; düzenli",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/reɣuˈlaɾ/",
+  "example": "—¿Qué tal el examen? —Regular.",
+  "exampleTr": "—Sınav nasıldı? —Şöyle böyle.",
+  "usage": "Günlük dilde “şöyle böyle” demektir; dilbilgisinde “düzenli fiil”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "so-so; regular",
+  "exampleEn": "“How was the exam?” “So-so.”",
+  "usageEn": "In speech it means so-so; in grammar, a regular verb."
+ },
+ {
+  "term": "pésimo",
+  "meaning": "berbat, çok kötü",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ˈpesimo/",
+  "example": "El servicio del hotel fue pésimo.",
+  "exampleTr": "Otelin hizmeti berbattı.",
+  "usage": "“malo”nun en güçlü biçimidir.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "awful, dreadful",
+  "exampleEn": "The hotel service was awful.",
+  "usageEn": "The strongest form of “malo”."
+ },
+ {
+  "term": "fatal",
+  "meaning": "çok kötü, berbat",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/faˈtal/",
+  "example": "Me encuentro fatal, creo que tengo fiebre.",
+  "exampleTr": "Kendimi berbat hissediyorum, sanırım ateşim var.",
+  "usage": "İspanya'da günlük dilde zarf olarak da: “Lo pasé fatal”.",
+  "topics": [
+   "saglik",
+   "duygular"
+  ],
+  "meaningEn": "awful; dreadful",
+  "exampleEn": "I feel awful, I think I have a temperature.",
+  "usageEn": "In colloquial Spain also an adverb: “Lo pasé fatal”."
+ },
+ {
+  "term": "complicado",
+  "meaning": "karmaşık, zor",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/kompliˈkaðo/",
+  "example": "Es un tema muy complicado.",
+  "exampleTr": "Bu çok karmaşık bir konu.",
+  "usage": "“difícil”e yakın; günlük dilde çok kullanılır.",
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "complicated",
+  "exampleEn": "It's a very complicated subject.",
+  "usageEn": "Close to “difícil”; very common in speech."
+ },
+ {
+  "term": "suficiente",
+  "meaning": "yeterli",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/sufiˈθjente/",
+  "example": "No tenemos suficiente dinero.",
+  "exampleTr": "Yeterince paramız yok.",
+  "usage": "“bastante” ile eş anlamlıdır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "enough, sufficient",
+  "exampleEn": "We don't have enough money.",
+  "usageEn": "Synonymous with “bastante”."
+ },
+ {
+  "term": "preparado",
+  "meaning": "hazır; eğitimli",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/pɾepaˈɾaðo/",
+  "example": "¿Estás preparado para el examen?",
+  "exampleTr": "Sınava hazır mısın?",
+  "usage": "“estar preparado” = hazır olmak; “ser preparado” = donanımlı olmak.",
+  "topics": [
+   "okul",
+   "gunluk"
+  ],
+  "meaningEn": "ready, prepared; qualified",
+  "exampleEn": "Are you ready for the exam?",
+  "usageEn": "“estar preparado” = to be ready; “ser preparado” = to be well qualified."
+ },
+ {
+  "term": "capaz",
+  "meaning": "yetenekli, -ebilecek",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/kaˈpaθ/",
+  "example": "No soy capaz de dormir con luz.",
+  "exampleTr": "Işık varken uyuyamıyorum.",
+  "usage": "“ser capaz de + mastar” = -ebilmek. Çoğulu “capaces”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "capable, able",
+  "exampleEn": "I'm not able to sleep with the light on.",
+  "usageEn": "“ser capaz de + infinitive” = to be able to. The plural is “capaces”."
+ },
+ {
+  "term": "incapaz",
+  "meaning": "yapamayan, aciz",
+  "pos": "sıfat",
+  "level": "B2",
+  "ipa": "/iŋkaˈpaθ/",
+  "example": "Es incapaz de decir que no.",
+  "exampleTr": "Hayır demeyi beceremiyor.",
+  "usage": "“ser incapaz de + mastar” biçiminde kullanılır.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "unable, incapable",
+  "exampleEn": "He's incapable of saying no.",
+  "usageEn": "Used as “ser incapaz de + infinitive”."
+ },
+ {
+  "term": "muerto",
+  "meaning": "ölü",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈmweɾto/",
+  "example": "Encontramos un pájaro muerto en el jardín.",
+  "exampleTr": "Bahçede ölü bir kuş bulduk.",
+  "usage": "“morir”in geçmiş ortacıdır; “estar muerto de hambre” = açlıktan ölmek.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "dead",
+  "exampleEn": "We found a dead bird in the garden.",
+  "usageEn": "The past participle of “morir”; “estar muerto de hambre” = to be starving."
+ },
+ {
+  "term": "ridículo",
+  "meaning": "gülünç, saçma",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/riˈðikulo/",
+  "example": "Ese sombrero es ridículo.",
+  "exampleTr": "O şapka gülünç.",
+  "usage": "“hacer el ridículo” = rezil olmak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "ridiculous",
+  "exampleEn": "That hat is ridiculous.",
+  "usageEn": "“hacer el ridículo” = to make a fool of oneself."
+ },
+ {
+  "term": "obvio",
+  "meaning": "apaçık, belli",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ˈoββjo/",
+  "example": "Es obvio que no quiere venir.",
+  "exampleTr": "Gelmek istemediği apaçık.",
+  "usage": "“evidente” ile eş anlamlıdır.",
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "obvious",
+  "exampleEn": "It's obvious he doesn't want to come.",
+  "usageEn": "Synonymous with “evidente”."
+ }
+]

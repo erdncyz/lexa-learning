@@ -1,0 +1,1290 @@
+[
+ {
+  "term": "die Nebenkosten",
+  "meaning": "ek masraflar (aidat, ısınma, su vb.)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈneːbn̩ˌkɔstn̩/",
+  "example": "Die Miete beträgt 600 Euro, die Nebenkosten kommen noch dazu.",
+  "exampleTr": "Kira 600 avro, ek masraflar da buna ekleniyor.",
+  "usage": "Yalnızca çoğul kullanılır. Kira ilanlarında “Kaltmiete + Nebenkosten” şeklinde görülür.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "additional housing costs (utilities, service charges)",
+  "exampleEn": "The rent is 600 euros, and the additional costs come on top.",
+  "usageEn": "Used only in the plural. Rental ads often show “Kaltmiete + Nebenkosten”."
+ },
+ {
+  "term": "die Wohngemeinschaft",
+  "meaning": "ortak ev (ev arkadaşlarıyla paylaşılan daire)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈvoːnɡəˌmaɪ̯nʃaft/",
+  "example": "Ich wohne in einer Wohngemeinschaft mit drei Studenten.",
+  "exampleTr": "Üç öğrenciyle birlikte ortak bir evde oturuyorum.",
+  "usage": "Günlük dilde kısaca “WG” denir. “In einer WG wohnen” kalıbı yaygındır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "shared flat, flat share",
+  "exampleEn": "I live in a shared flat with three students.",
+  "usageEn": "In everyday speech it is shortened to “WG”. The phrase “in einer WG wohnen” is common."
+ },
+ {
+  "term": "das Pfand",
+  "meaning": "depozito (şişe/kutu iade ücreti)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das pfant/",
+  "example": "Auf diese Flasche gibt es 25 Cent Pfand.",
+  "exampleTr": "Bu şişe için 25 sent depozito var.",
+  "usage": "Şişeleri markete geri götürünce “Pfand” geri ödenir. “Pfandflasche” depozitolu şişedir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "deposit (on bottles, cans)",
+  "exampleEn": "There is a 25-cent deposit on this bottle.",
+  "usageEn": "You get the “Pfand” back when you return bottles to the shop. A “Pfandflasche” is a deposit bottle."
+ },
+ {
+  "term": "der Beipackzettel",
+  "meaning": "prospektüs (ilaç kullanma talimatı)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈbaɪ̯pakˌtsɛtl̩/",
+  "example": "Lesen Sie vor der Einnahme den Beipackzettel.",
+  "exampleTr": "Kullanmadan önce prospektüsü okuyun.",
+  "usage": "İlaç kutusunun içindeki bilgi kâğıdıdır. Resmî dilde “Packungsbeilage” da denir.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "package insert, patient information leaflet",
+  "exampleEn": "Read the package insert before taking it.",
+  "usageEn": "It is the information leaflet inside a medicine box. The formal term is “Packungsbeilage”."
+ },
+ {
+  "term": "die Aufenthaltserlaubnis",
+  "meaning": "oturma izni",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈaʊ̯fʔɛnthaltsʔɛɐ̯ˌlaʊ̯pnɪs/",
+  "example": "Meine Aufenthaltserlaubnis muss ich jedes Jahr verlängern.",
+  "exampleTr": "Oturma iznimi her yıl uzatmam gerekiyor.",
+  "usage": "Yabancılar dairesinden (“Ausländerbehörde”) alınır. “Eine Aufenthaltserlaubnis beantragen” başvurmak demektir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "residence permit",
+  "exampleEn": "I have to renew my residence permit every year.",
+  "usageEn": "It is issued by the immigration office (“Ausländerbehörde”). “Eine Aufenthaltserlaubnis beantragen” means to apply for one."
+ },
+ {
+  "term": "die Gardine",
+  "meaning": "tül perde",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ɡaʁˈdiːnə/",
+  "example": "Die Gardine lässt viel Licht ins Zimmer.",
+  "exampleTr": "Tül perde odaya çok ışık giriyor.",
+  "usage": "İnce, şeffaf perdedir. Kalın perdeye “der Vorhang” denir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "net curtain, sheer curtain",
+  "exampleEn": "The net curtain lets a lot of light into the room.",
+  "usageEn": "It is a thin, see-through curtain. A heavy curtain is “der Vorhang”."
+ },
+ {
+  "term": "die Fensterbank",
+  "meaning": "pencere pervazı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈfɛnstɐˌbaŋk/",
+  "example": "Die Blumen stehen auf der Fensterbank.",
+  "exampleTr": "Çiçekler pencere pervazında duruyor.",
+  "usage": "“Auf der Fensterbank” pervazın üstünde demektir. Çoğulu “die Fensterbänke” olur.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "windowsill",
+  "exampleEn": "The flowers are on the windowsill.",
+  "usageEn": "“Auf der Fensterbank” means on the windowsill. The plural is “die Fensterbänke”."
+ },
+ {
+  "term": "der Aufschnitt",
+  "meaning": "dilimlenmiş şarküteri (salam, peynir vb.)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈaʊ̯fʃnɪt/",
+  "example": "Zum Frühstück gibt es Brötchen mit Aufschnitt.",
+  "exampleTr": "Kahvaltıda dilimlenmiş şarküterili sandviç ekmeği var.",
+  "usage": "Ekmek üstüne konan dilim salam, jambon veya peynirdir. Genellikle tekil ve artikelsiz kullanılır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "cold cuts, sliced meats and cheese",
+  "exampleEn": "For breakfast there are rolls with cold cuts.",
+  "usageEn": "It means sliced sausage, ham or cheese for bread. It is usually used in the singular without an article."
+ },
+ {
+  "term": "die Brezel",
+  "meaning": "pretzel (düğümlü tuzlu çörek)",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/diː ˈbʁeːtsl̩/",
+  "example": "Ich kaufe beim Bäcker eine Brezel.",
+  "exampleTr": "Fırından bir pretzel alıyorum.",
+  "usage": "Güney Almanya'da “die Breze” de denir. Tipik bir fırın ürünüdür.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "pretzel",
+  "exampleEn": "I buy a pretzel at the bakery.",
+  "usageEn": "In southern Germany it is also called “die Breze”. It is a typical bakery item."
+ },
+ {
+  "term": "der Quark",
+  "meaning": "lor peyniri benzeri yumuşak peynir",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ kvaʁk/",
+  "example": "Ich esse Quark mit Obst zum Frühstück.",
+  "exampleTr": "Kahvaltıda meyveli quark yiyorum.",
+  "usage": "Süzme yoğurda benzeyen taze peynirdir. Mecazen “Quatsch” gibi saçmalık anlamı da vardır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "quark (soft fresh cheese)",
+  "exampleEn": "I eat quark with fruit for breakfast.",
+  "usageEn": "A fresh cheese similar to strained yoghurt. Colloquially it can also mean nonsense, like “Quatsch”."
+ },
+ {
+  "term": "das Freibad",
+  "meaning": "açık yüzme havuzu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈfʁaɪ̯baːt/",
+  "example": "Im Sommer gehen wir oft ins Freibad.",
+  "exampleTr": "Yazın sık sık açık havuza gidiyoruz.",
+  "usage": "Kapalı havuz “das Hallenbad”dır. “Ins Freibad gehen” kalıbıyla kullanılır.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "open-air swimming pool",
+  "exampleEn": "In summer we often go to the open-air pool.",
+  "usageEn": "An indoor pool is “das Hallenbad”. It is used in the phrase “ins Freibad gehen”."
+ },
+ {
+  "term": "das Schließfach",
+  "meaning": "emanet dolabı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈʃliːsfax/",
+  "example": "Am Bahnhof kann man das Gepäck in ein Schließfach legen.",
+  "exampleTr": "Garda bagajı emanet dolabına koyabilirsiniz.",
+  "usage": "Garlarda, müzelerde ve spor salonlarında bulunur. Bankadaki kiralık kasa için de kullanılır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "locker, left-luggage locker",
+  "exampleEn": "At the station you can put your luggage in a locker.",
+  "usageEn": "Found at stations, museums and gyms. It is also used for a safe-deposit box at a bank."
+ },
+ {
+  "term": "der Stundenplan",
+  "meaning": "ders programı",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/deːɐ̯ ˈʃtʊndn̩ˌplaːn/",
+  "example": "Laut Stundenplan haben wir heute zwei Stunden Mathe.",
+  "exampleTr": "Ders programına göre bugün iki saat matematiğimiz var.",
+  "usage": "Okulda haftalık ders çizelgesidir. “Laut Stundenplan” programa göre demektir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "timetable, class schedule",
+  "exampleEn": "According to the timetable we have two hours of maths today.",
+  "usageEn": "It is the weekly school timetable. “Laut Stundenplan” means according to the timetable."
+ },
+ {
+  "term": "die Besichtigung",
+  "meaning": "gezip görme; (ev) görme randevusu",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː bəˈzɪçtɪɡʊŋ/",
+  "example": "Die Besichtigung der Wohnung ist am Samstag um zehn.",
+  "exampleTr": "Dairenin gösterimi cumartesi saat onda.",
+  "usage": "Turistik yer ziyareti için de ev bakmak için de kullanılır. Fiili “besichtigen”dir.",
+  "topics": [
+   "seyahat",
+   "ev"
+  ],
+  "meaningEn": "viewing, sightseeing visit",
+  "exampleEn": "The viewing of the flat is on Saturday at ten.",
+  "usageEn": "Used both for visiting sights and for viewing a flat. The verb is “besichtigen”."
+ },
+ {
+  "term": "die Eintrittskarte",
+  "meaning": "giriş bileti",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈaɪ̯ntʁɪtsˌkaʁtə/",
+  "example": "Die Eintrittskarte für das Konzert kostet 40 Euro.",
+  "exampleTr": "Konser için giriş bileti 40 avro.",
+  "usage": "Müze, konser, maç gibi yerler için kullanılır. Ulaşım bileti ise “die Fahrkarte”dır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "admission ticket",
+  "exampleEn": "The ticket for the concert costs 40 euros.",
+  "usageEn": "Used for museums, concerts, matches and so on. A travel ticket is “die Fahrkarte”."
+ },
+ {
+  "term": "die Öffnungszeiten",
+  "meaning": "açılış-kapanış saatleri, çalışma saatleri",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/diː ˈœfnʊŋsˌtsaɪ̯tn̩/",
+  "example": "Die Öffnungszeiten stehen an der Tür.",
+  "exampleTr": "Çalışma saatleri kapıda yazıyor.",
+  "usage": "Genellikle çoğul kullanılır. Mağaza ve resmî dairelerin kapısında görülür.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "opening hours",
+  "exampleEn": "The opening hours are on the door.",
+  "usageEn": "Usually used in the plural. You see them on the doors of shops and offices."
+ },
+ {
+  "term": "das Päckchen",
+  "meaning": "küçük paket",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈpɛkçən/",
+  "example": "Ich möchte dieses Päckchen nach Istanbul schicken.",
+  "exampleTr": "Bu küçük paketi İstanbul'a göndermek istiyorum.",
+  "usage": "Postanede “Paket”ten daha küçük ve ucuz gönderidir. “-chen” eki küçültme ekidir, kelime hep “das” alır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "small parcel, packet",
+  "exampleEn": "I would like to send this small parcel to Istanbul.",
+  "usageEn": "At the post office it is a smaller, cheaper shipment than a “Paket”. The suffix “-chen” makes it diminutive and always neuter."
+ },
+ {
+  "term": "die Rolltreppe",
+  "meaning": "yürüyen merdiven",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈʁɔlˌtʁɛpə/",
+  "example": "Die Rolltreppe ist leider kaputt.",
+  "exampleTr": "Yürüyen merdiven maalesef bozuk.",
+  "usage": "“Rollen” yuvarlanmak, “Treppe” merdiven demektir. Asansör “der Aufzug”dur.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "escalator",
+  "exampleEn": "Unfortunately the escalator is broken.",
+  "usageEn": "“Rollen” means to roll and “Treppe” means stairs. A lift is “der Aufzug”."
+ },
+ {
+  "term": "der Zebrastreifen",
+  "meaning": "yaya geçidi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈtseːbʁaˌʃtʁaɪ̯fn̩/",
+  "example": "Geh bitte nur über den Zebrastreifen.",
+  "exampleTr": "Lütfen sadece yaya geçidinden geç.",
+  "usage": "Çizgili yaya geçididir. “Über den Zebrastreifen gehen” kalıbıyla kullanılır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "zebra crossing, crosswalk",
+  "exampleEn": "Please only cross at the zebra crossing.",
+  "usageEn": "It is the striped pedestrian crossing. Used in the phrase “über den Zebrastreifen gehen”."
+ },
+ {
+  "term": "die Geheimzahl",
+  "meaning": "şifre (banka kartı PIN'i)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ɡəˈhaɪ̯mˌtsaːl/",
+  "example": "Geben Sie bitte Ihre Geheimzahl ein.",
+  "exampleTr": "Lütfen şifrenizi girin.",
+  "usage": "Banka kartı şifresidir. Günlük dilde “PIN” de denir.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "PIN (bank card)",
+  "exampleEn": "Please enter your PIN.",
+  "usageEn": "It is the PIN for a bank card. In everyday speech “PIN” is also used."
+ },
+ {
+  "term": "die Höflichkeit",
+  "meaning": "nezaket, kibarlık",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈhøːflɪçkaɪ̯t/",
+  "example": "Aus Höflichkeit habe ich nichts gesagt.",
+  "exampleTr": "Nezaketen bir şey söylemedim.",
+  "usage": "Sıfatı “höflich”tir. “Aus Höflichkeit” nezaketen demektir.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "politeness, courtesy",
+  "exampleEn": "Out of politeness I said nothing.",
+  "usageEn": "The adjective is “höflich”. “Aus Höflichkeit” means out of politeness."
+ },
+ {
+  "term": "der Gastgeber",
+  "meaning": "ev sahibi (misafir ağırlayan kişi)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈɡastˌɡeːbɐ/",
+  "example": "Der Gastgeber hat ein tolles Essen gekocht.",
+  "exampleTr": "Ev sahibi harika bir yemek pişirdi.",
+  "usage": "Kadın için “die Gastgeberin” kullanılır. Kiracının ev sahibi ise “der Vermieter”dir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "host",
+  "exampleEn": "The host cooked a great meal.",
+  "usageEn": "For a woman, “die Gastgeberin” is used. A landlord is “der Vermieter”."
+ },
+ {
+  "term": "die Beerdigung",
+  "meaning": "cenaze töreni",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː bəˈʔeːɐ̯dɪɡʊŋ/",
+  "example": "Die Beerdigung findet am Freitag statt.",
+  "exampleTr": "Cenaze töreni cuma günü yapılacak.",
+  "usage": "“Zur Beerdigung gehen” cenazeye gitmektir. Taziye dilemek için “Mein Beileid” denir.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "funeral",
+  "exampleEn": "The funeral takes place on Friday.",
+  "usageEn": "“Zur Beerdigung gehen” means to go to a funeral. To offer condolences, say “Mein Beileid”."
+ },
+ {
+  "term": "die Zutat",
+  "meaning": "malzeme (yemek tarifi)",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈtsuːtaːt/",
+  "example": "Für diesen Kuchen braucht man nur fünf Zutaten.",
+  "exampleTr": "Bu kek için sadece beş malzeme gerekiyor.",
+  "usage": "Genellikle çoğul “die Zutaten” olarak kullanılır. Ambalajlarda içindekiler listesidir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "ingredient",
+  "exampleEn": "You only need five ingredients for this cake.",
+  "usageEn": "Usually used in the plural “die Zutaten”. On packaging it is the ingredients list."
+ },
+ {
+  "term": "das Vollkornbrot",
+  "meaning": "tam buğday ekmeği",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈfɔlkɔʁnˌbʁoːt/",
+  "example": "Vollkornbrot ist gesünder als Weißbrot.",
+  "exampleTr": "Tam buğday ekmeği beyaz ekmekten daha sağlıklıdır.",
+  "usage": "“Vollkorn” tam tahıl demektir. Beyaz ekmek “das Weißbrot”tur.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "wholemeal bread",
+  "exampleEn": "Wholemeal bread is healthier than white bread.",
+  "usageEn": "“Vollkorn” means whole grain. White bread is “das Weißbrot”."
+ },
+ {
+  "term": "der Hörsaal",
+  "meaning": "amfi (üniversite derslik salonu)",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈhøːɐ̯ˌzaːl/",
+  "example": "Die Vorlesung findet im großen Hörsaal statt.",
+  "exampleTr": "Ders büyük amfide yapılıyor.",
+  "usage": "Üniversitede büyük derslik salonudur. Çoğulu “die Hörsäle” olur.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "lecture hall",
+  "exampleEn": "The lecture takes place in the large lecture hall.",
+  "usageEn": "It is the large lecture room at a university. The plural is “die Hörsäle”."
+ },
+ {
+  "term": "der Kreisverkehr",
+  "meaning": "göbekli kavşak",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/deːɐ̯ ˈkʁaɪ̯sfɛɐ̯ˌkeːɐ̯/",
+  "example": "Am Kreisverkehr nehmen Sie die zweite Ausfahrt.",
+  "exampleTr": "Göbekli kavşakta ikinci çıkışı alın.",
+  "usage": "Yol tariflerinde sık geçer. “Die Ausfahrt” çıkış demektir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "roundabout, traffic circle",
+  "exampleEn": "At the roundabout take the second exit.",
+  "usageEn": "It is common in directions. “Die Ausfahrt” means exit."
+ },
+ {
+  "term": "die Monatskarte",
+  "meaning": "aylık abonman bilet",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈmoːnatsˌkaʁtə/",
+  "example": "Mit der Monatskarte fahre ich günstiger.",
+  "exampleTr": "Aylık abonmanla daha ucuza yolculuk ediyorum.",
+  "usage": "Toplu taşımada bir ay geçerli bilettir. Yıllık olanı “die Jahreskarte”dır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "monthly travel pass",
+  "exampleEn": "With the monthly pass I travel more cheaply.",
+  "usageEn": "A public transport ticket valid for one month. The yearly one is “die Jahreskarte”."
+ },
+ {
+  "term": "die Raststätte",
+  "meaning": "otoyol dinlenme tesisi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/diː ˈʁastˌʃtɛtə/",
+  "example": "An der nächsten Raststätte machen wir eine Pause.",
+  "exampleTr": "Bir sonraki dinlenme tesisinde mola veriyoruz.",
+  "usage": "Otoyoldaki restoranlı mola yeridir. “Rast machen” mola vermek demektir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "motorway service area, rest stop",
+  "exampleEn": "We will take a break at the next service area.",
+  "usageEn": "It is a rest stop with a restaurant on the motorway. “Rast machen” means to take a break."
+ },
+ {
+  "term": "das Parkhaus",
+  "meaning": "katlı otopark",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈpaʁkˌhaʊ̯s/",
+  "example": "Wir parken im Parkhaus am Bahnhof.",
+  "exampleTr": "İstasyondaki katlı otoparka park ediyoruz.",
+  "usage": "Açık otopark “der Parkplatz”, katlı olanı “das Parkhaus”tur.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "multi-storey car park, parking garage",
+  "exampleEn": "We park in the car park at the station.",
+  "usageEn": "An open car park is “der Parkplatz”; a multi-storey one is “das Parkhaus”."
+ },
+ {
+  "term": "der Personalausweis",
+  "meaning": "nüfus cüzdanı, kimlik kartı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ pɛʁzoˈnaːlʔaʊ̯sˌvaɪ̯s/",
+  "example": "Bitte zeigen Sie Ihren Personalausweis.",
+  "exampleTr": "Lütfen kimlik kartınızı gösterin.",
+  "usage": "Resmî kimlik belgesidir. Kısaca “der Ausweis” da denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "identity card",
+  "exampleEn": "Please show your identity card.",
+  "usageEn": "It is the official ID card. It is also shortened to “der Ausweis”."
+ },
+ {
+  "term": "die Handtasche",
+  "meaning": "el çantası",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈhantˌtaʃə/",
+  "example": "Mein Handy ist in meiner Handtasche.",
+  "exampleTr": "Telefonum el çantamda.",
+  "usage": "“Hand” el, “Tasche” çanta demektir. Sırt çantası “der Rucksack”tır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "handbag",
+  "exampleEn": "My phone is in my handbag.",
+  "usageEn": "“Hand” means hand and “Tasche” means bag. A backpack is “der Rucksack”."
+ },
+ {
+  "term": "der Hausschuh",
+  "meaning": "terlik, ev ayakkabısı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈhaʊ̯sˌʃuː/",
+  "example": "Zieh bitte deine Hausschuhe an.",
+  "exampleTr": "Lütfen terliklerini giy.",
+  "usage": "Genellikle çoğul “die Hausschuhe” olarak kullanılır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "slipper",
+  "exampleEn": "Please put on your slippers.",
+  "usageEn": "Usually used in the plural “die Hausschuhe”."
+ },
+ {
+  "term": "die Bettdecke",
+  "meaning": "yorgan",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈbɛtˌdɛkə/",
+  "example": "Im Winter brauche ich eine dicke Bettdecke.",
+  "exampleTr": "Kışın kalın bir yorgana ihtiyacım var.",
+  "usage": "Battaniye için “die Decke” da kullanılır. Yastık “das Kissen”dir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "duvet, quilt",
+  "exampleEn": "In winter I need a thick duvet.",
+  "usageEn": "“Die Decke” is also used for a blanket. A pillow is “das Kissen”."
+ },
+ {
+  "term": "der Kleiderschrank",
+  "meaning": "gardırop, elbise dolabı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈklaɪ̯dɐˌʃʁaŋk/",
+  "example": "Die Hemden hängen im Kleiderschrank.",
+  "exampleTr": "Gömlekler gardıropta asılı.",
+  "usage": "“Kleider” giysiler, “Schrank” dolap demektir. Çoğulu “die Kleiderschränke” olur.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "wardrobe",
+  "exampleEn": "The shirts are hanging in the wardrobe.",
+  "usageEn": "“Kleider” means clothes and “Schrank” means cupboard. The plural is “die Kleiderschränke”."
+ },
+ {
+  "term": "das Besteck",
+  "meaning": "çatal bıçak takımı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das bəˈʃtɛk/",
+  "example": "Das Besteck liegt in der Schublade.",
+  "exampleTr": "Çatal bıçaklar çekmecede.",
+  "usage": "Çatal, bıçak ve kaşığın toplu adıdır. Tekil kullanılır.",
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "cutlery",
+  "exampleEn": "The cutlery is in the drawer.",
+  "usageEn": "The collective word for forks, knives and spoons. It is used in the singular."
+ },
+ {
+  "term": "der Dosenöffner",
+  "meaning": "konserve açacağı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈdoːzn̩ʔœfnɐ/",
+  "example": "Hast du einen Dosenöffner?",
+  "exampleTr": "Konserve açacağın var mı?",
+  "usage": "“Dose” konserve kutusu, “öffnen” açmak demektir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "can opener, tin opener",
+  "exampleEn": "Do you have a can opener?",
+  "usageEn": "“Dose” means can and “öffnen” means to open."
+ },
+ {
+  "term": "das Spülmittel",
+  "meaning": "bulaşık deterjanı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/das ˈʃpyːlˌmɪtl̩/",
+  "example": "Das Spülmittel ist fast leer.",
+  "exampleTr": "Bulaşık deterjanı neredeyse bitti.",
+  "usage": "Fiili “spülen”dir. Bulaşık makinesi “die Spülmaschine”dir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "washing-up liquid, dish soap",
+  "exampleEn": "The washing-up liquid is almost empty.",
+  "usageEn": "The verb is “spülen”. A dishwasher is “die Spülmaschine”."
+ },
+ {
+  "term": "die Klassenfahrt",
+  "meaning": "sınıf gezisi",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/diː ˈklasn̩ˌfaːɐ̯t/",
+  "example": "Nächste Woche machen wir eine Klassenfahrt nach Hamburg.",
+  "exampleTr": "Gelecek hafta Hamburg'a sınıf gezisi yapıyoruz.",
+  "usage": "Birkaç gün süren okul gezisidir. “Eine Klassenfahrt machen” kalıbıyla kullanılır.",
+  "topics": [
+   "okul",
+   "seyahat"
+  ],
+  "meaningEn": "school trip, class trip",
+  "exampleEn": "Next week we are going on a class trip to Hamburg.",
+  "usageEn": "A school trip lasting several days. Used in the phrase “eine Klassenfahrt machen”."
+ },
+ {
+  "term": "der Elternabend",
+  "meaning": "veli toplantısı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈɛltɐnˌʔaːbn̩t/",
+  "example": "Am Dienstag ist Elternabend in der Schule.",
+  "exampleTr": "Salı günü okulda veli toplantısı var.",
+  "usage": "Akşam yapılan okul veli toplantısıdır. Genelde artikelsiz söylenir.",
+  "topics": [
+   "okul",
+   "aile"
+  ],
+  "meaningEn": "parents' evening",
+  "exampleEn": "On Tuesday there is a parents' evening at school.",
+  "usageEn": "A school meeting for parents held in the evening. It is often said without an article."
+ },
+ {
+  "term": "der Schulranzen",
+  "meaning": "okul çantası",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ ˈʃuːlˌʁantsn̩/",
+  "example": "Der Schulranzen ist zu schwer für das Kind.",
+  "exampleTr": "Okul çantası çocuk için çok ağır.",
+  "usage": "Özellikle ilkokul çocuklarının sırt çantasıdır.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "school bag, satchel",
+  "exampleEn": "The school bag is too heavy for the child.",
+  "usageEn": "It is the backpack used especially by primary school children."
+ },
+ {
+  "term": "der Quatsch",
+  "meaning": "saçmalık",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/deːɐ̯ kvatʃ/",
+  "example": "Red keinen Quatsch!",
+  "exampleTr": "Saçmalama!",
+  "usage": "Günlük dilde tek başına “Quatsch!” de denir. Fiili “quatschen” gevezelik etmek demektir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "nonsense, rubbish",
+  "exampleEn": "Don't talk nonsense!",
+  "usageEn": "In everyday speech “Quatsch!” is also used on its own. The verb “quatschen” means to chat."
+ },
+ {
+  "term": "abmelden",
+  "meaning": "kaydını sildirmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈapˌmɛldn̩/",
+  "example": "Vor dem Umzug musst du dich bei der Stadt abmelden.",
+  "exampleTr": "Taşınmadan önce belediyeden kaydını sildirmelisin.",
+  "usage": "Genellikle dönüşlü kullanılır: “sich abmelden”. Karşıtı “anmelden”dir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to deregister, to sign off",
+  "exampleEn": "Before moving you have to deregister with the city.",
+  "usageEn": "Usually reflexive: “sich abmelden”. The opposite is “anmelden”."
+ },
+ {
+  "term": "ausleihen",
+  "meaning": "ödünç almak / vermek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈaʊ̯sˌlaɪ̯ən/",
+  "example": "Ich möchte drei Bücher ausleihen.",
+  "exampleTr": "Üç kitap ödünç almak istiyorum.",
+  "usage": "Kütüphanede çok kullanılır. “Sich etwas ausleihen” ödünç almak demektir.",
+  "topics": [
+   "okul",
+   "gunluk"
+  ],
+  "meaningEn": "to borrow; to lend",
+  "exampleEn": "I would like to borrow three books.",
+  "usageEn": "Very common at the library. “Sich etwas ausleihen” means to borrow something."
+ },
+ {
+  "term": "benachrichtigen",
+  "meaning": "haber vermek, bilgilendirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/bəˈnaːxʁɪçtɪɡn̩/",
+  "example": "Bitte benachrichtigen Sie uns, wenn sich etwas ändert.",
+  "exampleTr": "Bir şey değişirse lütfen bize haber verin.",
+  "usage": "Resmî bir fiildir. İsmi “die Benachrichtigung” bildirim demektir.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to notify, to inform",
+  "exampleEn": "Please notify us if anything changes.",
+  "usageEn": "A formal verb. The noun “die Benachrichtigung” means notification."
+ },
+ {
+  "term": "einschalten",
+  "meaning": "açmak (cihaz)",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈaɪ̯nˌʃaltn̩/",
+  "example": "Kannst du bitte das Licht einschalten?",
+  "exampleTr": "Işığı açabilir misin lütfen?",
+  "usage": "Ayrılabilen fiildir: “Ich schalte den Fernseher ein.” Karşıtı “ausschalten”dır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to switch on, to turn on",
+  "exampleEn": "Can you switch on the light, please?",
+  "usageEn": "A separable verb: “Ich schalte den Fernseher ein.” The opposite is “ausschalten”."
+ },
+ {
+  "term": "aufschließen",
+  "meaning": "(kilitli kapıyı) anahtarla açmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈaʊ̯fˌʃliːsn̩/",
+  "example": "Ich kann die Tür nicht aufschließen.",
+  "exampleTr": "Kapının kilidini açamıyorum.",
+  "usage": "Anahtarla açmayı anlatır. Kilitlemek “abschließen”dir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to unlock",
+  "exampleEn": "I can't unlock the door.",
+  "usageEn": "It means opening with a key. To lock is “abschließen”."
+ },
+ {
+  "term": "abtrocknen",
+  "meaning": "kurulamak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈapˌtʁɔknən/",
+  "example": "Ich spüle und du kannst abtrocknen.",
+  "exampleTr": "Ben bulaşığı yıkıyorum, sen kurulayabilirsin.",
+  "usage": "Bulaşık ve beden için kullanılır: “sich abtrocknen” kurulanmak demektir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to dry (dishes, oneself)",
+  "exampleEn": "I'll wash up and you can dry.",
+  "usageEn": "Used for dishes and the body: “sich abtrocknen” means to dry oneself."
+ },
+ {
+  "term": "umrühren",
+  "meaning": "karıştırmak (kaşıkla)",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈʊmˌʁyːʁən/",
+  "example": "Die Suppe regelmäßig umrühren.",
+  "exampleTr": "Çorbayı düzenli olarak karıştırın.",
+  "usage": "Yemek tariflerinde sık geçer. Ayrılabilen fiildir: “Ich rühre um.”",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "to stir",
+  "exampleEn": "Stir the soup regularly.",
+  "usageEn": "Common in recipes. A separable verb: “Ich rühre um.”"
+ },
+ {
+  "term": "niesen",
+  "meaning": "hapşırmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ˈniːzn̩/",
+  "example": "Wenn ich Staub einatme, muss ich niesen.",
+  "exampleTr": "Toz soluyunca hapşırmam geliyor.",
+  "usage": "Hapşıran birine “Gesundheit!” denir.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to sneeze",
+  "exampleEn": "When I breathe in dust, I have to sneeze.",
+  "usageEn": "When someone sneezes, people say “Gesundheit!”."
+ },
+ {
+  "term": "heilen",
+  "meaning": "iyileşmek; iyileştirmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/ˈhaɪ̯lən/",
+  "example": "Die Wunde heilt langsam.",
+  "exampleTr": "Yara yavaş yavaş iyileşiyor.",
+  "usage": "Yara ve hastalık için kullanılır. “Die Heilung” iyileşme demektir.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to heal, to cure",
+  "exampleEn": "The wound is healing slowly.",
+  "usageEn": "Used for wounds and illnesses. “Die Heilung” means healing."
+ },
+ {
+  "term": "sich hinlegen",
+  "meaning": "uzanmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/zɪç ˈhɪnˌleːɡn̩/",
+  "example": "Ich bin müde und möchte mich kurz hinlegen.",
+  "exampleTr": "Yorgunum, biraz uzanmak istiyorum.",
+  "usage": "Ayrılabilen ve dönüşlü fiildir: “Ich lege mich hin.”",
+  "topics": [
+   "saglik",
+   "ev"
+  ],
+  "meaningEn": "to lie down",
+  "exampleEn": "I'm tired and would like to lie down for a bit.",
+  "usageEn": "A separable reflexive verb: “Ich lege mich hin.”"
+ },
+ {
+  "term": "einschlafen",
+  "meaning": "uykuya dalmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/ˈaɪ̯nˌʃlaːfn̩/",
+  "example": "Ich kann abends nicht einschlafen.",
+  "exampleTr": "Akşamları uyuyamıyorum.",
+  "usage": "Ayrılabilen fiildir: “Ich schlafe ein.” Geçmiş zaman “ist eingeschlafen” şeklindedir.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to fall asleep",
+  "exampleEn": "I can't fall asleep in the evenings.",
+  "usageEn": "A separable verb: “Ich schlafe ein.” The perfect is “ist eingeschlafen”."
+ },
+ {
+  "term": "verschlafen",
+  "meaning": "uyuyakalmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/fɛɐ̯ˈʃlaːfn̩/",
+  "example": "Ich habe heute verschlafen und bin zu spät gekommen.",
+  "exampleTr": "Bugün uyuyakaldım ve geç kaldım.",
+  "usage": "Alarmı duymayıp geç uyanmaktır. Geçmiş zamanı “habe verschlafen” olur.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to oversleep",
+  "exampleEn": "I overslept today and was late.",
+  "usageEn": "It means waking up too late. The perfect is “habe verschlafen”."
+ },
+ {
+  "term": "sich kämmen",
+  "meaning": "saçını taramak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/zɪç ˈkɛmən/",
+  "example": "Sie kämmt sich vor dem Spiegel.",
+  "exampleTr": "Aynanın önünde saçını tarıyor.",
+  "usage": "“Der Kamm” tarak demektir. Dönüşlü kullanılır: “Ich kämme mich.”",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to comb one's hair",
+  "exampleEn": "She is combing her hair in front of the mirror.",
+  "usageEn": "“Der Kamm” means comb. It is used reflexively: “Ich kämme mich.”"
+ },
+ {
+  "term": "befürchten",
+  "meaning": "korkmak, endişe etmek (olacağından)",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/bəˈfʏʁçtn̩/",
+  "example": "Ich befürchte, dass wir den Zug verpassen.",
+  "exampleTr": "Korkarım treni kaçıracağız.",
+  "usage": "Kötü bir şeyin olacağından endişelenmeyi anlatır. “Ich befürchte, …” kibar bir kötü haber girişidir.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to fear, to be afraid that",
+  "exampleEn": "I'm afraid we'll miss the train.",
+  "usageEn": "Expresses worry that something bad will happen. “Ich befürchte, …” is a polite way to introduce bad news."
+ },
+ {
+  "term": "ausgebucht",
+  "meaning": "tamamen dolu (rezervasyon)",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈaʊ̯sɡəˌbuːxt/",
+  "example": "Das Hotel ist leider ausgebucht.",
+  "exampleTr": "Otel maalesef tamamen dolu.",
+  "usage": "Otel, uçuş veya kurs için boş yer kalmadığını belirtir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "fully booked",
+  "exampleEn": "Unfortunately the hotel is fully booked.",
+  "usageEn": "Says there are no free places left in a hotel, flight or course."
+ },
+ {
+  "term": "unhöflich",
+  "meaning": "kaba, nezaketsiz",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈʊnˌhøːflɪç/",
+  "example": "Es ist unhöflich, nicht zu grüßen.",
+  "exampleTr": "Selam vermemek kabalıktır.",
+  "usage": "“Höflich” kibar, “un-” olumsuzluk ekidir.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "rude, impolite",
+  "exampleEn": "It is rude not to say hello.",
+  "usageEn": "“Höflich” means polite, and “un-” is a negative prefix."
+ },
+ {
+  "term": "rücksichtsvoll",
+  "meaning": "düşünceli, saygılı",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/ˈʁʏkzɪçtsˌfɔl/",
+  "example": "Unsere Nachbarn sind sehr rücksichtsvoll.",
+  "exampleTr": "Komşularımız çok düşünceli.",
+  "usage": "Başkalarını rahatsız etmemeye özen gösteren kişi için kullanılır. Karşıtı “rücksichtslos”tur.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "considerate, thoughtful",
+  "exampleEn": "Our neighbours are very considerate.",
+  "usageEn": "Used for someone who takes care not to disturb others. The opposite is “rücksichtslos”."
+ },
+ {
+  "term": "verwitwet",
+  "meaning": "dul (eşi ölmüş)",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/fɛɐ̯ˈvɪtvət/",
+  "example": "Meine Großmutter ist seit zehn Jahren verwitwet.",
+  "exampleTr": "Büyükannem on yıldır dul.",
+  "usage": "Formlarda medeni hâl olarak geçer: “ledig, verheiratet, geschieden, verwitwet”.",
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "widowed",
+  "exampleEn": "My grandmother has been widowed for ten years.",
+  "usageEn": "It appears on forms as a marital status: “ledig, verheiratet, geschieden, verwitwet”."
+ },
+ {
+  "term": "fettig",
+  "meaning": "yağlı",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈfɛtɪç/",
+  "example": "Das Essen in der Kantine ist mir zu fettig.",
+  "exampleTr": "Kantindeki yemek bana fazla yağlı.",
+  "usage": "Yemek, saç ve cilt için kullanılır. “Fett” yağ demektir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "greasy, fatty",
+  "exampleEn": "The food in the canteen is too greasy for me.",
+  "usageEn": "Used for food, hair and skin. “Fett” means fat."
+ },
+ {
+  "term": "abgelaufen",
+  "meaning": "süresi dolmuş, son kullanma tarihi geçmiş",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈapɡəˌlaʊ̯fn̩/",
+  "example": "Die Milch ist abgelaufen.",
+  "exampleTr": "Sütün son kullanma tarihi geçmiş.",
+  "usage": "Gıda, ilaç ve belgeler için kullanılır: “Mein Pass ist abgelaufen.”",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "expired, out of date",
+  "exampleEn": "The milk has expired.",
+  "usageEn": "Used for food, medicine and documents: “Mein Pass ist abgelaufen.”"
+ },
+ {
+  "term": "dreckig",
+  "meaning": "kirli, pis",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈdʁɛkɪç/",
+  "example": "Deine Schuhe sind ganz dreckig.",
+  "exampleTr": "Ayakkabıların çok kirli.",
+  "usage": "“Schmutzig”in günlük dildeki karşılığıdır. “Der Dreck” pislik demektir.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "dirty, filthy",
+  "exampleEn": "Your shoes are really dirty.",
+  "usageEn": "An informal equivalent of “schmutzig”. “Der Dreck” means dirt."
+ },
+ {
+  "term": "unordentlich",
+  "meaning": "dağınık",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈʊnʔɔʁdn̩tlɪç/",
+  "example": "Mein Zimmer ist sehr unordentlich.",
+  "exampleTr": "Odam çok dağınık.",
+  "usage": "Karşıtı “ordentlich” (düzenli)dir. Kişiler için de kullanılır.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "untidy, messy",
+  "exampleEn": "My room is very untidy.",
+  "usageEn": "The opposite is “ordentlich” (tidy). It can also describe people."
+ },
+ {
+  "term": "unpünktlich",
+  "meaning": "dakik olmayan, geç kalan",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈʊnˌpʏŋktlɪç/",
+  "example": "Der Bus ist heute wieder unpünktlich.",
+  "exampleTr": "Otobüs bugün yine geç kaldı.",
+  "usage": "Almanya'da dakiklik önemlidir; “unpünktlich sein” olumsuz algılanır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "unpunctual, late",
+  "exampleEn": "The bus is late again today.",
+  "usageEn": "Punctuality matters in Germany; being “unpünktlich” is seen negatively."
+ },
+ {
+  "term": "Gern geschehen",
+  "meaning": "Rica ederim",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/ɡɛʁn ɡəˈʃeːən/",
+  "example": "„Danke für die Hilfe!“ – „Gern geschehen!“",
+  "exampleTr": "“Yardımın için teşekkürler!” – “Rica ederim!”",
+  "usage": "Teşekküre cevap olarak kullanılır. Kısaca “Gern!” de denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "you're welcome",
+  "exampleEn": "\"Thanks for the help!\" – \"You're welcome!\"",
+  "usageEn": "Used as a reply to thanks. People also just say “Gern!”."
+ },
+ {
+  "term": "Was ist los?",
+  "meaning": "Ne oldu? / Ne var?",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/vas ɪst loːs/",
+  "example": "Du siehst traurig aus. Was ist los?",
+  "exampleTr": "Üzgün görünüyorsun. Ne oldu?",
+  "usage": "Birinin keyifsiz olduğunu görünce sorulur. “Hier ist viel los” burada çok hareket var demektir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "What's the matter? / What's up?",
+  "exampleEn": "You look sad. What's the matter?",
+  "usageEn": "Asked when someone seems upset. “Hier ist viel los” means a lot is going on here."
+ },
+ {
+  "term": "Das ist mir egal",
+  "meaning": "Benim için fark etmez",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/das ɪst miːɐ̯ eˈɡaːl/",
+  "example": "Pizza oder Pasta? Das ist mir egal.",
+  "exampleTr": "Pizza mı makarna mı? Benim için fark etmez.",
+  "usage": "Tonuna göre kayıtsızlık ya da kabalık gibi algılanabilir. Kibar hâli “Mir ist beides recht”tir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "I don't mind / I don't care",
+  "exampleEn": "Pizza or pasta? I don't mind.",
+  "usageEn": "Depending on tone it can sound indifferent or rude. A politer version is “Mir ist beides recht”."
+ },
+ {
+  "term": "Pass auf",
+  "meaning": "Dikkat et!",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/pas ˈaʊ̯f/",
+  "example": "Pass auf, die Straße ist glatt!",
+  "exampleTr": "Dikkat et, yol kaygan!",
+  "usage": "“Aufpassen” fiilinin emir kipidir. Resmî hâli “Passen Sie auf!”tır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "Watch out! / Be careful!",
+  "exampleEn": "Watch out, the road is slippery!",
+  "usageEn": "The imperative of “aufpassen”. The formal version is “Passen Sie auf!”."
+ },
+ {
+  "term": "Wie heißt das auf Deutsch?",
+  "meaning": "Bunun Almancası ne?",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/viː haɪ̯st das aʊ̯f dɔʏ̯tʃ/",
+  "example": "Entschuldigung, wie heißt das auf Deutsch?",
+  "exampleTr": "Affedersiniz, bunun Almancası ne?",
+  "usage": "Dil öğrenirken çok işe yarar. “Auf Türkisch” Türkçesi demektir.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "What is that called in German?",
+  "exampleEn": "Excuse me, what is that called in German?",
+  "usageEn": "Very useful while learning. “Auf Türkisch” means in Turkish."
+ },
+ {
+  "term": "Ich hätte gern",
+  "meaning": "… almak istiyorum (kibar sipariş)",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/ɪç ˈhɛtə ɡɛʁn/",
+  "example": "Ich hätte gern einen Kaffee, bitte.",
+  "exampleTr": "Bir kahve alabilir miyim, lütfen.",
+  "usage": "Kafe ve markette kibar sipariş kalıbıdır. “Ich will” ise kaba kaçar.",
+  "topics": [
+   "alisveris",
+   "yemek"
+  ],
+  "meaningEn": "I would like … (polite order)",
+  "exampleEn": "I'd like a coffee, please.",
+  "usageEn": "A polite way to order in cafés and shops. “Ich will” sounds rude."
+ },
+ {
+  "term": "Zusammen oder getrennt?",
+  "meaning": "Birlikte mi, ayrı ayrı mı (ödeyeceksiniz)?",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/tsuˈzamən oːdɐ ɡəˈtʁɛnt/",
+  "example": "Die Rechnung, bitte. – Zusammen oder getrennt?",
+  "exampleTr": "Hesap lütfen. – Birlikte mi, ayrı ayrı mı?",
+  "usage": "Restoranda garsonun sorduğu sorudur. Ayrı ödemek için “Getrennt, bitte” denir.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "Together or separately? (paying the bill)",
+  "exampleEn": "The bill, please. – Together or separately?",
+  "usageEn": "The waiter's question in a restaurant. To pay separately, say “Getrennt, bitte”."
+ },
+ {
+  "term": "Mir ist schlecht",
+  "meaning": "Midem bulanıyor / Kendimi kötü hissediyorum",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/miːɐ̯ ɪst ʃlɛçt/",
+  "example": "Ich habe zu viel gegessen, mir ist schlecht.",
+  "exampleTr": "Çok fazla yedim, midem bulanıyor.",
+  "usage": "Dativ yapısıdır; “Ich bin schlecht” denmez. Benzer: “Mir ist kalt” üşüyorum.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "I feel sick",
+  "exampleEn": "I ate too much, I feel sick.",
+  "usageEn": "A dative construction; “Ich bin schlecht” is wrong. Similar: “Mir ist kalt” (I'm cold)."
+ },
+ {
+  "term": "Frohe Weihnachten",
+  "meaning": "Mutlu Noeller",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/ˈfʁoːə ˈvaɪ̯naxtn̩/",
+  "example": "Frohe Weihnachten und einen guten Rutsch!",
+  "exampleTr": "Mutlu Noeller ve iyi seneler!",
+  "usage": "Noel tebriği olarak kullanılır. Yılbaşı için “Guten Rutsch!” denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "Merry Christmas",
+  "exampleEn": "Merry Christmas and a happy New Year!",
+  "usageEn": "A Christmas greeting. For New Year people say “Guten Rutsch!”."
+ },
+ {
+  "term": "Na ja",
+  "meaning": "Eh işte / Şey…",
+  "pos": "ünlem",
+  "level": "A2",
+  "ipa": "/na ˈjaː/",
+  "example": "Na ja, das Essen war nicht so toll.",
+  "exampleTr": "Eh işte, yemek o kadar iyi değildi.",
+  "usage": "Tereddüt veya hafif hayal kırıklığı belirtir. Konuşma dilidir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "well… / oh well",
+  "exampleEn": "Well, the food wasn't that great.",
+  "usageEn": "Expresses hesitation or mild disappointment. Colloquial."
+ },
+ {
+  "term": "Ach so",
+  "meaning": "Haa, anladım",
+  "pos": "ünlem",
+  "level": "A1",
+  "ipa": "/ax ˈzoː/",
+  "example": "Ach so, jetzt verstehe ich das!",
+  "exampleTr": "Haa, şimdi anladım!",
+  "usage": "Yeni bir bilgiyi anladığınızı gösterir. Konuşmada çok sık kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "oh, I see",
+  "exampleEn": "Oh, I see, now I understand!",
+  "usageEn": "Shows you have just understood something new. Very common in conversation."
+ },
+ {
+  "term": "Schönen Tag noch",
+  "meaning": "İyi günler (vedalaşırken)",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/ˈʃøːnən taːk nɔx/",
+  "example": "Danke und schönen Tag noch!",
+  "exampleTr": "Teşekkürler, iyi günler!",
+  "usage": "Mağazada veya kısa bir görüşmenin sonunda vedalaşırken söylenir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "Have a nice day",
+  "exampleEn": "Thanks and have a nice day!",
+  "usageEn": "Said when saying goodbye in a shop or at the end of a short conversation."
+ },
+ {
+  "term": "Mach's gut",
+  "meaning": "Kendine iyi bak, hoşça kal",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/maxs ˈɡuːt/",
+  "example": "Tschüss, mach's gut!",
+  "exampleTr": "Hoşça kal, kendine iyi bak!",
+  "usage": "Samimi vedalaşmadır. Resmî hâli “Machen Sie's gut!”tir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "Take care",
+  "exampleEn": "Bye, take care!",
+  "usageEn": "An informal goodbye. The formal version is “Machen Sie's gut!”."
+ },
+ {
+  "term": "Viel Erfolg",
+  "meaning": "Başarılar",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/fiːl ʔɛɐ̯ˈfɔlk/",
+  "example": "Viel Erfolg bei der Prüfung!",
+  "exampleTr": "Sınavında başarılar!",
+  "usage": "Sınav, iş görüşmesi gibi durumlardan önce söylenir. “Viel Glück” iyi şanslar demektir.",
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "Good luck / Best of luck",
+  "exampleEn": "Good luck in the exam!",
+  "usageEn": "Said before an exam, interview and the like. “Viel Glück” means good luck."
+ },
+ {
+  "term": "Bis gleich",
+  "meaning": "Birazdan görüşürüz",
+  "pos": "ifade",
+  "level": "A1",
+  "ipa": "/bɪs ˈɡlaɪ̯ç/",
+  "example": "Ich bin unterwegs, bis gleich!",
+  "exampleTr": "Yoldayım, birazdan görüşürüz!",
+  "usage": "Çok kısa süre sonra görüşülecekse kullanılır. Daha uzun süre için “Bis später” denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "See you in a bit",
+  "exampleEn": "I'm on my way, see you in a bit!",
+  "usageEn": "Used when you will meet again very soon. For later, say “Bis später”."
+ }
+]

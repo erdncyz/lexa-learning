@@ -1,0 +1,1602 @@
+[
+ {
+  "term": "ser",
+  "meaning": "olmak (kalıcı özellik)",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/sˈeɾ/",
+  "example": "Mi madre es profesora.",
+  "exampleTr": "Annem öğretmen.",
+  "usage": "Kimlik, meslek, köken ve kalıcı özellikler için kullanılır; geçici durumlar için “estar”. Çok düzensizdir: “soy, eres, es”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to be (permanent traits)",
+  "exampleEn": "My mother is a teacher.",
+  "usageEn": "Used for identity, profession, origin and permanent traits; temporary states use “estar”. Highly irregular: “soy, eres, es”."
+ },
+ {
+  "term": "dar",
+  "meaning": "vermek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/dˈaɾ/",
+  "example": "¿Me das el agua, por favor?",
+  "exampleTr": "Suyu verir misin lütfen?",
+  "usage": "Düzensizdir: “doy, das”. Birçok kalıpta geçer: “dar un paseo” (yürüyüşe çıkmak).",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to give",
+  "exampleEn": "Can you give me the water, please?",
+  "usageEn": "Irregular: “doy, das”. Appears in many phrases: “dar un paseo” (to go for a walk)."
+ },
+ {
+  "term": "querer",
+  "meaning": "istemek; sevmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/keɾˈeɾ/",
+  "example": "Quiero un café con leche.",
+  "exampleTr": "Sütlü bir kahve istiyorum.",
+  "usage": "Düzensizdir: “quiero, quieres”. İnsanlar için “sevmek” anlamına gelir: “Te quiero”.",
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "to want; to love",
+  "exampleEn": "I want a coffee with milk.",
+  "usageEn": "Irregular: “quiero, quieres”. With people it means “to love”: “Te quiero”."
+ },
+ {
+  "term": "saber",
+  "meaning": "bilmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/saβˈeɾ/",
+  "example": "No sé dónde está la estación.",
+  "exampleTr": "İstasyonun nerede olduğunu bilmiyorum.",
+  "usage": "Bilgi ve beceri için kullanılır (“Sé nadar”); kişi ve yerleri tanımak için “conocer”. Birinci tekil şahıs “sé”.",
+  "topics": [
+   "gunluk",
+   "okul"
+  ],
+  "meaningEn": "to know (facts, how to)",
+  "exampleEn": "I don't know where the station is.",
+  "usageEn": "Used for facts and skills (“Sé nadar”); for people and places use “conocer”. The first person singular is “sé”."
+ },
+ {
+  "term": "gustar",
+  "meaning": "hoşa gitmek, sevmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/ɡustˈaɾ/",
+  "example": "Me gusta mucho el fútbol.",
+  "exampleTr": "Futbolu çok severim.",
+  "usage": "Sevilen şey öznedir: “Me gusta el té”, “Me gustan los gatos”.",
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to like (to be pleasing)",
+  "exampleEn": "I really like football.",
+  "usageEn": "The thing liked is the subject: “Me gusta el té”, “Me gustan los gatos”."
+ },
+ {
+  "term": "perder",
+  "meaning": "kaybetmek; kaçırmak",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/peɾðˈeɾ/",
+  "example": "He perdido las llaves otra vez.",
+  "exampleTr": "Anahtarlarımı yine kaybettim.",
+  "usage": "Düzensizdir: “pierdo, pierdes”. “perder el tren” = treni kaçırmak.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to lose; to miss",
+  "exampleEn": "I've lost my keys again.",
+  "usageEn": "Irregular: “pierdo, pierdes”. “perder el tren” means to miss the train."
+ },
+ {
+  "term": "seguir",
+  "meaning": "devam etmek; takip etmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/seɣˈiɾ/",
+  "example": "Sigue recto hasta el semáforo.",
+  "exampleTr": "Trafik ışığına kadar düz devam et.",
+  "usage": "Düzensizdir: “sigo, sigues”. “seguir + -ndo” = hâlâ yapmak: “Sigo estudiando”.",
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to continue; to follow",
+  "exampleEn": "Go straight on until the traffic lights.",
+  "usageEn": "Irregular: “sigo, sigues”. “seguir + gerund” means to still be doing: “Sigo estudiando”."
+ },
+ {
+  "term": "pasar",
+  "meaning": "geçmek; olmak; geçirmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/pasˈaɾ/",
+  "example": "Pasamos el verano en la playa.",
+  "exampleTr": "Yazı plajda geçirdik.",
+  "usage": "“¿Qué pasa?” = Ne oluyor?; “pasar tiempo” = zaman geçirmek.",
+  "topics": [
+   "gunluk",
+   "zaman"
+  ],
+  "meaningEn": "to pass; to happen; to spend (time)",
+  "exampleEn": "We spent the summer at the beach.",
+  "usageEn": "“¿Qué pasa?” means “What's happening?”; “pasar tiempo” means to spend time."
+ },
+ {
+  "term": "caminar",
+  "meaning": "yürümek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/kaminˈaɾ/",
+  "example": "Me gusta caminar por el parque.",
+  "exampleTr": "Parkta yürümeyi severim.",
+  "usage": "“andar” ile eş anlamlıdır; Latin Amerika'da daha yaygındır.",
+  "topics": [
+   "gunluk",
+   "spor"
+  ],
+  "meaningEn": "to walk",
+  "exampleEn": "I like walking in the park.",
+  "usageEn": "Synonymous with “andar”; more common in Latin America."
+ },
+ {
+  "term": "conducir",
+  "meaning": "araba sürmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/konduθˈiɾ/",
+  "example": "¿Sabes conducir?",
+  "exampleTr": "Araba kullanmayı biliyor musun?",
+  "usage": "Birinci tekil şahıs “conduzco”. Latin Amerika'da “manejar” denir.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to drive",
+  "exampleEn": "Can you drive?",
+  "usageEn": "The first person singular is “conduzco”. In Latin America “manejar” is used."
+ },
+ {
+  "term": "quitar",
+  "meaning": "kaldırmak, çıkarmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/kitˈaɾ/",
+  "example": "Quita los platos de la mesa, por favor.",
+  "exampleTr": "Lütfen tabakları masadan kaldır.",
+  "usage": "“quitarse” = (giysi) çıkarmak: “Quítate los zapatos”.",
+  "topics": [
+   "ev",
+   "gunluk"
+  ],
+  "meaningEn": "to remove, to take away",
+  "exampleEn": "Clear the plates off the table, please.",
+  "usageEn": "“quitarse” means to take off (clothes): “Quítate los zapatos”."
+ },
+ {
+  "term": "sacar",
+  "meaning": "çıkarmak, almak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/sakˈaɾ/",
+  "example": "Saca la leche de la nevera.",
+  "exampleTr": "Sütü buzdolabından çıkar.",
+  "usage": "Kalıplarda sık geçer: “sacar dinero” (para çekmek), “sacar una foto” (fotoğraf çekmek).",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to take out, to get",
+  "exampleEn": "Take the milk out of the fridge.",
+  "usageEn": "Common in phrases: “sacar dinero” (to withdraw money), “sacar una foto” (to take a photo)."
+ },
+ {
+  "term": "meter",
+  "meaning": "koymak, sokmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/metˈeɾ/",
+  "example": "Mete la ropa en la lavadora.",
+  "exampleTr": "Çamaşırları makineye koy.",
+  "usage": "Bir şeyin içine koymak için kullanılır; karşıtı “sacar”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to put in",
+  "exampleEn": "Put the clothes in the washing machine.",
+  "usageEn": "Used for putting something inside; the opposite is “sacar”."
+ },
+ {
+  "term": "mover",
+  "meaning": "hareket ettirmek, taşımak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/moβˈeɾ/",
+  "example": "Ayúdame a mover el sofá.",
+  "exampleTr": "Kanepeyi taşımama yardım et.",
+  "usage": "Düzensizdir: “muevo, mueves”. “moverse” = kıpırdamak.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to move",
+  "exampleEn": "Help me move the sofa.",
+  "usageEn": "Irregular: “muevo, mueves”. “moverse” means to move oneself."
+ },
+ {
+  "term": "saltar",
+  "meaning": "zıplamak, atlamak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/saltˈaɾ/",
+  "example": "Los niños saltan en la cama.",
+  "exampleTr": "Çocuklar yatakta zıplıyor.",
+  "usage": "Düzenli bir “-ar” fiilidir.",
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "to jump",
+  "exampleEn": "The children are jumping on the bed.",
+  "usageEn": "A regular “-ar” verb."
+ },
+ {
+  "term": "caer",
+  "meaning": "düşmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/kaˈeɾ/",
+  "example": "La lluvia cae sobre la ciudad.",
+  "exampleTr": "Yağmur şehrin üzerine yağıyor.",
+  "usage": "Birinci tekil şahıs “caigo”. Kişiler için genellikle “caerse” kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to fall",
+  "exampleEn": "The rain falls on the city.",
+  "usageEn": "The first person singular is “caigo”. For people “caerse” is usually used."
+ },
+ {
+  "term": "prometer",
+  "meaning": "söz vermek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/pɾometˈeɾ/",
+  "example": "Te prometo que llegaré a tiempo.",
+  "exampleTr": "Sana zamanında geleceğime söz veriyorum.",
+  "usage": "İlgili isim “la promesa”.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to promise",
+  "exampleEn": "I promise you I'll arrive on time.",
+  "usageEn": "The related noun is “la promesa”."
+ },
+ {
+  "term": "pelear",
+  "meaning": "kavga etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/peleˈaɾ/",
+  "example": "Mis hermanos pelean por el mando de la tele.",
+  "exampleTr": "Kardeşlerim televizyon kumandası için kavga ediyor.",
+  "usage": "“pelearse con alguien” = biriyle kavga etmek. İlgili isim “la pelea”.",
+  "topics": [
+   "aile",
+   "duygular"
+  ],
+  "meaningEn": "to fight, to quarrel",
+  "exampleEn": "My brothers fight over the TV remote.",
+  "usageEn": "“pelearse con alguien” means to fight with someone. The related noun is “la pelea”."
+ },
+ {
+  "term": "dormirse",
+  "meaning": "uykuya dalmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/doɾmˈiɾse/",
+  "example": "Me dormí en el sofá viendo la tele.",
+  "exampleTr": "Televizyon izlerken kanepede uyuyakaldım.",
+  "usage": "“dormir”dan farklı olarak uykuya geçişi anlatır; geç kalmak anlamı da vardır: “Me he dormido”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to fall asleep; to oversleep",
+  "exampleEn": "I fell asleep on the sofa watching TV.",
+  "usageEn": "Unlike “dormir” it describes falling asleep; it can also mean to oversleep: “Me he dormido”."
+ },
+ {
+  "term": "matricularse",
+  "meaning": "kayıt olmak (okula)",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/matɾikulˈaɾse/",
+  "example": "Me he matriculado en la universidad.",
+  "exampleTr": "Üniversiteye kaydoldum.",
+  "usage": "Okul ve üniversite kaydı için kullanılır; ilgili isim “la matrícula”.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to enrol, to register",
+  "exampleEn": "I've enrolled at the university.",
+  "usageEn": "Used for school and university enrolment; the related noun is “la matrícula”."
+ },
+ {
+  "term": "servir",
+  "meaning": "yaramak; servis etmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/seɾβˈiɾ/",
+  "example": "¿Para qué sirve este botón?",
+  "exampleTr": "Bu düğme ne işe yarıyor?",
+  "usage": "Düzensizdir: “sirvo, sirves”. “No sirve” = işe yaramıyor.",
+  "topics": [
+   "gunluk",
+   "yemek"
+  ],
+  "meaningEn": "to be useful; to serve",
+  "exampleEn": "What is this button for?",
+  "usageEn": "Irregular: “sirvo, sirves”. “No sirve” means it's no use."
+ },
+ {
+  "term": "calentar",
+  "meaning": "ısıtmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/kalentˈaɾ/",
+  "example": "Calienta la sopa en el microondas.",
+  "exampleTr": "Çorbayı mikrodalgada ısıt.",
+  "usage": "Düzensizdir: “caliento, calientas”.",
+  "topics": [
+   "yemek",
+   "ev"
+  ],
+  "meaningEn": "to heat up, to warm",
+  "exampleEn": "Heat the soup up in the microwave.",
+  "usageEn": "Irregular: “caliento, calientas”."
+ },
+ {
+  "term": "freír",
+  "meaning": "kızartmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/fɾeˈiɾ/",
+  "example": "Mi abuela fríe las patatas en aceite de oliva.",
+  "exampleTr": "Büyükannem patatesleri zeytinyağında kızartır.",
+  "usage": "Düzensizdir: “frío, fríes”; ortacı “frito”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "to fry",
+  "exampleEn": "My grandmother fries the potatoes in olive oil.",
+  "usageEn": "Irregular: “frío, fríes”; the participle is “frito”."
+ },
+ {
+  "term": "mezclar",
+  "meaning": "karıştırmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/meθklˈaɾ/",
+  "example": "Mezcla la harina con los huevos.",
+  "exampleTr": "Unu yumurtalarla karıştır.",
+  "usage": "İlgili isim “la mezcla”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "to mix",
+  "exampleEn": "Mix the flour with the eggs.",
+  "usageEn": "The related noun is “la mezcla”."
+ },
+ {
+  "term": "echar",
+  "meaning": "atmak, koymak; dökmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/etʃˈaɾ/",
+  "example": "Echa un poco de sal a la sopa.",
+  "exampleTr": "Çorbaya biraz tuz at.",
+  "usage": "Çok anlamlıdır: “echar una carta” (mektup atmak), “echar a alguien” (kovmak).",
+  "topics": [
+   "gunluk",
+   "yemek"
+  ],
+  "meaningEn": "to throw, to put in, to pour",
+  "exampleEn": "Put a little salt in the soup.",
+  "usageEn": "Has many meanings: “echar una carta” (to post a letter), “echar a alguien” (to throw someone out)."
+ },
+ {
+  "term": "pintar",
+  "meaning": "boyamak; resim yapmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/pintˈaɾ/",
+  "example": "Vamos a pintar la cocina de blanco.",
+  "exampleTr": "Mutfağı beyaza boyayacağız.",
+  "usage": "Duvar boyamak ve tablo yapmak için kullanılır; ilgili isim “el pintor”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to paint",
+  "exampleEn": "We're going to paint the kitchen white.",
+  "usageEn": "Used for painting walls and pictures; the related noun is “el pintor”."
+ },
+ {
+  "term": "decidir",
+  "meaning": "karar vermek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/deθiðˈiɾ/",
+  "example": "Todavía no he decidido qué estudiar.",
+  "exampleTr": "Ne okuyacağıma henüz karar vermedim.",
+  "usage": "İlgili isim “la decisión”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to decide",
+  "exampleEn": "I still haven't decided what to study.",
+  "usageEn": "The related noun is “la decisión”."
+ },
+ {
+  "term": "conseguir",
+  "meaning": "elde etmek, başarmak",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/konseɣˈiɾ/",
+  "example": "Por fin he conseguido trabajo.",
+  "exampleTr": "Sonunda iş buldum.",
+  "usage": "Düzensizdir: “consigo, consigues”. “conseguir + mastar” = -meyi başarmak.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "to get, to manage to",
+  "exampleEn": "I've finally got a job.",
+  "usageEn": "Irregular: “consigo, consigues”. “conseguir + infinitive” means to manage to do."
+ },
+ {
+  "term": "obligar",
+  "meaning": "zorlamak, mecbur etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/oβliɣˈaɾ/",
+  "example": "Nadie te obliga a venir.",
+  "exampleTr": "Kimse seni gelmeye zorlamıyor.",
+  "usage": "“obligar a alguien a + mastar” biçiminde kullanılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to force, to oblige",
+  "exampleEn": "Nobody is forcing you to come.",
+  "usageEn": "Used as “obligar a alguien a + infinitive”."
+ },
+ {
+  "term": "ocurrir",
+  "meaning": "olmak, meydana gelmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/okurˈiɾ/",
+  "example": "¿Qué ocurrió anoche?",
+  "exampleTr": "Dün gece ne oldu?",
+  "usage": "“pasar” ile eş anlamlıdır; “Se me ocurre una idea” = aklıma bir fikir geliyor.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to happen, to occur",
+  "exampleEn": "What happened last night?",
+  "usageEn": "Synonymous with “pasar”; “Se me ocurre una idea” means an idea occurs to me."
+ },
+ {
+  "term": "faltar",
+  "meaning": "eksik olmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/faltˈaɾ/",
+  "example": "Me falta un euro para el billete.",
+  "exampleTr": "Bilet için bir eurom eksik.",
+  "usage": "“gustar” gibi kurulur: “Me falta tiempo”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to be missing, to lack",
+  "exampleEn": "I'm one euro short for the ticket.",
+  "usageEn": "Built like “gustar”: “Me falta tiempo”."
+ },
+ {
+  "term": "sobrar",
+  "meaning": "artmak, fazla gelmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/soβɾˈaɾ/",
+  "example": "Ha sobrado mucha comida.",
+  "exampleTr": "Çok yemek arttı.",
+  "usage": "“gustar” gibi kurulur: “Me sobra tiempo”. Karşıtı “faltar”.",
+  "topics": [
+   "yemek",
+   "gunluk"
+  ],
+  "meaningEn": "to be left over",
+  "exampleEn": "A lot of food is left over.",
+  "usageEn": "Built like “gustar”: “Me sobra tiempo”. The opposite is “faltar”."
+ },
+ {
+  "term": "interesar",
+  "meaning": "ilgisini çekmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/inteɾesˈaɾ/",
+  "example": "Me interesa mucho la historia.",
+  "exampleTr": "Tarih çok ilgimi çekiyor.",
+  "usage": "“gustar” gibi kurulur; ilgili sıfat “interesante”.",
+  "topics": [
+   "duygular",
+   "okul"
+  ],
+  "meaningEn": "to interest",
+  "exampleEn": "History interests me a lot.",
+  "usageEn": "Built like “gustar”; the related adjective is “interesante”."
+ },
+ {
+  "term": "preferir",
+  "meaning": "tercih etmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/pɾefeɾˈiɾ/",
+  "example": "Prefiero el té al café.",
+  "exampleTr": "Çayı kahveye tercih ederim.",
+  "usage": "Düzensizdir: “prefiero, prefieres”. “preferir A a B” = A'yı B'ye tercih etmek.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to prefer",
+  "exampleEn": "I prefer tea to coffee.",
+  "usageEn": "Irregular: “prefiero, prefieres”. “preferir A a B” means to prefer A to B."
+ },
+ {
+  "term": "desear",
+  "meaning": "dilemek, arzu etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/deseˈaɾ/",
+  "example": "Te deseo mucha suerte.",
+  "exampleTr": "Sana bol şans dilerim.",
+  "usage": "Resmî ortamlarda “¿Qué desea?” = Ne arzu edersiniz?",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to wish, to desire",
+  "exampleEn": "I wish you lots of luck.",
+  "usageEn": "In formal settings “¿Qué desea?” means “What would you like?”."
+ },
+ {
+  "term": "soñar",
+  "meaning": "rüya görmek; hayal etmek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/soɲˈaɾ/",
+  "example": "Anoche soñé contigo.",
+  "exampleTr": "Dün gece seni rüyamda gördüm.",
+  "usage": "Düzensizdir: “sueño, sueñas”. “soñar con” = -i rüyada görmek, hayal etmek.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to dream",
+  "exampleEn": "Last night I dreamt about you.",
+  "usageEn": "Irregular: “sueño, sueñas”. “soñar con” means to dream about."
+ },
+ {
+  "term": "sufrir",
+  "meaning": "acı çekmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/sufɾˈiɾ/",
+  "example": "Mucha gente sufre de estrés.",
+  "exampleTr": "Birçok insan stresten muzdarip.",
+  "usage": "“sufrir de” = -den muzdarip olmak.",
+  "topics": [
+   "saglik",
+   "duygular"
+  ],
+  "meaningEn": "to suffer",
+  "exampleEn": "Many people suffer from stress.",
+  "usageEn": "“sufrir de” means to suffer from."
+ },
+ {
+  "term": "pesar",
+  "meaning": "tartmak; ağırlığında olmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/pesˈaɾ/",
+  "example": "¿Cuánto pesa la maleta?",
+  "exampleTr": "Bavul kaç kilo?",
+  "usage": "İlgili isim “el peso”; “a pesar de” = -e rağmen.",
+  "topics": [
+   "alisveris",
+   "seyahat"
+  ],
+  "meaningEn": "to weigh",
+  "exampleEn": "How much does the suitcase weigh?",
+  "usageEn": "The related noun is “el peso”; “a pesar de” means despite."
+ },
+ {
+  "term": "costar",
+  "meaning": "(fiyatı) tutmak; zor gelmek",
+  "pos": "fiil",
+  "level": "A1",
+  "ipa": "/kostˈaɾ/",
+  "example": "¿Cuánto cuesta este jersey?",
+  "exampleTr": "Bu kazak ne kadar?",
+  "usage": "Düzensizdir: “cuesta, cuestan”. “Me cuesta” = bana zor geliyor.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to cost; to be hard for",
+  "exampleEn": "How much does this jumper cost?",
+  "usageEn": "Irregular: “cuesta, cuestan”. “Me cuesta” means it's hard for me."
+ },
+ {
+  "term": "valer",
+  "meaning": "değerinde olmak",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/balˈeɾ/",
+  "example": "¿Cuánto vale esta camiseta?",
+  "exampleTr": "Bu tişört ne kadar?",
+  "usage": "Birinci tekil şahıs “valgo”. “No vale la pena” = Değmez.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to be worth, to cost",
+  "exampleEn": "How much is this T-shirt?",
+  "usageEn": "The first person singular is “valgo”. “No vale la pena” means it's not worth it."
+ },
+ {
+  "term": "empeorar",
+  "meaning": "kötüleşmek",
+  "pos": "fiil",
+  "level": "B1",
+  "ipa": "/empeoɾˈaɾ/",
+  "example": "El tiempo va a empeorar esta tarde.",
+  "exampleTr": "Hava bu öğleden sonra kötüleşecek.",
+  "usage": "Karşıtı “mejorar”.",
+  "topics": [
+   "saglik",
+   "doga"
+  ],
+  "meaningEn": "to get worse",
+  "exampleEn": "The weather is going to get worse this afternoon.",
+  "usageEn": "The opposite is “mejorar”."
+ },
+ {
+  "term": "cargar",
+  "meaning": "şarj etmek; yüklemek",
+  "pos": "fiil",
+  "level": "A2",
+  "ipa": "/kaɾɣˈaɾ/",
+  "example": "Tengo que cargar el móvil.",
+  "exampleTr": "Telefonumu şarj etmem lazım.",
+  "usage": "Telefon şarjı ve yük taşımak için kullanılır; şarj aleti “el cargador”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to charge; to load",
+  "exampleEn": "I have to charge my phone.",
+  "usageEn": "Used for charging a phone and for loading; a charger is “el cargador”."
+ },
+ {
+  "term": "anteayer",
+  "meaning": "evvelsi gün",
+  "pos": "zarf",
+  "level": "A2",
+  "ipa": "/anteajˈeɾ/",
+  "example": "Anteayer fuimos al cine.",
+  "exampleTr": "Evvelsi gün sinemaya gittik.",
+  "usage": "“ayer”den bir gün öncesidir.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "the day before yesterday",
+  "exampleEn": "The day before yesterday we went to the cinema.",
+  "usageEn": "It is the day before “ayer”."
+ },
+ {
+  "term": "pasado mañana",
+  "meaning": "öbür gün",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/pasˈaðo maɲˈana/",
+  "example": "Pasado mañana es mi cumpleaños.",
+  "exampleTr": "Öbür gün benim doğum günüm.",
+  "usage": "“mañana”dan bir gün sonrasıdır.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "the day after tomorrow",
+  "exampleEn": "The day after tomorrow is my birthday.",
+  "usageEn": "It is the day after “mañana”."
+ },
+ {
+  "term": "pronto",
+  "meaning": "yakında; erken",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/pɾˈonto/",
+  "example": "Vuelvo pronto.",
+  "exampleTr": "Yakında dönerim.",
+  "usage": "“Hasta pronto” = Görüşmek üzere.",
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "soon; early",
+  "exampleEn": "I'll be back soon.",
+  "usageEn": "“Hasta pronto” means “See you soon”."
+ },
+ {
+  "term": "allí",
+  "meaning": "orada",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/aʎˈi/",
+  "example": "Mi casa está allí, al final de la calle.",
+  "exampleTr": "Evim orada, sokağın sonunda.",
+  "usage": "“aquí” (burada) ve “ahí” (şurada) ile karşılaştırılır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "there",
+  "exampleEn": "My house is there, at the end of the street.",
+  "usageEn": "Compare with “aquí” (here) and “ahí” (there, nearby)."
+ },
+ {
+  "term": "arriba",
+  "meaning": "yukarıda, yukarı",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/arˈiβa/",
+  "example": "El baño está arriba.",
+  "exampleTr": "Banyo yukarıda.",
+  "usage": "Karşıtı “abajo”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "upstairs, up",
+  "exampleEn": "The bathroom is upstairs.",
+  "usageEn": "The opposite is “abajo”."
+ },
+ {
+  "term": "abajo",
+  "meaning": "aşağıda, aşağı",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/aβˈaxo/",
+  "example": "Te espero abajo, en el portal.",
+  "exampleTr": "Seni aşağıda, girişte bekliyorum.",
+  "usage": "Karşıtı “arriba”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "downstairs, down",
+  "exampleEn": "I'll wait for you downstairs, at the entrance.",
+  "usageEn": "The opposite is “arriba”."
+ },
+ {
+  "term": "delante",
+  "meaning": "önde",
+  "pos": "zarf",
+  "level": "A2",
+  "ipa": "/delˈante/",
+  "example": "Siéntate delante, al lado del conductor.",
+  "exampleTr": "Önde, şoförün yanına otur.",
+  "usage": "“delante de” = -in önünde. Karşıtı “detrás”.",
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "in front",
+  "exampleEn": "Sit in front, next to the driver.",
+  "usageEn": "“delante de” means in front of. The opposite is “detrás”."
+ },
+ {
+  "term": "encima",
+  "meaning": "üstünde, üstte",
+  "pos": "zarf",
+  "level": "A2",
+  "ipa": "/enθˈima/",
+  "example": "Las llaves están encima de la mesa.",
+  "exampleTr": "Anahtarlar masanın üstünde.",
+  "usage": "“encima de” = -in üstünde. Karşıtı “debajo”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "on top, above",
+  "exampleEn": "The keys are on the table.",
+  "usageEn": "“encima de” means on top of. The opposite is “debajo”."
+ },
+ {
+  "term": "cada",
+  "meaning": "her, her bir",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/kˈaða/",
+  "example": "Voy al gimnasio cada día.",
+  "exampleTr": "Her gün spor salonuna giderim.",
+  "usage": "Değişmez: eril ve dişilde aynıdır, çoğul almaz.",
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "each, every",
+  "exampleEn": "I go to the gym every day.",
+  "usageEn": "Invariable: same in masculine and feminine, no plural."
+ },
+ {
+  "term": "tampoco",
+  "meaning": "de (olumsuz)",
+  "pos": "zarf",
+  "level": "A1",
+  "ipa": "/tampˈoko/",
+  "example": "—No me gusta el café. —A mí tampoco.",
+  "exampleTr": "—Kahveyi sevmem. —Ben de sevmem.",
+  "usage": "Olumsuz cümlelerde “también”in karşılığıdır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "neither, not either",
+  "exampleEn": "“I don't like coffee.” “Me neither.”",
+  "usageEn": "The negative counterpart of “también”."
+ },
+ {
+  "term": "por supuesto",
+  "meaning": "tabii ki, elbette",
+  "pos": "ifade",
+  "level": "A2",
+  "ipa": "/poɾ supwˈesto/",
+  "example": "—¿Me ayudas? —¡Por supuesto!",
+  "exampleTr": "—Bana yardım eder misin? —Elbette!",
+  "usage": "Güçlü bir onay ifadesidir; “claro” ile eş anlamlıdır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "of course",
+  "exampleEn": "“Will you help me?” “Of course!”",
+  "usageEn": "A strong expression of agreement; synonymous with “claro”."
+ },
+ {
+  "term": "mil",
+  "meaning": "bin",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/mˈil/",
+  "example": "El billete cuesta mil pesos.",
+  "exampleTr": "Bilet bin peso tutuyor.",
+  "usage": "Önüne “un” almaz: “mil”, “dos mil”.",
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "thousand",
+  "exampleEn": "The ticket costs a thousand pesos.",
+  "usageEn": "Not preceded by “un”: “mil”, “dos mil”."
+ },
+ {
+  "term": "primero",
+  "meaning": "birinci, ilk",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/pɾimˈeɾo/",
+  "example": "Es la primera vez que vengo a España.",
+  "exampleTr": "İspanya'ya ilk kez geliyorum.",
+  "usage": "Eril tekil isimden önce “primer” olur: “el primer día”. Dişili “primera”.",
+  "topics": [
+   "gunluk",
+   "zaman"
+  ],
+  "meaningEn": "first",
+  "exampleEn": "It's the first time I've come to Spain.",
+  "usageEn": "Before a masculine singular noun it becomes “primer”: “el primer día”. The feminine is “primera”."
+ },
+ {
+  "term": "último",
+  "meaning": "son, sonuncu",
+  "pos": "sıfat",
+  "level": "A2",
+  "ipa": "/ˈultimo/",
+  "example": "Es el último tren de la noche.",
+  "exampleTr": "Gecenin son treni.",
+  "usage": "Dişili “última”. “por último” = son olarak.",
+  "topics": [
+   "zaman",
+   "seyahat"
+  ],
+  "meaningEn": "last",
+  "exampleEn": "It's the last train of the night.",
+  "usageEn": "The feminine is “última”. “por último” means lastly."
+ },
+ {
+  "term": "soso",
+  "meaning": "tatsız, tuzsuz; sıkıcı",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/sˈoso/",
+  "example": "La sopa está sosa, le falta sal.",
+  "exampleTr": "Çorba tatsız, tuzu eksik.",
+  "usage": "Yemek için “tuzsuz”, insan için “sıkıcı” anlamına gelir. Dişili “sosa”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "bland, tasteless; dull",
+  "exampleEn": "The soup is bland, it needs salt.",
+  "usageEn": "For food it means bland, for people dull. The feminine is “sosa”."
+ },
+ {
+  "term": "borracho",
+  "meaning": "sarhoş",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/borˈatʃo/",
+  "example": "No conduzcas si estás borracho.",
+  "exampleTr": "Sarhoşsan araba kullanma.",
+  "usage": "“estar” ile kullanılır. Dişili “borracha”.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "drunk",
+  "exampleEn": "Don't drive if you're drunk.",
+  "usageEn": "Used with “estar”. The feminine is “borracha”."
+ },
+ {
+  "term": "cercano",
+  "meaning": "yakın",
+  "pos": "sıfat",
+  "level": "B1",
+  "ipa": "/θeɾkˈano/",
+  "example": "¿Dónde está el hospital más cercano?",
+  "exampleTr": "En yakın hastane nerede?",
+  "usage": "Zarf hâli “cerca”. Dişili “cercana”. Karşıtı “lejano”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "near, nearby, close",
+  "exampleEn": "Where is the nearest hospital?",
+  "usageEn": "The adverb is “cerca”. The feminine is “cercana”. The opposite is “lejano”."
+ },
+ {
+  "term": "azul",
+  "meaning": "mavi",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/aθˈul/",
+  "example": "Tiene los ojos azules.",
+  "exampleTr": "Mavi gözleri var.",
+  "usage": "Eril ve dişilde aynıdır; çoğulu “azules”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "blue",
+  "exampleEn": "She has blue eyes.",
+  "usageEn": "The same in masculine and feminine; the plural is “azules”."
+ },
+ {
+  "term": "verde",
+  "meaning": "yeşil",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/bˈeɾðe/",
+  "example": "Cruza cuando el semáforo esté verde.",
+  "exampleTr": "Trafik ışığı yeşil olunca karşıya geç.",
+  "usage": "Eril ve dişilde aynıdır. Meyve için “olgunlaşmamış” anlamı da var.",
+  "topics": [
+   "gunluk",
+   "doga"
+  ],
+  "meaningEn": "green",
+  "exampleEn": "Cross when the traffic light is green.",
+  "usageEn": "The same in masculine and feminine. For fruit it can also mean unripe."
+ },
+ {
+  "term": "negro",
+  "meaning": "siyah",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/nˈeɣɾo/",
+  "example": "Llevaba un abrigo negro.",
+  "exampleTr": "Siyah bir palto giyiyordu.",
+  "usage": "Dişili “negra”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "black",
+  "exampleEn": "He was wearing a black coat.",
+  "usageEn": "The feminine is “negra”."
+ },
+ {
+  "term": "gris",
+  "meaning": "gri",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/ɡɾˈis/",
+  "example": "Hoy el cielo está gris.",
+  "exampleTr": "Bugün gökyüzü gri.",
+  "usage": "Eril ve dişilde aynıdır; çoğulu “grises”.",
+  "topics": [
+   "gunluk",
+   "doga"
+  ],
+  "meaningEn": "grey",
+  "exampleEn": "The sky is grey today.",
+  "usageEn": "The same in masculine and feminine; the plural is “grises”."
+ },
+ {
+  "term": "marrón",
+  "meaning": "kahverengi",
+  "pos": "sıfat",
+  "level": "A1",
+  "ipa": "/marˈon/",
+  "example": "Busco unos zapatos marrones.",
+  "exampleTr": "Kahverengi ayakkabı arıyorum.",
+  "usage": "Eril ve dişilde aynıdır; çoğulu “marrones”.",
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "brown",
+  "exampleEn": "I'm looking for some brown shoes.",
+  "usageEn": "The same in masculine and feminine; the plural is “marrones”."
+ },
+ {
+  "term": "la valla",
+  "meaning": "çit, bariyer",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la βˈaʎa/",
+  "example": "El perro saltó la valla del jardín.",
+  "exampleTr": "Köpek bahçe çitinin üstünden atladı.",
+  "usage": "Reklam panosu “la valla publicitaria”.",
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "fence, barrier",
+  "exampleEn": "The dog jumped over the garden fence.",
+  "usageEn": "A billboard is “la valla publicitaria”."
+ },
+ {
+  "term": "el charco",
+  "meaning": "su birikintisi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el tʃˈaɾko/",
+  "example": "Los niños saltan en los charcos.",
+  "exampleTr": "Çocuklar su birikintilerinde zıplıyor.",
+  "usage": "Çoğulu “los charcos”.",
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "puddle",
+  "exampleEn": "The children jump in the puddles.",
+  "usageEn": "Its plural is “los charcos”."
+ },
+ {
+  "term": "la sangre",
+  "meaning": "kan",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la sˈaŋɡɾe/",
+  "example": "Le sacaron sangre en el hospital.",
+  "exampleTr": "Hastanede ondan kan aldılar.",
+  "usage": "Dişil bir isimdir. “donar sangre” = kan bağışlamak.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "blood",
+  "exampleEn": "They took blood from him at the hospital.",
+  "usageEn": "A feminine noun. “donar sangre” means to donate blood."
+ },
+ {
+  "term": "la barbilla",
+  "meaning": "çene",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la βaɾβˈiʎa/",
+  "example": "Tiene una cicatriz en la barbilla.",
+  "exampleTr": "Çenesinde bir yara izi var.",
+  "usage": "Yüzün alt ucudur; çene kemiği “la mandíbula”.",
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "chin",
+  "exampleEn": "He has a scar on his chin.",
+  "usageEn": "The lower tip of the face; the jawbone is “la mandíbula”."
+ },
+ {
+  "term": "la pasta de dientes",
+  "meaning": "diş macunu",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la pˈasta de djˈentes/",
+  "example": "Se ha acabado la pasta de dientes.",
+  "exampleTr": "Diş macunu bitti.",
+  "usage": "Diş fırçası “el cepillo de dientes”.",
+  "topics": [
+   "saglik",
+   "ev"
+  ],
+  "meaningEn": "toothpaste",
+  "exampleEn": "We've run out of toothpaste.",
+  "usageEn": "A toothbrush is “el cepillo de dientes”."
+ },
+ {
+  "term": "la sorpresa",
+  "meaning": "sürpriz, şaşkınlık",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la soɾpɾˈesa/",
+  "example": "¡Qué sorpresa verte aquí!",
+  "exampleTr": "Seni burada görmek ne sürpriz!",
+  "usage": "İlgili fiil “sorprender”. Çoğulu “las sorpresas”.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "surprise",
+  "exampleEn": "What a surprise to see you here!",
+  "usageEn": "The related verb is “sorprender”. Its plural is “las sorpresas”."
+ },
+ {
+  "term": "la mentira",
+  "meaning": "yalan",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la mentˈiɾa/",
+  "example": "Eso es mentira.",
+  "exampleTr": "Bu yalan.",
+  "usage": "Karşıtı “la verdad”; ilgili fiil “mentir”.",
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "lie",
+  "exampleEn": "That's a lie.",
+  "usageEn": "The opposite is “la verdad”; the related verb is “mentir”."
+ },
+ {
+  "term": "la verdad",
+  "meaning": "gerçek, doğru",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la βeɾðˈað/",
+  "example": "Dime la verdad.",
+  "exampleTr": "Bana doğruyu söyle.",
+  "usage": "“¿Verdad?” = değil mi? Karşıtı “la mentira”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "truth",
+  "exampleEn": "Tell me the truth.",
+  "usageEn": "“¿Verdad?” means “right?”. The opposite is “la mentira”."
+ },
+ {
+  "term": "la ayuda",
+  "meaning": "yardım",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la aʝˈuða/",
+  "example": "Gracias por tu ayuda.",
+  "exampleTr": "Yardımın için teşekkürler.",
+  "usage": "İlgili fiil “ayudar”. Acil durumda “¡Ayuda!” denir.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "help",
+  "exampleEn": "Thanks for your help.",
+  "usageEn": "The related verb is “ayudar”. In an emergency you shout “¡Ayuda!”."
+ },
+ {
+  "term": "el dinero",
+  "meaning": "para",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el dinˈeɾo/",
+  "example": "No tengo dinero en efectivo.",
+  "exampleTr": "Yanımda nakit param yok.",
+  "usage": "Sayılamaz bir isimdir, tekil kullanılır.",
+  "topics": [
+   "alisveris",
+   "gunluk"
+  ],
+  "meaningEn": "money",
+  "exampleEn": "I don't have any cash.",
+  "usageEn": "An uncountable noun, used in the singular."
+ },
+ {
+  "term": "la frutería",
+  "meaning": "manav",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la fɾuteɾˈia/",
+  "example": "Compro las naranjas en la frutería.",
+  "exampleTr": "Portakalları manavdan alırım.",
+  "usage": "“-ería” ile biten isimler genellikle dükkân adıdır.",
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "greengrocer's",
+  "exampleEn": "I buy oranges at the greengrocer's.",
+  "usageEn": "Nouns ending in “-ería” are usually shop names."
+ },
+ {
+  "term": "el filete",
+  "meaning": "biftek, fileto",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el filˈete/",
+  "example": "Quiero un filete con patatas.",
+  "exampleTr": "Patatesli bir biftek istiyorum.",
+  "usage": "Çoğulu “los filetes”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "steak, fillet",
+  "exampleEn": "I'd like a steak with chips.",
+  "usageEn": "Its plural is “los filetes”."
+ },
+ {
+  "term": "la cerveza",
+  "meaning": "bira",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la θeɾβˈeθa/",
+  "example": "Una cerveza, por favor.",
+  "exampleTr": "Bir bira lütfen.",
+  "usage": "Çoğulu “las cervezas”.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "beer",
+  "exampleEn": "A beer, please.",
+  "usageEn": "Its plural is “las cervezas”."
+ },
+ {
+  "term": "el vino",
+  "meaning": "şarap",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el βˈino/",
+  "example": "¿Prefieres vino tinto o blanco?",
+  "exampleTr": "Kırmızı şarap mı tercih edersin, beyaz mı?",
+  "usage": "Kırmızı şarap “vino tinto” denir, “rojo” değil.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "wine",
+  "exampleEn": "Do you prefer red or white wine?",
+  "usageEn": "Red wine is “vino tinto”, not “rojo”."
+ },
+ {
+  "term": "el refresco",
+  "meaning": "meşrubat",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el refɾˈesko/",
+  "example": "Los niños toman un refresco.",
+  "exampleTr": "Çocuklar meşrubat içiyor.",
+  "usage": "Gazlı içecekler için genel addır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "soft drink",
+  "exampleEn": "The children are having a soft drink.",
+  "usageEn": "The general name for fizzy drinks."
+ },
+ {
+  "term": "la calle",
+  "meaning": "sokak, cadde",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la kˈaʎe/",
+  "example": "Vivo en la calle Mayor.",
+  "exampleTr": "Mayor Caddesi'nde oturuyorum.",
+  "usage": "Adreslerde “c/” diye kısaltılır.",
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "street",
+  "exampleEn": "I live on Mayor Street.",
+  "usageEn": "Abbreviated as “c/” in addresses."
+ },
+ {
+  "term": "la ventanilla",
+  "meaning": "gişe; (araç) penceresi",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la βentanˈiʎa/",
+  "example": "Compre el billete en la ventanilla.",
+  "exampleTr": "Bileti gişeden alın.",
+  "usage": "Uçakta ve trende cam kenarı koltuk için de kullanılır.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "ticket window; window (vehicle)",
+  "exampleEn": "Buy the ticket at the ticket window.",
+  "usageEn": "Also used for a window seat on a plane or train."
+ },
+ {
+  "term": "las vacaciones",
+  "meaning": "tatil",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/las βakaθjˈones/",
+  "example": "Este año vamos de vacaciones a Turquía.",
+  "exampleTr": "Bu yıl tatile Türkiye'ye gidiyoruz.",
+  "usage": "Hep çoğul kullanılır: “ir de vacaciones”.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "holidays, vacation",
+  "exampleEn": "This year we're going on holiday to Turkey.",
+  "usageEn": "Always plural: “ir de vacaciones”."
+ },
+ {
+  "term": "la llamada",
+  "meaning": "(telefon) arama",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la ʎamˈaða/",
+  "example": "Tengo tres llamadas perdidas.",
+  "exampleTr": "Üç cevapsız aramam var.",
+  "usage": "“la llamada perdida” = cevapsız arama.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "call",
+  "exampleEn": "I have three missed calls.",
+  "usageEn": "“la llamada perdida” means missed call."
+ },
+ {
+  "term": "la tecla",
+  "meaning": "tuş",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la tˈekla/",
+  "example": "Pulsa cualquier tecla para continuar.",
+  "exampleTr": "Devam etmek için herhangi bir tuşa bas.",
+  "usage": "Klavye “el teclado”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "key (on a keyboard)",
+  "exampleEn": "Press any key to continue.",
+  "usageEn": "A keyboard is “el teclado”."
+ },
+ {
+  "term": "el número",
+  "meaning": "numara, sayı",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el nˈumeɾo/",
+  "example": "¿Me das tu número de teléfono?",
+  "exampleTr": "Telefon numaranı verir misin?",
+  "usage": "Ayakkabı numarası için de kullanılır: “¿Qué número calzas?”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "number",
+  "exampleEn": "Can you give me your phone number?",
+  "usageEn": "Also used for shoe size: “¿Qué número calzas?”."
+ },
+ {
+  "term": "el carné",
+  "meaning": "kimlik kartı, belge",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el kaɾnˈe/",
+  "example": "Necesito el carné de conducir.",
+  "exampleTr": "Ehliyete ihtiyacım var.",
+  "usage": "“el carné de conducir” = ehliyet; “el carné de identidad” = kimlik kartı.",
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "card, licence",
+  "exampleEn": "I need my driving licence.",
+  "usageEn": "“el carné de conducir” means driving licence; “el carné de identidad” means ID card."
+ },
+ {
+  "term": "la firma",
+  "meaning": "imza; firma",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/la fˈiɾma/",
+  "example": "Ponga su firma aquí, por favor.",
+  "exampleTr": "Lütfen imzanızı buraya atın.",
+  "usage": "Asıl anlamı “imza”dır; ilgili fiil “firmar”.",
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "signature; firm",
+  "exampleEn": "Put your signature here, please.",
+  "usageEn": "Its main meaning is “signature”; the related verb is “firmar”."
+ },
+ {
+  "term": "el formulario",
+  "meaning": "form",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el foɾmulˈaɾjo/",
+  "example": "Rellene el formulario con sus datos.",
+  "exampleTr": "Formu bilgilerinizle doldurun.",
+  "usage": "“rellenar un formulario” = form doldurmak.",
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "form",
+  "exampleEn": "Fill in the form with your details.",
+  "usageEn": "“rellenar un formulario” means to fill in a form."
+ },
+ {
+  "term": "el pegamento",
+  "meaning": "yapıştırıcı",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el peɣamˈento/",
+  "example": "Necesito pegamento para arreglar la taza.",
+  "exampleTr": "Fincanı tamir etmek için yapıştırıcıya ihtiyacım var.",
+  "usage": "İlgili fiil “pegar”.",
+  "topics": [
+   "okul",
+   "ev"
+  ],
+  "meaningEn": "glue",
+  "exampleEn": "I need glue to fix the cup.",
+  "usageEn": "The related verb is “pegar”."
+ },
+ {
+  "term": "el aula",
+  "meaning": "sınıf, derslik",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el ˈawla/",
+  "example": "El aula está en el segundo piso.",
+  "exampleTr": "Derslik ikinci katta.",
+  "usage": "Dişil bir isimdir ama vurgulu “a” ile başladığı için “el” alır; çoğulu “las aulas”.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "classroom",
+  "exampleEn": "The classroom is on the second floor.",
+  "usageEn": "It is feminine but takes “el” because it starts with a stressed “a”; the plural is “las aulas”."
+ },
+ {
+  "term": "los deberes",
+  "meaning": "ev ödevi",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/los ðeβˈeɾes/",
+  "example": "Primero haz los deberes y luego juega.",
+  "exampleTr": "Önce ödevini yap, sonra oyna.",
+  "usage": "Bu anlamda hep çoğul kullanılır.",
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "homework",
+  "exampleEn": "First do your homework and then play.",
+  "usageEn": "Always plural in this sense."
+ },
+ {
+  "term": "el señor",
+  "meaning": "bay, beyefendi",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/el seɲˈoɾ/",
+  "example": "El señor García es mi vecino.",
+  "exampleTr": "Bay García benim komşum.",
+  "usage": "Kısaltması “Sr.”; hitapta artikel düşer: “Buenos días, señor”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "gentleman, Mr",
+  "exampleEn": "Mr García is my neighbour.",
+  "usageEn": "Abbreviated “Sr.”; the article is dropped when addressing someone: “Buenos días, señor”."
+ },
+ {
+  "term": "la señora",
+  "meaning": "hanım, hanımefendi",
+  "pos": "isim",
+  "level": "A1",
+  "ipa": "/la seɲˈoɾa/",
+  "example": "La señora López trabaja en el banco.",
+  "exampleTr": "López Hanım bankada çalışıyor.",
+  "usage": "Kısaltması “Sra.”; “eş” anlamı da vardır.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "lady, Mrs",
+  "exampleEn": "Mrs López works at the bank.",
+  "usageEn": "Abbreviated “Sra.”; it can also mean wife."
+ },
+ {
+  "term": "el ladrón",
+  "meaning": "hırsız",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el laðɾˈon/",
+  "example": "La policía detuvo al ladrón.",
+  "exampleTr": "Polis hırsızı yakaladı.",
+  "usage": "Dişili “la ladrona”; çoğulu “los ladrones”.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "thief",
+  "exampleEn": "The police arrested the thief.",
+  "usageEn": "The feminine is “la ladrona”; the plural is “los ladrones”."
+ },
+ {
+  "term": "el despertador",
+  "meaning": "çalar saat",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el despeɾtaðˈoɾ/",
+  "example": "Pongo el despertador a las siete.",
+  "exampleTr": "Çalar saati yediye kurarım.",
+  "usage": "İlgili fiil “despertarse” (uyanmak).",
+  "topics": [
+   "ev",
+   "zaman"
+  ],
+  "meaningEn": "alarm clock",
+  "exampleEn": "I set the alarm clock for seven.",
+  "usageEn": "The related verb is “despertarse” (to wake up)."
+ },
+ {
+  "term": "la mitad",
+  "meaning": "yarı, yarım",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/la mitˈað/",
+  "example": "Dame la mitad del bocadillo.",
+  "exampleTr": "Sandviçin yarısını bana ver.",
+  "usage": "“a mitad de” = -in ortasında.",
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "half",
+  "exampleEn": "Give me half of the sandwich.",
+  "usageEn": "“a mitad de” means halfway through."
+ },
+ {
+  "term": "el trozo",
+  "meaning": "parça, dilim",
+  "pos": "isim",
+  "level": "A2",
+  "ipa": "/el tɾˈoθo/",
+  "example": "¿Quieres un trozo de tarta?",
+  "exampleTr": "Bir dilim pasta ister misin?",
+  "usage": "“un trozo de + isim” biçiminde kullanılır.",
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "piece, slice",
+  "exampleEn": "Would you like a piece of cake?",
+  "usageEn": "Used as “un trozo de + noun”."
+ },
+ {
+  "term": "el volante",
+  "meaning": "direksiyon",
+  "pos": "isim",
+  "level": "B1",
+  "ipa": "/el βolˈante/",
+  "example": "Nunca uses el móvil al volante.",
+  "exampleTr": "Direksiyondayken asla telefon kullanma.",
+  "usage": "“al volante” = direksiyonda, araba kullanırken.",
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "steering wheel",
+  "exampleEn": "Never use your phone at the wheel.",
+  "usageEn": "“al volante” means at the wheel, while driving."
+ }
+]

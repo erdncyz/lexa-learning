@@ -35,6 +35,21 @@ final class QuizSessionViewModel {
     private(set) var finished = false
     var drillOutcome: DrillOutcome = .failed
 
+    /// Sonuç ekranındaki "Bildiklerime ekle" önerisinin durumu.
+    enum KnownOffer: Equatable {
+        case pending
+        case added(Int)
+        case skipped
+    }
+
+    var knownOffer: KnownOffer = .pending
+    /// Doğru cevaplanan kelimeler (ilk görülme sırasıyla).
+    private var correctWordIds: [String] = []
+    /// Oturumda en az bir kez yanlış cevaplanan kelimeler.
+    private var missedWordIds: Set<String> = []
+    /// Eşleştirmede yanlış eşlenen kelimeler (mevcut soru).
+    private var matchMissedIndices: Set<Int> = []
+
     private let onFinish: (Int, Int) -> Void
 
     static let drillPassMark = 12
@@ -92,6 +107,7 @@ final class QuizSessionViewModel {
             wordPick = nil
         } else {
             matchHadMistake = true
+            matchMissedIndices.insert(word)
             flash = Flash(word: word, meaning: position)
             Task { @MainActor in
                 try? await Task.sleep(for: .milliseconds(700))
@@ -115,8 +131,13 @@ final class QuizSessionViewModel {
     func advance() {
         guard !finished, canAdvance else { return }
         switch current {
-        case .multipleChoice: if isPickedCorrect() { correct += 1 }
-        case .match: if !matchHadMistake { correct += 1 }
+        case .multipleChoice(let q):
+            let ok = isPickedCorrect()
+            if ok { correct += 1 }
+            if let id = q.wordId { record(id, ok: ok) }
+        case .match(let q):
+            if !matchHadMistake { correct += 1 }
+            for (i, id) in q.wordIds.enumerated() { record(id, ok: !matchMissedIndices.contains(i)) }
         case nil: break
         }
         if isLast {
@@ -130,14 +151,30 @@ final class QuizSessionViewModel {
         wordPick = nil
         flash = nil
         matchHadMistake = false
+        matchMissedIndices = []
+    }
+
+    private func record(_ id: String, ok: Bool) {
+        if ok {
+            if !correctWordIds.contains(id) { correctWordIds.append(id) }
+        } else {
+            missedWordIds.insert(id)
+        }
+    }
+
+    /// Oturumda her sorulduğunda doğru cevaplanan kelimeler.
+    var masteredWordIds: [String] {
+        correctWordIds.filter { !missedWordIds.contains($0) }
     }
 }
 
 /// Soru üretimi — uygulamayla gelen kelime havuzundan.
 enum QuizBuilder {
     /// Günlük pratik: 5 soru (ÇS, eşleştir, ÇS, eşleştir, ÇS).
-    static func daily(pool: [Word]) -> [QuizQuestion] {
-        var bag = pool.shuffled()
+    /// `known`: kullanıcının "Biliyorum" dediği kelimeler soru olarak gelmez (yalnızca çeldirici olabilir).
+    /// `focus`: "Öğreneceklerim" kelimeleri; havuzdaysa sorulara öncelikle girer.
+    static func daily(pool: [Word], known: Set<String> = [], focus: Set<String> = []) -> [QuizQuestion] {
+        var bag = targets(from: pool, known: known, focus: focus, minimum: 9)
         guard bag.count >= 9 else { return [] }
         func takeOne() -> Word? {
             guard !bag.isEmpty else { return nil }
@@ -218,6 +255,63 @@ enum QuizBuilder {
         return items.shuffled(using: &generator)
     }
 
+    /// Sapan oyunu: 3 seçenekli sorular (yabancı→TR ve TR→yabancı dönüşümlü).
+    /// Kelimeler kullanıcının seviyesindeki tüm havuzdan rastgele gelir; tekrar için
+    /// alıştırmada öğrenilenlerden en fazla 2 tanesi karışır. `exclude`: son oyunlarda
+    /// sorulanlar (havuz yeterliyse tekrar gelmez).
+    /// `known` kelimeler soru olmaz (çeldirici olabilir); `focus` ("Öğreneceklerim") kelimelerinden
+    /// en fazla 2 tanesi tekrar olarak öne alınır.
+    static func game(pool: [Word], learnedCount: Int, count: Int, exclude: Set<String> = [], known: Set<String> = [], focus: Set<String> = []) -> [WordGameModel.Question] {
+        guard pool.count >= 6 else { return [] }
+        // Bilinenler havuz yettiği sürece elenir; çok azsa tüm havuza dönülür.
+        let unknown = pool.filter { !known.contains($0.id) }
+        let candidates = unknown.count >= count ? unknown : pool
+        var fresh = candidates.filter { !exclude.contains($0.id) }
+        if fresh.count < count { fresh = candidates }
+        let learnedIds = Set(pool.prefix(min(learnedCount, pool.count)).map(\.id))
+        let focusReview = fresh.filter { focus.contains($0.id) }.shuffled().prefix(2)
+        let focusIds = Set(focusReview.map(\.id))
+        let learnedReview = fresh.filter { learnedIds.contains($0.id) && !focusIds.contains($0.id) }.shuffled()
+            .prefix(max(0, 3 - focusReview.count))
+        let review = Array(focusReview) + Array(learnedReview)
+        let reviewIds = Set(review.map(\.id))
+        let others = fresh.filter { !reviewIds.contains($0.id) }.shuffled().prefix(count - review.count)
+        let picks = Array(review + others).shuffled()
+        let slots = balancedSlots(count: picks.count, choices: 3)
+        return picks.enumerated().compactMap { i, word in
+            let isForward = i.isMultiple(of: 2)
+            let question = isForward ? forwardChoice(for: word, pool: pool) : backwardChoice(for: word, pool: pool)
+            guard case .multipleChoice(let mc) = question else { return nil }
+            var options = Array(mc.options.filter { $0 != mc.answer }.prefix(2)).shuffled()
+            guard options.count == 2 else { return nil }
+            let answerIndex = slots[i]
+            options.insert(mc.answer, at: answerIndex)
+            return .init(wordId: word.id, prompt: mc.prompt, options: options, answerIndex: answerIndex, isForward: isForward)
+        }
+    }
+
+    /// Soru olacak kelimeler: bilinenler çıkarılır, "Öğreneceklerim" kelimelerinden en fazla 3'ü başa alınır,
+    /// kalanı karışık sırada gelir. Bilinmeyen kelime `minimum`'dan azsa tüm havuz kullanılır.
+    static func targets(from pool: [Word], known: Set<String>, focus: Set<String>, minimum: Int) -> [Word] {
+        let unknown = pool.filter { !known.contains($0.id) }
+        let source = unknown.count >= minimum ? unknown : pool
+        let front = source.filter { focus.contains($0.id) }.shuffled().prefix(3)
+        let frontIds = Set(front.map(\.id))
+        return Array(front) + source.filter { !frontIds.contains($0.id) }.shuffled()
+    }
+
+    /// Doğru cevabın yeri (yakın / orta / uzak kule) oyun boyunca eşit dağılır;
+    /// aynı yer üst üste ikiden fazla gelmez.
+    static func balancedSlots(count: Int, choices: Int) -> [Int] {
+        let base = (0..<count).map { $0 % choices }
+        for _ in 0..<50 {
+            let candidate = base.shuffled()
+            let hasTriple = candidate.indices.dropFirst(2).contains { candidate[$0] == candidate[$0 - 1] && candidate[$0] == candidate[$0 - 2] }
+            if !hasTriple { return candidate }
+        }
+        return base
+    }
+
     /// Yabancı kelime → Türkçe anlam: aynı yabancı terimi veya aynı Türkçe anlamı paylaşan
     /// çeldiriciler elenir, böylece tek doğru yanıt kalır.
     private static func forwardChoice(for word: Word, pool: [Word]) -> QuizQuestion {
@@ -237,7 +331,7 @@ enum QuizBuilder {
             let extra = pool.map(\.meaning).filter { !seen.contains($0) }.shuffled().prefix(3 - others.count)
             others.append(contentsOf: extra)
         }
-        return .multipleChoice(.init(prompt: word.term, answer: word.meaning, options: ([word.meaning] + others).shuffled(), speakable: true))
+        return .multipleChoice(.init(prompt: word.term, answer: word.meaning, options: ([word.meaning] + others).shuffled(), speakable: true, wordId: word.id))
     }
 
     /// Türkçe anlam → yabancı kelime: aynı Türkçe anlamı paylaşan tüm eş anlamlılar
@@ -258,7 +352,7 @@ enum QuizBuilder {
             let extra = pool.filter { !usedTerms.contains(normalizedTerm($0.term)) }.map(\.term).shuffled().prefix(3 - others.count)
             others.append(contentsOf: extra)
         }
-        return .multipleChoice(.init(prompt: word.meaning, answer: word.term, options: ([word.term] + others).shuffled(), speakable: false))
+        return .multipleChoice(.init(prompt: word.meaning, answer: word.term, options: ([word.term] + others).shuffled(), speakable: false, wordId: word.id))
     }
 
     /// Eşleştirme üçlüsü: hem yabancı terimler hem Türkçe anlamlar kesin olarak benzersizdir.
@@ -310,7 +404,7 @@ enum QuizBuilder {
     }
 
     private static func match(_ words: [Word]) -> QuizQuestion {
-        .match(.init(pairs: words.map { ($0.term, $0.meaning) }, meaningOrder: Array(0..<words.count).shuffled()))
+        .match(.init(pairs: words.map { ($0.term, $0.meaning) }, meaningOrder: Array(0..<words.count).shuffled(), wordIds: words.map(\.id)))
     }
 }
 

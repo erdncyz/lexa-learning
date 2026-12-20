@@ -193,7 +193,8 @@ struct NotificationsView: View {
         .task(id: scenePhase) {
             guard scenePhase == .active else { return }
             await viewModel.refreshPermission()
-            if viewModel.permissionDenied { announcements = false }
+            // Seçim yapılmamışsa kayıt oluşturma; izin sonradan verilirse duyurular otomatik açılabilsin.
+            if viewModel.permissionDenied && announcements { announcements = false }
         }
     }
 }
