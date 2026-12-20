@@ -81,15 +81,13 @@ struct ProfileView: View {
                         }
                         Divider().overlay(LexaColor.line.opacity(0.5))
                         NavigationLink(value: ProfileRoute.notifications) {
-                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: ((app.data.notifyOn && deviceNotifyAuthorized) || announcements) ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
+                            rowLabel(symbol: "bell", label: L10n.text("Bildirimler"), value: (app.data.notifyOn && deviceNotifyAuthorized && announcements) ? L10n.text("Bildirim açık") : L10n.text("Kapalı"))
                         }
-                        Divider().overlay(LexaColor.line.opacity(0.5))
-                        NavigationLink(value: ProfileRoute.help) { rowLabel(symbol: "bubble.left", label: L10n.text("Yardım ve Destek")) }
-                        Divider().overlay(LexaColor.line.opacity(0.5))
-                        NavigationLink(value: ProfileRoute.about) { rowLabel(symbol: "info.circle", label: L10n.text("Hakkında")) }
                     }
                     .buttonStyle(.plain)
                     .lexaCard(padding: 18)
+
+                    legalCard
 
                     if LexaAds.shared.needsPrivacyOptions {
                         Button(L10n.text("Reklam gizliliği seçenekleri")) {
@@ -210,21 +208,66 @@ struct ProfileView: View {
                     .buttonStyle(.lexaPrimary)
                     .padding(.top, LexaSpacing.s)
             }
-            VStack(spacing: 0) {
-                ForEach(LegalPage.allCases) { page in
-                    Button { legalPage = page } label: {
-                        rowLabel(symbol: page.symbol, label: page.title)
-                    }
-                    .buttonStyle(.plain)
-                    if page != LegalPage.allCases.last {
-                        Divider().overlay(LexaColor.line.opacity(0.5))
-                    }
-                }
-            }
-            .padding(.top, LexaSpacing.s)
         }
         .frame(maxWidth: .infinity)
         .lexaCard(padding: 20)
+    }
+
+    private enum InfoRow: Hashable {
+        case route(ProfileRoute)
+        case legal(LegalPage)
+    }
+
+    /// Yardım, hakkında ve yasal sayfalar: ayar olmayan bilgi satırları.
+    /// Seçili dilde kısadan uzuna sıralanır; eşit uzunlukta asıl sıra korunur.
+    private var infoRows: [InfoRow] {
+        let rows: [InfoRow] = [.route(.help), .route(.about)] + LegalPage.allCases.map { .legal($0) }
+        return rows.enumerated()
+            .sorted { a, b in
+                let (la, lb) = (infoTitle(a.element).count, infoTitle(b.element).count)
+                return la == lb ? a.offset < b.offset : la < lb
+            }
+            .map(\.element)
+    }
+
+    private func infoTitle(_ row: InfoRow) -> String {
+        switch row {
+        case .route(.help): L10n.text("Yardım ve Destek")
+        case .route(.about): L10n.text("Hakkında")
+        case .route: ""
+        case .legal(let page): page.title
+        }
+    }
+
+    private func infoSymbol(_ row: InfoRow) -> String {
+        switch row {
+        case .route(.help): "bubble.left"
+        case .route(.about): "info.circle"
+        case .route: "circle"
+        case .legal(let page): page.symbol
+        }
+    }
+
+    private var legalCard: some View {
+        let rows = infoRows
+        return VStack(alignment: .leading, spacing: 4) {
+            SectionTitle(L10n.text("Destek ve Bilgi")).padding(.bottom, 4)
+            ForEach(rows, id: \.self) { row in
+                Group {
+                    switch row {
+                    case .route(let route):
+                        NavigationLink(value: route) { rowLabel(symbol: infoSymbol(row), label: infoTitle(row)) }
+                    case .legal(let page):
+                        Button { legalPage = page } label: { rowLabel(symbol: infoSymbol(row), label: infoTitle(row)) }
+                    }
+                }
+                .buttonStyle(.plain)
+                if row != rows.last {
+                    Divider().overlay(LexaColor.line.opacity(0.5))
+                }
+            }
+        }
+        .lexaCard(padding: 18)
     }
 
     private var name: String {

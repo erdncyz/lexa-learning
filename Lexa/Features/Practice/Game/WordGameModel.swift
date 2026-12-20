@@ -16,6 +16,8 @@ final class WordGameModel {
         let answerIndex: Int
         /// Soru yabancı kelimeyse true (seslendirilebilir, seçenekler Türkçe anlam).
         let isForward: Bool
+        /// Bulmaca oyunlarında ipucu, harf ve ses için sorulan kelimenin tamamı.
+        var word: Word? = nil
     }
 
     enum Phase: Equatable { case aiming, resolving, finished }
@@ -28,11 +30,15 @@ final class WordGameModel {
         case missed
         /// Doğru cevap kaçtı (balon uçtu, meyve yere düştü).
         case escaped(answer: String)
+        /// Bulmaca oyunlarında yanlış cevap ya da tükenen tahmin hakkı.
+        case notSolved(answer: String)
     }
 
     static let questionCount = 8
     static let maxLives = 3
     static let shotsPerQuestion = 3
+    /// Harf Tahmini'nde oyun başına ücretsiz ipucu; bitince ödüllü reklamla yenisi alınır.
+    static let freeHints = 2
     static func storedBest(_ kind: GameKind) -> Int { UserDefaults.standard.integer(forKey: kind.bestKey) }
 
     let kind: GameKind
@@ -51,6 +57,23 @@ final class WordGameModel {
     private(set) var hasFiredOnce = false
     /// Bu oyunda reklamla can kazanıldı mı? (Oyun başına bir kez.)
     private(set) var hasRevived = false
+    /// Kalan ipucu hakkı (Harf Tahmini).
+    private(set) var hintsLeft = freeHints
+    /// Hızlı turda sürenin bittiği an; ilk kart cevaplanınca başlar.
+    private(set) var deadline: Date?
+    /// Cevaplanan kart sayısı (süreli oyunda "Doğru x/y" için).
+    private(set) var attempts = 0
+    /// Süreli oyunda son cevabın kısa göstergesi (rozet yerine kart üzerinde yanıp söner).
+    private(set) var lastAnswerCorrect: Bool?
+
+    static let timedSeconds: TimeInterval = 60
+    static let timedBonus: TimeInterval = 2
+    static let timedPenalty: TimeInterval = 3
+
+    var timeLeft: TimeInterval {
+        guard let deadline else { return Self.timedSeconds }
+        return max(0, deadline.timeIntervalSinceNow)
+    }
     /// Her soru yüklemesinde artar; sahne buna bakarak hedefleri yeniden kurar.
     private(set) var round = 0
 
@@ -85,7 +108,10 @@ final class WordGameModel {
     var total: Int { questions.count }
     var progress: Double { total == 0 ? 0 : Double(index) / Double(total) }
     /// Oyunda sorulan soru sayısı (canlar erken bitse de doğru sayılır).
-    var answeredCount: Int { phase == .finished ? min(index + 1, total) : index }
+    var answeredCount: Int {
+        if kind.isTimed { return attempts }
+        return phase == .finished ? min(index + 1, total) : index
+    }
 
     /// Sorudaki kelime Kelimelerim'de mi? (Kullanıcı verisi gözlemlendiği için anında güncellenir.)
     var isCurrentSaved: Bool { current.map { savedCheck($0.wordId) } ?? false }
@@ -99,6 +125,97 @@ final class WordGameModel {
     func speakPrompt() {
         guard let q = current, q.isForward else { return }
         speaker(q.prompt)
+    }
+
+    func speak(_ text: String) {
+        speaker(text)
+    }
+
+    /// Bir ipucu hakkı harcar; hak yoksa `false`.
+    func useHint() -> Bool {
+        guard phase == .aiming, hintsLeft > 0 else { return false }
+        hintsLeft -= 1
+        hasFiredOnce = true
+        return true
+    }
+
+    /// Ödüllü reklam izlendi: bir ipucu hakkı eklenir.
+    func grantHint() {
+        hintsLeft += 1
+    }
+
+    // MARK: Bulmaca oyunlarından gelen sonuç
+
+    /// Bulmaca sorusu çözüldü ya da çözülemedi. `bonus`, az ipucu/az hata için ek puandır.
+    func resolve(correct: Bool, bonus: Int = 0) {
+        guard phase == .aiming, let q = current else { return }
+        missFeedbackTask?.cancel()
+        hasFiredOnce = true
+        if kind.isTimed {
+            resolveTimed(correct: correct)
+            return
+        }
+        phase = .resolving
+        if correct {
+            combo += 1
+            let points = 100 + max(0, bonus) + max(0, combo - 1) * 25
+            score += points
+            correctCount += 1
+            feedback = .correct(points: points)
+            UINotificationFeedbackGenerator().notificationOccurred(.success)
+        } else {
+            combo = 0
+            lives -= 1
+            feedback = .notSolved(answer: q.options[q.answerIndex])
+            UINotificationFeedbackGenerator().notificationOccurred(.error)
+        }
+        scheduleAdvance(after: correct ? 1.9 : 2.8)
+    }
+
+    // MARK: Süreli oyun
+
+    /// İlk kartta saat başlar; süre bitince oyun biter.
+    func startClockIfNeeded() {
+        guard kind.isTimed, deadline == nil, phase == .aiming else { return }
+        deadline = .now.addingTimeInterval(Self.timedSeconds)
+        scheduleTimeout()
+    }
+
+    private func scheduleTimeout() {
+        advanceTask?.cancel()
+        advanceTask = Task { @MainActor [weak self] in
+            while let self, !Task.isCancelled, self.phase != .finished {
+                if self.timeLeft <= 0 {
+                    self.finish()
+                    return
+                }
+                try? await Task.sleep(for: .milliseconds(200))
+            }
+        }
+    }
+
+    /// Doğru: puan + 2 sn; yanlış: kombo sıfırlanır, 3 sn gider. Can kullanılmaz, kart hemen değişir.
+    private func resolveTimed(correct: Bool) {
+        startClockIfNeeded()
+        attempts += 1
+        lastAnswerCorrect = correct
+        if correct {
+            combo += 1
+            score += 50 + min(combo - 1, 10) * 10
+            correctCount += 1
+            deadline = deadline?.addingTimeInterval(Self.timedBonus)
+            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        } else {
+            combo = 0
+            deadline = deadline?.addingTimeInterval(-Self.timedPenalty)
+            UINotificationFeedbackGenerator().notificationOccurred(.error)
+        }
+        if index >= total - 1 || timeLeft <= 0 {
+            finish()
+            return
+        }
+        index += 1
+        round += 1
     }
 
     // MARK: Sahneden gelen olaylar
@@ -195,6 +312,8 @@ final class WordGameModel {
     }
 
     private func finish() {
+        guard phase != .finished else { return }
+        advanceTask?.cancel()
         phase = .finished
         if score > reportedScore {
             onFinish(score - reportedScore)
@@ -230,6 +349,10 @@ final class WordGameModel {
         advanceTask?.cancel()
         missFeedbackTask?.cancel()
         hasRevived = false
+        hintsLeft = Self.freeHints
+        deadline = nil
+        attempts = 0
+        lastAnswerCorrect = nil
         reportedScore = 0
         questions = makeQuestions()
         index = 0

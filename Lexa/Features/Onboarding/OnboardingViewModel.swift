@@ -109,17 +109,22 @@ final class OnboardingViewModel {
     }
 
     func allowNotifications() async {
-        let granted = await app.notifications.requestPermission()
-        app.update { $0.notifyOn = granted }
+        // Tek izin: verilirse günün kelimesi ve duyurular birlikte açılır.
+        let granted = await NotificationSwitch.enable(app)
         if granted {
             app.syncTodayWord()
             app.rescheduleNotification()
+        } else {
+            app.update { $0.notifyOn = false }
         }
+        // Az önce soruldu; haftalık hatırlatma bir hafta sonra başlasın.
+        NotificationReminder.recordShown()
         app.finishOnboardingSteps()
     }
 
     func skipNotifications() {
-        app.update { $0.notifyOn = false }
+        NotificationSwitch.disable(app)
+        NotificationReminder.recordShown()
         app.finishOnboardingSteps()
     }
 }

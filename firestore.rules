@@ -34,10 +34,11 @@ service cloud.firestore {
       allow read, delete: if owner();
       allow create: if owner() && validProfile() && !('adsEnabled' in request.resource.data);
       // Eski sürümlerin tüm profili kaydetmesine izin ver. Mevcut değeri
-      // değiştirme yetkisi yalnızca Firebase yöneticisinde kalır.
+      // değiştirme yetkisi yalnızca Firebase yöneticisinde kalır. Alan eksikse istemci
+      // yalnızca true yazabilir; reklamı kapatmak (false) yöneticiye aittir.
       allow update: if owner() && validProfile() && (
         !('adsEnabled' in request.resource.data) ||
-        (!('adsEnabled' in resource.data) && request.resource.data.adsEnabled is bool) ||
+        (!('adsEnabled' in resource.data) && request.resource.data.adsEnabled == true) ||
         request.resource.data.adsEnabled == resource.data.adsEnabled
       );
     }

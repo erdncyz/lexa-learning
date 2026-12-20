@@ -310,7 +310,11 @@ final class PracticeViewModel {
     var canPlayGame: Bool { drillPool.count >= 6 }
 
     /// Son oyunlarda sorulan kelimeler; yeni oyunda (havuz yettiği sürece) tekrar gelmez.
-    @ObservationIgnored private var recentGameWords: [String] = []
+    /// Uygulama kapanıp açılınca da hatırlanır (aynı kelimeler tekrar başa gelmesin).
+    @ObservationIgnored private var recentGameWords: [String] = UserDefaults.standard.stringArray(forKey: PracticeViewModel.recentGameWordsKey) ?? [] {
+        didSet { UserDefaults.standard.set(recentGameWords, forKey: Self.recentGameWordsKey) }
+    }
+    private static let recentGameWordsKey = "lexa.game.recentWords"
 
     /// Liderlik tablosunda görünen kimlik (misafirde anonim tablo oturumu).
     var leaderboardIdentity: Leaderboard.Identity? { Leaderboard.shared.identity(for: app) }
@@ -353,9 +357,13 @@ final class PracticeViewModel {
             // Her turda güncel listeler okunur: oyun içinde "Biliyorum" denen kelime bir sonraki turda gelmez.
             let known = Set(self?.app.data.known ?? [])
             let focus = Set(self?.app.data.learning ?? [])
-            let questions = QuizBuilder.game(pool: pool, learnedCount: learned, count: WordGameModel.questionCount, exclude: recent, known: known, focus: focus)
+            let questions = kind.isPuzzle
+                ? QuizBuilder.puzzle(kind, pool: pool, learnedCount: learned, count: kind.questionCount, exclude: recent, known: known, focus: focus)
+                : QuizBuilder.game(pool: pool, learnedCount: learned, count: WordGameModel.questionCount, exclude: recent, known: known, focus: focus)
             if let self {
-                self.recentGameWords = Array((self.recentGameWords + questions.map(\.wordId)).suffix(WordGameModel.questionCount * 4))
+                // Hızlı turun 60 kartı listeyi doldurmasın: her oyundan en çok 8 kelime hatırlanır.
+                let asked = questions.prefix(WordGameModel.questionCount).map(\.wordId)
+                self.recentGameWords = Array((self.recentGameWords + asked).suffix(WordGameModel.questionCount * 4))
             }
             return questions
         }

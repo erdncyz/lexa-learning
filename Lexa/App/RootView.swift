@@ -75,6 +75,10 @@ struct RootView: View {
 struct MainTabView: View {
     @Bindable var app: AppState
     private let router = AppRouter.shared
+    @Bindable private var reminder = NotificationReminder.shared
+    @Bindable private var updatePrompt = AppUpdatePrompt.shared
+    @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         TabView(selection: $app.selectedTab) {
@@ -102,11 +106,55 @@ struct MainTabView: View {
         .onChange(of: router.showDailyWord, initial: true) { _, show in
             if show { app.selectedTab = .practice }
         }
+        // Bildirimleri kapalı kullanıcıya bir kez, sonra açana kadar haftada bir hatırlat.
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            if phase == .active {
+                updatePrompt.evaluate { Self.isBusy }
+                reminder.evaluate(app: app) { Self.isBusy }
+            } else {
+                updatePrompt.cancel()
+                reminder.cancel()
+            }
+        }
+        // App Store'da yeni sürüm varsa sor; "Daha Sonra" denirse 3 gün sonra tekrar.
+        .alert(L10n.text("Yeni sürüm hazır"), isPresented: $updatePrompt.isPresented) {
+            Button(L10n.text("Güncelle")) { openURL(AppUpdatePrompt.storeURL) }
+            Button(L10n.text("Daha Sonra"), role: .cancel) {}
+        } message: {
+            Text(L10n.text("LEXA %@ App Store’da. Şimdi güncellemek ister misin?", updatePrompt.storeVersion))
+        }
+        .alert(L10n.text("Bildirimleri aç"), isPresented: $reminder.isPresented) {
+            Button(reminder.permissionDenied ? L10n.text("Ayarları Aç") : L10n.text("Aç")) {
+                if reminder.permissionDenied {
+                    if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                } else {
+                    Task { await NotificationSwitch.enable(app) }
+                }
+            }
+            Button(L10n.text("Şimdi değil"), role: .cancel) {}
+        } message: {
+            Text(reminder.permissionDenied
+                 ? L10n.text("Günün kelimesini ve LEXA yeniliklerini kaçırmamak için Ayarlar’dan bildirim izni ver.")
+                 : L10n.text("Günün kelimesini ve LEXA yeniliklerini kaçırma. Her gün seçtiğin saatte yeni bir kelime gelsin."))
+        }
         // SwiftUI sekmeleri otomatik ekran görüntüleme olayı üretmez.
         .onChange(of: app.selectedTab, initial: true) { _, tab in
             Analytics.logEvent(AnalyticsEventScreenView,
                                parameters: [AnalyticsParameterScreenName: String(describing: tab)])
         }
+    }
+}
+
+extension MainTabView {
+    /// Açılış reklamı, puanlama penceresi, günün kelimesi veya başka bir sayfa açıkken hatırlatma gösterilmez.
+    @MainActor static var isBusy: Bool {
+        if OpeningAds.shared.waiting || OpeningAds.shared.isPresenting || OpeningAds.shared.splashVisible { return true }
+        if AppRatingPrompt.shared.isPresented || AppRouter.shared.showDailyWord { return true }
+        if AppUpdatePrompt.shared.isPresented || NotificationReminder.shared.isPresented { return true }
+        let scene = UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .first { $0.activationState == .foregroundActive }
+        return scene?.keyWindow?.rootViewController?.presentedViewController != nil
     }
 }
 

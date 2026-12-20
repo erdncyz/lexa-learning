@@ -54,13 +54,19 @@ struct WordGameView: View {
 
                 VStack(spacing: 10) {
                     topBar
-                    QuestionCard(model: model)
-                    if !model.hasFiredOnce, model.phase == .aiming {
+                    if model.kind.isPuzzle {
+                        PuzzleBoard(model: model)
+                            .frame(maxWidth: 520)
+                            .animation(.spring(response: 0.4, dampingFraction: 0.85), value: model.round)
+                    } else {
+                        QuestionCard(model: model)
+                    }
+                    if !model.kind.isPuzzle, !model.hasFiredOnce, model.phase == .aiming {
                         AimHint(text: model.kind.hint)
                             .padding(.top, 6)
                             .transition(.opacity)
                     }
-                    Spacer(minLength: 0)
+                    if !model.kind.isPuzzle { Spacer(minLength: 0) }
                 }
                 .padding(.horizontal, 14)
                 .padding(.top, 4)
@@ -68,7 +74,8 @@ struct WordGameView: View {
 
                 if let feedback = model.feedback {
                     FeedbackBadge(feedback: feedback)
-                        .padding(.top, 236)
+                        // Bulmacalarda kart ve seçenekler görünür kalsın: rozet ortada durur.
+                        .padding(.top, model.kind.isPuzzle ? geo.size.height * 0.56 : 236)
                         .transition(.scale(scale: 0.6).combined(with: .opacity))
                         .allowsHitTesting(false)
                 }
@@ -83,7 +90,7 @@ struct WordGameView: View {
             }
             .onAppear {
                 RewardedAds.shared.preload()
-                guard scene == nil else { return }
+                guard scene == nil, !model.kind.isPuzzle else { return }
                 let size = CGSize(width: geo.size.width, height: geo.size.height + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom)
                 scene = Self.makeScene(model.kind, size: size, model: model,
                                        topReserved: geo.safeAreaInsets.top + 230,
@@ -99,6 +106,7 @@ struct WordGameView: View {
         case .balloon: BalloonScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
         case .penalty: PenaltyScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
         case .fruit: FruitScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .hangman, .riddle, .listen, .sentence, .speak, .fast: SKScene(size: size)
         }
     }
 
@@ -122,20 +130,7 @@ struct WordGameView: View {
             }
             .accessibilityLabel(L10n.text("Kapat"))
 
-            HStack(spacing: 3) {
-                ForEach(0..<WordGameModel.maxLives, id: \.self) { i in
-                    Image(systemName: i < model.lives ? "heart.fill" : "heart")
-                        .font(.system(size: 16, weight: .bold))
-                        .foregroundStyle(i < model.lives ? Color(hex: 0xF0435A) : Color(hex: 0x9AA3AD))
-                        .scaleEffect(i < model.lives ? 1 : 0.85)
-                        .animation(.spring(response: 0.3, dampingFraction: 0.5), value: model.lives)
-                }
-            }
-            .padding(.horizontal, 12)
-            .frame(height: 38)
-            .gamePill(radius: 19)
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(L10n.text("%@ can", "\(model.lives)"))
+            if !model.kind.isTimed { lives }
 
             Spacer(minLength: 0)
 
@@ -155,6 +150,26 @@ struct WordGameView: View {
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(L10n.text("Puan: %@", "\(model.score)"))
         }
+    }
+}
+
+extension WordGameView {
+    /// Üst çubuktaki canlar (süreli oyunda gösterilmez).
+    var lives: some View {
+        HStack(spacing: 3) {
+            ForEach(0..<WordGameModel.maxLives, id: \.self) { i in
+                Image(systemName: i < model.lives ? "heart.fill" : "heart")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundStyle(i < model.lives ? Color(hex: 0xF0435A) : Color(hex: 0x9AA3AD))
+                    .scaleEffect(i < model.lives ? 1 : 0.85)
+                    .animation(.spring(response: 0.3, dampingFraction: 0.5), value: model.lives)
+            }
+        }
+        .padding(.horizontal, 12)
+        .frame(height: 38)
+        .gamePill(radius: 19)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(L10n.text("%@ can", "\(model.lives)"))
     }
 }
 
@@ -311,6 +326,13 @@ private struct FeedbackBadge: View {
                 Text(L10n.text("Doğrusu: %@", answer))
                     .font(.system(size: 14, weight: .bold, design: .rounded))
                     .foregroundStyle(Color(hex: 0x4A525C))
+            case .notSolved(let answer):
+                Label(L10n.text("Bilemedin"), systemImage: "xmark.circle.fill")
+                    .font(.system(size: 18, weight: .heavy, design: .rounded))
+                    .foregroundStyle(Color(hex: 0xD63B40))
+                Text(L10n.text("Doğrusu: %@", answer))
+                    .font(.system(size: 14, weight: .bold, design: .rounded))
+                    .foregroundStyle(Color(hex: 0x4A525C))
             case .outOfShots(let answer):
                 Label(L10n.text("Iskaladın!"), systemImage: "heart.slash.fill")
                     .font(.system(size: 18, weight: .heavy, design: .rounded))
@@ -336,6 +358,7 @@ private struct GameResultCard: View {
     @State private var showBoard = false
 
     private var title: String {
+        if model.kind.isTimed { return L10n.text("Süre doldu!") }
         if model.lives <= 0 { return L10n.text("Canların bitti!") }
         if model.correctCount == model.total, model.lives > 0 { return L10n.text("Kusursuz atış!") }
         return L10n.text("Oyun bitti!")
@@ -496,7 +519,7 @@ private struct ReviveButton: View {
 
 // MARK: - Stil
 
-private extension View {
+extension View {
     /// Oyun HUD'undaki beyaz, koyu kenarlı kartlar.
     func gamePill(radius: CGFloat) -> some View {
         background {

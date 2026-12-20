@@ -11,7 +11,7 @@ enum LexaWeb {
 }
 
 enum LegalPage: String, CaseIterable, Identifiable {
-    case privacy, terms, support
+    case privacy, terms
 
     var id: String { rawValue }
 
@@ -19,7 +19,6 @@ enum LegalPage: String, CaseIterable, Identifiable {
         switch self {
         case .privacy: LexaWeb.privacy
         case .terms: LexaWeb.terms
-        case .support: LexaWeb.support
         }
     }
 
@@ -27,7 +26,6 @@ enum LegalPage: String, CaseIterable, Identifiable {
         switch self {
         case .privacy: L10n.text("Gizlilik")
         case .terms: L10n.text("Kullanım Şartları")
-        case .support: L10n.text("Destek")
         }
     }
 
@@ -35,7 +33,6 @@ enum LegalPage: String, CaseIterable, Identifiable {
         switch self {
         case .privacy: "hand.raised"
         case .terms: "doc.text"
-        case .support: "envelope"
         }
     }
 }
@@ -73,8 +70,13 @@ final class NotificationsViewModel {
     }
     /// Hesap tercihi açık ama bu cihazda izin henüz sorulmamışsa bilgilendir.
     var needsDevicePermission: Bool { app.data.notifyOn && authorizationStatus == .notDetermined }
-    /// Bu cihazdaki etkin bildirim durumu: hesap tercihi + cihaz izni birlikte.
-    var isOn: Bool { app.data.notifyOn && permissionGranted }
+    /// Tek anahtar: cihaz izni + günün kelimesi + duyurular birlikte açıksa açık.
+    var isOn: Bool {
+        _ = announcementsChanged
+        return NotificationSwitch.isOn(app, status: authorizationStatus)
+    }
+    /// `UserDefaults` gözlenmediği için duyuru tercihi değişince görünümü yenilemek üzere.
+    private var announcementsChanged = 0
 
     var time: Date {
         Calendar.current.date(from: DateComponents(hour: app.data.notifyHour, minute: app.data.notifyMinute)) ?? .now
@@ -86,26 +88,17 @@ final class NotificationsViewModel {
         app.rescheduleNotification()
     }
 
-    func requestPermission() async -> Bool {
-        isRequesting = true
-        defer { isRequesting = false }
-        let granted = await app.notifications.requestPermission()
-        authorizationStatus = await app.notifications.authorizationStatus()
-        return granted
-    }
-
     func setOn(_ on: Bool) async {
+        defer { announcementsChanged += 1 }
         guard on else {
-            app.update { $0.notifyOn = false }
-            app.rescheduleNotification()
+            NotificationSwitch.disable(app)
             return
         }
-        let granted = await requestPermission()
+        isRequesting = true
+        defer { isRequesting = false }
         // İzin reddedilirse başka cihazlardaki açık hesap tercihini bozma.
-        if granted {
-            app.update { $0.notifyOn = true }
-        }
-        app.rescheduleNotification()
+        await NotificationSwitch.enable(app)
+        authorizationStatus = await app.notifications.authorizationStatus()
     }
 
     func setTime(_ date: Date) {
@@ -120,7 +113,6 @@ final class NotificationsViewModel {
 
 struct NotificationsView: View {
     @State private var viewModel: NotificationsViewModel
-    @AppStorage(PushRegistration.preference) private var announcements = false
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.openURL) private var openURL
 
@@ -135,8 +127,8 @@ struct NotificationsView: View {
                 VStack(alignment: .leading, spacing: LexaSpacing.s) {
                     Toggle(isOn: Binding(get: { viewModel.isOn }, set: { on in Task { await viewModel.setOn(on) } })) {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(L10n.text("Günün Kelimesi")).font(LexaFont.ui(17, weight: .semibold)).foregroundStyle(LexaColor.ink)
-                            Text(L10n.text("Her gün seçtiğin saatte yeni bir kelimeyle tanış.")).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
+                            Text(L10n.text("Bildirimler")).font(LexaFont.ui(17, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                            Text(L10n.text("Her gün seçtiğin saatte günün kelimesi, ayrıca yeni içerik ve özellik duyuruları.")).font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
                         }
                     }
                     .tint(LexaColor.accent)
@@ -168,23 +160,6 @@ struct NotificationsView: View {
 
                 Text(L10n.text("Günün kelimesi bildirimi, seçtiğin öğrenme diline göre her gün belirlediğin saatte gönderilir."))
                     .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
-
-                Toggle(isOn: Binding(get: { announcements }, set: { enabled in
-                    if enabled {
-                        Task { announcements = await viewModel.requestPermission() }
-                    } else {
-                        announcements = false
-                    }
-                })) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(L10n.text("LEXA duyuruları")).font(LexaFont.ui(17, weight: .semibold))
-                        Text(L10n.text("Bu cihazda yeni içerik ve özelliklerden haberdar ol."))
-                            .font(LexaFont.ui(14)).foregroundStyle(LexaColor.ink2)
-                    }
-                }
-                .tint(LexaColor.accent)
-                .disabled(viewModel.isRequesting)
-                .lexaCard(padding: 18)
             }
             .padding(.horizontal, LexaSpacing.gutter)
             .padding(.vertical, LexaSpacing.s)
@@ -193,8 +168,6 @@ struct NotificationsView: View {
         .task(id: scenePhase) {
             guard scenePhase == .active else { return }
             await viewModel.refreshPermission()
-            // Seçim yapılmamışsa kayıt oluşturma; izin sonradan verilirse duyurular otomatik açılabilsin.
-            if viewModel.permissionDenied && announcements { announcements = false }
         }
     }
 }
@@ -214,7 +187,7 @@ struct HelpView: View {
         FAQ(id: "refresh", question: L10n.text("Kelimeler ne sıklıkla değişir?"), answer: L10n.text("Sıklığı Widget Ayarları’ndan seçersin: 30 dakika, 1 saat, 3 saat veya 1 gün. iOS bu yenilemeyi sınırlayabildiği için kelime, seçtiğin aralıktan biraz geç de değişebilir.")),
         FAQ(id: "lang", question: L10n.text("Öğrenme dilimi değiştirebilir miyim?"), answer: L10n.text("Evet. Profil’de Öğrenme Tercihlerim altından dili değiştirirsin. İngilizce, Almanca ve İspanyolca, Widget’lar ekranıyla aynı kaydı kullanır. Almanca veya İspanyolcaya geçince sınav amacı taşınmaz.")),
         FAQ(id: "saved", question: L10n.text("Kaydettiğim kelimeleri nerede bulabilirim?"), answer: L10n.text("Kaydettiğin kelimeler Keşfet’teki Kelimelerim bölümündedir. Kendi oluşturduğun desteler Destelerim altında durur.")),
-        FAQ(id: "notify", question: L10n.text("Günün kelimesi bildirimlerini nasıl açabilirim?"), answer: L10n.text("Profil’den Bildirimler’e girip Günün Kelimesi anahtarını aç. Saati Bildirim Saati kartından seçersin. Telefonun bildirim izni kapalıysa anahtar açık görünmez."))
+        FAQ(id: "notify", question: L10n.text("Günün kelimesi bildirimlerini nasıl açabilirim?"), answer: L10n.text("Profil’den Bildirimler’e girip Bildirimler anahtarını aç. Saati Bildirim Saati kartından seçersin. Telefonun bildirim izni kapalıysa anahtar açık görünmez."))
     ]
 
     @State private var open: Set<String> = []
@@ -236,6 +209,8 @@ struct HelpView: View {
                                 .padding(.vertical, LexaSpacing.s)
                         } label: {
                             Text(item.question).font(LexaFont.ui(16, weight: .semibold)).foregroundStyle(LexaColor.ink)
+                                .multilineTextAlignment(.leading)
+                                .frame(maxWidth: .infinity, alignment: .leading)
                         }
                         .tint(LexaColor.ink2)
                         .padding(.vertical, 10)
@@ -251,6 +226,8 @@ struct HelpView: View {
                     Link(L10n.text("Bize Ulaş"), destination: LexaWeb.mail)
                         .buttonStyle(.lexaPrimary)
                         .padding(.top, 4)
+                    Link(L10n.text("Destek Sayfası"), destination: LexaWeb.support)
+                        .buttonStyle(.lexaSecondary)
                 }
                 .lexaCard(padding: 18)
             }

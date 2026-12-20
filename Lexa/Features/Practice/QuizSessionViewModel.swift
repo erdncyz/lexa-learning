@@ -290,6 +290,102 @@ enum QuizBuilder {
         }
     }
 
+    /// Bulmaca oyunlarının soruları: cevap her zaman yabancı kelimedir, seçenekler 3 kelime.
+    /// Adam asmacada çok uzun ya da harfsiz ifadeler elenir; dinlemede çeldiriciler sesçe yakın seçilir.
+    static func puzzle(_ kind: GameKind, pool: [Word], learnedCount: Int, count: Int, exclude: Set<String> = [], known: Set<String> = [], focus: Set<String> = []) -> [WordGameModel.Question] {
+        let eligible: [Word] = switch kind {
+        case .hangman: pool.filter(isHangmanFriendly)
+        case .sentence: pool.filter { sentenceTokens($0) != nil }
+        case .speak: pool.filter(isSpeakFriendly)
+        default: pool
+        }
+        guard eligible.count >= 6, pool.count >= 6 else { return [] }
+        let fresh = eligible.filter { !exclude.contains($0.id) }
+        var words = targets(from: fresh.count >= count ? fresh : eligible, known: known, focus: focus, minimum: count)
+        // Hızlı turda havuz küçükse kartlar karışık sırayla tekrar eder.
+        while kind.isTimed, words.count < count { words += eligible.shuffled() }
+        // "Öğreneceklerim" kelimeleri seçime öncelikli girer ama sıra karışır: oyun hep aynı kelimeyle başlamaz.
+        let picks = Array(words.prefix(count)).shuffled()
+        let slots = balancedSlots(count: picks.count, choices: 3)
+        return picks.enumerated().compactMap { i, word in
+            switch kind {
+            case .sentence:
+                guard let example = word.example else { return nil }
+                return .init(wordId: word.id, prompt: word.term, options: [example], answerIndex: 0, isForward: true, word: word)
+            case .speak:
+                return .init(wordId: word.id, prompt: word.term, options: [word.term], answerIndex: 0, isForward: true, word: word)
+            case .fast:
+                // Yarı yarıya doğru anlam / başka bir kelimenin anlamı. options = [gösterilen, gerçek].
+                let showTrue = Bool.random()
+                var shown = word.meaning
+                if !showTrue, case .multipleChoice(let mc) = forwardChoice(for: word, pool: pool),
+                   let wrong = mc.options.first(where: { $0 != mc.answer }) {
+                    shown = wrong
+                }
+                return .init(wordId: word.id, prompt: word.term, options: [shown, word.meaning],
+                             answerIndex: shown == word.meaning ? 0 : 1, isForward: true, word: word)
+            default:
+                break
+            }
+            let distractors = kind == .listen ? soundAlikes(for: word, pool: pool) : nil
+            var options: [String]
+            if let distractors, distractors.count == 2 {
+                options = distractors
+            } else {
+                guard case .multipleChoice(let mc) = backwardChoice(for: word, pool: pool) else { return nil }
+                options = Array(mc.options.filter { $0 != mc.answer }.prefix(2))
+            }
+            guard options.count == 2 else { return nil }
+            let answerIndex = slots[i]
+            options.shuffle()
+            options.insert(word.term, at: answerIndex)
+            return .init(wordId: word.id, prompt: word.term, options: options, answerIndex: answerIndex, isForward: true, word: word)
+        }
+    }
+
+    /// Cümle Kur için örnek cümlenin kelimeleri: 3–9 parça, çevirisi olan cümleler.
+    static func sentenceTokens(_ word: Word) -> [String]? {
+        guard let example = word.example, let translation = word.exampleTr, !translation.isEmpty else { return nil }
+        let tokens = example.split(separator: " ").map(String.init)
+        return (3...9).contains(tokens.count) ? tokens : nil
+    }
+
+    /// Söyle Bakalım: konuşma tanımanın güvenle yakalayabileceği kısa ifadeler (en çok 3 kelime).
+    static func isSpeakFriendly(_ word: Word) -> Bool {
+        let parts = word.term.split(separator: " ").count
+        return parts <= 3 && word.term.filter(\.isLetter).count >= 2
+    }
+
+    /// Harf tahminine uygun: en az 3, en çok 14 harf, en fazla iki kelime.
+    static func isHangmanFriendly(_ word: Word) -> Bool {
+        let letters = word.term.filter(\.isLetter).count
+        let parts = word.term.split(whereSeparator: { $0 == " " || $0 == "-" }).count
+        return (3...14).contains(letters) && parts <= 2
+    }
+
+    /// Dinleme için yazılışı/sesi yakın iki çeldirici: aynı ilk harf ve yakın uzunluk öne alınır.
+    private static func soundAlikes(for word: Word, pool: [Word]) -> [String] {
+        let target = normalizedTerm(word.term)
+        let first = target.first
+        var seen: Set<String> = [target]
+        func score(_ w: Word) -> Int {
+            let t = normalizedTerm(w.term)
+            return abs(t.count - target.count) + (t.first == first ? 0 : 3)
+        }
+        let ranked = pool.shuffled()
+            .filter { !normalizedTerm($0.term).isEmpty }
+            .sorted { score($0) < score($1) }
+        var picks: [String] = []
+        for candidate in ranked {
+            let key = normalizedTerm(candidate.term)
+            guard !seen.contains(key) else { continue }
+            seen.insert(key)
+            picks.append(candidate.term)
+            if picks.count == 2 { break }
+        }
+        return picks
+    }
+
     /// Soru olacak kelimeler: bilinenler çıkarılır, "Öğreneceklerim" kelimelerinden en fazla 3'ü başa alınır,
     /// kalanı karışık sırada gelir. Bilinmeyen kelime `minimum`'dan azsa tüm havuz kullanılır.
     static func targets(from pool: [Word], known: Set<String>, focus: Set<String>, minimum: Int) -> [Word] {

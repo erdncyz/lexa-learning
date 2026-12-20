@@ -10,7 +10,7 @@ settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "1.0.5"
-    CURRENT_PROJECT_VERSION: "12"
+    CURRENT_PROJECT_VERSION: "13"
     DEVELOPMENT_TEAM: H75Z7U427Y
     CODE_SIGN_STYLE: Automatic
     ENABLE_USER_SCRIPT_SANDBOXING: YES
@@ -69,6 +69,12 @@ targets:
           UIImageName: LaunchTile
           UIImageRespectsSafeAreaInsets: false
         UIApplicationSupportsIndirectInputEvents: true
+        # Widget'taki ses düğmesi (AudioPlaybackIntent) uygulamayı arka planda çalıştırır;
+        # konuşmanın kesilmemesi için arka plan ses izni gerekir.
+        UIBackgroundModes: [audio]
+        # "Söyle Bakalım" oyunu: kullanıcının telaffuzunu dinleyip kontrol eder.
+        NSMicrophoneUsageDescription: "Söyle Bakalım oyununda kelimeyi doğru telaffuz edip etmediğini kontrol etmek için mikrofonu kullanır."
+        NSSpeechRecognitionUsageDescription: "Söyle Bakalım oyununda söylediğin kelimeyi tanımak için konuşma tanımayı kullanır."
         GADApplicationIdentifier: "ca-app-pub-1271900948473545~2946103126"
         LexaTodayBannerID: "ca-app-pub-1271900948473545/7497565536"
         LexaExploreBannerID: "ca-app-pub-1271900948473545/3374487693"

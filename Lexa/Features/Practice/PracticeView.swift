@@ -335,6 +335,66 @@ private struct GameTile: View {
                 Image(uiImage: GameArt.fruit(.apple, width: 30)).resizable().scaledToFit().frame(width: 24).offset(x: -10, y: -16)
                 Image(uiImage: GameArt.fruit(.orange, width: 30)).resizable().scaledToFit().frame(width: 22).offset(x: 12, y: -6)
                 Image(uiImage: GameArt.basket(width: 56)).resizable().scaledToFit().frame(width: 48).offset(y: 18)
+            case .hangman:
+                HStack(spacing: 3) {
+                    ForEach(["L", " ", "X"], id: \.self) { letter in
+                        Text(letter)
+                            .font(.system(size: 15, weight: .heavy, design: .rounded))
+                            .foregroundStyle(Color(hex: 0x1D2230))
+                            .frame(width: 16, height: 20)
+                            .background(RoundedRectangle(cornerRadius: 4).fill(.white))
+                            .overlay(alignment: .bottom) { Capsule().fill(Color(hex: 0x1D2230)).frame(height: 2) }
+                    }
+                }
+                .offset(y: 14)
+                Image(uiImage: GameArt.balloon(0xF0435A, width: 30)).resizable().scaledToFit().frame(width: 18).offset(x: -12, y: -16)
+                Image(uiImage: GameArt.balloon(0x3B8BEB, width: 30)).resizable().scaledToFit().frame(width: 18).offset(x: 10, y: -18)
+            case .riddle:
+                Text("?")
+                    .font(.system(size: 44, weight: .black, design: .rounded))
+                    .foregroundStyle(.white)
+                    .shadow(color: Color(hex: 0x6A3FB8), radius: 0, x: 0, y: 3)
+                Image(systemName: "lightbulb.fill")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundStyle(Color(hex: 0xFFE066))
+                    .offset(x: 20, y: -20)
+            case .listen:
+                Image(systemName: "speaker.wave.3.fill")
+                    .font(.system(size: 28, weight: .bold))
+                    .foregroundStyle(.white)
+                    .offset(y: -8)
+                Text("abc")
+                    .font(.system(size: 13, weight: .heavy, design: .rounded))
+                    .foregroundStyle(Color(hex: 0x1D2230))
+                    .padding(.horizontal, 6)
+                    .background(Capsule().fill(.white))
+                    .offset(y: 20)
+            case .sentence:
+                VStack(spacing: 4) {
+                    HStack(spacing: 3) { tileChip("I"); tileChip("am") }
+                    HStack(spacing: 3) { tileChip("here") }
+                }
+            case .speak:
+                Image(systemName: "mic.fill")
+                    .font(.system(size: 30, weight: .bold))
+                    .foregroundStyle(.white)
+                Image(systemName: "waveform")
+                    .font(.system(size: 14, weight: .bold))
+                    .foregroundStyle(.white.opacity(0.85))
+                    .offset(x: 20, y: -18)
+            case .fast:
+                Image(systemName: "timer")
+                    .font(.system(size: 30, weight: .bold))
+                    .foregroundStyle(.white)
+                    .offset(y: -6)
+                HStack(spacing: 4) {
+                    Image(systemName: "xmark.circle.fill").foregroundStyle(Color(hex: 0xF0435A))
+                    Image(systemName: "checkmark.circle.fill").foregroundStyle(Color(hex: 0x3EAF58))
+                }
+                .font(.system(size: 14, weight: .bold))
+                .padding(3)
+                .background(Capsule().fill(.white))
+                .offset(y: 22)
             case .slingshot:
                 Image(uiImage: GameArt.slingshot).resizable().scaledToFit().frame(height: 42).offset(x: -14, y: 10)
                 Image(uiImage: GameArt.hedgehog).resizable().frame(width: 20, height: 20).offset(x: -14, y: -14)
@@ -354,7 +414,23 @@ private struct GameTile: View {
         case .penalty: [Color(hex: 0x86CC6E), Color(hex: 0x4FA43C)]
         case .fruit: [Color(hex: 0xDFF3C8), Color(hex: 0xA9D98A)]
         case .slingshot: [Color(hex: 0x7FC2F0), Color(hex: 0xD8EFFB)]
+        case .hangman: [Color(hex: 0xFFE7A8), Color(hex: 0xF6C455)]
+        case .riddle: [Color(hex: 0xB79BF0), Color(hex: 0x8C6AD8)]
+        case .listen: [Color(hex: 0x7FD3C8), Color(hex: 0x3FA79A)]
+        case .sentence: [Color(hex: 0xFFD3B8), Color(hex: 0xF29E6B)]
+        case .speak: [Color(hex: 0x9FD27A), Color(hex: 0x5FAE3E)]
+        case .fast: [Color(hex: 0xFF9A8B), Color(hex: 0xE8556B)]
         }
+    }
+
+    private func tileChip(_ text: String) -> some View {
+        Text(text)
+            .font(.system(size: 11, weight: .heavy, design: .rounded))
+            .foregroundStyle(Color(hex: 0x1D2230))
+            .padding(.horizontal, 5)
+            .frame(height: 18)
+            .background(RoundedRectangle(cornerRadius: 4).fill(.white))
+            .overlay(RoundedRectangle(cornerRadius: 4).strokeBorder(Color(hex: 0x1D2230), lineWidth: 1.2))
     }
 }
 
