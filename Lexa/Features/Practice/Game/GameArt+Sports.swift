@@ -3,7 +3,7 @@ import UIKit
 /// Basket, balon, penaltı ve meyve oyunlarının çizimleri (Core Graphics).
 extension GameArt {
     /// Doğrusal geçiş; `clip` verilirse yalnız o alanı boyar.
-    private static func gradient(_ ctx: CGContext, _ colors: [UInt32], from a: CGPoint, to b: CGPoint, locations: [CGFloat]? = nil, clip: CGRect? = nil) {
+    static func gradient(_ ctx: CGContext, _ colors: [UInt32], from a: CGPoint, to b: CGPoint, locations: [CGFloat]? = nil, clip: CGRect? = nil) {
         let cg = colors.map { UIColor(hex: $0).cgColor } as CFArray
         guard let g = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: cg, locations: locations) else { return }
         ctx.saveGState()
@@ -12,13 +12,13 @@ extension GameArt {
         ctx.restoreGState()
     }
 
-    private static func radial(_ ctx: CGContext, _ colors: [UInt32], center: CGPoint, radius: CGFloat, focus: CGPoint? = nil) {
+    static func radial(_ ctx: CGContext, _ colors: [UInt32], center: CGPoint, radius: CGFloat, focus: CGPoint? = nil) {
         let cg = colors.map { UIColor(hex: $0).cgColor } as CFArray
         guard let g = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: cg, locations: nil) else { return }
         ctx.drawRadialGradient(g, startCenter: focus ?? center, startRadius: 0, endCenter: center, endRadius: radius, options: [.drawsAfterEndLocation])
     }
 
-    private static func gloss(_ ctx: CGContext, in r: CGRect, alpha: CGFloat = 0.55) {
+    static func gloss(_ ctx: CGContext, in r: CGRect, alpha: CGFloat = 0.55) {
         UIColor.white.withAlphaComponent(alpha).setFill()
         let g = UIBezierPath(ovalIn: CGRect(x: r.minX + r.width * 0.2, y: r.minY + r.height * 0.12, width: r.width * 0.28, height: r.height * 0.2))
         ctx.saveGState()

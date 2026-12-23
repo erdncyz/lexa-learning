@@ -8,6 +8,7 @@ struct WordGameView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var scene: SKScene?
     @State private var confirmLeave = false
+    @State private var isClosing = false
     /// Oyun açılırken hazır olan banner; oyun boyunca değişmez (geç gelen reklam ekranı kaydırmaz).
     @State private var banner: BannerView? = GameBannerCache.shared.readyBanner()
 
@@ -29,12 +30,19 @@ struct WordGameView: View {
                     }
             }
         }
-        .background(Color(hex: 0xA9D8F7).ignoresSafeArea())
+        .background(Color(hex: model.kind.backdrop).ignoresSafeArea())
         .statusBarHidden(true)
         .persistentSystemOverlays(.hidden)
         .animation(.spring(response: 0.35, dampingFraction: 0.75), value: model.feedback)
         .animation(.easeInOut(duration: 0.25), value: model.phase)
         .animation(.easeInOut(duration: 0.25), value: model.hasFiredOnce)
+        // Çıkış sorusu açıkken göktaşı düşmesin, araba kapıya varmasın, tablo süresi işlemesin.
+        // (`SpriteView`'in `isPaused` değeri sonradan değişince işlemiyor; sahne doğrudan durdurulur.)
+        .onChange(of: confirmLeave) {
+            guard !isClosing else { return }
+            model.isPaused = confirmLeave
+            scene?.isPaused = confirmLeave
+        }
         .confirmationDialog(L10n.text("Oyundan çıkılsın mı?"), isPresented: $confirmLeave, titleVisibility: .visible) {
             Button(L10n.text("Çık"), role: .destructive) { close() }
             Button(L10n.text("Devam et"), role: .cancel) {}
@@ -46,7 +54,11 @@ struct WordGameView: View {
     private var game: some View {
         GeometryReader { geo in
             ZStack(alignment: .top) {
-                Color(hex: 0xA9D8F7).ignoresSafeArea()
+                if model.kind.isPuzzle {
+                    BoardBackdrop(kind: model.kind).ignoresSafeArea()
+                } else {
+                    Color(hex: model.kind.backdrop).ignoresSafeArea()
+                }
                 if let scene {
                     SpriteView(scene: scene, preferredFramesPerSecond: 60, options: [.ignoresSiblingOrder])
                         .ignoresSafeArea()
@@ -58,6 +70,8 @@ struct WordGameView: View {
                         PuzzleBoard(model: model)
                             .frame(maxWidth: 520)
                             .animation(.spring(response: 0.4, dampingFraction: 0.85), value: model.round)
+                    } else if model.kind == .bridge {
+                        SentenceGapCard(model: model)
                     } else {
                         QuestionCard(model: model)
                     }
@@ -73,9 +87,8 @@ struct WordGameView: View {
                 .padding(.bottom, geo.safeAreaInsets.bottom + 4)
 
                 if let feedback = model.feedback {
-                    FeedbackBadge(feedback: feedback)
-                        // Bulmacalarda kart ve seçenekler görünür kalsın: rozet ortada durur.
-                        .padding(.top, model.kind.isPuzzle ? geo.size.height * 0.56 : 236)
+                    FeedbackBadge(feedback: feedback, kind: model.kind)
+                        .padding(.top, feedbackTop(height: geo.size.height))
                         .transition(.scale(scale: 0.6).combined(with: .opacity))
                         .allowsHitTesting(false)
                 }
@@ -99,6 +112,18 @@ struct WordGameView: View {
         }
     }
 
+    /// Rozetin yeri: bulmacalarda kart ve seçenekler, rallide şerit tabelaları, gölette ve bahçede üst sıra görünür kalsın.
+    private func feedbackTop(height: CGFloat) -> CGFloat {
+        switch model.kind {
+        case .rally: 316
+        case .frog, .mole: 190
+        // Kaybedilen tabloda açılan kelimelerin üstünü kapatmasın: ipucu düğmesinin yerinde durur.
+        case .memory, .search: height - 92
+        case let kind where kind.isPuzzle: height * 0.56
+        default: 236
+        }
+    }
+
     private static func makeScene(_ kind: GameKind, size: CGSize, model: WordGameModel, topReserved: CGFloat, bottomInset: CGFloat) -> SKScene {
         switch kind {
         case .slingshot: SlingshotScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
@@ -106,11 +131,19 @@ struct WordGameView: View {
         case .balloon: BalloonScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
         case .penalty: PenaltyScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
         case .fruit: FruitScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
-        case .hangman, .riddle, .listen, .sentence, .speak, .fast: SKScene(size: size)
+        case .fishing: FishingScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .space: SpaceScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .frog: FrogScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .rally: RallyScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .mole: MoleScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .tower: TowerScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .bridge: BridgeScene(size: size, model: model, topReserved: topReserved, bottomInset: bottomInset)
+        case .hangman, .riddle, .listen, .sentence, .speak, .fast, .memory, .wheel, .search: SKScene(size: size)
         }
     }
 
     private func close() {
+        isClosing = true
         model.cancel()
         scene?.isPaused = true
         dismiss()
@@ -294,19 +327,28 @@ private struct AimHint: View {
 
 private struct FeedbackBadge: View {
     let feedback: WordGameModel.Feedback
+    let kind: GameKind
+
+    /// Bir şeyin vurulmadığı oyunlarda "hedef" denmez.
+    private var wrongTitle: String {
+        switch kind {
+        case .fishing, .frog, .rally, .tower, .bridge: L10n.text("Yanlış cevap")
+        default: L10n.text("Yanlış hedef")
+        }
+    }
 
     var body: some View {
         VStack(spacing: 4) {
             switch feedback {
             case .correct(let points):
-                Label(L10n.text("Harika! Doğru"), systemImage: "checkmark.circle.fill")
+                Label(kind.isBoard ? L10n.text("Hepsini buldun!") : L10n.text("Harika! Doğru"), systemImage: "checkmark.circle.fill")
                     .font(.system(size: 18, weight: .heavy, design: .rounded))
                     .foregroundStyle(Color(hex: 0x1F8F45))
                 Text("+\(points)")
                     .font(.system(size: 14, weight: .bold, design: .rounded))
                     .foregroundStyle(Color(hex: 0x4A525C))
             case .wrong(let answer):
-                Label(L10n.text("Yanlış hedef"), systemImage: "xmark.circle.fill")
+                Label(wrongTitle, systemImage: "xmark.circle.fill")
                     .font(.system(size: 18, weight: .heavy, design: .rounded))
                     .foregroundStyle(Color(hex: 0xD63B40))
                 Text(L10n.text("Doğrusu: %@", answer))
@@ -331,6 +373,13 @@ private struct FeedbackBadge: View {
                     .font(.system(size: 18, weight: .heavy, design: .rounded))
                     .foregroundStyle(Color(hex: 0xD63B40))
                 Text(L10n.text("Doğrusu: %@", answer))
+                    .font(.system(size: 14, weight: .bold, design: .rounded))
+                    .foregroundStyle(Color(hex: 0x4A525C))
+            case .boardLost:
+                Label(kind == .search ? L10n.text("Süre doldu!") : L10n.text("Deneme hakkın bitti"), systemImage: "heart.slash.fill")
+                    .font(.system(size: 18, weight: .heavy, design: .rounded))
+                    .foregroundStyle(Color(hex: 0xD63B40))
+                Text(L10n.text("Kalanlara bir göz at"))
                     .font(.system(size: 14, weight: .bold, design: .rounded))
                     .foregroundStyle(Color(hex: 0x4A525C))
             case .outOfShots(let answer):
@@ -360,7 +409,9 @@ private struct GameResultCard: View {
     private var title: String {
         if model.kind.isTimed { return L10n.text("Süre doldu!") }
         if model.lives <= 0 { return L10n.text("Canların bitti!") }
-        if model.correctCount == model.total, model.lives > 0 { return L10n.text("Kusursuz atış!") }
+        if model.correctCount == model.total, model.lives > 0 {
+            return model.kind.isShooting ? L10n.text("Kusursuz atış!") : L10n.text("Kusursuz oyun!")
+        }
         return L10n.text("Oyun bitti!")
     }
 

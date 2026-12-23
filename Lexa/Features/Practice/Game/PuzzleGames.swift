@@ -18,6 +18,9 @@ struct PuzzleBoard: View {
                     case .riddle: RiddleBoard(model: model, question: q, word: word)
                     case .sentence: SentenceBoard(model: model, question: q, word: word)
                     case .speak: SpeakBoard(model: model, question: q, word: word)
+                    case .memory: MemoryBoard(model: model, question: q)
+                    case .wheel: WheelBoard(model: model, question: q, word: word)
+                    case .search: SearchBoard(model: model, question: q)
                     default: ListenBoard(model: model, question: q, word: word)
                     }
                 }
@@ -42,13 +45,16 @@ struct PuzzleHeader: View {
                 .tracking(0.8)
                 .foregroundStyle(Color(hex: 0x6B7380))
             Spacer()
-            Button(action: model.toggleSaveCurrent) {
-                Image(systemName: model.isCurrentSaved ? "bookmark.fill" : "bookmark")
-                    .font(.system(size: 13, weight: .bold))
-                    .foregroundStyle(model.isCurrentSaved ? Color(hex: 0xF2A100) : Color(hex: 0x6B7380))
-                    .frame(width: 30, height: 30)
+            // Tablo oyunlarında tek bir kelime sorulmaz; kaydedilecek kelime belirsiz kalır.
+            if !model.kind.isBoard {
+                Button(action: model.toggleSaveCurrent) {
+                    Image(systemName: model.isCurrentSaved ? "bookmark.fill" : "bookmark")
+                        .font(.system(size: 13, weight: .bold))
+                        .foregroundStyle(model.isCurrentSaved ? Color(hex: 0xF2A100) : Color(hex: 0x6B7380))
+                        .frame(width: 30, height: 30)
+                }
+                .accessibilityLabel(model.isCurrentSaved ? L10n.text("Kelimelerim’den çıkar") : L10n.text("Kelimelerim’e kaydet"))
             }
-            .accessibilityLabel(model.isCurrentSaved ? L10n.text("Kelimelerim’den çıkar") : L10n.text("Kelimelerim’e kaydet"))
         }
     }
 }

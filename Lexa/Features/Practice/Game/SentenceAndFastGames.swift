@@ -191,8 +191,8 @@ struct SentenceBoard: View {
     }
 }
 
-/// Yanlış cümlede cevap alanını sallar.
-private struct Shake: GeometryEffect {
+/// Yanlış cevapta alanı ya da kartı sallar; değer her artışında bir kez oynar.
+struct Shake: GeometryEffect {
     var animatableData: CGFloat
     func effectValue(size: CGSize) -> ProjectionTransform {
         ProjectionTransform(CGAffineTransform(translationX: 10 * sin(animatableData * .pi * 4), y: 0))

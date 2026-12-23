@@ -28,7 +28,7 @@ LEXA, kelimeleri kilit ekranına ve ana ekrana taşıyan bir iOS kelime öğrenm
 | **Kurulum (5 adım)** | Dil → Seviye (A1–C2) → Amaç (IELTS/TOEFL dahil) → Kelime sıklığı → Hatırlatıcı |
 | **Bugün** | Günün kelimesi kartı; sağa kaydır = *Biliyorum*, sola = *Öğreneceğim*, yer imi, sesli okunuş |
 | **Keşfet** | Kelime arama (yerel + çevrim içi sözlük), Kelimelerim / Öğreneceklerim koleksiyonları, kendi destelerin ve flashcard çalışması |
-| **Pratik** | 5 soruluk *Günlük Pratik* (seri takibi) + seviye kelime sayısına göre dinamik *Alıştırmalar* yolu (15 soru, geçme notu 12) |
+| **Pratik** | 5 soruluk *Günlük Pratik* (seri takibi) + seviye kelime sayısına göre dinamik *Alıştırmalar* yolu (15 soru, geçme notu 12) + *Oyun*: 21 kelime oyunu (11 aksiyon, 8 bulmaca, 2 sesli) |
 | **Widget’lar** | Kilit / ana ekran önizlemesi, widget ayarları, kurulum rehberi |
 | **Profil** | Hesap, öğrenme tercihleri, bildirimler, yardım (SSS), hakkında |
 | **Widget eklentisi** | Kilit ekranı (dikdörtgen, satır içi) ve ana ekran (küçük, orta) |
@@ -134,7 +134,7 @@ Adım adım (Fransızca böyle eklendi):
     "words": "words/v2/fr.json"
    }
    ```
-   İsteğe bağlı alanlar: `exams` (sınav hedefi; `ielts`, `toefl`, `yds`), `hiddenGames` (o dilde gizlenecek oyunlar, ör. alfabesi olmayan diller için `["hangman"]`), `enabled: false` (listede gösterme; seçmiş kullanıcılar kullanmaya devam eder), `minBuild` (en düşük uygulama derlemesi). `alphabet` Harf Tahmini klavyesidir; aksanlı harfler (é, ç…) yazılmaz, oyunda aksansız hâlleriyle eşleşir.
+   İsteğe bağlı alanlar: `exams` (sınav hedefi; `ielts`, `toefl`, `yds`), `hiddenGames` (o dilde gizlenecek oyunlar, ör. alfabesi olmayan diller için harfle oynanan `["hangman", "wheel", "search"]`), `enabled: false` (listede gösterme; seçmiş kullanıcılar kullanmaya devam eder), `minBuild` (en düşük uygulama derlemesi). `alphabet` Harf Tahmini klavyesidir; aksanlı harfler (é, ç…) yazılmaz, oyunda aksansız hâlleriyle eşleşir.
 2. **Kelimeleri seviye başına bir dosyaya yaz:** `tools/words/batches/<dil>-<seviye>-01.json` (ör. `fr-A1-01.json`). Her kartta `term` (isimler artikeliyle: "la voiture"), `meaning`, `pos`, `level`, `example`, `exampleTr`, `ipa`, `usage`, `synonyms`, `topics` ve İngilizce açıklama için `meaningEn`, `exampleEn`, `usageEn` olmalı. Örnek: [`fr-A1-01.json`](tools/words/batches/fr-A1-01.json). Her seviyede en az 15 kelime olsun (alıştırmalar daha azında komşu seviyelerle tamamlanır).
 3. **Her dosyayı denetle:** `python3 tools/words/validate.py tools/words/batches/fr-A1-01.json --lang fr --level A1`. "örnek cümlede kelime görünmüyor" uyarısı artikel ya da çekim farkından geliyorsa sorun değildir; hatalar düzeltilmeden ekleme yapılmaz.
 4. **Seviyeler arası tekrarı temizle.** Aynı kelime iki seviyede olmasın; olursa uygun olan seviyede bırak (Fransızcada 7 kelime A2'de bırakılıp B1'den çıkarıldı). `merge.py` yayındaki tekrarları zaten reddeder, bu yüzden dosyaları kolaydan zora sırayla ekle.
@@ -253,6 +253,18 @@ xcrun simctl launch booted com.lexa-learning.app -lexaOnboarding 0    # kurulum 
 ```
 
 `done` → bugünkü pratiği tamamlanmış hâliyle açar.
+
+Bir oyunu doğrudan açmak için:
+
+```bash
+xcrun simctl launch booted com.lexa-learning.app -lexaDemo game -lexaPlay YES -lexaGame fishing
+```
+
+| Bölüm | Oyun kodları (`GameKind`) |
+|---|---|
+| Aksiyon | `fishing`, `space`, `frog`, `rally`, `mole`, `tower`, `slingshot`, `basketball`, `balloon`, `penalty`, `fruit` |
+| Kelime bulmacaları | `memory`, `wheel`, `search`, `bridge`, `hangman`, `riddle`, `sentence`, `fast` |
+| Dinle ve konuş | `listen`, `speak` |
 
 ### TipKit ipuçları
 

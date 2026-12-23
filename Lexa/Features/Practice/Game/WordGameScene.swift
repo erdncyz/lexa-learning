@@ -31,6 +31,12 @@ class WordGameScene: SKScene {
 
     required init?(coder aDecoder: NSCoder) { fatalError("init(coder:) has not been implemented") }
 
+    /// Uygulama öne gelince SpriteKit sahneyi kendiliğinden başlatır; çıkış sorusu açıkken durmuş kalmalıdır.
+    override var isPaused: Bool {
+        get { super.isPaused }
+        set { super.isPaused = newValue || model?.isPaused == true }
+    }
+
     override func didMove(to view: SKView) {
         view.isMultipleTouchEnabled = false
         layoutIfNeeded()
@@ -110,13 +116,13 @@ class WordGameScene: SKScene {
     // MARK: Cevap etiketleri
 
     /// Beyaz, renkli kenarlı cevap kartı. Arka plan şekli renk değiştirmek için ayrıca döner.
-    func makeLabel(_ text: String, ring: UIColor, maxWidth: CGFloat) -> (SKNode, SKShapeNode) {
+    func makeLabel(_ text: String, ring: UIColor, maxWidth: CGFloat, boost: CGFloat = 0) -> (SKNode, SKShapeNode) {
         let container = SKNode()
         let textNode = SKLabelNode()
         // En uzun kelime satıra sığacak kadar küçült (kelime ortadan bölünmesin).
         let words: [String] = text.components(separatedBy: .whitespacesAndNewlines)
         let longestWord: String = words.max { $0.count < $1.count } ?? text
-        var fontSize: CGFloat = text.count > 18 ? 14 : 16
+        var fontSize: CGFloat = (text.count > 18 ? 14 : 16) + boost
         while fontSize > 10,
               (longestWord as NSString).size(withAttributes: [.font: Self.roundedFont(size: fontSize, weight: .heavy)]).width > maxWidth - 26 {
             fontSize -= 1

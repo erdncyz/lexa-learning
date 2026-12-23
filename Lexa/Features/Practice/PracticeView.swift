@@ -250,12 +250,19 @@ private struct GamePane: View {
     @State private var showLeaderboard = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: LexaSpacing.s) {
+        let games = viewModel.games
+        LazyVStack(alignment: .leading, spacing: LexaSpacing.s) {
             LeaderboardCard(identity: viewModel.leaderboardIdentity) { showLeaderboard = true }
                 .padding(.bottom, LexaSpacing.xs)
-            ForEach(viewModel.games) { kind in
-                GameRow(kind: kind, best: viewModel.gameBest(kind)) { viewModel.requestGame(kind) }
-                    .disabled(!viewModel.canPlayGame)
+            ForEach(GameKind.Section.allCases) { section in
+                let kinds = games.filter { $0.section == section }
+                if !kinds.isEmpty {
+                    GameSectionHeader(title: section.title, count: kinds.count)
+                    ForEach(kinds) { kind in
+                        GameRow(kind: kind, best: viewModel.gameBest(kind)) { viewModel.requestGame(kind) }
+                            .disabled(!viewModel.canPlayGame)
+                    }
+                }
             }
         }
         // Oyun banner'ı oyun açılmadan yüklenir; reklam ayarı sonradan gelirse yeniden denenir.
@@ -272,6 +279,27 @@ private struct GamePane: View {
     }
 }
 
+/// Oyun bölümünün başlığı ve oyun sayısı.
+private struct GameSectionHeader: View {
+    let title: String
+    let count: Int
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(title)
+                .font(LexaFont.ui(19, weight: .semibold))
+                .foregroundStyle(LexaColor.ink)
+            Spacer()
+            Text(L10n.text("%@ oyun", "\(count)"))
+                .font(LexaFont.ui(13, weight: .medium))
+                .foregroundStyle(LexaColor.ink2)
+        }
+        .padding(.top, LexaSpacing.s)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
+    }
+}
+
 /// Oyun listesinde bir satır: küçük sahne, ad, açıklama ve rekor.
 private struct GameRow: View {
     let kind: GameKind
@@ -283,9 +311,21 @@ private struct GameRow: View {
             HStack(spacing: 14) {
                 GameTile(kind: kind)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(kind.title)
-                        .font(LexaFont.ui(17, weight: .semibold))
-                        .foregroundStyle(LexaColor.ink)
+                    HStack(spacing: 7) {
+                        Text(kind.title)
+                            .font(LexaFont.ui(17, weight: .semibold))
+                            .foregroundStyle(LexaColor.ink)
+                        if kind.isNew, best == 0 {
+                            Text(L10n.text("YENİ"))
+                                .font(LexaFont.ui(10, weight: .bold))
+                                .tracking(0.6)
+                                .foregroundStyle(.white)
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 2.5)
+                                .background(Capsule().fill(Color(hex: 0xE4558F)))
+                                .fixedSize()
+                        }
+                    }
                     Text(kind.summary)
                         .font(LexaFont.ui(14))
                         .foregroundStyle(LexaColor.ink2)
@@ -400,6 +440,92 @@ private struct GameTile: View {
                 Image(uiImage: GameArt.hedgehog).resizable().frame(width: 20, height: 20).offset(x: -14, y: -14)
                 Image(uiImage: GameArt.crate(40)).resizable().frame(width: 18, height: 18).offset(x: 16, y: 22)
                 Image(uiImage: GameArt.creature(0)).resizable().scaledToFit().frame(width: 24).offset(x: 16, y: 3)
+            case .fishing:
+                Image(uiImage: GameArt.fishHook).resizable().scaledToFit().frame(height: 26).offset(x: 20, y: -20)
+                Image(uiImage: GameArt.fishTail(2)).resizable().scaledToFit().frame(width: 18).offset(x: -25, y: 11)
+                Image(uiImage: GameArt.fishBody(2)).resizable().scaledToFit().frame(width: 52).offset(x: 3, y: 11)
+            case .space:
+                Image(uiImage: GameArt.ringedPlanet).resizable().scaledToFit().frame(width: 32).offset(x: -17, y: -18)
+                Image(uiImage: GameArt.sparkle).resizable().frame(width: 9, height: 9).offset(x: 6, y: -26)
+                Image(uiImage: GameArt.sparkle).resizable().frame(width: 7, height: 7).offset(x: -26, y: 12)
+                Image(uiImage: GameArt.rocketFlame).resizable().scaledToFit().frame(height: 18).offset(y: 27).rotationEffect(.degrees(38)).offset(x: 8, y: 6)
+                Image(uiImage: GameArt.rocket).resizable().scaledToFit().frame(height: 44).rotationEffect(.degrees(38)).offset(x: 8, y: 6)
+            case .frog:
+                Image(uiImage: GameArt.lilyPad(60)).resizable().scaledToFit().frame(width: 58).offset(y: 6)
+                Image(uiImage: GameArt.lotus(0, width: 24)).resizable().frame(width: 20, height: 20).offset(x: 23, y: -21)
+                Image(uiImage: GameArt.frog(leaping: false)).resizable().scaledToFit().frame(height: 48).offset(y: 3)
+            case .rally:
+                Path { path in
+                    path.move(to: CGPoint(x: 31, y: 30))
+                    path.addLine(to: CGPoint(x: 41, y: 30))
+                    path.addLine(to: CGPoint(x: 76, y: 72))
+                    path.addLine(to: CGPoint(x: -4, y: 72))
+                }
+                .fill(Color(hex: 0x4B4363))
+                Image(uiImage: GameArt.gateArch(0)).resizable().scaledToFit().frame(width: 34).offset(y: -8)
+                Image(uiImage: GameArt.rallyCar).resizable().scaledToFit().frame(width: 44).offset(y: 14)
+            case .mole:
+                Image(uiImage: GameArt.moleHole).resizable().scaledToFit().frame(width: 62).offset(y: 21)
+                Image(uiImage: GameArt.mole(0, dazed: false)).resizable().scaledToFit().frame(width: 42)
+                    .mask(alignment: .bottom) { Image(uiImage: GameArt.moleMask(width: 120, height: 180, lip: 16)).resizable().frame(width: 50, height: 66).offset(y: -5) }
+                    .offset(y: 3)
+            case .tower:
+                VStack(spacing: -1) {
+                    ForEach([0, 2, 3], id: \.self) { style in
+                        Image(uiImage: GameArt.towerFloor(style, size: GameArt.floorBase)).resizable().scaledToFit().frame(width: 38)
+                            .offset(x: style == 0 ? 3 : style == 2 ? -2 : 0)
+                    }
+                }
+                .offset(y: 7)
+            case .bridge:
+                Image(uiImage: GameArt.ropeBridge(span: 150, gap: 0)).resizable().scaledToFit().frame(width: 92).offset(y: 12)
+                Image(uiImage: GameArt.creature(0)).resizable().scaledToFit().frame(width: 32).offset(y: 5)
+                Image(uiImage: GameArt.safariHat).resizable().scaledToFit().frame(width: 30).offset(y: -9)
+            case .memory:
+                Image(uiImage: GameArt.cardBack(size: CGSize(width: 76, height: 100))).resizable().scaledToFit().frame(width: 33).rotationEffect(.degrees(-13)).offset(x: -12, y: -1)
+                Text("Aa")
+                    .font(.custom("Newsreader", fixedSize: 17).weight(.semibold))
+                    .foregroundStyle(Color(hex: 0x1D2230))
+                    .frame(width: 33, height: 43)
+                    .background(RoundedRectangle(cornerRadius: 7, style: .continuous).fill(Color(hex: 0xF3F9FF)))
+                    .overlay(RoundedRectangle(cornerRadius: 7, style: .continuous).strokeBorder(Color(hex: 0x3B8BEB), lineWidth: 2.5))
+                    .rotationEffect(.degrees(11))
+                    .offset(x: 13, y: 3)
+            case .wheel:
+                Circle().fill(.white).overlay(Circle().strokeBorder(Color(hex: 0xFFC93B), lineWidth: 3.5)).frame(width: 62, height: 62)
+                Path { path in
+                    path.move(to: CGPoint(x: 36, y: 18))
+                    path.addLine(to: CGPoint(x: 54, y: 36))
+                    path.addLine(to: CGPoint(x: 36, y: 54))
+                }
+                .stroke(Color(hex: 0x3B8BEB), style: StrokeStyle(lineWidth: 5, lineCap: .round, lineJoin: .round))
+                ForEach(Array(["L", "E", "X", "A"].enumerated()), id: \.offset) { i, letter in
+                    let angle = Double(i) * .pi / 2 - .pi / 2
+                    Text(letter)
+                        .font(.system(size: 11, weight: .black, design: .rounded))
+                        .foregroundStyle(i < 3 ? .white : Color(hex: 0x1D2230))
+                        .frame(width: 19, height: 19)
+                        .background(Circle().fill(Color(hex: i < 3 ? 0x3B8BEB : 0xFFD96E)))
+                        .overlay(Circle().strokeBorder(Color(hex: 0x1D2230), lineWidth: 1.4))
+                        .offset(x: cos(angle) * 18, y: sin(angle) * 18)
+                }
+            case .search:
+                RoundedRectangle(cornerRadius: 9, style: .continuous).fill(Color(hex: 0xFFFDF6))
+                    .overlay(RoundedRectangle(cornerRadius: 9, style: .continuous).strokeBorder(Color(hex: 0x1D2230), lineWidth: 1.6))
+                    .frame(width: 58, height: 58)
+                Capsule().fill(Color(hex: 0xFFC02E).opacity(0.75)).frame(width: 52, height: 15)
+                VStack(spacing: 2) {
+                    ForEach(["KOP", "LEX", "ATU"], id: \.self) { row in
+                        HStack(spacing: 0) {
+                            ForEach(Array(row.enumerated()), id: \.offset) { _, letter in
+                                Text(String(letter))
+                                    .font(.system(size: 12, weight: .heavy, design: .rounded))
+                                    .foregroundStyle(Color(hex: 0x1D2230))
+                                    .frame(width: 16, height: 15)
+                            }
+                        }
+                    }
+                }
             }
         }
         .frame(width: 72, height: 72)
@@ -420,6 +546,16 @@ private struct GameTile: View {
         case .sentence: [Color(hex: 0xFFD3B8), Color(hex: 0xF29E6B)]
         case .speak: [Color(hex: 0x9FD27A), Color(hex: 0x5FAE3E)]
         case .fast: [Color(hex: 0xFF9A8B), Color(hex: 0xE8556B)]
+        case .fishing: [Color(hex: 0x8FE3F5), Color(hex: 0x1F86C9)]
+        case .space: [Color(hex: 0x1B1B4B), Color(hex: 0x6A48B8)]
+        case .frog: [Color(hex: 0x4FCDBB), Color(hex: 0x1B8F8A)]
+        case .rally: [Color(hex: 0x8A4FA8), Color(hex: 0xFFB27A)]
+        case .mole: [Color(hex: 0xB9EB85), Color(hex: 0x5FB23F)]
+        case .tower: [Color(hex: 0x5FB8F2), Color(hex: 0xFFEBCB)]
+        case .bridge: [Color(hex: 0x9FDDF5), Color(hex: 0x74C3A2)]
+        case .memory: [Color(hex: 0x7F57CF), Color(hex: 0x2C1F73)]
+        case .wheel: [Color(hex: 0xBDF0EA), Color(hex: 0x2A9C98)]
+        case .search: [Color(hex: 0xF6DBAF), Color(hex: 0xD9A35F)]
         }
     }
 

@@ -293,6 +293,17 @@ enum QuizBuilder {
     /// Bulmaca oyunlarının soruları: cevap her zaman yabancı kelimedir, seçenekler 3 kelime.
     /// Adam asmacada çok uzun ya da harfsiz ifadeler elenir; dinlemede çeldiriciler sesçe yakın seçilir.
     static func puzzle(_ kind: GameKind, pool: [Word], learnedCount: Int, count: Int, exclude: Set<String> = [], known: Set<String> = [], focus: Set<String> = []) -> [WordGameModel.Question] {
+        let select: Selection = { eligible, count in
+            let fresh = eligible.filter { !exclude.contains($0.id) }
+            return targets(from: fresh.count >= count ? fresh : eligible, known: known, focus: focus, minimum: count)
+        }
+        switch kind {
+        case .bridge: return bridge(pool: pool, count: count, select: select)
+        case .wheel: return wheel(pool: pool, count: count, select: select)
+        case .memory: return memory(pool: pool, select: select)
+        case .search: return search(pool: pool, select: select)
+        default: break
+        }
         let eligible: [Word] = switch kind {
         case .hangman: pool.filter(isHangmanFriendly)
         case .sentence: pool.filter { sentenceTokens($0) != nil }
@@ -300,8 +311,7 @@ enum QuizBuilder {
         default: pool
         }
         guard eligible.count >= 6, pool.count >= 6 else { return [] }
-        let fresh = eligible.filter { !exclude.contains($0.id) }
-        var words = targets(from: fresh.count >= count ? fresh : eligible, known: known, focus: focus, minimum: count)
+        var words = select(eligible, count)
         // Hızlı turda havuz küçükse kartlar karışık sırayla tekrar eder.
         while kind.isTimed, words.count < count { words += eligible.shuffled() }
         // "Öğreneceklerim" kelimeleri seçime öncelikli girer ama sıra karışır: oyun hep aynı kelimeyle başlamaz.

@@ -363,12 +363,15 @@ final class PracticeViewModel {
             // Her turda güncel listeler okunur: oyun içinde "Biliyorum" denen kelime bir sonraki turda gelmez.
             let known = Set(self?.app.data.known ?? [])
             let focus = Set(self?.app.data.learning ?? [])
-            let questions = kind.isPuzzle
+            let questions = kind.hasOwnQuestions
                 ? QuizBuilder.puzzle(kind, pool: pool, learnedCount: learned, count: kind.questionCount, exclude: recent, known: known, focus: focus)
                 : QuizBuilder.game(pool: pool, learnedCount: learned, count: WordGameModel.questionCount, exclude: recent, known: known, focus: focus)
             if let self {
                 // Hızlı turun 60 kartı listeyi doldurmasın: her oyundan en çok 8 kelime hatırlanır.
-                let asked = questions.prefix(WordGameModel.questionCount).map(\.wordId)
+                // Tablo oyunlarında tablodaki kelimelerin hepsi sorulmuş sayılır.
+                let asked = kind.isBoard
+                    ? questions.flatMap { $0.words.map(\.id) }
+                    : questions.prefix(WordGameModel.questionCount).map(\.wordId)
                 self.recentGameWords = Array((self.recentGameWords + asked).suffix(WordGameModel.questionCount * 4))
             }
             return questions

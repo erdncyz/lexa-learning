@@ -4,7 +4,8 @@ import UIKit
 
 /// Kelime oyunlarının ortak kuralları: 8 soru, 3 can, her soruda 3 atış.
 /// Doğru cevabın üstündeki karakteri vurmak puan kazandırır; yanlışı vurmak ya da
-/// hiçbir hedefe değmeyen her atış bir can götürür.
+/// hiçbir hedefe değmeyen her atış bir can götürür. Tablo oyunlarında (`GameKind.isBoard`)
+/// 3 tablo vardır; bulunan her kelime ayrıca puan getirir.
 @MainActor
 @Observable
 final class WordGameModel {
@@ -18,6 +19,8 @@ final class WordGameModel {
         let isForward: Bool
         /// Bulmaca oyunlarında ipucu, harf ve ses için sorulan kelimenin tamamı.
         var word: Word? = nil
+        /// Tablo oyunlarında bu soruda sorulan kelimelerin tamamı.
+        var words: [Word] = []
     }
 
     enum Phase: Equatable { case aiming, resolving, finished }
@@ -32,6 +35,8 @@ final class WordGameModel {
         case escaped(answer: String)
         /// Bulmaca oyunlarında yanlış cevap ya da tükenen tahmin hakkı.
         case notSolved(answer: String)
+        /// Tablo oyunlarında süre ya da deneme hakkı bitti; kalan kelimeler tabloda gösterilir.
+        case boardLost
     }
 
     static let questionCount = 8
@@ -76,6 +81,8 @@ final class WordGameModel {
     }
     /// Her soru yüklemesinde artar; sahne buna bakarak hedefleri yeniden kurar.
     private(set) var round = 0
+    /// Çıkış sorusu açıkken sahne ve tablo saatleri durur.
+    var isPaused = false
 
     @ObservationIgnored private let makeQuestions: () -> [Question]
     @ObservationIgnored private let speaker: (String) -> Void
@@ -166,10 +173,18 @@ final class WordGameModel {
         } else {
             combo = 0
             lives -= 1
-            feedback = .notSolved(answer: q.options[q.answerIndex])
+            feedback = kind.isBoard ? .boardLost : .notSolved(answer: q.options[q.answerIndex])
             UINotificationFeedbackGenerator().notificationOccurred(.error)
         }
-        scheduleAdvance(after: correct ? 1.9 : 2.8)
+        // Tablo kaybedilince kalan kelimelere bakacak kadar süre tanınır.
+        scheduleAdvance(after: correct ? 1.9 : (kind.isBoard ? 4 : 2.8))
+    }
+
+    /// Tablo oyunlarında bulunan her eş ya da kelime: soru bitmeden puan yazılır.
+    func addPoints(_ points: Int) {
+        guard phase == .aiming else { return }
+        hasFiredOnce = true
+        score += points
     }
 
     // MARK: Süreli oyun
@@ -232,12 +247,15 @@ final class WordGameModel {
     }
 
     /// Mermi bir hedefe (karaktere ya da altındaki kulesine) çarptı.
-    func hit(target: Int) {
+    /// `bonus`: tam isabet gibi oyuna özel ek puan.
+    func hit(target: Int, bonus: Int = 0) {
         guard phase == .aiming, let q = current else { return }
+        missFeedbackTask?.cancel()
+        hasFiredOnce = true
         phase = .resolving
         if target == q.answerIndex {
             combo += 1
-            let points = 100 + shotsLeft * 50 + max(0, combo - 1) * 25
+            let points = 100 + shotsLeft * 50 + max(0, combo - 1) * 25 + bonus
             score += points
             correctCount += 1
             feedback = .correct(points: points)

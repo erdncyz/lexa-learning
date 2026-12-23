@@ -7,7 +7,7 @@ import Foundation
 ///     xcrun simctl launch <cihaz> com.lexa-learning.app -lexaOnboarding
 ///
 /// `-lexaDemo <sekme>`: misafir + örnek verilerle doğrudan sekmeyi açar
-/// (today, explore, practice, drills, game, widgets, profile). `-lexaPlay YES` (+ `game`): sapan oyununu açar; `-lexaAim YES` mermiyi gerili tutar; `-lexaRewardTest YES` ödüllü test reklamını açar; `-lexaBannerTest YES` test banner'larını açar; `-lexaGame basketball|balloon|penalty|fruit` hangi oyunun açılacağını seçer.
+/// (today, explore, practice, drills, game, widgets, profile). `-lexaPlay YES` (+ `game`): seçilen oyunu (varsayılan: sapan) açar; `-lexaAim YES` mermiyi gerili tutar; `-lexaRewardTest YES` ödüllü test reklamını açar; `-lexaBannerTest YES` test banner'larını açar; `-lexaGame <kod>` hangi oyunun açılacağını seçer; kodlar `GameKind` adlarıdır (ör. fishing, rally, wheel).
 /// `-lexaOnboarding <adım>`: kurulum akışını açar (0–4).
 /// `-lexaExam ielts|toefl|yds` (+ `-lexaDemo`): öğrenme amacını o sınav yapar.
 /// `-lexaExplain tr|en` (+ `-lexaDemo`): açıklama dili. `-lexaLang en|de|es` (+ `-lexaDemo`): öğrenme dili.
