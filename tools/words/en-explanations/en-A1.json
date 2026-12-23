@@ -89,7 +89,8 @@
 "meaningEn": "a piece of furniture with a flat top on legs"
 },
 "en:phone": {
-"meaningEn": "a device you use to talk to someone who is far away"
+"meaningEn": "a device you use to talk to someone who is far away",
+"usageEn": "Short for “telephone”; “on the phone” means talking by phone."
 },
 "en:rain": {
 "meaningEn": "water that falls from the clouds in small drops"
@@ -367,7 +368,7 @@
 "usageEn": "You are angry with someone and angry about something."
 },
 "en:action": {
-"meaningEn": "the process of doing something; things that happen in a lively way",
+"meaningEn": "the process of doing something; exciting events in a film",
 "usageEn": "The phrase “take action” is very common."
 },
 "en:activity": {
@@ -376,11 +377,7 @@
 },
 "en:actor": {
 "meaningEn": "a person who plays a part in a film, play or television show",
-"usageEn": "Nowadays “actor” can also be used for women."
-},
-"en:actress": {
-"meaningEn": "a woman who plays a part in a film, play or television show",
-"usageEn": "Some performers prefer the gender-neutral word “actor”."
+"usageEn": "A woman can be called an “actress”, but “actor” is used for everyone today."
 },
 "en:add": {
 "meaningEn": "to put something with something else; to join one thing to another",
@@ -444,7 +441,7 @@
 },
 "en:arm": {
 "meaningEn": "the part of the body between the shoulder and the hand",
-"usageEn": "With body parts, English uses “his/her/my” where Turkish uses a possessive ending."
+"usageEn": "Say whose arm it is: “I broke my arm”, not “the arm”."
 },
 "en:arrive": {
 "meaningEn": "to reach a place at the end of a journey",
@@ -563,12 +560,12 @@
 "usageEn": "It is the comparative of “good”: good – better – best. Used in the pattern “better than”."
 },
 "en:bicycle": {
-"meaningEn": "a vehicle with two wheels that you ride by pushing pedals",
-"usageEn": "No “a/the” is used in “by bicycle”. In everyday speech it is shortened to “bike”."
+"meaningEn": "a vehicle with two wheels that you ride by pushing the pedals",
+"usageEn": "In speech “bike” is more common. To say how you travel, use “by bicycle”, without “a”."
 },
 "en:bike": {
 "meaningEn": "a bicycle",
-"usageEn": "The phrase “ride a bike” is common; it is sometimes also used for a motorbike."
+"usageEn": "Short form of “bicycle”; we say “ride a bike”."
 },
 "en:bird": {
 "meaningEn": "an animal with feathers and wings that can usually fly",
@@ -579,8 +576,8 @@
 "usageEn": "Coffee without milk is called “black coffee”."
 },
 "en:blog": {
-"meaningEn": "a website where a person regularly writes about their thoughts or experiences",
-"usageEn": "A single entry in a blog is called a “blog post”."
+"meaningEn": "a website where someone regularly writes about their life or interests",
+"usageEn": "The writer is a “blogger”, and one text in it is a “blog post”."
 },
 "en:blond": {
 "meaningEn": "having light yellow or golden hair",
@@ -923,7 +920,7 @@
 "usageEn": "The “-ing” form is spelled “dying”. The adjective is “dead”."
 },
 "en:diet": {
-"meaningEn": "the food that a person or animal usually eats; a special plan of eating to lose weight or be healthy",
+"meaningEn": "a plan of eating less or only certain foods; the food that you usually eat",
 "usageEn": "The phrase “be on a diet” is common."
 },
 "en:difference": {
@@ -940,7 +937,7 @@
 },
 "en:discuss": {
 "meaningEn": "to talk about something with other people, often to reach a decision",
-"usageEn": "It takes a direct object: “discuss the problem”; “discuss about” is wrong."
+"usageEn": "Don't add “about”: “discuss the problem”."
 },
 "en:dish": {
 "meaningEn": "food prepared in a particular way; a plate or bowl",
@@ -1056,7 +1053,7 @@
 },
 "en:fantastic": {
 "meaningEn": "extremely good; wonderful",
-"usageEn": "In everyday speech it shows strong approval."
+"usageEn": "It is stronger than “great”: “The food was fantastic!”"
 },
 "en:far": {
 "meaningEn": "at a long distance; to a long distance",
@@ -1370,12 +1367,8 @@
 "meaningEn": "making you want to know more or pay attention",
 "usageEn": "It describes the thing that attracts attention; for the person who feels interest, “interested” is used."
 },
-"en:internet": {
-"meaningEn": "the worldwide network that connects computers",
-"usageEn": "We say “on the internet”, with “the”."
-},
 "en:interview": {
-"meaningEn": "a formal meeting where someone is asked questions",
+"meaningEn": "a formal meeting where someone is asked questions, for a job or for a newspaper",
 "usageEn": "A “job interview” is a meeting to get a job; as a verb: “interview someone”."
 },
 "en:introduce": {
@@ -1396,7 +1389,7 @@
 },
 "en:join": {
 "meaningEn": "to become a member of a group; to take part with other people",
-"usageEn": "It takes a direct object: “join a club”; “join to” is wrong."
+"usageEn": "Don't add “to”: “join a club”."
 },
 "en:juice": {
 "meaningEn": "the liquid that comes from fruit or vegetables",
@@ -1419,7 +1412,7 @@
 "usageEn": "An irregular verb: know – knew – known. The first “k” is silent."
 },
 "en:land": {
-"meaningEn": "the solid part of the Earth's surface; ground used for farming or building; to come down to the ground from the air",
+"meaningEn": "an area of ground, especially for building or farming; to come down from the air (of a plane)",
 "usageEn": "As a verb it means that an aeroplane comes down to the ground: “The plane landed at 10.”"
 },
 "en:language": {
@@ -1439,7 +1432,7 @@
 "usageEn": "“See you later!” is a very common way to say goodbye."
 },
 "en:leave": {
-"meaningEn": "to go away from a place; to put something somewhere and not take it with you",
+"meaningEn": "to go away from a place; to let something stay where it is",
 "usageEn": "An irregular verb: leave – left – left. “Leave something somewhere” means to forget or put something there."
 },
 "en:left": {
@@ -1523,7 +1516,7 @@
 "usageEn": "Used in the phrase “in a magazine”."
 },
 "en:main": {
-"meaningEn": "most important; chief",
+"meaningEn": "most important or largest",
 "usageEn": "It always comes before a noun: “main road”, “main course”."
 },
 "en:make": {
@@ -1815,7 +1808,7 @@
 "usageEn": "The phrase “take part in” (join in) is common: “take part in a competition”."
 },
 "en:partner": {
-"meaningEn": "a person you do an activity with; a husband, wife or lover; a person you own a business with",
+"meaningEn": "a person you do business or an activity with; a husband, wife or person you live with",
 "usageEn": "It can be used for a business partner, a boyfriend or girlfriend, or a spouse."
 },
 "en:party": {
@@ -1870,10 +1863,6 @@
 "meaningEn": "a picture made with a camera",
 "usageEn": "We say “take a photo”; it is short for “photograph”."
 },
-"en:photograph": {
-"meaningEn": "a picture made with a camera",
-"usageEn": "It is more formal than “photo”. A person who takes photographs is a “photographer” /fəˈtɑːɡrəfər/ (the stress changes)."
-},
 "en:phrase": {
 "meaningEn": "a group of words that are used together and have a particular meaning",
 "usageEn": "For tourists, a “phrase book” is a book of useful expressions."
@@ -1899,8 +1888,8 @@
 "usageEn": "It can also be a noun: “Pink is my favorite color.”"
 },
 "en:pizza": {
-"meaningEn": "a flat round bread baked with cheese and tomato on top",
-"usageEn": "A whole pizza is countable (“a pizza”); for a piece, “a slice of pizza” is used."
+"meaningEn": "a flat round bread baked with tomato sauce, cheese and other food on top",
+"usageEn": "A “topping” is something put on top: “What toppings would you like?”"
 },
 "en:place": {
 "meaningEn": "a particular position, area or building",
@@ -1927,7 +1916,7 @@
 "usageEn": "It is for sportspeople and people who play games; for someone in a film, “actor” is used."
 },
 "en:point": {
-"meaningEn": "a particular place or moment; a unit of score in a game; to show something with your finger",
+"meaningEn": "a unit for counting the score in a game; a particular idea, place or moment",
 "usageEn": "“That's a good point” means a good idea or argument. As a verb: “point at”."
 },
 "en:police": {
@@ -1990,10 +1979,6 @@
 "meaningEn": "something that is made or grown to be sold",
 "usageEn": "The verb is “produce” and the noun for making it is “production”."
 },
-"en:program": {
-"meaningEn": "a plan of events; a show on television or radio; a set of instructions for a computer",
-"usageEn": "This is the American spelling; in British English, “programme” is used for TV and “program” for computers."
-},
 "en:project": {
 "meaningEn": "a piece of planned work done over a period of time",
 "usageEn": "As a verb the stress changes: /prəˈdʒekt/ means to show on a screen or to predict."
@@ -2016,7 +2001,7 @@
 },
 "en:quickly": {
 "meaningEn": "in a short time; at a fast speed",
-"usageEn": "It describes a verb: “run quickly”. The adjective is “quick”."
+"usageEn": "The adjective is “quick”: “a quick lunch” but “eat quickly”."
 },
 "en:quite": {
 "meaningEn": "fairly; to a moderate degree",
@@ -2027,7 +2012,7 @@
 "usageEn": "“The” is used in “on the radio”."
 },
 "en:reader": {
-"meaningEn": "a person who reads",
+"meaningEn": "a person who reads, especially a book, newspaper or magazine",
 "usageEn": "The ending “-er” makes a noun for a person: read → reader."
 },
 "en:reading": {
@@ -2079,7 +2064,7 @@
 "usageEn": "An irregular verb: ride – rode – ridden. It is used for bikes, horses and motorbikes; for a car, “drive” is used."
 },
 "en:right": {
-"meaningEn": "correct; on the side opposite to left",
+"meaningEn": "correct; on or towards the side opposite to left",
 "usageEn": "As a direction: “turn right”. As a noun it means something you are allowed to have: “human rights”."
 },
 "en:room": {
@@ -2291,7 +2276,7 @@
 "usageEn": "It can be followed by “to” or “-ing”: “start to work” / “start working”."
 },
 "en:statement": {
-"meaningEn": "something that you say or write that gives facts or an opinion",
+"meaningEn": "something that someone says or writes officially",
 "usageEn": "In banking, a “bank statement” is a record of the money in your account."
 },
 "en:stay": {
@@ -2303,7 +2288,7 @@
 "usageEn": "“Stop doing” means to give up an activity; “stop to do” means to pause in order to do something."
 },
 "en:store": {
-"meaningEn": "a place where goods are sold; a shop",
+"meaningEn": "a place where you can buy things (American English)",
 "usageEn": "In American English it is used for all kinds of shop. As a verb it means to keep for later use."
 },
 "en:story": {
@@ -2331,7 +2316,7 @@
 "usageEn": "“In style” means fashionable."
 },
 "en:subject": {
-"meaningEn": "a topic that is being discussed; an area of knowledge taught at school",
+"meaningEn": "something you study at school; what a talk, book or email is about",
 "usageEn": "In an email, the “subject” is the line stating the topic; in grammar, it is the doer of the action."
 },
 "en:success": {
@@ -2398,17 +2383,9 @@
 "meaningEn": "a young person between thirteen and nineteen years old",
 "usageEn": "It refers to young people aged 13 to 19 (from “thirteen” to “nineteen”)."
 },
-"en:telephone": {
-"meaningEn": "a device used for talking to someone far away",
-"usageEn": "In everyday speech it is shortened to “phone”; “on the telephone” means during a call."
-},
-"en:television": {
-"meaningEn": "a machine with a screen that shows programmes; the programmes shown on it",
-"usageEn": "We say “on television”; it is shortened to “TV”."
-},
 "en:tell": {
 "meaningEn": "to give someone information in words; to say something to someone",
-"usageEn": "An irregular verb: tell – told – told. It takes a person as object: “tell someone something”, while “say” does not."
+"usageEn": "tell – told – told. The person comes right after it: “Tell me the truth.”"
 },
 "en:tennis": {
 "meaningEn": "a game in which two or four players hit a ball over a net with rackets",
@@ -2443,7 +2420,7 @@
 "usageEn": "An irregular verb: think – thought – thought. Used in “think about/of”."
 },
 "en:title": {
-"meaningEn": "the name of a book, film or piece of music; a word used before a name to show rank or status",
+"meaningEn": "the name of a book, film or piece of writing; a word like Mr or Dr before a name",
 "usageEn": "It is also used for words such as Mr or Dr placed before a name."
 },
 "en:today": {
@@ -2508,7 +2485,7 @@
 },
 "en:tv": {
 "meaningEn": "television; a television set",
-"usageEn": "No “the” is used in “watch TV”; “on TV” means as a programme."
+"usageEn": "Short for “television”; we say “watch TV” without “the”."
 },
 "en:type": {
 "meaningEn": "a kind or sort of something; to write using a keyboard",
@@ -2542,10 +2519,6 @@
 "meaningEn": "a period of time away from work or school, often spent travelling",
 "usageEn": "This is American English; British English uses “holiday”. “On vacation” means during a holiday."
 },
-"en:video": {
-"meaningEn": "a recording of moving pictures with sound; a short film to watch on a device",
-"usageEn": "“Video game” means a game played on a screen."
-},
 "en:visitor": {
 "meaningEn": "a person who comes to see a person or a place",
 "usageEn": "The verb is “visit”."
@@ -2553,10 +2526,6 @@
 "en:waiter": {
 "meaningEn": "a man whose job is to serve food and drink in a restaurant",
 "usageEn": "A woman in this job is a “waitress”; the gender-neutral word “server” is also used."
-},
-"en:wake": {
-"meaningEn": "to stop sleeping; to make someone stop sleeping",
-"usageEn": "An irregular verb: wake – woke – woken. It is usually used as “wake up”."
 },
 "en:wall": {
 "meaningEn": "a solid upright side of a building or room; a barrier around a place",
@@ -2595,7 +2564,7 @@
 "usageEn": "“White wine” is pale wine, and in British English “white coffee” is coffee with milk."
 },
 "en:wife": {
-"meaningEn": "the woman a man is married to",
+"meaningEn": "the woman that someone is married to",
 "usageEn": "Its plural is irregular: wife – wives. For a male spouse, “husband” is used."
 },
 "en:win": {
@@ -2667,132 +2636,120 @@
 "usageEn": "“The young” means young people; the opposite is “old”."
 },
 "en:any time": {
-"meaningEn": "at whatever time; used to say that you are happy to help whenever needed",
-"usageEn": "Used when replying to someone who thanks you."
+"meaningEn": "whenever you like; used to say that you are happy to help",
+"usageEn": "“Call me any time” means whenever you like."
 },
 "en:it's been a while": {
 "meaningEn": "it is a long time since we last met",
-"usageEn": "Said when you meet someone."
-},
-"en:catch you later": {
-"meaningEn": "I'll see or talk to you again later; used to say goodbye",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "“It's been a while since…” means a long time has passed."
 },
 "en:have a good day": {
 "meaningEn": "I hope your day goes well; used when saying goodbye",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "Said only when leaving, not when meeting."
 },
 "en:see you soon": {
 "meaningEn": "I expect to see you again in a short time; used to say goodbye",
-"usageEn": "Used when ending a conversation or leaving."
-},
-"en:glad to help": {
-"meaningEn": "I am pleased that I was able to help you",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "You can say it even without a fixed date."
 },
 "en:i'm off": {
 "meaningEn": "I am leaving now",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "“I'm off on Friday” means I don't work that day."
 },
 "en:welcome back": {
 "meaningEn": "a greeting to someone who has returned",
-"usageEn": "Said when you meet someone."
+"usageEn": "For someone who returns; for a first visit just say “Welcome”."
 },
 "en:no problem": {
 "meaningEn": "that is fine; used to answer thanks or an apology",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "Used to answer both apologies and thanks."
 },
 "en:good evening": {
 "meaningEn": "a greeting used in the evening",
-"usageEn": "Said when you meet someone."
+"usageEn": "Said when meeting; when leaving, say “Good night”."
 },
 "en:look who's here": {
 "meaningEn": "used to show surprise or pleasure at someone's arrival",
-"usageEn": "Said when you meet someone."
+"usageEn": "Said with pleasure when someone arrives unexpectedly."
 },
 "en:of course": {
 "meaningEn": "certainly; used to say yes or to answer thanks politely",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "The negative is “Of course not”."
 },
 "en:see you later": {
 "meaningEn": "used to say goodbye when you will meet again later",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "Friends often just say “See you!”"
 },
 "en:my pleasure": {
 "meaningEn": "I was happy to do it; used to answer thanks",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "It answers thanks; to accept a request, say “With pleasure”."
 },
 "en:have a nice weekend": {
 "meaningEn": "I hope you enjoy your weekend; said before the weekend begins",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "The same pattern: “Have a nice day!”, “Have a nice trip!”"
 },
 "en:good night": {
 "meaningEn": "used to say goodbye at night or before going to bed",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "For leaving or going to bed; to greet, say “Good evening”."
 },
 "en:see you tomorrow": {
 "meaningEn": "used to say goodbye when you will meet again the next day",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "You can name a day: “See you on Monday!”"
 },
 "en:i'm back": {
 "meaningEn": "I have returned",
-"usageEn": "Said when you meet someone."
+"usageEn": "“I'll be back in ten minutes” means I will return then."
 },
 "en:you're welcome": {
 "meaningEn": "a polite reply to someone who has thanked you",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "“Welcome!” greets a visitor; “You're welcome” answers thanks."
 },
 "en:don't mention it": {
 "meaningEn": "a polite reply to thanks, meaning it was no trouble at all",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "“mention” means to say something about a subject."
 },
 "en:i'll be in touch": {
 "meaningEn": "I will contact you later",
-"usageEn": "Used when ending a conversation or leaving."
-},
-"en:it was nothing": {
-"meaningEn": "a modest reply to thanks, meaning that it was no trouble",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "“keep in touch” means to continue to write or call."
 },
 "en:long time no see": {
 "meaningEn": "used to greet someone you have not seen for a long time",
-"usageEn": "Said when you meet someone."
+"usageEn": "An informal greeting; not for formal situations."
 },
 "en:there you are": {
-"meaningEn": "used when you find or meet someone you were looking for",
-"usageEn": "Said when you meet someone."
+"meaningEn": "used when you find someone you were looking for; used when giving something",
+"usageEn": "Also said when you hand something to someone."
 },
 "en:nice to meet you": {
 "meaningEn": "a polite thing to say when you meet someone for the first time",
-"usageEn": "Said when you meet someone."
+"usageEn": "Only for a first meeting; the answer is “Nice to meet you too”."
 },
 "en:good afternoon": {
 "meaningEn": "a greeting used after midday and before evening",
-"usageEn": "Said when you meet someone."
+"usageEn": "Used from noon until evening; rather formal."
 },
 "en:happy to help": {
 "meaningEn": "I am glad to help; used to answer thanks",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "“Glad to help” means the same."
 },
 "en:no worries": {
 "meaningEn": "do not worry; it is fine",
-"usageEn": "Used when replying to someone who thanks you."
+"usageEn": "Informal; very common in Australia and Britain."
 },
 "en:good morning": {
 "meaningEn": "a greeting used in the morning",
-"usageEn": "Said when you meet someone."
+"usageEn": "Used until noon; after that, say “Good afternoon”."
 },
 "en:i have to go": {
 "meaningEn": "I must leave now",
-"usageEn": "Used when ending a conversation or leaving."
+"usageEn": "In speech you also hear “I've got to go”."
 },
 "en:about": {
 "meaningEn": "on the subject of; approximately",
-"usageEn": "With a noun about a topic, “about” means “on the subject of”; before numbers it means “approximately”."
+"usageEn": "“about music” = on the subject of music; “about ten people” = roughly ten."
 },
 "en:above": {
 "meaningEn": "in a higher position than something, without touching it",
-"usageEn": "It is used when something is higher than something else without touching it."
+"usageEn": "Higher without touching: “above the door”. If it touches, use “on”."
 },
 "en:across": {
 "meaningEn": "on the opposite side of; from one side to the other",
@@ -2800,7 +2757,7 @@
 },
 "en:after": {
 "meaningEn": "later than; following something in time",
-"usageEn": "Before a noun it is a preposition (“after school”); before a full clause it is a conjunction."
+"usageEn": "Used before a noun or a sentence: “after school”, “after I eat”."
 },
 "en:all": {
 "meaningEn": "the whole number or amount of; everyone or everything",
@@ -2816,11 +2773,11 @@
 },
 "en:another": {
 "meaningEn": "one more of the same kind; a different one",
-"usageEn": "It is always used with singular countable nouns; it is formed from “an” + “other”."
+"usageEn": "Used with a singular noun: “another coffee”."
 },
 "en:any": {
 "meaningEn": "one or some; no matter which",
-"usageEn": "It is usually used in negative sentences and questions with plural or uncountable nouns."
+"usageEn": "Used in questions and negatives: “I don't have any money.”"
 },
 "en:anyone": {
 "meaningEn": "any person; no person in negative sentences",
@@ -2828,19 +2785,19 @@
 },
 "en:anything": {
 "meaningEn": "any thing; no thing in negative sentences",
-"usageEn": "It is used for things in questions and negative sentences, and takes a singular verb."
+"usageEn": "Used in questions and negatives: “I don't want anything.”"
 },
 "en:april": {
 "meaningEn": "the fourth month of the year, after March",
-"usageEn": "In English, month names always start with a capital letter and are used with “in”: “in April”."
+"usageEn": "Months are written with a capital letter: “in April”."
 },
 "en:around": {
 "meaningEn": "on all sides of something; about or near a number or time",
-"usageEn": "For place it means “on all sides of”; before times and numbers it means “approximately”."
+"usageEn": "“around ten” = at about ten; “around the house” = on all sides of it."
 },
 "en:as": {
 "meaningEn": "in the role or job of; in the same way as",
-"usageEn": "It is used with a job or role in the structure “as a/an + job”."
+"usageEn": "“as” + job: “I work as a teacher.”"
 },
 "en:at": {
 "meaningEn": "in or near a place or time",
@@ -2860,7 +2817,7 @@
 },
 "en:because": {
 "meaningEn": "for the reason that",
-"usageEn": "It is used to give a reason and is followed by a full clause with a subject and verb."
+"usageEn": "Before a noun use “because of”: “because of the rain”."
 },
 "en:before": {
 "meaningEn": "earlier than; in front of in time",
@@ -2872,18 +2829,18 @@
 },
 "en:between": {
 "meaningEn": "in the space or time separating two things",
-"usageEn": "It is generally used for position between two people, places or times, in the pattern “between A and B”."
+"usageEn": "Used as “between A and B”: “between Monday and Friday”."
 },
 "en:both": {
 "meaningEn": "the two; one and the other",
-"usageEn": "It talks about two people or things and takes a plural verb; it is also used in “both … and …”."
+"usageEn": "Used as “both A and B”: “both Ali and Ayşe”."
 },
 "en:but": {
 "meaningEn": "used to introduce something that contrasts with what came before",
 "usageEn": "It joins two statements or sentences that contrast with each other."
 },
 "en:by": {
-"meaningEn": "next to; using a particular method or means",
+"meaningEn": "using a particular method or means; also next to",
 "usageEn": "With means of transport it is used without “a/the”: “by bus”, “by car”."
 },
 "en:bye": {
@@ -2892,47 +2849,39 @@
 },
 "en:can": {
 "meaningEn": "to be able to; to be allowed to",
-"usageEn": "It expresses ability or permission; the verb after it is always in its base form, without “to”."
+"usageEn": "The negative is “can't”: “I can't swim.”"
 },
 "en:cannot": {
 "meaningEn": "to not be able to; to not be allowed to",
-"usageEn": "It is the formal negative of “can”, written as one word; in speech it is usually shortened to “can't”."
-},
-"en:cd": {
-"meaningEn": "a small round disc that stores music or data",
-"usageEn": "It is short for “compact disc”; the letters are said one by one and the plural is “CDs”."
+"usageEn": "In speech people say “can't”."
 },
 "en:cinema": {
 "meaningEn": "a building where people go to watch films",
 "usageEn": "It is usually used in “go to the cinema”; in American English “movie theater” is more common."
 },
 "en:could": {
-"meaningEn": "was able to; used to ask politely for something",
-"usageEn": "It is the past form of “can”; in the present it is used in polite requests: “Could you…?”"
+"meaningEn": "used to ask politely for something; also was able to",
+"usageEn": "“Could you help me?” is a polite request."
 },
 "en:december": {
 "meaningEn": "the twelfth and last month of the year",
-"usageEn": "As a month name it is always capitalised and used with “in”: “in December”."
+"usageEn": "Months are written with a capital letter: “in December”."
 },
 "en:do": {
 "meaningEn": "to carry out an action or task; used to make questions and negatives",
-"usageEn": "It is used both as a main verb (to carry out) and as an auxiliary to make questions and negatives in the present; its past form is “did”."
+"usageEn": "Also makes questions and negatives: “Do you like tea?” Past form: “did”."
 },
 "en:during": {
 "meaningEn": "throughout a period of time; at some point in a period",
 "usageEn": "It is always followed by a noun (“during the summer”), not by a full clause."
 },
-"en:dvd": {
-"meaningEn": "a disc that stores films or other video",
-"usageEn": "The letters are said one by one; it is usually used in “watch a DVD” or “on DVD”."
-},
 "en:each": {
 "meaningEn": "every one of two or more things, considered separately",
-"usageEn": "It is always used with a singular countable noun and a singular verb; it stresses individuals in a group."
+"usageEn": "Takes a singular noun and verb: “Each room has a window.”"
 },
 "en:eight": {
 "meaningEn": "the number 8",
-"usageEn": "As a number before a noun, a plural noun follows it (“eight books”)."
+"usageEn": "The “gh” is silent; it sounds like “ate”."
 },
 "en:eighteen": {
 "meaningEn": "the number 18",
@@ -2940,7 +2889,7 @@
 },
 "en:eighty": {
 "meaningEn": "the number 80",
-"usageEn": "To avoid confusing it with 18 (“eighteen”), note that the stress is on the first syllable (“EIGH-ty”)."
+"usageEn": "Not “eighteen” (18): in “eighty” the stress is at the start."
 },
 "en:eleven": {
 "meaningEn": "the number 11",
@@ -2948,47 +2897,47 @@
 },
 "en:else": {
 "meaningEn": "other; in addition to what has been mentioned",
-"usageEn": "It always follows question words (“what else”, “who else”) or words such as “anything” and “someone”."
+"usageEn": "“something else” = a different thing; “Who else?” = which other person?"
 },
 "en:enough": {
 "meaningEn": "as much or as many as is needed",
-"usageEn": "It comes before nouns (“enough money”) but after adjectives and adverbs (“good enough”)."
+"usageEn": "Before nouns, after adjectives: “enough money”, “good enough”."
 },
 "en:even": {
 "meaningEn": "used to emphasise something surprising; level or flat; equal",
-"usageEn": "As an adverb it goes just before the word it stresses and means “also, surprisingly”; as an adjective it means flat or equal, and describes numbers such as 2 and 4."
+"usageEn": "Goes before the surprising part: “Even my grandmother uses it.”"
 },
 "en:every": {
 "meaningEn": "each one of a group, without exception",
-"usageEn": "It is always used with a singular countable noun (“every day”, “every student”) and a singular verb."
+"usageEn": "Used with a singular noun: “every day”."
 },
 "en:everybody": {
-"meaningEn": "all people",
-"usageEn": "It has the same meaning as “everyone”; although it suggests many people, its verb is always singular (“everybody is”)."
+"meaningEn": "all the people",
+"usageEn": "The verb is singular: “everybody is here”; you can greet a group with “Hi, everybody!”"
 },
 "en:everyone": {
 "meaningEn": "all people",
-"usageEn": "It has the same meaning as “everybody” and is always used with a singular verb (“everyone likes”)."
+"usageEn": "Takes a singular verb: “Everyone is here.” “everybody” means the same."
 },
 "en:everything": {
 "meaningEn": "all things; all that exists or is relevant",
-"usageEn": "It covers all objects and situations; as a subject it always takes a singular verb (“everything is”)."
+"usageEn": "Takes a singular verb: “Everything is fine.”"
 },
 "en:few": {
-"meaningEn": "a small number of; not many",
-"usageEn": "It is used with plural countable nouns; “few” means not enough (very few), while “a few” means some or enough."
+"meaningEn": "a small number of (“a few”); not many",
+"usageEn": "“a few friends” = some friends; “few friends” = not many."
 },
 "en:fifteen": {
 "meaningEn": "the number 15",
-"usageEn": "It can be used before a noun like an adjective or on its own, for example “fifteen minutes”."
+"usageEn": "Not “fifty” (50): in “fifteen” the stress is at the end."
 },
 "en:fifth": {
 "meaningEn": "coming after the fourth in order",
-"usageEn": "Ordinal numbers are usually used with “the”: “the fifth floor”."
+"usageEn": "Used with “the”: “the fifth floor”. Short form: “5th”."
 },
 "en:fifty": {
 "meaningEn": "the number 50",
-"usageEn": "To avoid confusion with “fifteen” (15), the stress in “fifty” is on the first syllable."
+"usageEn": "Not “fifteen” (15). “fifty-fifty” = half and half."
 },
 "en:first": {
 "meaningEn": "coming before all others in order; at the beginning",
@@ -3000,7 +2949,7 @@
 },
 "en:for": {
 "meaningEn": "intended to be given to; during a period of time",
-"usageEn": "It states a purpose or recipient (“for you”) or a period of time (“for two hours”)."
+"usageEn": "“for you” = meant for you; “for two hours” = during two hours."
 },
 "en:forty": {
 "meaningEn": "the number 40",
@@ -3016,15 +2965,15 @@
 },
 "en:fourth": {
 "meaningEn": "coming after the third in order",
-"usageEn": "It is used as “the fourth” in dates and rankings; the short form is “4th”."
+"usageEn": "Used with “the”: “the fourth floor”. Short form: “4th”."
 },
 "en:friday": {
 "meaningEn": "the day after Thursday and before Saturday",
-"usageEn": "Day names always start with a capital letter and are used with “on”: “on Friday”."
+"usageEn": "Days are written with a capital letter: “on Friday”."
 },
 "en:from": {
 "meaningEn": "starting at a place or time; showing where someone or something comes from",
-"usageEn": "It shows origin (“from Turkey”), a starting point or a time range (“from 9 to 5”)."
+"usageEn": "“I'm from Turkey.” = my home country; “from 9 to 5” = start and end."
 },
 "en:goodbye": {
 "meaningEn": "used when you leave someone or end a conversation",
@@ -3032,7 +2981,7 @@
 },
 "en:have": {
 "meaningEn": "to own or possess something; to eat or drink",
-"usageEn": "With he/she/it it becomes “has”; in phrases such as “have breakfast” it means “to eat”."
+"usageEn": "With he, she and it: “has”. “have breakfast” = eat breakfast."
 },
 "en:have to": {
 "meaningEn": "must; to be obliged to do something",
@@ -3040,71 +2989,71 @@
 },
 "en:he": {
 "meaningEn": "the male person who has just been mentioned",
-"usageEn": "It is used only for males, as a subject; in the present tense the verb takes “-s”."
+"usageEn": "Used for men and boys: “He is my brother.” For women use “she”."
 },
 "en:hello": {
 "meaningEn": "used to greet someone or to answer the phone",
-"usageEn": "It is used in both formal and everyday situations, to greet people or to answer the phone."
+"usageEn": "Also said when answering the phone: “Hello?”"
 },
 "en:her": {
 "meaningEn": "belonging to a woman or girl; the woman or girl as the object of a verb",
-"usageEn": "It is both a possessive adjective (“her bag”) and an object pronoun (“call her”)."
+"usageEn": "“her bag” = belonging to her; “call her” = phone that woman."
 },
 "en:here": {
 "meaningEn": "in or to this place",
-"usageEn": "It shows the place or direction where the speaker is; it usually comes at the end of a sentence."
+"usageEn": "“Come here.” = to this place; “Here you are.” is said when giving something."
 },
 "en:hey": {
 "meaningEn": "an informal word used to get attention or to say hello",
-"usageEn": "It is an informal exclamation used to attract attention or to greet a friend."
+"usageEn": "An informal call; with strangers say “Excuse me”."
 },
 "en:hi": {
 "meaningEn": "an informal way of saying hello",
-"usageEn": "It is a friendlier, more casual form of “hello”, often used between friends."
+"usageEn": "More informal than “hello”; used with friends."
 },
 "en:him": {
 "meaningEn": "the man or boy as the object of a verb or preposition",
-"usageEn": "It is the object form for males, used after verbs or prepositions (“to him”, “for him”)."
+"usageEn": "Used for men and boys: “I know him.” For women use “her”."
 },
 "en:his": {
 "meaningEn": "belonging to a man or boy",
-"usageEn": "It shows possession for males; it can go before a noun (“his car”) or stand alone (“it is his”)."
+"usageEn": "Used when the owner is male: “his car”."
 },
 "en:how": {
 "meaningEn": "in what way; to what degree",
-"usageEn": "At the start of a question it asks about the way something is done; in “how old”, “how many”, “how much” it asks about amount or degree."
+"usageEn": "Common in “how old”, “how much” and “how many”."
 },
 "en:hundred": {
 "meaningEn": "the number 100",
-"usageEn": "When saying a whole number, “a hundred” or “one hundred” is used, and it does not take a plural “-s”."
+"usageEn": "No “-s” after a number: “two hundred”."
 },
 "en:i": {
 "meaningEn": "the word used by a speaker to refer to themselves",
-"usageEn": "It is always written with a capital letter wherever it appears, and is used as a subject."
+"usageEn": "Always written with a capital letter."
 },
 "en:if": {
 "meaningEn": "on the condition that; used to talk about things that may happen",
-"usageEn": "It makes conditional sentences; the “if” part usually does not use the future (“will”)."
+"usageEn": "No “will” in the “if” part: “If it rains, I'll stay home.”"
 },
 "en:in": {
 "meaningEn": "inside; during a period of time or in a place",
-"usageEn": "It is used for enclosed spaces, cities, countries, months (“in May”) and years (“in 2026”)."
+"usageEn": "Used for months, cities and closed spaces: “in May”, “in the box”."
 },
 "en:into": {
 "meaningEn": "to the inside of something; towards the inside",
-"usageEn": "It shows movement or direction from the outside to the inside; for a fixed position, “in” is used."
+"usageEn": "Shows movement: “go into the room”. Without movement use “in”."
 },
 "en:its": {
 "meaningEn": "belonging to a thing or animal that has just been mentioned",
-"usageEn": "It shows possession for things and animals; do not confuse it with “it's” (“it is”), which has an apostrophe."
+"usageEn": "Not “it's” (it is): “The cat is washing its face.”"
 },
 "en:january": {
 "meaningEn": "the first month of the year",
-"usageEn": "Month names always start with a capital letter and are used with “in”: “in January”."
+"usageEn": "Months are written with a capital letter: “in January”."
 },
 "en:july": {
 "meaningEn": "the seventh month of the year",
-"usageEn": "It is always written with a capital letter and used as “in July” when no date is given."
+"usageEn": "Months are written with a capital letter: “in July”."
 },
 "en:june": {
 "meaningEn": "the sixth month of the year",
@@ -3112,23 +3061,23 @@
 },
 "en:just": {
 "meaningEn": "only, simply; a very short time ago",
-"usageEn": "It usually comes after the verb “be” or before the main verb; “just now” means a moment ago."
+"usageEn": "“I just arrived.” = a moment ago; “Just a minute.” = wait a little."
 },
 "en:last": {
-"meaningEn": "coming at the end; most recent",
+"meaningEn": "most recent; also coming at the end",
 "usageEn": "No preposition (“in/on”) is used before time expressions such as “last week” and “last year”."
 },
 "en:like": {
 "meaningEn": "to find someone or something pleasant; to enjoy",
-"usageEn": "It can be followed by a noun, an “-ing” verb (“like swimming”) or “to + verb” (“like to swim”)."
+"usageEn": "“I like swimming.” = I enjoy it; “would like” = want."
 },
 "en:lot": {
-"meaningEn": "a large amount or number; a share or part",
-"usageEn": "At A1 level it is mostly used in “a lot of” (many, much) or “a lot” at the end of a sentence (very much)."
+"meaningEn": "a large amount or number (in “a lot of”)",
+"usageEn": "“a lot of people” = many people. “Thanks a lot!” = thank you very much."
 },
 "en:many": {
 "meaningEn": "a large number of",
-"usageEn": "It is used only with plural countable nouns; “how many” (what number) is a very common phrase."
+"usageEn": "Used with plural nouns: “many books”; “how many” asks for a number."
 },
 "en:march": {
 "meaningEn": "the third month of the year",
@@ -3136,51 +3085,47 @@
 },
 "en:may": {
 "meaningEn": "the fifth month of the year",
-"usageEn": "It is capitalised as a month name and should not be confused with the modal verb “may”, which has a small letter."
+"usageEn": "The month has a capital letter; “may” means “might”."
 },
 "en:me": {
 "meaningEn": "the word used by a speaker to refer to themselves as the object of a verb or preposition",
-"usageEn": "It is the object form of “I” and follows verbs and prepositions (“with me”, “for me”)."
+"usageEn": "Used after verbs and prepositions: “with me”, “for me”."
 },
 "en:million": {
 "meaningEn": "the number 1,000,000",
-"usageEn": "With a number before it, it does not take a plural “-s” (“two million”), but for an uncertain large number “millions of” is used."
+"usageEn": "No “-s” after a number: “two million”; but “millions of people”."
 },
 "en:monday": {
 "meaningEn": "the day after Sunday and before Tuesday",
-"usageEn": "It is the first working day of the week, always capitalised and used with “on”: “on Monday”."
+"usageEn": "Days are written with a capital letter: “on Monday”."
 },
 "en:more": {
 "meaningEn": "a greater amount or number; to a greater degree",
-"usageEn": "It is used before nouns to mean a greater amount (“more time”) or before long adjectives to make comparatives (“more beautiful”)."
+"usageEn": "Used with nouns and long adjectives: “more time”, “more beautiful”."
 },
 "en:most": {
-"meaningEn": "the largest part or number; to the greatest degree",
-"usageEn": "It makes the superlative of long adjectives (“the most interesting”), or means “nearly all” before nouns."
+"meaningEn": "the largest part or number; also to the greatest degree",
+"usageEn": "“most people” = nearly all people; “the most beautiful” = number one."
 },
 "en:much": {
 "meaningEn": "a large amount of; to a great degree",
-"usageEn": "It is used with uncountable nouns (“much water”) and to ask about price or amount (“how much”), especially in questions and negatives."
-},
-"en:mum": {
-"meaningEn": "mother",
-"usageEn": "It is the everyday word for “mother” in British English; in American English it is spelled “mom”."
+"usageEn": "Used with uncountable nouns: “much water”. “How much?” asks for a price or amount."
 },
 "en:must": {
 "meaningEn": "used to say that something is necessary or that you are sure of something",
-"usageEn": "It expresses strong obligation or a rule; it is always followed by the base form of the verb and never takes “-s”."
+"usageEn": "“You must stop here.” = it is necessary; “mustn't” = it is forbidden."
 },
 "en:my": {
 "meaningEn": "belonging to me",
-"usageEn": "It is a possessive adjective and always comes before a noun; it is not used alone (“mine” is used instead)."
+"usageEn": "Goes before a noun: “my book”. On its own use “mine”."
 },
 "en:near": {
 "meaningEn": "not far from",
-"usageEn": "It shows closeness in distance; “near” is usually followed directly by a noun rather than “near to”."
+"usageEn": "Used directly before a noun: “near the school”."
 },
 "en:need": {
 "meaningEn": "to require something because it is necessary; something that is necessary",
-"usageEn": "Used in the patterns “need to + verb” and “need + noun”."
+"usageEn": "Used as “need” + noun or “need to” + verb: “need help”, “need to go”."
 },
 "en:next to": {
 "meaningEn": "at the side of; beside",
@@ -3192,23 +3137,23 @@
 },
 "en:nineteen": {
 "meaningEn": "the number 19",
-"usageEn": "It is used for ages, times and quantities."
+"usageEn": "Not “ninety” (90): in “nineteen” the stress is at the end."
 },
 "en:ninety": {
 "meaningEn": "the number 90",
-"usageEn": "A hyphen and another digit can be added: “ninety-one”."
+"usageEn": "Not “nineteen” (19): in “ninety” the stress is at the start."
 },
 "en:no": {
 "meaningEn": "used to give a negative answer; not any",
 "usageEn": "Used to answer negatively, or before a noun to mean “not any” (“no time”)."
 },
 "en:no one": {
-"meaningEn": "not any person; nobody",
-"usageEn": "It takes a singular verb and is always written as two words."
+"meaningEn": "not any person",
+"usageEn": "Write it as two words and keep the verb positive: “No one came.”"
 },
 "en:nobody": {
 "meaningEn": "not any person; no one",
-"usageEn": "It takes a singular verb in a positive sentence structure and gives a negative meaning."
+"usageEn": "Means the same as “no one”; the verb stays positive and singular."
 },
 "en:not": {
 "meaningEn": "used to make a verb or statement negative",
@@ -3216,7 +3161,7 @@
 },
 "en:nothing": {
 "meaningEn": "not any thing; no thing",
-"usageEn": "It is used with a positive verb; English does not use double negatives."
+"usageEn": "The verb stays positive: “I said nothing.”"
 },
 "en:november": {
 "meaningEn": "the eleventh month of the year",
@@ -3240,7 +3185,7 @@
 },
 "en:oh": {
 "meaningEn": "used to show surprise, realisation or other feelings",
-"usageEn": "It is used at the start of a sentence to express feelings such as surprise, noticing something or sadness."
+"usageEn": "Common in “Oh no!” and “Oh, I see.”"
 },
 "en:ok": {
 "meaningEn": "all right; fine; used to agree",
@@ -3248,19 +3193,19 @@
 },
 "en:on": {
 "meaningEn": "touching and supported by a surface; used before days and dates",
-"usageEn": "It shows contact with a surface; it is also used before days and dates (“on Monday”)."
+"usageEn": "Used for surfaces and days: “on the table”, “on Monday”."
 },
 "en:once": {
 "meaningEn": "one time",
-"usageEn": "It is used for frequency in the pattern “once a day/week/year”."
+"usageEn": "“once a week” = one time per week; “at once” = immediately."
 },
 "en:one": {
 "meaningEn": "the number 1; a single person or thing",
-"usageEn": "It is used as a number and can also replace a noun mentioned earlier (“the red one”)."
+"usageEn": "Also replaces a noun: “the red one”."
 },
 "en:or": {
 "meaningEn": "used to show a choice between things",
-"usageEn": "It offers a choice between two options and can also be used in “either … or”."
+"usageEn": "Used for a choice: “Tea or coffee?”"
 },
 "en:our": {
 "meaningEn": "belonging to us",
@@ -3284,7 +3229,7 @@
 },
 "en:second": {
 "meaningEn": "coming after the first; a unit of time",
-"usageEn": "As an ordinal it is used as “the second”; as a unit of time, “60 seconds” make a minute."
+"usageEn": "“Wait a second.” = wait a moment. Short form of the number: “2nd”."
 },
 "en:september": {
 "meaningEn": "the ninth month of the year",
@@ -3292,35 +3237,35 @@
 },
 "en:seven": {
 "meaningEn": "the number 7",
-"usageEn": "It goes before nouns to show quantity."
+"usageEn": "“seventeen” = 17, “seventy” = 70."
 },
 "en:seventeen": {
 "meaningEn": "the number 17",
-"usageEn": "The stress is usually on the “-teen” syllable."
+"usageEn": "Not “seventy” (70): in “seventeen” the stress is at the end."
 },
 "en:seventy": {
 "meaningEn": "the number 70",
-"usageEn": "The stress is on the first syllable."
+"usageEn": "Not “seventeen” (17): in “seventy” the stress is at the start."
 },
 "en:she": {
 "meaningEn": "the female person who has just been mentioned",
-"usageEn": "It is the subject pronoun for women; in the present tense the verb takes “-s” (“she works”)."
+"usageEn": "Used for women and girls: “She is my sister.” For men use “he”."
 },
 "en:should": {
 "meaningEn": "used to say what is right or a good idea to do",
-"usageEn": "It gives advice or says what is necessary; it is followed by the base form of the verb (“should go”)."
+"usageEn": "Used to give advice: “You should rest.”"
 },
 "en:six": {
 "meaningEn": "the number 6",
-"usageEn": "It can be used as a noun or an adjective."
+"usageEn": "“sixteen” = 16, “sixty” = 60."
 },
 "en:sixteen": {
 "meaningEn": "the number 16",
-"usageEn": "It is often used for ages and dates."
+"usageEn": "Not “sixty” (60): in “sixteen” the stress is at the end."
 },
 "en:sixty": {
 "meaningEn": "the number 60",
-"usageEn": "“In the sixties” means the years 1960 to 1969."
+"usageEn": "Not “sixteen” (16): in “sixty” the stress is at the start."
 },
 "en:so": {
 "meaningEn": "for that reason; to such a degree; very",
@@ -3331,19 +3276,19 @@
 "usageEn": "It is mostly used in positive sentences with plural countable nouns and uncountable nouns."
 },
 "en:somebody": {
-"meaningEn": "an unknown or unnamed person",
-"usageEn": "It is mostly used in positive sentences with a singular verb; it means the same as “someone”."
+"meaningEn": "a person you don't know or don't name",
+"usageEn": "In questions and negatives people usually say “anybody”: “Is anybody home?”"
 },
 "en:someone": {
 "meaningEn": "an unknown or unnamed person",
-"usageEn": "It takes a singular verb (“someone is”) and is common in questions and positive sentences."
+"usageEn": "Means the same as “somebody”; the verb is singular: “someone is”."
 },
 "en:something": {
 "meaningEn": "a thing that is not named or known",
 "usageEn": "Adjectives go after “something” (“something new”)."
 },
 "en:still": {
-"meaningEn": "up to now or then, and not finished; not moving",
+"meaningEn": "up to now or then, and not finished; also not moving",
 "usageEn": "It shows that a situation continues; it comes before the main verb and after the verb “be”."
 },
 "en:sunday": {
@@ -3352,7 +3297,7 @@
 },
 "en:ten": {
 "meaningEn": "the number 10",
-"usageEn": "It comes before plural nouns to show quantity."
+"usageEn": "“ten to five” = 4:50."
 },
 "en:than": {
 "meaningEn": "used to compare two things",
@@ -3376,7 +3321,7 @@
 },
 "en:them": {
 "meaningEn": "the people or things just mentioned, as the object of a verb",
-"usageEn": "It is the object form of “they”; it follows verbs and prepositions (“for them”)."
+"usageEn": "Used after verbs and prepositions: “I know them”, “with them”."
 },
 "en:then": {
 "meaningEn": "after that; at that time",
@@ -3384,11 +3329,11 @@
 },
 "en:there": {
 "meaningEn": "in or to that place; used to say that something exists",
-"usageEn": "It is used in the patterns “there is / there are” to show that something exists."
+"usageEn": "“There is a problem.” = a problem exists; “over there” = in that place."
 },
 "en:they": {
 "meaningEn": "the people or things just mentioned",
-"usageEn": "It is the plural subject pronoun for people and objects; it takes “are”."
+"usageEn": "Used for people and things: “They are on the table.”"
 },
 "en:third": {
 "meaningEn": "coming after the second; one of three equal parts",
@@ -3396,7 +3341,7 @@
 },
 "en:thirteen": {
 "meaningEn": "the number 13",
-"usageEn": "Before nouns it works like an adjective showing quantity; the ordinal form is “thirteenth”."
+"usageEn": "Not “thirty” (30): in “thirteen” the stress is at the end."
 },
 "en:thirty": {
 "meaningEn": "the number 30",
@@ -3404,43 +3349,43 @@
 },
 "en:this": {
 "meaningEn": "the person or thing that is near you or has just been mentioned",
-"usageEn": "It points to a single person or thing nearby; its plural is “these”."
+"usageEn": "Plural: “these”. For something far away use “that”."
 },
 "en:thousand": {
 "meaningEn": "the number 1,000",
-"usageEn": "With exact numbers it does not take a plural “-s” (“two thousand”); for an uncertain large number “thousands of” is used."
+"usageEn": "No “-s” after a number: “two thousand”; but “thousands of people”."
 },
 "en:three": {
 "meaningEn": "the number 3",
-"usageEn": "It is used with plural nouns (“three books”); for the time, “three o'clock”."
+"usageEn": "“three o'clock” = 3:00."
 },
 "en:through": {
 "meaningEn": "from one end or side of something to the other; during; by means of",
-"usageEn": "It describes entering one side of a place and leaving by the other, or a process from start to finish."
+"usageEn": "From one side to the other: “walk through the park”."
 },
 "en:thursday": {
 "meaningEn": "the day after Wednesday and before Friday",
-"usageEn": "Day names always start with a capital letter in English and are used with “on” (“on Thursday”)."
+"usageEn": "Days are written with a capital letter: “on Thursday”."
 },
 "en:to": {
 "meaningEn": "towards; used before a verb to make the infinitive",
-"usageEn": "It shows direction (“go to work”) and comes before verbs to form the infinitive (“want to eat”)."
+"usageEn": "Used for direction and before verbs: “go to work”, “want to eat”."
 },
 "en:too": {
 "meaningEn": "more than is wanted or needed; also",
-"usageEn": "Before adjectives it means “more than necessary”; at the end of a sentence it means “also” (“Me too”)."
+"usageEn": "“Me too.” = also; “too hot” = more than is good."
 },
 "en:trousers": {
 "meaningEn": "a piece of clothing that covers the legs, from the waist to the feet",
-"usageEn": "It is always plural and takes a plural verb (“These trousers are”); for one item, “a pair of trousers” is used."
+"usageEn": "Always plural: “These trousers are new.” In the US: “pants”."
 },
 "en:tuesday": {
 "meaningEn": "the day after Monday and before Wednesday",
-"usageEn": "It is capitalised; to say “every Tuesday”, the plural “on Tuesdays” can be used."
+"usageEn": "Days are written with a capital letter: “on Tuesday”."
 },
 "en:twelve": {
 "meaningEn": "the number 12",
-"usageEn": "On the clock it can mean noon or midnight; the ordinal form is “twelfth”."
+"usageEn": "“twelve o'clock” = noon or midnight; twelve things are “a dozen”."
 },
 "en:twenty": {
 "meaningEn": "the number 20",
@@ -3448,23 +3393,23 @@
 },
 "en:twice": {
 "meaningEn": "two times",
-"usageEn": "It is used for frequency with time expressions such as “twice a week”."
+"usageEn": "“twice a week” = two times per week."
 },
 "en:two": {
 "meaningEn": "the number 2",
-"usageEn": "“Two” (number), “too” (also/more than needed) and “to” (preposition) are pronounced the same."
+"usageEn": "Sounds the same as “too” and “to”."
 },
 "en:under": {
 "meaningEn": "in or to a lower position than something; less than a number or age",
-"usageEn": "It means below something physically, or less than a value such as an age or price (“under 18”)."
+"usageEn": "“under the table” = below it; “under 18” = younger than 18."
 },
 "en:until": {
 "meaningEn": "up to a particular time",
-"usageEn": "It shows how long a situation lasts; in everyday speech “till” is also used."
+"usageEn": "“until Friday” = up to Friday; “till” is a short form."
 },
 "en:us": {
 "meaningEn": "me and other people, as the object of a verb or preposition",
-"usageEn": "It is the object form of “we”; it comes after verbs and prepositions such as “for, with, to”."
+"usageEn": "Used after verbs and prepositions: “Help us!”, “with us”."
 },
 "en:very": {
 "meaningEn": "to a high degree; extremely",
@@ -3472,7 +3417,7 @@
 },
 "en:we": {
 "meaningEn": "I and one or more other people",
-"usageEn": "It is the first person plural subject pronoun; in the present tense it takes “are”."
+"usageEn": "“We are ready.” Short form: “we're”."
 },
 "en:wednesday": {
 "meaningEn": "the day after Tuesday and before Thursday",
@@ -3484,15 +3429,15 @@
 },
 "en:what": {
 "meaningEn": "used to ask for information about something; which",
-"usageEn": "In questions it can also come before nouns to mean “which” (“What time”, “What day”)."
+"usageEn": "Common in “What time is it?” and “What's this?”"
 },
 "en:when": {
 "meaningEn": "at what time; at the time that",
-"usageEn": "It is used both to ask about time and to join two clauses with the meaning “at the time that”."
+"usageEn": "Also joins sentences: “When I was a child…”"
 },
 "en:where": {
 "meaningEn": "in or to which place",
-"usageEn": "It begins questions about position or direction, such as “Where are you from?”."
+"usageEn": "“Where are you from?” asks for someone's home country or town."
 },
 "en:which": {
 "meaningEn": "used to ask about a choice from a limited group",
@@ -3504,54 +3449,46 @@
 },
 "en:why": {
 "meaningEn": "for what reason",
-"usageEn": "It asks about reasons; the answer usually starts with “because”."
+"usageEn": "The answer often starts with “because”. “Why not?” = good idea."
 },
 "en:will": {
 "meaningEn": "used to talk about the future; used to show willingness",
-"usageEn": "It forms the future tense; it comes after the subject and is followed by the base form of the verb (short form 'll, negative won't)."
+"usageEn": "Short form “'ll”, negative “won't”: “I'll call you.”"
 },
 "en:with": {
 "meaningEn": "together with; having",
-"usageEn": "It shows company, means or a feature (“with my friends”, “a house with a garden”)."
+"usageEn": "“with my friends” = together; “with milk” = having milk in it."
 },
 "en:without": {
 "meaningEn": "not having; not with",
-"usageEn": "It is the opposite of “with”; if a verb follows, it takes “-ing” (“without saying”)."
+"usageEn": "The opposite of “with”: “without sugar”."
 },
 "en:would": {
-"meaningEn": "used to talk about possible or imagined situations; used in polite requests and offers",
-"usageEn": "It is often used in polite requests and offers with “would like” (“I'd like water”)."
+"meaningEn": "used in polite requests and offers; also used to talk about possible or imagined situations",
+"usageEn": "“I'd like a tea.” is more polite than “I want”."
 },
 "en:yeah": {
-"meaningEn": "yes",
-"usageEn": "It is the informal, everyday form of “yes”; in formal situations, “yes” is preferred."
+"meaningEn": "yes (informal)",
+"usageEn": "An informal “yes”; in formal situations say “yes”."
 },
 "en:yes": {
 "meaningEn": "used to give a positive answer",
-"usageEn": "It gives a positive answer to yes/no questions; in short answers it comes with the subject (“Yes, I do”)."
+"usageEn": "Short answers: “Yes, I do.”, “Yes, I am.”"
 },
 "en:you": {
 "meaningEn": "the person or people you are speaking to",
-"usageEn": "It is used for both singular and plural, and always takes a plural verb form (“you are”)."
+"usageEn": "Used for one person or many: “You are right.”"
 },
 "en:your": {
 "meaningEn": "belonging to you",
-"usageEn": "It is a possessive adjective and must come before a noun; do not confuse it with “you're” (“you are”)."
+"usageEn": "Not “you're” (you are): “your bag”."
 },
 "en:yourself": {
 "meaningEn": "you, referring back to the person you are talking to",
-"usageEn": "It is the reflexive pronoun for singular “you”; the plural is “yourselves”."
+"usageEn": "“Help yourself.” = take what you like. Plural: “yourselves”."
 },
 "en:a": {
 "meaningEn": "one; used before a singular noun when talking about something for the first time or in general",
-"usageEn": "It is the indefinite article used before singular countable nouns that start with a consonant sound."
-},
-"en:okay": {
-"meaningEn": "all right; used to agree or to check that someone is fine",
-"usageEn": "In everyday speech it is used to agree, accept, or ask how someone is, as an interjection and also as an adjective or adverb."
-},
-"en:airplane": {
-"meaningEn": "a vehicle with wings and engines that flies through the air",
-"usageEn": "American English uses “airplane”; British English spells it “aeroplane”."
+"usageEn": "It becomes “an” before a vowel sound: “a dog”, “an apple”."
 }
 }

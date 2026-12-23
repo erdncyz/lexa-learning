@@ -1,0 +1,4982 @@
+[
+ {
+  "term": "Guten Tag",
+  "meaning": "İyi günler, merhaba",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Guten Tag, ich habe einen Termin.",
+  "exampleTr": "İyi günler, randevum var.",
+  "ipa": "/ˌɡuːtn̩ ˈtaːk/",
+  "usage": "Gün içinde söylenen resmî selamdır; arkadaşlar arasında “Hallo” denir.",
+  "synonyms": [
+   "Hallo"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "hello, good day",
+  "exampleEn": "Hello, I have an appointment.",
+  "usageEn": "A polite daytime greeting; among friends, people say “Hallo”."
+ },
+ {
+  "term": "die Freundin",
+  "meaning": "kız arkadaş; arkadaş (kadın)",
+  "pos": "isim",
+  "level": "A1",
+  "example": "Er fährt mit seiner Freundin ans Meer.",
+  "exampleTr": "Kız arkadaşıyla denize gidiyor.",
+  "ipa": "/diː ˈfʁɔɪ̯ndɪn/",
+  "usage": "“Meine Freundin” sevgili, “eine Freundin von mir” sadece arkadaş demektir. Çoğulu “die Freundinnen”.",
+  "synonyms": [],
+  "topics": [
+   "aile",
+   "duygular"
+  ],
+  "meaningEn": "girlfriend; (female) friend",
+  "exampleEn": "He's going to the seaside with his girlfriend.",
+  "usageEn": "“Meine Freundin” is usually my girlfriend, “eine Freundin von mir” just a friend. Plural: “die Freundinnen”."
+ },
+ {
+  "term": "lehren",
+  "meaning": "öğretmek, ders vermek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Das Leben hat mich Geduld gelehrt.",
+  "exampleTr": "Hayat bana sabretmeyi öğretti.",
+  "ipa": "/ˈleːʁən/",
+  "usage": "Perfekt: “hat gelehrt”. Daha çok yazı dilindedir; okulda ders vermek “unterrichten”dir.",
+  "synonyms": [
+   "unterrichten",
+   "beibringen"
+  ],
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to teach",
+  "exampleEn": "Life has taught me patience.",
+  "usageEn": "Perfect tense: “hat gelehrt”. Rather formal; teaching at a school is “unterrichten”."
+ },
+ {
+  "term": "die Zucchini",
+  "meaning": "kabak, sakız kabağı",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Schneid die Zucchini in dünne Scheiben!",
+  "exampleTr": "Kabağı ince ince dilimle!",
+  "ipa": "/diː tsuˈkiːni/",
+  "usage": "Çoğulu da “die Zucchini”. Bal kabağına “der Kürbis” denir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "zucchini, courgette",
+  "exampleEn": "Cut the zucchini into thin slices!",
+  "usageEn": "Plural also “die Zucchini”. A pumpkin is “der Kürbis”."
+ },
+ {
+  "term": "die Linse",
+  "meaning": "mercimek; mercek, lens",
+  "pos": "isim",
+  "level": "A2",
+  "example": "In der Suppe sind rote Linsen und Karotten.",
+  "exampleTr": "Çorbada kırmızı mercimek ve havuç var.",
+  "ipa": "/diː ˈlɪnzə/",
+  "usage": "Yiyecek olarak genellikle çoğul kullanılır: “die Linsen”. Kamera merceği de “Linse”dir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "lentil; lens",
+  "exampleEn": "There are red lentils and carrots in the soup.",
+  "usageEn": "As food, usually plural: “die Linsen”. A camera lens is also a “Linse”."
+ },
+ {
+  "term": "das Lammfleisch",
+  "meaning": "kuzu eti",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Das Lammfleisch muss noch eine Stunde kochen.",
+  "exampleTr": "Kuzu eti bir saat daha pişecek.",
+  "ipa": "/das ˈlamflaɪ̯ʃ/",
+  "usage": "Genellikle çoğulu kullanılmaz. Hayvanın kendisi “das Lamm”dır.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "lamb (meat)",
+  "exampleEn": "The lamb needs to cook for another hour.",
+  "usageEn": "Usually has no plural. The animal itself is “das Lamm”."
+ },
+ {
+  "term": "die Unterhose",
+  "meaning": "külot, don",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Der Kleine läuft in Unterhose durch die Wohnung.",
+  "exampleTr": "Ufaklık evin içinde külotla dolaşıyor.",
+  "ipa": "/diː ˈʊntɐˌhoːzə/",
+  "usage": "Çoğulu “die Unterhosen”. Genel olarak iç çamaşırına “die Unterwäsche” denir.",
+  "synonyms": [
+   "Slip"
+  ],
+  "topics": [
+   "alisveris",
+   "ev"
+  ],
+  "meaningEn": "underpants",
+  "exampleEn": "The little one is running around the apartment in his underpants.",
+  "usageEn": "Plural: “die Unterhosen”. Underwear in general is “die Unterwäsche”."
+ },
+ {
+  "term": "die Kappe",
+  "meaning": "kasket, kep",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Setz deine Kappe auf, die Sonne brennt!",
+  "exampleTr": "Kasketini tak, güneş yakıyor!",
+  "ipa": "/diː ˈkapə/",
+  "usage": "Çoğulu “die Kappen”. Kışlık bereye “die Mütze” denir.",
+  "synonyms": [],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "cap",
+  "exampleEn": "Put your cap on, the sun is really strong!",
+  "usageEn": "Plural: “die Kappen”. A knitted winter hat is “die Mütze”."
+ },
+ {
+  "term": "die Hosentasche",
+  "meaning": "pantolon cebi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Schlüssel steckt noch in meiner Hosentasche.",
+  "exampleTr": "Anahtar hâlâ pantolonumun cebinde.",
+  "ipa": "/diː ˈhoːzn̩ˌtaʃə/",
+  "usage": "Çoğulu “die Hosentaschen”. Ceket cebi “die Jackentasche”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "pants pocket, trouser pocket",
+  "exampleEn": "The key is still in my pants pocket.",
+  "usageEn": "Plural: “die Hosentaschen”. A jacket pocket is “die Jackentasche”."
+ },
+ {
+  "term": "die Umkleidekabine",
+  "meaning": "deneme kabini, soyunma kabini",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Die Umkleidekabine ist gerade besetzt.",
+  "exampleTr": "Deneme kabini şu an dolu.",
+  "ipa": "/diː ˈʊmklaɪ̯dəkaˌbiːnə/",
+  "usage": "Çoğulu “die Umkleidekabinen”. Kıyafet denemek “anprobieren”dir.",
+  "synonyms": [
+   "Umkleide"
+  ],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "fitting room, changing room",
+  "exampleEn": "The fitting room is occupied right now.",
+  "usageEn": "Plural: “die Umkleidekabinen”. To try clothes on is “anprobieren”."
+ },
+ {
+  "term": "die Wange",
+  "meaning": "yanak",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Oma küsst mich immer auf die Wange.",
+  "exampleTr": "Anneannem beni hep yanağımdan öper.",
+  "ipa": "/diː ˈvaŋə/",
+  "usage": "Çoğulu “die Wangen”. Konuşma dilinde “die Backe” de denir.",
+  "synonyms": [
+   "Backe"
+  ],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "cheek",
+  "exampleEn": "Grandma always kisses me on the cheek.",
+  "usageEn": "Plural: “die Wangen”. In everyday speech also “die Backe”."
+ },
+ {
+  "term": "die Impfung",
+  "meaning": "aşı, aşılama",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Nach der Impfung tat mir der Arm weh.",
+  "exampleTr": "Aşıdan sonra kolum ağrıdı.",
+  "ipa": "/diː ˈɪmpfʊŋ/",
+  "usage": "Çoğulu “die Impfungen”. Aşı olmak “sich impfen lassen”, aşı maddesi “der Impfstoff”tur.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "vaccination, shot",
+  "exampleEn": "My arm was sore after the shot.",
+  "usageEn": "Plural: “die Impfungen”. To get vaccinated is “sich impfen lassen”; the substance is “der Impfstoff”."
+ },
+ {
+  "term": "das Gate",
+  "meaning": "uçuş kapısı, biniş kapısı",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Unser Gate hat sich schon wieder geändert.",
+  "exampleTr": "Uçuş kapımız yine değişmiş.",
+  "ipa": "/das ˈɡeɪ̯t/",
+  "usage": "Çoğulu “die Gates”. İngilizcedeki gibi okunur.",
+  "synonyms": [
+   "Flugsteig"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "gate (at an airport)",
+  "exampleEn": "Our gate has changed again.",
+  "usageEn": "Plural: “die Gates”. Pronounced as in English."
+ },
+ {
+  "term": "das Lenkrad",
+  "meaning": "direksiyon",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Nimm beide Hände ans Lenkrad!",
+  "exampleTr": "İki elin de direksiyonda olsun!",
+  "ipa": "/das ˈlɛŋkʁaːt/",
+  "usage": "Çoğulu “die Lenkräder”. “Am Steuer sitzen” direksiyon başında olmak demektir.",
+  "synonyms": [
+   "Steuer"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "steering wheel",
+  "exampleEn": "Keep both hands on the steering wheel!",
+  "usageEn": "Plural: “die Lenkräder”. “Am Steuer sitzen” means to be at the wheel."
+ },
+ {
+  "term": "das WLAN",
+  "meaning": "kablosuz internet, Wi-Fi",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Wie ist das Passwort fürs WLAN?",
+  "exampleTr": "Wi-Fi şifresi ne?",
+  "ipa": "/das ˈveːlaːn/",
+  "usage": "“Ve-lan” diye okunur; Almanlar “Wi-Fi” sözünü pek kullanmaz.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "Wi-Fi",
+  "exampleEn": "What's the Wi-Fi password?",
+  "usageEn": "Pronounced “VEH-lahn”; Germans rarely use the word “Wi-Fi”."
+ },
+ {
+  "term": "das Skifahren",
+  "meaning": "kayak yapma, kayak sporu",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Beim Skifahren habe ich mir das Bein gebrochen.",
+  "exampleTr": "Kayak yaparken bacağımı kırdım.",
+  "ipa": "/das ˈʃiːˌfaːʁən/",
+  "usage": "Genellikle çoğulu kullanılmaz. Fiil olarak ayrı yazılır: “Ski fahren”.",
+  "synonyms": [],
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "skiing",
+  "exampleEn": "I broke my leg while skiing.",
+  "usageEn": "Usually has no plural. As a verb it is two words: “Ski fahren”."
+ },
+ {
+  "term": "der Lauf",
+  "meaning": "koşu; gidiş, akış",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Ein kurzer Lauf am Morgen macht mich wach.",
+  "exampleTr": "Sabahları kısa bir koşu beni kendime getiriyor.",
+  "ipa": "/deːɐ̯ ˈlaʊ̯f/",
+  "usage": "Çoğulu “die Läufe”. “Im Laufe des Tages” gün içinde demektir.",
+  "synonyms": [],
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "run; course",
+  "exampleEn": "A short run in the morning wakes me up.",
+  "usageEn": "Plural: “die Läufe”. “Im Laufe des Tages” means during the day."
+ },
+ {
+  "term": "der Schiedsrichter",
+  "meaning": "hakem",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Schiedsrichter zeigte ihm sofort die Rote Karte.",
+  "exampleTr": "Hakem ona hemen kırmızı kart gösterdi.",
+  "ipa": "/deːɐ̯ ˈʃiːtsˌʁɪçtɐ/",
+  "usage": "Çoğulu da “die Schiedsrichter”. Kadın hakeme “die Schiedsrichterin” denir.",
+  "synonyms": [
+   "Schiri"
+  ],
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "referee, umpire",
+  "exampleEn": "The referee showed him a red card right away.",
+  "usageEn": "Plural also “die Schiedsrichter”. A female referee is “die Schiedsrichterin”."
+ },
+ {
+  "term": "gesprächig",
+  "meaning": "konuşkan",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Morgens ist mein Mann nicht besonders gesprächig.",
+  "exampleTr": "Kocam sabahları pek konuşkan değildir.",
+  "ipa": "/ɡəˈʃpʁɛːçɪç/",
+  "usage": "Zıt anlamlısı “schweigsam” (az konuşan).",
+  "synonyms": [
+   "redselig"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "talkative, chatty",
+  "exampleEn": "My husband isn't very talkative in the morning.",
+  "usageEn": "The opposite is “schweigsam” (saying little)."
+ },
+ {
+  "term": "egoistisch",
+  "meaning": "bencil, egoist",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Sei nicht so egoistisch, teil mit deiner Schwester!",
+  "exampleTr": "Bu kadar bencil olma, kardeşinle paylaş!",
+  "ipa": "/eɡoˈɪstɪʃ/",
+  "usage": "Bencil kişiye “der Egoist” denir; zıt anlamlısı “großzügig” (cömert).",
+  "synonyms": [
+   "selbstsüchtig"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "selfish",
+  "exampleEn": "Don't be so selfish, share with your sister!",
+  "usageEn": "A selfish person is “der Egoist”; the opposite is “großzügig” (generous)."
+ },
+ {
+  "term": "gestresst",
+  "meaning": "stresli, gergin",
+  "pos": "sıfat",
+  "level": "A2",
+  "example": "Du siehst heute total gestresst aus.",
+  "exampleTr": "Bugün çok stresli görünüyorsun.",
+  "ipa": "/ɡəˈʃtʁɛst/",
+  "usage": "Kişi için kullanılır; stres yaratan iş ya da gün için “stressig” denir.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "saglik"
+  ],
+  "meaningEn": "stressed",
+  "exampleEn": "You look really stressed today.",
+  "usageEn": "For people; a job or day that causes stress is “stressig”."
+ },
+ {
+  "term": "nutzlos",
+  "meaning": "işe yaramaz, yararsız",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Ohne Internet ist die App völlig nutzlos.",
+  "exampleTr": "İnternet olmadan bu uygulama hiçbir işe yaramıyor.",
+  "ipa": "/ˈnʊtsloːs/",
+  "usage": "Zıt anlamlısı “nützlich” (yararlı), “ü” ile yazılır.",
+  "synonyms": [
+   "unnütz"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "useless",
+  "exampleEn": "Without internet, the app is completely useless.",
+  "usageEn": "The opposite, “nützlich” (useful), is written with “ü”."
+ },
+ {
+  "term": "sich Sorgen machen",
+  "meaning": "endişelenmek, merak etmek",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Mach dir keine Sorgen, alles wird gut!",
+  "exampleTr": "Merak etme, her şey düzelecek!",
+  "ipa": "/zɪç ˈzɔʁɡn̩ ˌmaxn̩/",
+  "usage": "“Sich” burada Dativ'dir, kişi “um” ile gelir: “Ich mache mir Sorgen um dich.”",
+  "synonyms": [
+   "sich sorgen"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to worry",
+  "exampleEn": "Don't worry, everything will be fine!",
+  "usageEn": "“Sich” is dative here; the person follows “um”: “Ich mache mir Sorgen um dich.”"
+ },
+ {
+  "term": "falten",
+  "meaning": "katlamak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Kannst du bitte die Handtücher falten?",
+  "exampleTr": "Havluları katlar mısın?",
+  "ipa": "/ˈfaltn̩/",
+  "usage": "Perfekt: “hat gefaltet”. Çamaşır için “zusammenlegen” de denir.",
+  "synonyms": [
+   "zusammenlegen"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to fold",
+  "exampleEn": "Can you fold the towels, please?",
+  "usageEn": "Perfect tense: “hat gefaltet”. For laundry, people also say “zusammenlegen”."
+ },
+ {
+  "term": "fegen",
+  "meaning": "süpürmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Überall liegen Krümel, ich muss kurz fegen.",
+  "exampleTr": "Her yer kırıntı olmuş, şöyle bir süpüreyim.",
+  "ipa": "/ˈfeːɡn̩/",
+  "usage": "Perfekt: “hat gefegt”. Güney Almanya'da “kehren”, elektrikli süpürgeyle “saugen” denir.",
+  "synonyms": [
+   "kehren"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to sweep",
+  "exampleEn": "There are crumbs everywhere, I'd better sweep the floor.",
+  "usageEn": "Perfect tense: “hat gefegt”. In the south “kehren”; with a vacuum cleaner “saugen”."
+ },
+ {
+  "term": "recyceln",
+  "meaning": "geri dönüştürmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Kann man diese Verpackung recyceln?",
+  "exampleTr": "Bu ambalaj geri dönüştürülebiliyor mu?",
+  "ipa": "/ʁiˈsaɪ̯kl̩n/",
+  "usage": "Perfekt: “hat recycelt”. “Cy” hecesi “say” diye okunur.",
+  "synonyms": [
+   "wiederverwerten"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to recycle",
+  "exampleEn": "Can this packaging be recycled?",
+  "usageEn": "Perfect tense: “hat recycelt”. “Cy” is pronounced like English “sigh”."
+ },
+ {
+  "term": "das Recycling",
+  "meaning": "geri dönüşüm",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die leeren Dosen kommen ins Recycling.",
+  "exampleTr": "Boş kutular geri dönüşüme gidiyor.",
+  "ipa": "/das ʁiˈsaɪ̯klɪŋ/",
+  "usage": "Genellikle çoğulu kullanılmaz. Fiili “recyceln”dir.",
+  "synonyms": [
+   "Wiederverwertung"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "recycling",
+  "exampleEn": "The empty cans go in the recycling.",
+  "usageEn": "Usually has no plural. The verb is “recyceln”."
+ },
+ {
+  "term": "der Planet",
+  "meaning": "gezegen",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Welcher Planet ist der Sonne am nächsten?",
+  "exampleTr": "Güneş'e en yakın gezegen hangisi?",
+  "ipa": "/deːɐ̯ plaˈneːt/",
+  "usage": "Çoğulu “die Planeten”. Tekilde yalın hâl dışında da “-en” alır: “den Planeten”.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "planet",
+  "exampleEn": "Which planet is closest to the sun?",
+  "usageEn": "Plural: “die Planeten”. In the singular it takes “-en” outside the nominative: “den Planeten”."
+ },
+ {
+  "term": "die ganze Zeit",
+  "meaning": "sürekli, hep",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Es hat im Urlaub die ganze Zeit geregnet.",
+  "exampleTr": "Tatilde sürekli yağmur yağdı.",
+  "ipa": "/diː ˌɡantsə ˈtsaɪ̯t/",
+  "usage": "Belli bir süre boyunca hiç ara vermeden demektir; “immer” ise her zaman anlamındadır.",
+  "synonyms": [
+   "ständig",
+   "dauernd"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "the whole time, all the time",
+  "exampleEn": "It rained the whole time we were on vacation.",
+  "usageEn": "Means without a break during a certain period; “immer” means always."
+ },
+ {
+  "term": "im Allgemeinen",
+  "meaning": "genel olarak, genelde",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Im Allgemeinen sind die Mieten hier ziemlich hoch.",
+  "exampleTr": "Burada kiralar genel olarak epey yüksek.",
+  "ipa": "/ɪm ˌalɡəˈmaɪ̯nən/",
+  "usage": "“Allgemeinen” büyük harfle yazılır; konuşmada “meistens” daha yaygındır.",
+  "synonyms": [
+   "generell",
+   "in der Regel"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "in general, generally",
+  "exampleEn": "In general, rents here are pretty high.",
+  "usageEn": "“Allgemeinen” is capitalized; in speech, “meistens” is more common."
+ },
+ {
+  "term": "Wie geht's?",
+  "meaning": "Nasılsın, nasıl gidiyor?",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "„Hallo, wie geht's?“ „Danke, gut. Und dir?“",
+  "exampleTr": "“Selam, nasıl gidiyor?” “İyi, sağ ol. Senden ne haber?”",
+  "ipa": "/viː ˈɡeːts/",
+  "usage": "Samimidir; resmî konuşmada “Wie geht es Ihnen?” denir.",
+  "synonyms": [
+   "Wie geht es dir?"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "how's it going?, how are you?",
+  "exampleEn": "“Hi, how's it going?” “Good, thanks. And you?”",
+  "usageEn": "Informal; in formal situations, say “Wie geht es Ihnen?”"
+ },
+ {
+  "term": "Angst haben",
+  "meaning": "korkmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Meine Tochter hat Angst vor Spinnen.",
+  "exampleTr": "Kızım örümceklerden korkuyor.",
+  "ipa": "/ˈaŋst ˌhaːbn̩/",
+  "usage": "“Vor” + Dativ ile kullanılır: “Ich habe Angst vor dem Hund.”",
+  "synonyms": [
+   "sich fürchten"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to be afraid",
+  "exampleEn": "My daughter is afraid of spiders.",
+  "usageEn": "Used with “vor” + dative: “Ich habe Angst vor dem Hund.”"
+ },
+ {
+  "term": "Lust haben",
+  "meaning": "canı istemek, istemek",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Heute hat keiner Lust zu kochen.",
+  "exampleTr": "Bugün kimsenin canı yemek yapmak istemiyor.",
+  "ipa": "/ˈlʊst ˌhaːbn̩/",
+  "usage": "İsimle “auf” + Akkusativ (“Lust auf Pizza haben”), fiille “zu” + mastar alır.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to feel like (doing something)",
+  "exampleEn": "Nobody feels like cooking today.",
+  "usageEn": "With a noun, “auf” + accusative (“Lust auf Pizza haben”); with a verb, “zu” + infinitive."
+ },
+ {
+  "term": "es eilig haben",
+  "meaning": "acelesi olmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Tut mir leid, ich habe es gerade eilig.",
+  "exampleTr": "Kusura bakma, şu an acelem var.",
+  "ipa": "/ɛs ˈaɪ̯lɪç ˌhaːbn̩/",
+  "usage": "“Es” atlanmaz: “Ich habe es eilig.” Acele etmek ise “sich beeilen”dir.",
+  "synonyms": [
+   "in Eile sein"
+  ],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "to be in a hurry",
+  "exampleEn": "Sorry, I'm in a hurry right now.",
+  "usageEn": "Never leave out “es”: “Ich habe es eilig.” To hurry is “sich beeilen”."
+ },
+ {
+  "term": "Schlange stehen",
+  "meaning": "kuyrukta beklemek, sırada beklemek",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Vor dem Museum standen wir eine Stunde Schlange.",
+  "exampleTr": "Müzenin önünde bir saat kuyrukta bekledik.",
+  "ipa": "/ˈʃlaŋə ˌʃteːən/",
+  "usage": "Perfekt: “hat Schlange gestanden”. Sıraya girmek “sich anstellen”dir.",
+  "synonyms": [
+   "anstehen"
+  ],
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "to stand in line, to queue",
+  "exampleEn": "We stood in line outside the museum for an hour.",
+  "usageEn": "Perfect tense: “hat Schlange gestanden”. To join the line is “sich anstellen”."
+ },
+ {
+  "term": "einkaufen gehen",
+  "meaning": "alışverişe çıkmak, alışverişe gitmek",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Samstags gehen wir zusammen einkaufen.",
+  "exampleTr": "Cumartesi günleri alışverişe birlikte çıkarız.",
+  "ipa": "/ˈaɪ̯nkaʊ̯fn̩ ˌɡeːən/",
+  "usage": "Perfekt: “ist einkaufen gegangen”. Keyif için mağaza gezmeye “shoppen” denir.",
+  "synonyms": [],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "to go shopping",
+  "exampleEn": "On Saturdays we go shopping together.",
+  "usageEn": "Perfect tense: “ist einkaufen gegangen”. Shopping for fun is “shoppen”."
+ },
+ {
+  "term": "Sport treiben",
+  "meaning": "spor yapmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Der Arzt sagt, ich soll mehr Sport treiben.",
+  "exampleTr": "Doktor daha çok spor yapmamı söylüyor.",
+  "ipa": "/ˈʃpɔʁt ˌtʁaɪ̯bn̩/",
+  "usage": "Konuşmada “Sport machen” daha yaygındır. Perfekt: “hat Sport getrieben”.",
+  "synonyms": [
+   "Sport machen"
+  ],
+  "topics": [
+   "spor",
+   "saglik"
+  ],
+  "meaningEn": "to exercise, to do sports",
+  "exampleEn": "The doctor says I should exercise more.",
+  "usageEn": "In speech, “Sport machen” is more common. Perfect tense: “hat Sport getrieben”."
+ },
+ {
+  "term": "es gibt",
+  "meaning": "var, bulunuyor",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Es gibt noch Kuchen, möchtest du?",
+  "exampleTr": "Daha kek var, ister misin?",
+  "ipa": "/ɛs ˈɡiːpt/",
+  "usage": "Akkusativ alır; çoğul isimle de değişmez: “Es gibt viele Cafés.”",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "there is, there are",
+  "exampleEn": "There's still some cake, would you like some?",
+  "usageEn": "Takes the accusative and stays the same with plural nouns: “Es gibt viele Cafés.”"
+ },
+ {
+  "term": "gestern Abend",
+  "meaning": "dün akşam",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Gestern Abend war ich bei meinen Eltern.",
+  "exampleTr": "Dün akşam annemlerdeydim.",
+  "ipa": "/ˌɡɛstɐn ˈaːbn̩t/",
+  "usage": "“Abend” burada büyük harfle yazılır; dün gece “letzte Nacht”tır.",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "yesterday evening, last night",
+  "exampleEn": "I was at my parents' place yesterday evening.",
+  "usageEn": "“Abend” is capitalized here; for the night itself, say “letzte Nacht”."
+ },
+ {
+  "term": "am nächsten Tag",
+  "meaning": "ertesi gün",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Am nächsten Tag war alles voller Schnee.",
+  "exampleTr": "Ertesi gün her yer karla kaplıydı.",
+  "ipa": "/am ˌnɛːçstn̩ ˈtaːk/",
+  "usage": "Olay anlatırken kullanılır; yarın için “morgen” denir.",
+  "synonyms": [
+   "am Tag darauf"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "the next day",
+  "exampleEn": "The next day, everything was covered in snow.",
+  "usageEn": "Used when telling a story; for tomorrow, say “morgen”."
+ },
+ {
+  "term": "andere",
+  "meaning": "diğer, başka",
+  "pos": "zamir",
+  "level": "A1",
+  "example": "Haben Sie auch andere Farben?",
+  "exampleTr": "Başka renkleri de var mı?",
+  "ipa": "/ˈandəʁə/",
+  "usage": "Sıfat gibi çekilir: “ein anderer Tag” başka bir gün, “die anderen” diğerleri demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "other, different",
+  "exampleEn": "Do you have any other colors?",
+  "usageEn": "Declined like an adjective: “ein anderer Tag” is another day, “die anderen” the others."
+ },
+ {
+  "term": "die Show",
+  "meaning": "gösteri, şov",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Show beginnt um acht Uhr.",
+  "exampleTr": "Gösteri saat sekizde başlıyor.",
+  "ipa": "/diː ʃoʊ̯/",
+  "usage": "Çoğulu “die Shows”. İngilizcedeki gibi okunur.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "show",
+  "exampleEn": "The show starts at eight o'clock.",
+  "usageEn": "Plural: “die Shows”. It is pronounced as in English."
+ },
+ {
+  "term": "die Ebbe",
+  "meaning": "suların çekilmesi, cezir",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Bei Ebbe kann man weit hinauslaufen.",
+  "exampleTr": "Sular çekilince epey açığa kadar yürünebiliyor.",
+  "ipa": "/diː ˈɛbə/",
+  "usage": "Karşıtı “die Flut” (suların yükselmesi). “Ebbe und Flut” gelgit demektir.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "low tide",
+  "exampleEn": "At low tide you can walk a long way out.",
+  "usageEn": "The opposite is “die Flut” (high tide). “Ebbe und Flut” means the tides."
+ },
+ {
+  "term": "die Stiefmutter",
+  "meaning": "üvey anne",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Meine Stiefmutter ist wie eine Freundin für mich.",
+  "exampleTr": "Üvey annem benim için bir arkadaş gibi.",
+  "ipa": "/diː ˈʃtiːfˌmʊtɐ/",
+  "usage": "Çoğulu “die Stiefmütter”. Üvey kardeşler “die Stiefgeschwister”dir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "stepmother",
+  "exampleEn": "My stepmother is like a friend to me.",
+  "usageEn": "Plural: “die Stiefmütter”. Stepsiblings are “die Stiefgeschwister”."
+ },
+ {
+  "term": "der Stiefvater",
+  "meaning": "üvey baba",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mein Stiefvater ist wie ein Vater für mich.",
+  "exampleTr": "Üvey babam bana öz babam gibi.",
+  "ipa": "/deːɐ̯ ˈʃtiːfˌfaːtɐ/",
+  "usage": "Çoğulu “die Stiefväter”.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "stepfather",
+  "exampleEn": "My stepfather is like a real father to me.",
+  "usageEn": "Plural: “die Stiefväter”."
+ },
+ {
+  "term": "die Schwiegereltern",
+  "meaning": "kayınvalide ve kayınpeder",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Am Sonntag essen wir bei meinen Schwiegereltern.",
+  "exampleTr": "Pazar günü kayınvalidemlerde yemek yiyoruz.",
+  "ipa": "/diː ˈʃviːɡɐˌɛltɐn/",
+  "usage": "Yalnızca çoğul kullanılır.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "parents-in-law",
+  "exampleEn": "On Sunday we're having lunch at my in-laws' place.",
+  "usageEn": "Only used in the plural."
+ },
+ {
+  "term": "zwiespältig",
+  "meaning": "karışık, çelişkili (duygu)",
+  "pos": "sıfat",
+  "level": "C1",
+  "example": "Beim Gedanken an den Umzug habe ich zwiespältige Gefühle.",
+  "exampleTr": "Taşınmayı düşündükçe karışık duygular yaşıyorum.",
+  "ipa": "/ˈtsviːˌʃpɛltɪç/",
+  "usage": "En sık “zwiespältige Gefühle” kalıbında geçer.",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "mixed, conflicting",
+  "exampleEn": "I have mixed feelings when I think about moving.",
+  "usageEn": "Most common in “zwiespältige Gefühle” (mixed feelings)."
+ },
+ {
+  "term": "der Spielraum",
+  "meaning": "hareket alanı, esneklik payı",
+  "pos": "isim",
+  "level": "C1",
+  "example": "Beim Preis haben wir leider keinen Spielraum.",
+  "exampleTr": "Fiyatta ne yazık ki esneme payımız yok.",
+  "ipa": "/deːɐ̯ ˈʃpiːlˌʁaʊ̯m/",
+  "usage": "Çoğulu “die Spielräume”.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "leeway, room for manoeuvre",
+  "exampleEn": "Unfortunately we have no leeway on the price.",
+  "usageEn": "Plural: “die Spielräume”."
+ },
+ {
+  "term": "absurd",
+  "meaning": "saçma, absürt",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Die Idee klingt absurd, aber sie funktioniert.",
+  "exampleTr": "Fikir kulağa saçma geliyor ama işe yarıyor.",
+  "ipa": "/apˈzʊʁt/",
+  "usage": "“Das ist doch absurd!” bu kadarı da saçma demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "absurd, ridiculous",
+  "exampleEn": "The idea sounds absurd, but it works.",
+  "usageEn": "“Das ist doch absurd!” means “that's just ridiculous!”"
+ },
+ {
+  "term": "der Schlüsseldienst",
+  "meaning": "çilingir servisi, çilingir",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Ich habe mich ausgesperrt und den Schlüsseldienst gerufen.",
+  "exampleTr": "Dışarıda kaldım, çilingir çağırdım.",
+  "ipa": "/deːɐ̯ ˈʃlʏsl̩ˌdiːnst/",
+  "usage": "Çoğulu “die Schlüsseldienste”.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "locksmith service",
+  "exampleEn": "I locked myself out and called a locksmith.",
+  "usageEn": "Plural: “die Schlüsseldienste”."
+ },
+ {
+  "term": "der Angriff",
+  "meaning": "saldırı, hücum",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Der Angriff des Hundes kam völlig überraschend.",
+  "exampleTr": "Köpeğin saldırısı hiç beklenmedik bir anda oldu.",
+  "ipa": "/deːɐ̯ ˈanˌɡʁɪf/",
+  "usage": "Çoğulu “die Angriffe”. “Etwas in Angriff nehmen” bir işe girişmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "spor"
+  ],
+  "meaningEn": "attack",
+  "exampleEn": "The dog's attack came as a complete surprise.",
+  "usageEn": "Plural: “die Angriffe”. “Etwas in Angriff nehmen” means to tackle something."
+ },
+ {
+  "term": "abschätzen",
+  "meaning": "kestirmek, tahmin etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Ich kann die Kosten noch nicht genau abschätzen.",
+  "exampleTr": "Masrafları henüz tam olarak kestiremiyorum.",
+  "ipa": "/ˈapˌʃɛtsn̩/",
+  "usage": "Perfekt: “hat abgeschätzt”.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to estimate, to assess",
+  "exampleEn": "I can't estimate the costs exactly yet.",
+  "usageEn": "Perfect: “hat abgeschätzt”."
+ },
+ {
+  "term": "der Pokal",
+  "meaning": "kupa (ödül)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Kapitänin hob den Pokal in die Höhe.",
+  "exampleTr": "Kaptan kupayı havaya kaldırdı.",
+  "ipa": "/deːɐ̯ poˈkaːl/",
+  "usage": "Çoğulu “die Pokale”.",
+  "synonyms": [],
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "cup, trophy",
+  "exampleEn": "The captain lifted the trophy into the air.",
+  "usageEn": "Plural: “die Pokale”."
+ },
+ {
+  "term": "das Make-up",
+  "meaning": "makyaj",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Heute gehe ich ohne Make-up zur Arbeit.",
+  "exampleTr": "Bugün işe makyajsız gidiyorum.",
+  "ipa": "/das meːkˈap/",
+  "usage": "Makyaj yapmak “sich schminken”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "make-up",
+  "exampleEn": "Today I'm going to work without make-up.",
+  "usageEn": "To put on make-up is “sich schminken”."
+ },
+ {
+  "term": "der Dom",
+  "meaning": "katedral",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Vom Turm des Doms sieht man die ganze Stadt.",
+  "exampleTr": "Katedralin kulesinden bütün şehir görünüyor.",
+  "ipa": "/deːɐ̯ doːm/",
+  "usage": "Çoğulu “die Dome”.",
+  "synonyms": [],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "cathedral",
+  "exampleEn": "From the cathedral tower you can see the whole city.",
+  "usageEn": "Plural: “die Dome”."
+ },
+ {
+  "term": "weglaufen",
+  "meaning": "kaçmak, kaçıp gitmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Die Katze ist vor dem Hund weggelaufen.",
+  "exampleTr": "Kedi köpekten kaçtı.",
+  "ipa": "/ˈvɛkˌlaʊ̯fn̩/",
+  "usage": "Perfekt: “ist weggelaufen”. Kimden kaçıldığı “vor” + Dativ ile söylenir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to run away",
+  "exampleEn": "The cat ran away from the dog.",
+  "usageEn": "Perfect: “ist weggelaufen”. Use “vor” + dative for what you run from."
+ },
+ {
+  "term": "der Soldat",
+  "meaning": "asker",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mein Opa war zwei Jahre lang Soldat.",
+  "exampleTr": "Dedem iki yıl boyunca askerdi.",
+  "ipa": "/deːɐ̯ zɔlˈdaːt/",
+  "usage": "Çoğulu “die Soldaten”. Tekilde de yalın hâl dışında “-en” alır: “den Soldaten”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "soldier",
+  "exampleEn": "My grandpa was a soldier for two years.",
+  "usageEn": "Plural: “die Soldaten”. It also takes “-en” in the singular: “den Soldaten”."
+ },
+ {
+  "term": "Es kommt darauf an",
+  "meaning": "Duruma bağlı, belli olmaz",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "„Kommst du mit?“ „Es kommt darauf an, wie lange es dauert.“",
+  "exampleTr": "“Sen de geliyor musun?” “Ne kadar süreceğine bağlı.”",
+  "ipa": "/ɛs ˌkɔmt daˈʁaʊ̯f an/",
+  "usage": "Konuşmada çoğu kez “Kommt drauf an.” diye kısaltılır.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "it depends",
+  "exampleEn": "“Are you coming too?” “It depends how long it takes.”",
+  "usageEn": "In speech it is often shortened to “Kommt drauf an.”"
+ },
+ {
+  "term": "das Esszimmer",
+  "meaning": "yemek odası",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Das Esszimmer ist neben der Küche.",
+  "exampleTr": "Yemek odası mutfağın yanında.",
+  "ipa": "/das ˈɛsˌtsɪmɐ/",
+  "usage": "Çoğulu “die Esszimmer”.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "dining room",
+  "exampleEn": "The dining room is next to the kitchen.",
+  "usageEn": "Plural: “die Esszimmer”."
+ },
+ {
+  "term": "laktosefrei",
+  "meaning": "laktozsuz",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Haben Sie auch laktosefreie Milch?",
+  "exampleTr": "Laktozsuz sütünüz de var mı?",
+  "ipa": "/lakˈtoːzəˌfʁaɪ̯/",
+  "usage": "“-frei” eki “-sız” demektir: “glutenfrei” glutensiz.",
+  "synonyms": [],
+  "topics": [
+   "yemek",
+   "saglik"
+  ],
+  "meaningEn": "lactose-free",
+  "exampleEn": "Do you also have lactose-free milk?",
+  "usageEn": "The ending “-frei” means “without”: “glutenfrei” is gluten-free."
+ },
+ {
+  "term": "die Kakerlake",
+  "meaning": "hamam böceği",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Im Hotelzimmer lief eine Kakerlake über den Boden.",
+  "exampleTr": "Otel odasında yerde bir hamam böceği geziyordu.",
+  "ipa": "/diː ˈkaːkɐˌlakə/",
+  "usage": "Çoğulu “die Kakerlaken”.",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "seyahat"
+  ],
+  "meaningEn": "cockroach",
+  "exampleEn": "A cockroach was running across the floor of the hotel room.",
+  "usageEn": "Plural: “die Kakerlaken”."
+ },
+ {
+  "term": "der BH",
+  "meaning": "sutyen",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Für den Sport suche ich einen bequemen BH.",
+  "exampleTr": "Spor için rahat bir sutyen arıyorum.",
+  "ipa": "/deːɐ̯ beːˈhaː/",
+  "usage": "“Büstenhalter”in kısaltmasıdır. Çoğulu “die BHs”.",
+  "synonyms": [],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "bra",
+  "exampleEn": "I'm looking for a comfortable bra for sports.",
+  "usageEn": "Short for “Büstenhalter”. Plural: “die BHs”."
+ },
+ {
+  "term": "der Banker",
+  "meaning": "bankacı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mein Cousin arbeitet als Banker in Frankfurt.",
+  "exampleTr": "Kuzenim Frankfurt'ta bankacı olarak çalışıyor.",
+  "ipa": "/deːɐ̯ ˈbɛŋkɐ/",
+  "usage": "Çoğulu “die Banker”. İngilizcedeki gibi “e” ile okunur.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "banker",
+  "exampleEn": "My cousin works as a banker in Frankfurt.",
+  "usageEn": "Plural: “die Banker”. It is pronounced as in English."
+ },
+ {
+  "term": "runter",
+  "meaning": "aşağı, aşağıya",
+  "pos": "zarf",
+  "level": "A2",
+  "example": "Komm sofort vom Dach runter!",
+  "exampleTr": "Hemen çatıdan aşağı in!",
+  "ipa": "/ˈʁʊntɐ/",
+  "usage": "Konuşma dilindendir; “herunter” ve “hinunter” sözcüklerinin kısasıdır.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "ev"
+  ],
+  "meaningEn": "down",
+  "exampleEn": "Get down off the roof right now!",
+  "usageEn": "Informal; it is short for “herunter” and “hinunter”."
+ },
+ {
+  "term": "das Verbrechen",
+  "meaning": "suç",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Die Polizei hat das Verbrechen schnell aufgeklärt.",
+  "exampleTr": "Polis suçu kısa sürede aydınlattı.",
+  "ipa": "/das fɛɐ̯ˈbʁɛçn̩/",
+  "usage": "Çoğulu “die Verbrechen”. “Ein Verbrechen begehen” suç işlemek demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "crime",
+  "exampleEn": "The police solved the crime quickly.",
+  "usageEn": "Plural: “die Verbrechen”. “Ein Verbrechen begehen” means to commit a crime."
+ },
+ {
+  "term": "weitermachen",
+  "meaning": "devam etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Nach der Pause machen wir mit Übung fünf weiter.",
+  "exampleTr": "Aradan sonra beşinci alıştırmayla devam ediyoruz.",
+  "ipa": "/ˈvaɪ̯tɐˌmaxn̩/",
+  "usage": "Perfekt: “hat weitergemacht”. “Weiter so!” böyle devam et demektir.",
+  "synonyms": [],
+  "topics": [
+   "okul",
+   "is"
+  ],
+  "meaningEn": "to continue, to carry on",
+  "exampleEn": "After the break we'll carry on with exercise five.",
+  "usageEn": "Perfect: “hat weitergemacht”. “Weiter so!” means “keep it up!”"
+ },
+ {
+  "term": "wegräumen",
+  "meaning": "kaldırmak, toplamak (eşya)",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Räum bitte deine Spielsachen weg!",
+  "exampleTr": "Lütfen oyuncaklarını kaldır!",
+  "ipa": "/ˈvɛkˌʁɔɪ̯mən/",
+  "usage": "Perfekt: “hat weggeräumt”. Odayı toplamak “aufräumen”dir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to put away, to clear away",
+  "exampleEn": "Please put your toys away!",
+  "usageEn": "Perfect: “hat weggeräumt”. To tidy a room is “aufräumen”."
+ },
+ {
+  "term": "wofür",
+  "meaning": "ne için, neye",
+  "pos": "zarf",
+  "level": "B1",
+  "example": "Wofür brauchst du so viele Eier?",
+  "exampleTr": "Bu kadar yumurta sana ne için lazım?",
+  "ipa": "/voˈfyːɐ̯/",
+  "usage": "Kişi sorulurken “für wen” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "what for",
+  "exampleEn": "What do you need so many eggs for?",
+  "usageEn": "For people you ask “für wen”."
+ },
+ {
+  "term": "woran",
+  "meaning": "neyi, neye",
+  "pos": "zarf",
+  "level": "B1",
+  "example": "Woran denkst du gerade?",
+  "exampleTr": "Şu an neyi düşünüyorsun?",
+  "ipa": "/voˈʁan/",
+  "usage": "“An” alan fiillerle sorulur: “denken an”, “glauben an”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "what … of, what … about",
+  "exampleEn": "What are you thinking about right now?",
+  "usageEn": "Used with verbs that take “an”: “denken an”, “glauben an”."
+ },
+ {
+  "term": "in der Zwischenzeit",
+  "meaning": "bu arada, o sırada",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Ich koche, und du deckst in der Zwischenzeit den Tisch.",
+  "exampleTr": "Ben yemek yapıyorum, sen de bu arada sofrayı kur.",
+  "ipa": "/ɪn deːɐ̯ ˈtsvɪʃn̩ˌtsaɪ̯t/",
+  "usage": "Aynı anlamda tek kelimeyle “inzwischen” de denir.",
+  "synonyms": [
+   "inzwischen"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "in the meantime, meanwhile",
+  "exampleEn": "I'll cook, and in the meantime you set the table.",
+  "usageEn": "The single word “inzwischen” means the same."
+ },
+ {
+  "term": "zuzüglich",
+  "meaning": "artı, ek olarak (fiyata)",
+  "pos": "edat",
+  "level": "C1",
+  "example": "Das Zimmer kostet achtzig Euro zuzüglich Frühstück.",
+  "exampleTr": "Oda seksen euro, artı kahvaltı ücreti.",
+  "ipa": "/ˈtsuːˌtsyːklɪç/",
+  "usage": "Fiyatlarda ve sözleşmelerde geçer; karşıtı “abzüglich”tir.",
+  "synonyms": [],
+  "topics": [
+   "alisveris",
+   "is"
+  ],
+  "meaningEn": "plus, in addition to",
+  "exampleEn": "The room costs eighty euros plus breakfast.",
+  "usageEn": "Used in prices and contracts; the opposite is “abzüglich”."
+ },
+ {
+  "term": "die Pubertät",
+  "meaning": "ergenlik",
+  "pos": "isim",
+  "level": "B2",
+  "example": "In der Pubertät hatte ich ständig Streit mit meinem Vater.",
+  "exampleTr": "Ergenlikte babamla sürekli kavga ederdim.",
+  "ipa": "/diː pubɛʁˈtɛːt/",
+  "usage": "Genellikle çoğulu kullanılmaz.",
+  "synonyms": [],
+  "topics": [
+   "aile",
+   "saglik"
+  ],
+  "meaningEn": "puberty",
+  "exampleEn": "During puberty I was always arguing with my father.",
+  "usageEn": "Usually not used in the plural."
+ },
+ {
+  "term": "sich aneignen",
+  "meaning": "edinmek (bilgi, beceri)",
+  "pos": "fiil",
+  "level": "C1",
+  "example": "Er hat sich das nötige Wissen selbst angeeignet.",
+  "exampleTr": "Gerekli bilgiyi kendi kendine edindi.",
+  "ipa": "/zɪç ˈanˌaɪ̯ɡnən/",
+  "usage": "Perfekt: “hat sich angeeignet”. “Sich” burada Dativ'dir: “Ich eigne mir … an.”",
+  "synonyms": [],
+  "topics": [
+   "okul",
+   "is"
+  ],
+  "meaningEn": "to acquire, to pick up (knowledge)",
+  "exampleEn": "He acquired the necessary knowledge on his own.",
+  "usageEn": "Perfect: “hat sich angeeignet”. “Sich” is dative here: “Ich eigne mir … an.”"
+ },
+ {
+  "term": "unterfordert",
+  "meaning": "yeterince zorlanmayan",
+  "pos": "sıfat",
+  "level": "C1",
+  "example": "In meinem neuen Job fühle ich mich unterfordert.",
+  "exampleTr": "Yeni işimin beni yeterince zorlamadığını hissediyorum.",
+  "ipa": "/ʊntɐˈfɔʁdɐt/",
+  "usage": "Karşıtı “überfordert” (yükü altında ezilen).",
+  "synonyms": [],
+  "topics": [
+   "is",
+   "okul"
+  ],
+  "meaningEn": "not challenged enough",
+  "exampleEn": "I don't feel challenged enough in my new job.",
+  "usageEn": "The opposite is “überfordert” (overwhelmed)."
+ },
+ {
+  "term": "austrocknen",
+  "meaning": "kurumak",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Im Sommer trocknet der kleine See fast ganz aus.",
+  "exampleTr": "Küçük göl yazın neredeyse tamamen kuruyor.",
+  "ipa": "/ˈaʊ̯sˌtʁɔknən/",
+  "usage": "Perfekt: “ist ausgetrocknet”.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to dry up, to dry out",
+  "exampleEn": "In summer the little lake dries up almost completely.",
+  "usageEn": "Perfect: “ist ausgetrocknet”."
+ },
+ {
+  "term": "der Flüchtling",
+  "meaning": "mülteci",
+  "pos": "isim",
+  "level": "B2",
+  "example": "In unserem Sprachkurs sind auch viele Flüchtlinge.",
+  "exampleTr": "Dil kursumuzda birçok mülteci de var.",
+  "ipa": "/deːɐ̯ ˈflʏçtlɪŋ/",
+  "usage": "Çoğulu “die Flüchtlinge”. Bugün “der Geflüchtete” de sık kullanılır.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "refugee",
+  "exampleEn": "There are also many refugees in our language course.",
+  "usageEn": "Plural: “die Flüchtlinge”. Today “der Geflüchtete” is also common."
+ },
+ {
+  "term": "das Bußgeld",
+  "meaning": "para cezası (trafik vb.)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Für das Falschparken musste ich dreißig Euro Bußgeld zahlen.",
+  "exampleTr": "Yanlış park ettiğim için otuz euro ceza ödedim.",
+  "ipa": "/das ˈbuːsˌɡɛlt/",
+  "usage": "Çoğulu “die Bußgelder”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "fine",
+  "exampleEn": "I had to pay a thirty-euro fine for illegal parking.",
+  "usageEn": "Plural: “die Bußgelder”."
+ },
+ {
+  "term": "lehrreich",
+  "meaning": "öğretici",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Der Besuch im Museum war sehr lehrreich.",
+  "exampleTr": "Müze gezisi çok öğreticiydi.",
+  "ipa": "/ˈleːɐ̯ʁaɪ̯ç/",
+  "usage": "“-reich” eki “bol” demektir: “hilfreich” yararlı, “zahlreich” çok sayıda.",
+  "synonyms": [],
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "instructive, educational",
+  "exampleEn": "The visit to the museum was very instructive.",
+  "usageEn": "The ending “-reich” means “rich in”: “hilfreich” (helpful), “zahlreich” (numerous)."
+ },
+ {
+  "term": "krebserregend",
+  "meaning": "kanserojen",
+  "pos": "sıfat",
+  "level": "C1",
+  "example": "Dieser Stoff ist krebserregend und deshalb verboten.",
+  "exampleTr": "Bu madde kanserojen, bu yüzden yasak.",
+  "ipa": "/ˈkʁeːpsɛɐ̯ˌʁeːɡn̩t/",
+  "usage": "“der Krebs” kanser, “erregen” yol açmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "carcinogenic",
+  "exampleEn": "This substance causes cancer and is therefore banned.",
+  "usageEn": "“der Krebs” means cancer and “erregen” means to cause."
+ },
+ {
+  "term": "die Lebenserwartung",
+  "meaning": "ortalama ömür, yaşam beklentisi",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Die Lebenserwartung ist in Japan besonders hoch.",
+  "exampleTr": "Ortalama ömür Japonya'da özellikle yüksek.",
+  "ipa": "/diː ˈleːbn̩sɛɐ̯ˌvaʁtʊŋ/",
+  "usage": "Genellikle çoğulu kullanılmaz.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "life expectancy",
+  "exampleEn": "Life expectancy is particularly high in Japan.",
+  "usageEn": "Usually not used in the plural."
+ },
+ {
+  "term": "greifbar",
+  "meaning": "elle tutulur, somut",
+  "pos": "sıfat",
+  "level": "C1",
+  "example": "Nach einem Jahr sehen wir endlich greifbare Ergebnisse.",
+  "exampleTr": "Bir yılın ardından nihayet elle tutulur sonuçlar görüyoruz.",
+  "ipa": "/ˈɡʁaɪ̯fbaːɐ̯/",
+  "usage": "“In greifbarer Nähe” elle tutulacak kadar yakın demektir.",
+  "synonyms": [
+   "konkret"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "tangible, within reach",
+  "exampleEn": "After a year we're finally seeing tangible results.",
+  "usageEn": "“In greifbarer Nähe” means within reach."
+ },
+ {
+  "term": "die Geisteswissenschaften",
+  "meaning": "beşerî bilimler",
+  "pos": "isim",
+  "level": "C1",
+  "example": "Sie begeistert sich eher für Geisteswissenschaften als für Technik.",
+  "exampleTr": "Teknikten çok beşerî bilimlere ilgi duyuyor.",
+  "ipa": "/diː ˈɡaɪ̯stəsˌvɪsn̩ʃaftn̩/",
+  "usage": "Çoğul kullanılır. Karşıtı “die Naturwissenschaften” (doğa bilimleri).",
+  "synonyms": [],
+  "topics": [
+   "akademik"
+  ],
+  "meaningEn": "the humanities",
+  "exampleEn": "She's keener on the humanities than on technology.",
+  "usageEn": "Used in the plural. The opposite is “die Naturwissenschaften” (natural sciences)."
+ },
+ {
+  "term": "menschenwürdig",
+  "meaning": "insan onuruna yakışır, insanca",
+  "pos": "sıfat",
+  "level": "C1",
+  "example": "Alle brauchen eine menschenwürdige Wohnung.",
+  "exampleTr": "Herkesin insanca yaşanacak bir eve ihtiyacı var.",
+  "ipa": "/ˈmɛnʃn̩ˌvʏʁdɪç/",
+  "usage": "“-würdig” eki “-e değer” demektir: “sehenswürdig” görülmeye değer.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "decent, fit for human beings",
+  "exampleEn": "Everyone needs a decent place to live.",
+  "usageEn": "The ending “-würdig” means “worthy of”: “sehenswürdig” (worth seeing)."
+ },
+ {
+  "term": "der Ruf",
+  "meaning": "ün, itibar; çağrı, sesleniş",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Das Restaurant hat einen sehr guten Ruf.",
+  "exampleTr": "Restoranın çok iyi bir ünü var.",
+  "ipa": "/deːɐ̯ ʁuːf/",
+  "usage": "Çoğulu “die Rufe” yalnızca “çağrı” anlamında kullanılır.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "reputation; call",
+  "exampleEn": "The restaurant has a very good reputation.",
+  "usageEn": "The plural “die Rufe” is only used for “call, shout”."
+ },
+ {
+  "term": "sich rentieren",
+  "meaning": "değmek, masrafını çıkarmak",
+  "pos": "fiil",
+  "level": "C1",
+  "example": "Die Monatskarte rentiert sich ab zwanzig Fahrten.",
+  "exampleTr": "Aylık kart yirmi yolculuktan sonra masrafını çıkarıyor.",
+  "ipa": "/zɪç ʁɛnˈtiːʁən/",
+  "usage": "Perfekt: “hat sich rentiert”. Konuşmada “sich lohnen” daha yaygındır.",
+  "synonyms": [
+   "sich lohnen"
+  ],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to pay off, to be worthwhile",
+  "exampleEn": "The monthly pass pays for itself after twenty trips.",
+  "usageEn": "Perfect: “hat sich rentiert”. “Sich lohnen” is more common in speech."
+ },
+ {
+  "term": "das Arbeitszeugnis",
+  "meaning": "çalışma belgesi, bonservis",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Zum Abschied bekam sie ein sehr gutes Arbeitszeugnis.",
+  "exampleTr": "İşten ayrılırken ona çok iyi bir çalışma belgesi verdiler.",
+  "ipa": "/das ˈaʁbaɪ̯tsˌtsɔɪ̯knɪs/",
+  "usage": "Çoğulu “die Arbeitszeugnisse”. İş yeri bunu ayrılan çalışana vermek zorundadır.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "employer's reference",
+  "exampleEn": "When she left, she was given a very good reference.",
+  "usageEn": "Plural: “die Arbeitszeugnisse”. Employers must give one to anyone who leaves."
+ },
+ {
+  "term": "ohnmächtig",
+  "meaning": "baygın",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Bei der Hitze wurde eine Frau im Bus ohnmächtig.",
+  "exampleTr": "Sıcaktan otobüste bir kadın bayıldı.",
+  "ipa": "/ˈoːnˌmɛçtɪç/",
+  "usage": "“Ohnmächtig werden” bayılmak demektir.",
+  "synonyms": [
+   "bewusstlos"
+  ],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "unconscious",
+  "exampleEn": "A woman fainted on the bus because of the heat.",
+  "usageEn": "“Ohnmächtig werden” means to faint."
+ },
+ {
+  "term": "die Vorhersage",
+  "meaning": "tahmin, öngörü",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Laut Vorhersage schneit es morgen.",
+  "exampleTr": "Tahmine göre yarın kar yağacak.",
+  "ipa": "/diː foːɐ̯ˈheːɐ̯ˌzaːɡə/",
+  "usage": "Çoğulu “die Vorhersagen”. Hava tahmini “die Wettervorhersage”dir.",
+  "synonyms": [
+   "Prognose"
+  ],
+  "topics": [
+   "doga",
+   "gunluk"
+  ],
+  "meaningEn": "forecast, prediction",
+  "exampleEn": "According to the forecast it will snow tomorrow.",
+  "usageEn": "Plural: “die Vorhersagen”. The weather forecast is “die Wettervorhersage”."
+ },
+ {
+  "term": "Hunger haben",
+  "meaning": "aç olmak, acıkmak",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Ich habe Hunger, was gibt es zum Abendessen?",
+  "exampleTr": "Acıktım, akşam yemeğinde ne var?",
+  "ipa": "/ˈhʊŋɐ ˌhaːbn̩/",
+  "usage": "Çok acıkınca “Ich habe großen Hunger” denir, “sehr Hunger” değil.",
+  "synonyms": [],
+  "topics": [
+   "yemek",
+   "gunluk"
+  ],
+  "meaningEn": "to be hungry",
+  "exampleEn": "I'm hungry, what's for dinner?",
+  "usageEn": "When you are very hungry, say “Ich habe großen Hunger”, not “sehr Hunger”."
+ },
+ {
+  "term": "Glück haben",
+  "meaning": "şanslı olmak, şansı yaver gitmek",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Wir hatten Glück mit dem Wetter.",
+  "exampleTr": "Hava konusunda şanslıydık.",
+  "ipa": "/ˈɡlʏk ˌhaːbn̩/",
+  "usage": "“Glück gehabt!” tek başına “ucuz atlattın!” demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to be lucky",
+  "exampleEn": "We were lucky with the weather.",
+  "usageEn": "“Glück gehabt!” on its own means “that was lucky!”"
+ },
+ {
+  "term": "Pech haben",
+  "meaning": "şanssız olmak, şansı yaver gitmemek",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Heute habe ich echt Pech, mein Zug fällt schon wieder aus!",
+  "exampleTr": "Bugün hiç şansım yok, trenim yine iptal oldu!",
+  "ipa": "/ˈpɛç ˌhaːbn̩/",
+  "usage": "“Pech gehabt!” biraz alaycı biçimde “şansına küs!” demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "to be unlucky, to have bad luck",
+  "exampleEn": "I'm out of luck today, my train's been cancelled again!",
+  "usageEn": "“Pech gehabt!” is a slightly mocking “tough luck!”"
+ },
+ {
+  "term": "der Dollar",
+  "meaning": "dolar",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Wie viel Euro bekomme ich für hundert Dollar?",
+  "exampleTr": "Yüz dolar kaç euro ediyor?",
+  "ipa": "/deːɐ̯ ˈdɔlaʁ/",
+  "usage": "Sayılardan sonra değişmez: “zwanzig Dollar”, “hundert Euro”.",
+  "synonyms": [],
+  "topics": [
+   "alisveris",
+   "seyahat"
+  ],
+  "meaningEn": "dollar",
+  "exampleEn": "How many euros do I get for a hundred dollars?",
+  "usageEn": "It doesn't change after numbers: “zwanzig Dollar”, “hundert Euro”."
+ },
+ {
+  "term": "aufregend",
+  "meaning": "heyecan verici, heyecanlı",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Mein erster Tag in Berlin war richtig aufregend.",
+  "exampleTr": "Berlin'deki ilk günüm çok heyecan vericiydi.",
+  "ipa": "/ˈaʊ̯fˌʁeːɡn̩t/",
+  "usage": "Olay ya da film “aufregend”, heyecanlanan kişi “aufgeregt” olur.",
+  "synonyms": [
+   "spannend"
+  ],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "exciting, thrilling",
+  "exampleEn": "My first day in Berlin was really exciting.",
+  "usageEn": "An event is “aufregend”; a person who is excited is “aufgeregt”."
+ },
+ {
+  "term": "modern",
+  "meaning": "modern, çağdaş",
+  "pos": "sıfat",
+  "level": "A2",
+  "example": "Der neue Bahnhof sieht sehr modern aus.",
+  "exampleTr": "Yeni gar çok modern görünüyor.",
+  "ipa": "/moˈdɛʁn/",
+  "usage": "Vurgu ikinci hecededir. Zıt anlamlısı “altmodisch” (modası geçmiş).",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "modern",
+  "exampleEn": "The new station looks very modern.",
+  "usageEn": "The stress is on the second syllable. The opposite is “altmodisch” (old-fashioned)."
+ },
+ {
+  "term": "zu viel",
+  "meaning": "çok fazla, fazla",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Du arbeitest zu viel, mach mal eine Pause!",
+  "exampleTr": "Çok fazla çalışıyorsun, biraz ara ver!",
+  "ipa": "/tsuː ˈfiːl/",
+  "usage": "Ayrı yazılır. Çoğul isimlerle “zu viele” denir: “zu viele Autos”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "too much",
+  "exampleEn": "You work too much, take a break!",
+  "usageEn": "Written as two words. With plural nouns use “zu viele”: “zu viele Autos”."
+ },
+ {
+  "term": "weniger",
+  "meaning": "daha az",
+  "pos": "zarf",
+  "level": "A2",
+  "example": "Seit Januar trinke ich weniger Kaffee.",
+  "exampleTr": "Ocaktan beri daha az kahve içiyorum.",
+  "ipa": "/ˈveːnɪɡɐ/",
+  "usage": "Hiç değişmez: “weniger Zeit”, “weniger Leute”. Karşıtı “mehr”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "yemek"
+  ],
+  "meaningEn": "less, fewer",
+  "exampleEn": "I've been drinking less coffee since January.",
+  "usageEn": "It never changes: “weniger Zeit”, “weniger Leute”. The opposite is “mehr”."
+ },
+ {
+  "term": "spanisch",
+  "meaning": "İspanyol; İspanyolca",
+  "pos": "sıfat",
+  "level": "A2",
+  "example": "Kennst du ein gutes spanisches Restaurant?",
+  "exampleTr": "Bildiğin iyi bir İspanyol restoranı var mı?",
+  "ipa": "/ˈʃpaːnɪʃ/",
+  "usage": "Dil adı büyük yazılır: “Spanisch lernen”. “Das kommt mir spanisch vor” bu bana tuhaf geldi demektir.",
+  "synonyms": [],
+  "topics": [
+   "yemek",
+   "seyahat"
+  ],
+  "meaningEn": "Spanish",
+  "exampleEn": "Do you know a good Spanish restaurant?",
+  "usageEn": "The language has a capital letter: “Spanisch lernen”. “Das kommt mir spanisch vor” means “that seems odd”."
+ },
+ {
+  "term": "Auto fahren",
+  "meaning": "araba kullanmak, araba sürmek",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Meine Oma fährt immer noch gern Auto.",
+  "exampleTr": "Babaannem hâlâ severek araba kullanıyor.",
+  "ipa": "/ˈaʊ̯to ˌfaːʁən/",
+  "usage": "Perfekt: “ist Auto gefahren”. Arabayla gitmek “mit dem Auto fahren”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "seyahat"
+  ],
+  "meaningEn": "to drive (a car)",
+  "exampleEn": "My grandma still enjoys driving.",
+  "usageEn": "Perfect: “ist Auto gefahren”. To go by car is “mit dem Auto fahren”."
+ },
+ {
+  "term": "in letzter Zeit",
+  "meaning": "son zamanlarda",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "In letzter Zeit schlafe ich ziemlich schlecht.",
+  "exampleTr": "Son zamanlarda pek iyi uyuyamıyorum.",
+  "ipa": "/ɪn ˌlɛtstɐ ˈtsaɪ̯t/",
+  "usage": "Hâlâ süren durumlar için kullanılır; bir kez olan olay için “neulich” denir.",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "lately, recently",
+  "exampleEn": "I've been sleeping pretty badly lately.",
+  "usageEn": "Used for things that are still going on; for a single event say “neulich”."
+ },
+ {
+  "term": "vor Kurzem",
+  "meaning": "kısa süre önce, geçenlerde",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Unsere Nachbarn haben vor Kurzem ein Baby bekommen.",
+  "exampleTr": "Komşularımızın kısa süre önce bir bebeği oldu.",
+  "ipa": "/foːɐ̯ ˈkʊʁtsəm/",
+  "usage": "“Bis vor Kurzem” yakın zamana kadar demektir. Küçük harfle “vor kurzem” de doğrudur.",
+  "synonyms": [
+   "neulich",
+   "kürzlich"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "recently, not long ago",
+  "exampleEn": "Our neighbours had a baby not long ago.",
+  "usageEn": "“Bis vor Kurzem” means “until recently”. The spelling “vor kurzem” is also correct."
+ },
+ {
+  "term": "die Armee",
+  "meaning": "ordu",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Nach dem Abitur ging mein Cousin zur Armee.",
+  "exampleTr": "Kuzenim liseyi bitirince orduya katıldı.",
+  "ipa": "/diː aʁˈmeː/",
+  "usage": "Çoğulu “die Armeen”. Almanya'nın ordusuna “die Bundeswehr” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "army",
+  "exampleEn": "After leaving school my cousin joined the army.",
+  "usageEn": "Plural: “die Armeen”. Germany's army is called “die Bundeswehr”."
+ },
+ {
+  "term": "der Campus",
+  "meaning": "kampüs, yerleşke",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Viele Studenten wohnen direkt auf dem Campus.",
+  "exampleTr": "Birçok öğrenci kampüsün içinde kalıyor.",
+  "ipa": "/deːɐ̯ ˈkampʊs/",
+  "usage": "Çoğulu da “die Campus”. “Kampüste” demek için “auf dem Campus” denir.",
+  "synonyms": [],
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "campus",
+  "exampleEn": "Many students live right on campus.",
+  "usageEn": "The plural is also “die Campus”. “On campus” is “auf dem Campus”."
+ },
+ {
+  "term": "lockig",
+  "meaning": "kıvırcık (saç)",
+  "pos": "sıfat",
+  "level": "A2",
+  "example": "Das Baby hat jetzt schon lockige Haare.",
+  "exampleTr": "Bebeğin saçları şimdiden kıvırcık.",
+  "ipa": "/ˈlɔkɪç/",
+  "usage": "Bukleye “die Locke”, düz saça “glatte Haare” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "curly",
+  "exampleEn": "The baby already has curly hair.",
+  "usageEn": "A curl is “die Locke”; straight hair is “glatte Haare”."
+ },
+ {
+  "term": "die Waffe",
+  "meaning": "silah",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Polizei hat im Auto eine Waffe gefunden.",
+  "exampleTr": "Polis arabada bir silah bulmuş.",
+  "ipa": "/diː ˈvafə/",
+  "usage": "Çoğulu “die Waffen”. Tabanca “die Pistole”, tüfek “das Gewehr”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "weapon",
+  "exampleEn": "The police found a weapon in the car.",
+  "usageEn": "Plural: “die Waffen”. A pistol is “die Pistole”, a rifle “das Gewehr”."
+ },
+ {
+  "term": "töten",
+  "meaning": "öldürmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Töte die Spinne nicht, sie frisst Mücken!",
+  "exampleTr": "Örümceği öldürme, sivrisinekleri yiyor!",
+  "ipa": "/ˈtøːtn̩/",
+  "usage": "Perfekt: “hat getötet”. Ölmek “sterben”, ölü “tot”tur.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to kill",
+  "exampleEn": "Don't kill the spider, it eats mosquitoes!",
+  "usageEn": "Perfect: “hat getötet”. To die is “sterben”, dead is “tot”."
+ },
+ {
+  "term": "der Präsident",
+  "meaning": "cumhurbaşkanı, başkan",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Morgen besucht der Präsident unsere Stadt.",
+  "exampleTr": "Cumhurbaşkanı yarın şehrimize geliyor.",
+  "ipa": "/deːɐ̯ pʁɛziˈdɛnt/",
+  "usage": "Çoğulu “die Präsidenten”. Kulüp ve federasyon başkanı için de kullanılır.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "president",
+  "exampleEn": "The president is visiting our city tomorrow.",
+  "usageEn": "Plural: “die Präsidenten”. Also used for the head of a club or an association."
+ },
+ {
+  "term": "überraschend",
+  "meaning": "şaşırtıcı, beklenmedik",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Das Hotel war überraschend günstig.",
+  "exampleTr": "Otel şaşırtıcı derecede ucuzdu.",
+  "ipa": "/yːbɐˈʁaʃn̩t/",
+  "usage": "“Völlig überraschend” hiç beklenmedik biçimde demektir. Fiili “überraschen”dir.",
+  "synonyms": [
+   "unerwartet"
+  ],
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "surprising, unexpected",
+  "exampleEn": "The hotel was surprisingly cheap.",
+  "usageEn": "“Völlig überraschend” means “completely unexpectedly”. The verb is “überraschen”."
+ },
+ {
+  "term": "unglücklich",
+  "meaning": "mutsuz",
+  "pos": "sıfat",
+  "level": "A2",
+  "example": "Warum siehst du so unglücklich aus?",
+  "exampleTr": "Neden bu kadar mutsuz görünüyorsun?",
+  "ipa": "/ˈʊnˌɡlʏklɪç/",
+  "usage": "“Unglücklich verliebt sein” karşılıksız sevmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "unhappy",
+  "exampleEn": "Why do you look so unhappy?",
+  "usageEn": "“Unglücklich verliebt sein” means to love someone who doesn't love you back."
+ },
+ {
+  "term": "das Etikett",
+  "meaning": "etiket",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Schneid bitte das Etikett ab, es kratzt.",
+  "exampleTr": "Şu etiketi keser misin, kaşındırıyor.",
+  "ipa": "/das etiˈkɛt/",
+  "usage": "Çoğulu “die Etiketten” ya da “die Etiketts”. Fiyat etiketi “das Preisschild”dir.",
+  "synonyms": [],
+  "topics": [
+   "alisveris",
+   "gunluk"
+  ],
+  "meaningEn": "label, tag",
+  "exampleEn": "Please cut the label off, it's itchy.",
+  "usageEn": "Plural: “die Etiketten” or “die Etiketts”. A price tag is “das Preisschild”."
+ },
+ {
+  "term": "der Prinz",
+  "meaning": "prens",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Am Ende heiratet der Prinz ein einfaches Mädchen.",
+  "exampleTr": "Sonunda prens sıradan bir kızla evleniyor.",
+  "ipa": "/deːɐ̯ pʁɪnts/",
+  "usage": "Çoğulu “die Prinzen”; tekilde de “-en” alır: “den Prinzen”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "prince",
+  "exampleEn": "In the end the prince marries an ordinary girl.",
+  "usageEn": "Plural: “die Prinzen”; it also takes “-en” in the singular: “den Prinzen”."
+ },
+ {
+  "term": "unbequem",
+  "meaning": "rahatsız (koltuk, ayakkabı)",
+  "pos": "sıfat",
+  "level": "A2",
+  "example": "Mein neuer Bürostuhl ist leider total unbequem.",
+  "exampleTr": "Yeni ofis koltuğum maalesef hiç rahat değil.",
+  "ipa": "/ˈʊnbəˌkveːm/",
+  "usage": "“Eine unbequeme Frage” can sıkıcı, zor bir soru demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "uncomfortable",
+  "exampleEn": "Unfortunately my new office chair is really uncomfortable.",
+  "usageEn": "“Eine unbequeme Frage” is an awkward question."
+ },
+ {
+  "term": "gebraucht",
+  "meaning": "ikinci el, kullanılmış",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Mein Fahrrad habe ich gebraucht gekauft.",
+  "exampleTr": "Bisikletimi ikinci el aldım.",
+  "ipa": "/ɡəˈbʁaʊ̯xt/",
+  "usage": "İkinci el arabaya “der Gebrauchtwagen” denir; karşıtı “neu”dur.",
+  "synonyms": [],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "used, second-hand",
+  "exampleEn": "I bought my bike second-hand.",
+  "usageEn": "A used car is “der Gebrauchtwagen”; the opposite is “neu”."
+ },
+ {
+  "term": "zurückbringen",
+  "meaning": "geri getirmek, geri götürmek",
+  "pos": "fiil",
+  "level": "A2",
+  "example": "Ich muss die Bücher in die Bibliothek zurückbringen.",
+  "exampleTr": "Kitapları kütüphaneye geri götürmem lazım.",
+  "ipa": "/tsuˈʁʏkˌbʁɪŋən/",
+  "usage": "Perfekt: “hat zurückgebracht”. Birine geri vermek “zurückgeben”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "okul"
+  ],
+  "meaningEn": "to bring back, to take back",
+  "exampleEn": "I have to take the books back to the library.",
+  "usageEn": "Perfect: “hat zurückgebracht”. To give something back is “zurückgeben”."
+ },
+ {
+  "term": "keiner",
+  "meaning": "hiç kimse; hiçbiri",
+  "pos": "zamir",
+  "level": "A2",
+  "example": "Ich habe dreimal geklingelt, aber keiner macht auf.",
+  "exampleTr": "Üç kere zili çaldım ama kimse açmıyor.",
+  "ipa": "/ˈkaɪ̯nɐ/",
+  "usage": "“Niemand”ın günlük karşılığıdır ve çekilir: “Ich kenne hier keinen.”",
+  "synonyms": [
+   "niemand"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "nobody, no one; none",
+  "exampleEn": "I've rung three times, but nobody's answering the door.",
+  "usageEn": "The everyday word for “niemand”; it is declined: “Ich kenne hier keinen.”"
+ },
+ {
+  "term": "der Follower",
+  "meaning": "takipçi (sosyal medyada)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Ihr Kochkanal hat schon zehntausend Follower.",
+  "exampleTr": "Yemek kanalının şimdiden on bin takipçisi var.",
+  "ipa": "/deːɐ̯ ˈfɔloʊ̯ɐ/",
+  "usage": "Çoğulu da “die Follower”. Takip etmek “folgen”dir ve Dativ alır: “Ich folge dir.”",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "follower",
+  "exampleEn": "Her cooking channel already has ten thousand followers.",
+  "usageEn": "The plural is also “die Follower”. To follow is “folgen” with the dative: “Ich folge dir.”"
+ },
+ {
+  "term": "der Kopfsalat",
+  "meaning": "marul, göbekli marul",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Wasch den Kopfsalat gründlich, da ist oft Sand drin.",
+  "exampleTr": "Marulu iyice yıka, arasında çoğu zaman toprak oluyor.",
+  "ipa": "/deːɐ̯ ˈkɔpfzaˌlaːt/",
+  "usage": "Çoğulu “die Kopfsalate”. “Ein Kopf Salat” bir baş marul demektir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "lettuce",
+  "exampleEn": "Wash the lettuce thoroughly, there's often grit in it.",
+  "usageEn": "Plural: “die Kopfsalate”. “Ein Kopf Salat” is a head of lettuce."
+ },
+ {
+  "term": "die Glatze",
+  "meaning": "kellik, kel kafa",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mein Vater hatte schon mit dreißig eine Glatze.",
+  "exampleTr": "Babam daha otuz yaşında kel kalmış.",
+  "ipa": "/diː ˈɡlatsə/",
+  "usage": "Çoğulu “die Glatzen”. Kelleşmek “eine Glatze bekommen”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "bald head",
+  "exampleEn": "My father was already bald at thirty.",
+  "usageEn": "Plural: “die Glatzen”. To go bald is “eine Glatze bekommen”."
+ },
+ {
+  "term": "das Hostel",
+  "meaning": "hostel",
+  "pos": "isim",
+  "level": "A2",
+  "example": "In unserem Hostel gab es sogar Frühstück.",
+  "exampleTr": "Kaldığımız hostelde kahvaltı bile vardı.",
+  "ipa": "/das ˈhɔstl̩/",
+  "usage": "Çoğulu “die Hostels”. Vurgu ilk hecededir, “das Hotel”de ise ikincide.",
+  "synonyms": [],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "hostel",
+  "exampleEn": "They even served breakfast at our hostel.",
+  "usageEn": "Plural: “die Hostels”. The stress is on the first syllable; in “das Hotel” it is on the second."
+ },
+ {
+  "term": "die Olive",
+  "meaning": "zeytin",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Möchtest du grüne oder schwarze Oliven?",
+  "exampleTr": "Yeşil zeytin mi istersin, siyah mı?",
+  "ipa": "/diː oˈliːvə/",
+  "usage": "Çoğulu “die Oliven”. Çekirdeksiz zeytine “entsteinte Oliven” denir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "olive",
+  "exampleEn": "Would you like green or black olives?",
+  "usageEn": "Plural: “die Oliven”. Pitted olives are “entsteinte Oliven”."
+ },
+ {
+  "term": "das Olivenöl",
+  "meaning": "zeytinyağı",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Gib noch etwas Olivenöl in die Pfanne!",
+  "exampleTr": "Tavaya biraz daha zeytinyağı koy!",
+  "ipa": "/das oˈliːvn̩ˌøːl/",
+  "usage": "Genellikle çoğulu kullanılmaz. “Natives Olivenöl extra” sızma zeytinyağıdır.",
+  "synonyms": [],
+  "topics": [
+   "yemek",
+   "alisveris"
+  ],
+  "meaningEn": "olive oil",
+  "exampleEn": "Put a little more olive oil in the pan!",
+  "usageEn": "Usually no plural. “Natives Olivenöl extra” is extra virgin olive oil."
+ },
+ {
+  "term": "die Erdnuss",
+  "meaning": "yer fıstığı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Vorsicht, in den Keksen sind Erdnüsse!",
+  "exampleTr": "Dikkat, kurabiyelerde yer fıstığı var!",
+  "ipa": "/diː ˈeːɐ̯tˌnʊs/",
+  "usage": "Çoğulu “die Erdnüsse”. Antep fıstığı “die Pistazie”dir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "peanut",
+  "exampleEn": "Careful, there are peanuts in the biscuits!",
+  "usageEn": "Plural: “die Erdnüsse”. A pistachio is “die Pistazie”."
+ },
+ {
+  "term": "die Garnele",
+  "meaning": "karides",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Als Vorspeise nehme ich die Garnelen mit Knoblauch.",
+  "exampleTr": "Başlangıç olarak sarımsaklı karides alayım.",
+  "ipa": "/diː ɡaʁˈneːlə/",
+  "usage": "Çoğulu “die Garnelen”. Menülerde “Shrimps” ya da “Scampi” de yazar.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "prawn, shrimp",
+  "exampleEn": "I'll have the garlic prawns as a starter.",
+  "usageEn": "Plural: “die Garnelen”. Menus also say “Shrimps” or “Scampi”."
+ },
+ {
+  "term": "der Krebs",
+  "meaning": "kanser; yengeç",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Meine Tante hat den Krebs besiegt.",
+  "exampleTr": "Teyzem kanseri yendi.",
+  "ipa": "/deːɐ̯ kʁeːps/",
+  "usage": "Hastalığın çoğulu kullanılmaz; yengeçler “die Krebse”dir. Burcun adı da “Krebs”tir.",
+  "synonyms": [],
+  "topics": [
+   "saglik",
+   "doga"
+  ],
+  "meaningEn": "cancer; crab",
+  "exampleEn": "My aunt has beaten cancer.",
+  "usageEn": "The disease has no plural; crabs are “die Krebse”. The star sign is also “Krebs”."
+ },
+ {
+  "term": "das Schneidebrett",
+  "meaning": "kesme tahtası, doğrama tahtası",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Das Schneidebrett bitte nicht in die Spülmaschine!",
+  "exampleTr": "Kesme tahtasını bulaşık makinesine koyma lütfen!",
+  "ipa": "/das ˈʃnaɪ̯dəˌbʁɛt/",
+  "usage": "Çoğulu “die Schneidebretter”. “Schneiden” kesmek, “das Brett” tahta demektir.",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "chopping board",
+  "exampleEn": "Please don't put the chopping board in the dishwasher!",
+  "usageEn": "Plural: “die Schneidebretter”. “Schneiden” means to cut, “das Brett” means board."
+ },
+ {
+  "term": "angeln",
+  "meaning": "oltayla balık tutmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Opa geht jeden Sonntag mit mir angeln.",
+  "exampleTr": "Dedem her pazar beni balık tutmaya götürüyor.",
+  "ipa": "/ˈaŋl̩n/",
+  "usage": "Perfekt: “hat geangelt”. Olta “die Angel”, balığa gitmek “angeln gehen”dir.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to fish (with a rod)",
+  "exampleEn": "Grandpa takes me fishing every Sunday.",
+  "usageEn": "Perfect: “hat geangelt”. A fishing rod is “die Angel”; to go fishing is “angeln gehen”."
+ },
+ {
+  "term": "die Pfote",
+  "meaning": "pati",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Katze leckt sich die Pfoten.",
+  "exampleTr": "Kedi patilerini yalıyor.",
+  "ipa": "/diː ˈpfoːtə/",
+  "usage": "Çoğulu “die Pfoten”. Köpeğe “pati ver” demek için “Gib Pfote!” denir.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "paw",
+  "exampleEn": "The cat is licking its paws.",
+  "usageEn": "Plural: “die Pfoten”. To ask a dog for its paw, say “Gib Pfote!”"
+ },
+ {
+  "term": "die Rückfahrkarte",
+  "meaning": "gidiş dönüş bileti",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Eine Rückfahrkarte nach Köln, bitte.",
+  "exampleTr": "Köln'e bir gidiş dönüş bileti lütfen.",
+  "ipa": "/diː ˈʁʏkfaːɐ̯ˌkaʁtə/",
+  "usage": "Çoğulu “die Rückfahrkarten”. Gişede “Einfach oder hin und zurück?” diye sorulur.",
+  "synonyms": [],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "return ticket",
+  "exampleEn": "A return ticket to Cologne, please.",
+  "usageEn": "Plural: “die Rückfahrkarten”. At the counter they ask: “Einfach oder hin und zurück?”"
+ },
+ {
+  "term": "der Schlussverkauf",
+  "meaning": "sezon sonu indirimi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Den Mantel habe ich im Schlussverkauf zum halben Preis bekommen.",
+  "exampleTr": "Paltoyu sezon sonu indiriminde yarı fiyatına aldım.",
+  "ipa": "/deːɐ̯ ˈʃlʊsfɛɐ̯ˌkaʊ̯f/",
+  "usage": "Çoğulu “die Schlussverkäufe”. Vitrinlerde “SSV” yaz, “WSV” kış indirimi demektir.",
+  "synonyms": [],
+  "topics": [
+   "alisveris"
+  ],
+  "meaningEn": "end-of-season sale",
+  "exampleEn": "I got the coat half price in the end-of-season sale.",
+  "usageEn": "Plural: “die Schlussverkäufe”. In shop windows “SSV” is the summer sale, “WSV” the winter sale."
+ },
+ {
+  "term": "sich lustig machen",
+  "meaning": "dalga geçmek, alay etmek",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Alle machen sich über meinen neuen Haarschnitt lustig.",
+  "exampleTr": "Yeni saçımla herkes dalga geçiyor.",
+  "ipa": "/zɪç ˈlʊstɪç ˌmaxn̩/",
+  "usage": "“Über” + Akkusativ alır: “Mach dich nicht über mich lustig!”",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "to make fun (of someone)",
+  "exampleEn": "Everyone's making fun of my new haircut.",
+  "usageEn": "Takes “über” + accusative: “Mach dich nicht über mich lustig!”"
+ },
+ {
+  "term": "die Ratte",
+  "meaning": "sıçan, büyük fare",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Hilfe, im Keller ist eine Ratte!",
+  "exampleTr": "İmdat, bodrumda sıçan var!",
+  "ipa": "/diː ˈʁatə/",
+  "usage": "Çoğulu “die Ratten”. Evlerdeki küçük fareye “die Maus” denir.",
+  "synonyms": [],
+  "topics": [
+   "doga",
+   "ev"
+  ],
+  "meaningEn": "rat",
+  "exampleEn": "Help, there's a rat in the cellar!",
+  "usageEn": "Plural: “die Ratten”. The small house mouse is “die Maus”."
+ },
+ {
+  "term": "lächerlich",
+  "meaning": "gülünç, komik",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Mit diesem Hut sehe ich lächerlich aus.",
+  "exampleTr": "Bu şapkayla gülünç görünüyorum.",
+  "ipa": "/ˈlɛçɐlɪç/",
+  "usage": "“Sich lächerlich machen” kendini gülünç duruma düşürmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "ridiculous, laughable",
+  "exampleEn": "I look ridiculous in this hat.",
+  "usageEn": "“Sich lächerlich machen” means to make a fool of yourself."
+ },
+ {
+  "term": "die Zeremonie",
+  "meaning": "tören, seremoni",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Bei der Zeremonie hat sogar mein Vater geweint.",
+  "exampleTr": "Törende babam bile ağladı.",
+  "ipa": "/diː tseʁemoˈniː/",
+  "usage": "Çoğulu “die Zeremonien”. Ödül törenine “die Preisverleihung”, cenaze törenine “die Trauerfeier” denir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "ceremony",
+  "exampleEn": "Even my father cried at the ceremony.",
+  "usageEn": "Plural: “die Zeremonien”. An award ceremony is “die Preisverleihung”, a funeral service “die Trauerfeier”."
+ },
+ {
+  "term": "bestehen auf",
+  "meaning": "ısrar etmek, diretmek",
+  "pos": "ifade",
+  "level": "B2",
+  "example": "Mein Schwiegervater besteht darauf, die Rechnung zu bezahlen.",
+  "exampleTr": "Kayınpederim hesabı ödemekte ısrar ediyor.",
+  "ipa": "/bəˈʃteːən aʊ̯f/",
+  "usage": "“Auf” + Dativ alır: “auf einer Antwort bestehen”. Yan cümleden önce “darauf” olur.",
+  "synonyms": [],
+  "topics": [
+   "aile",
+   "gunluk"
+  ],
+  "meaningEn": "to insist on",
+  "exampleEn": "My father-in-law insists on paying the bill.",
+  "usageEn": "Takes “auf” + dative: “auf einer Antwort bestehen”. Before a clause it becomes “darauf”."
+ },
+ {
+  "term": "die Bombe",
+  "meaning": "bomba",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Bei Bauarbeiten wurde eine alte Bombe gefunden.",
+  "exampleTr": "İnşaat çalışmaları sırasında eski bir bomba bulundu.",
+  "ipa": "/diː ˈbɔmbə/",
+  "usage": "Çoğulu “die Bomben”. “Eine Bombe entschärfen” bombayı etkisiz hâle getirmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "bomb",
+  "exampleEn": "An old bomb was found during construction work.",
+  "usageEn": "Plural: “die Bomben”. “Eine Bombe entschärfen” means to defuse a bomb."
+ },
+ {
+  "term": "die Blase",
+  "meaning": "su toplaması, kabarcık; mesane",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Von den neuen Schuhen habe ich Blasen bekommen.",
+  "exampleTr": "Yeni ayakkabılar yüzünden ayağım su topladı.",
+  "ipa": "/diː ˈblaːzə/",
+  "usage": "Çoğulu “die Blasen”. “Die Blasenentzündung” mesane iltihabı, yani sistittir.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "blister, bubble; bladder",
+  "exampleEn": "My new shoes have given me blisters.",
+  "usageEn": "Plural: “die Blasen”. “Die Blasenentzündung” is a bladder infection."
+ },
+ {
+  "term": "begraben",
+  "meaning": "gömmek, toprağa vermek",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Wir haben unseren Kanarienvogel im Garten begraben.",
+  "exampleTr": "Kanaryamızı bahçeye gömdük.",
+  "ipa": "/bəˈɡʁaːbn̩/",
+  "usage": "Perfekt: “hat begraben”. Cenaze törenine “die Beerdigung” ya da “das Begräbnis” denir.",
+  "synonyms": [
+   "beerdigen"
+  ],
+  "topics": [
+   "aile",
+   "doga"
+  ],
+  "meaningEn": "to bury",
+  "exampleEn": "We buried our canary in the garden.",
+  "usageEn": "Perfect: “hat begraben”. A funeral is “die Beerdigung” or “das Begräbnis”."
+ },
+ {
+  "term": "ermutigen",
+  "meaning": "cesaretlendirmek, yüreklendirmek",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Meine Lehrerin hat mich ermutigt, Medizin zu studieren.",
+  "exampleTr": "Öğretmenim beni tıp okumam için cesaretlendirdi.",
+  "ipa": "/ɛɐ̯ˈmuːtɪɡn̩/",
+  "usage": "Perfekt: “hat ermutigt”. Günlük dilde “jemandem Mut machen” de denir.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "okul"
+  ],
+  "meaningEn": "to encourage",
+  "exampleEn": "My teacher encouraged me to study medicine.",
+  "usageEn": "Perfect: “hat ermutigt”. In everyday speech “jemandem Mut machen” is also common."
+ },
+ {
+  "term": "der Feind",
+  "meaning": "düşman",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Hund und Katze müssen keine Feinde sein.",
+  "exampleTr": "Kediyle köpeğin düşman olması şart değil.",
+  "ipa": "/deːɐ̯ faɪ̯nt/",
+  "usage": "Çoğulu “die Feinde”. Karşıtı “der Freund”dur; yazılışları benzer, karıştırmayın.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "doga"
+  ],
+  "meaningEn": "enemy",
+  "exampleEn": "Dogs and cats don't have to be enemies.",
+  "usageEn": "Plural: “die Feinde”. The opposite is “der Freund”; the spelling is similar, so take care."
+ },
+ {
+  "term": "der Verlobte",
+  "meaning": "nişanlı (erkek)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mein Verlobter wohnt noch in Izmir.",
+  "exampleTr": "Nişanlım hâlâ İzmir'de yaşıyor.",
+  "ipa": "/deːɐ̯ fɛɐ̯ˈloːptə/",
+  "usage": "Sıfat gibi çekilir: “der Verlobte”, “mein Verlobter”. Nişanlı kadına “die Verlobte” denir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "fiancé",
+  "exampleEn": "My fiancé still lives in Izmir.",
+  "usageEn": "Declined like an adjective: “der Verlobte”, “mein Verlobter”. A woman is “die Verlobte”."
+ },
+ {
+  "term": "explodieren",
+  "meaning": "patlamak, infilak etmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Leg das Ei nicht in die Mikrowelle, sonst explodiert es!",
+  "exampleTr": "Yumurtayı mikrodalgaya koyma, yoksa patlar!",
+  "ipa": "/ɛksploˈdiːʁən/",
+  "usage": "Perfekt: “ist explodiert”. Fiyatlar için de söylenir: “Die Mieten explodieren.”",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "gunluk"
+  ],
+  "meaningEn": "to explode",
+  "exampleEn": "Don't put the egg in the microwave or it'll explode!",
+  "usageEn": "Perfect: “ist explodiert”. Also said of prices: “Die Mieten explodieren.”"
+ },
+ {
+  "term": "platzen",
+  "meaning": "patlamak (balon, lastik)",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Auf der Autobahn ist uns ein Reifen geplatzt.",
+  "exampleTr": "Otoyolda lastiğimiz patladı.",
+  "ipa": "/ˈplatsn̩/",
+  "usage": "Perfekt: “ist geplatzt”. Suya düşen plan ya da randevu için de söylenir.",
+  "synonyms": [],
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to burst",
+  "exampleEn": "We had a tyre burst on the motorway.",
+  "usageEn": "Perfect: “ist geplatzt”. Also said of a plan or meeting that falls through."
+ },
+ {
+  "term": "faszinierend",
+  "meaning": "büyüleyici, hayranlık verici",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Ich finde es faszinierend, wie schnell Kinder Sprachen lernen.",
+  "exampleTr": "Çocukların dilleri bu kadar çabuk öğrenmesi bence büyüleyici.",
+  "ipa": "/fastsiˈniːʁənt/",
+  "usage": "Fiili “faszinieren”dir: “Der Weltraum fasziniert mich.”",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "fascinating",
+  "exampleEn": "I find it fascinating how fast children learn languages.",
+  "usageEn": "The verb is “faszinieren”: “Der Weltraum fasziniert mich.”"
+ },
+ {
+  "term": "die Unordnung",
+  "meaning": "dağınıklık, düzensizlik",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Entschuldige die Unordnung, ich hatte keine Zeit zum Aufräumen.",
+  "exampleTr": "Dağınıklık için kusura bakma, toplamaya vaktim olmadı.",
+  "ipa": "/diː ˈʊnˌɔʁdnʊŋ/",
+  "usage": "Genellikle çoğulu kullanılmaz. Karşıtı “die Ordnung”, sıfatı “unordentlich”tir.",
+  "synonyms": [
+   "Durcheinander"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "mess, untidiness",
+  "exampleEn": "Sorry about the mess, I didn't have time to tidy up.",
+  "usageEn": "Usually no plural. The opposite is “die Ordnung”; the adjective is “unordentlich”."
+ },
+ {
+  "term": "der Mord",
+  "meaning": "cinayet",
+  "pos": "isim",
+  "level": "B2",
+  "example": "In dem Krimi geht es um einen Mord im Zug.",
+  "exampleTr": "Polisiye romanda trende işlenen bir cinayet anlatılıyor.",
+  "ipa": "/deːɐ̯ mɔʁt/",
+  "usage": "Çoğulu “die Morde”. “Einen Mord begehen” cinayet işlemek demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "murder",
+  "exampleEn": "The crime novel is about a murder on a train.",
+  "usageEn": "Plural: “die Morde”. “Einen Mord begehen” means to commit murder."
+ },
+ {
+  "term": "der Priester",
+  "meaning": "rahip, papaz",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Dieser Priester hat schon meine Eltern getraut.",
+  "exampleTr": "Annemle babamın nikâhını da bu rahip kıymış.",
+  "ipa": "/deːɐ̯ ˈpʁiːstɐ/",
+  "usage": "Çoğulu da “die Priester”. Protestan din görevlisine “der Pfarrer” ya da “der Pastor” denir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "priest",
+  "exampleEn": "This priest married my parents, too.",
+  "usageEn": "The plural is also “die Priester”. A Protestant minister is “der Pfarrer” or “der Pastor”."
+ },
+ {
+  "term": "der Gefangene",
+  "meaning": "mahkûm, tutuklu; esir",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Die Gefangenen dürfen einmal pro Woche telefonieren.",
+  "exampleTr": "Mahkûmlar haftada bir kez telefon edebiliyor.",
+  "ipa": "/deːɐ̯ ɡəˈfaŋənə/",
+  "usage": "Sıfat gibi çekilir: “ein Gefangener”, “die Gefangenen”. Hapishane “das Gefängnis”tir.",
+  "synonyms": [
+   "Häftling"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "prisoner",
+  "exampleEn": "The prisoners are allowed to phone once a week.",
+  "usageEn": "Declined like an adjective: “ein Gefangener”, “die Gefangenen”. A prison is “das Gefängnis”."
+ },
+ {
+  "term": "qualifiziert",
+  "meaning": "kalifiye, nitelikli",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Qualifizierte Handwerker sind im Moment schwer zu finden.",
+  "exampleTr": "Şu sıralar kalifiye usta bulmak zor.",
+  "ipa": "/kvalifiˈtsiːɐ̯t/",
+  "usage": "“Für” ile kullanılır: “für die Stelle qualifiziert sein”.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "qualified, skilled",
+  "exampleEn": "It's hard to find qualified tradespeople at the moment.",
+  "usageEn": "Used with “für”: “für die Stelle qualifiziert sein”."
+ },
+ {
+  "term": "freilassen",
+  "meaning": "serbest bırakmak, salmak",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Als der Igel wieder gesund war, haben wir ihn freigelassen.",
+  "exampleTr": "Kirpi iyileşince onu serbest bıraktık.",
+  "ipa": "/ˈfʁaɪ̯ˌlasn̩/",
+  "usage": "Perfekt: “hat freigelassen”. Haberlerde tutuklular ve rehineler için kullanılır.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "to release, to set free",
+  "exampleEn": "When the hedgehog was well again, we set it free.",
+  "usageEn": "Perfect: “hat freigelassen”. In the news it is used for prisoners and hostages."
+ },
+ {
+  "term": "erneuerbar",
+  "meaning": "yenilenebilir",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Unser Dorf bekommt seinen Strom nur aus erneuerbaren Energien.",
+  "exampleTr": "Köyümüzün elektriği yalnızca yenilenebilir enerjiden geliyor.",
+  "ipa": "/ɛɐ̯ˈnɔɪ̯ɐbaːɐ̯/",
+  "usage": "En sık çoğul kalıpta geçer: “erneuerbare Energien” (yenilenebilir enerji).",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "renewable",
+  "exampleEn": "All of our village's electricity comes from renewable energy.",
+  "usageEn": "Most common in the plural phrase “erneuerbare Energien” (renewable energy)."
+ },
+ {
+  "term": "in Rente gehen",
+  "meaning": "emekli olmak",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Unser Hausmeister geht im Sommer in Rente.",
+  "exampleTr": "Kapıcımız yazın emekli oluyor.",
+  "ipa": "/ɪn ˈʁɛntə ˌɡeːən/",
+  "usage": "Perfekt: “ist in Rente gegangen”. Devlet memurları için “in Pension gehen” denir.",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to retire",
+  "exampleEn": "Our caretaker is retiring in the summer.",
+  "usageEn": "Perfect: “ist in Rente gegangen”. For civil servants people say “in Pension gehen”."
+ },
+ {
+  "term": "der Sklave",
+  "meaning": "köle",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Der Film handelt von einem Sklaven im alten Rom.",
+  "exampleTr": "Film, eski Roma'da yaşayan bir köleyi anlatıyor.",
+  "ipa": "/deːɐ̯ ˈsklaːvə/",
+  "usage": "Çoğulu “die Sklaven”. Köleliğe “die Sklaverei” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "akademik"
+  ],
+  "meaningEn": "slave",
+  "exampleEn": "The film is about a slave in ancient Rome.",
+  "usageEn": "Plural: “die Sklaven”. Slavery is “die Sklaverei”."
+ },
+ {
+  "term": "überleben",
+  "meaning": "hayatta kalmak, sağ kurtulmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Wie durch ein Wunder haben alle den Unfall überlebt.",
+  "exampleTr": "Mucize eseri herkes kazadan sağ kurtuldu.",
+  "ipa": "/yːbɐˈleːbn̩/",
+  "usage": "Perfekt: “hat überlebt”; “über” ayrılmaz. Akkusativ alır: “den Unfall überleben”.",
+  "synonyms": [],
+  "topics": [
+   "saglik",
+   "gunluk"
+  ],
+  "meaningEn": "to survive",
+  "exampleEn": "Miraculously, everyone survived the accident.",
+  "usageEn": "Perfect: “hat überlebt”; “über” doesn't separate. It takes the accusative: “den Unfall überleben”."
+ },
+ {
+  "term": "winzig",
+  "meaning": "minicik, küçücük",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Schau mal, wie winzig die Babyschuhe sind!",
+  "exampleTr": "Şu bebek ayakkabılarına bak, minicik!",
+  "ipa": "/ˈvɪntsɪç/",
+  "usage": "“Klein”dan çok daha küçük demektir; karşıtı “riesig” (kocaman).",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "tiny",
+  "exampleEn": "Look how tiny these baby shoes are!",
+  "usageEn": "Much smaller than “klein”; the opposite is “riesig” (huge)."
+ },
+ {
+  "term": "die Tube",
+  "meaning": "tüp (krem, diş macunu)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Zahnpasta ist leer, nimm eine neue Tube!",
+  "exampleTr": "Diş macunu bitmiş, yeni bir tüp al!",
+  "ipa": "/diː ˈtuːbə/",
+  "usage": "Çoğulu “die Tuben”. “Auf die Tube drücken” gaza basmak, acele etmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "tube",
+  "exampleEn": "The toothpaste's finished, take a new tube!",
+  "usageEn": "Plural: “die Tuben”. “Auf die Tube drücken” means to step on it, to hurry up."
+ },
+ {
+  "term": "heftig",
+  "meaning": "şiddetli, sert",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Gestern Nacht gab es ein heftiges Gewitter.",
+  "exampleTr": "Dün gece şiddetli bir fırtına koptu.",
+  "ipa": "/ˈhɛftɪç/",
+  "usage": "“Ein heftiger Streit” şiddetli kavga demektir. Gençler şaşırınca “Heftig!” der.",
+  "synonyms": [
+   "stark"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "violent, intense, heavy",
+  "exampleEn": "There was a violent thunderstorm last night.",
+  "usageEn": "“Ein heftiger Streit” is a fierce argument. Young people say “Heftig!” when something amazes them."
+ },
+ {
+  "term": "die künstliche Intelligenz",
+  "meaning": "yapay zekâ",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Künstliche Intelligenz schreibt heute sogar Gedichte.",
+  "exampleTr": "Yapay zekâ artık şiir bile yazıyor.",
+  "ipa": "/diː ˈkʏnstlɪçə ɪntɛliˈɡɛnts/",
+  "usage": "Kısaltması “die KI”dir ve “ka-i” diye okunur.",
+  "synonyms": [
+   "KI"
+  ],
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "artificial intelligence",
+  "exampleEn": "These days artificial intelligence even writes poems.",
+  "usageEn": "The abbreviation is “die KI”; the two letters are pronounced separately."
+ },
+ {
+  "term": "beschleunigen",
+  "meaning": "hızlandırmak; hızlanmak",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Können Sie die Bearbeitung meines Antrags beschleunigen?",
+  "exampleTr": "Başvurumun işlemlerini hızlandırabilir misiniz?",
+  "ipa": "/bəˈʃlɔɪ̯nɪɡn̩/",
+  "usage": "Perfekt: “hat beschleunigt”. Araç hızlanınca da kullanılır: “Das Auto beschleunigt.”",
+  "synonyms": [],
+  "topics": [
+   "is"
+  ],
+  "meaningEn": "to speed up, to accelerate",
+  "exampleEn": "Can you speed up the processing of my application?",
+  "usageEn": "Perfect: “hat beschleunigt”. Also used when a vehicle speeds up: “Das Auto beschleunigt.”"
+ },
+ {
+  "term": "einstecken",
+  "meaning": "cebine koymak, yanına almak; fişe takmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Hast du den Hausschlüssel eingesteckt?",
+  "exampleTr": "Evin anahtarını yanına aldın mı?",
+  "ipa": "/ˈaɪ̯nˌʃtɛkn̩/",
+  "usage": "Perfekt: “hat eingesteckt”. Fişe takmak anlamı da vardır: “Steck das Ladekabel ein!”",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "ev"
+  ],
+  "meaningEn": "to put in your pocket, to take along; to plug in",
+  "exampleEn": "Have you got the front door key with you?",
+  "usageEn": "Perfect: “hat eingesteckt”. It also means to plug in: “Steck das Ladekabel ein!”"
+ },
+ {
+  "term": "krankgeschrieben",
+  "meaning": "raporlu (hastalık izninde)",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Ich bin bis Freitag krankgeschrieben.",
+  "exampleTr": "Cumaya kadar raporluyum.",
+  "ipa": "/ˈkʁaŋkɡəˌʃʁiːbn̩/",
+  "usage": "Doktorun verdiği rapora “die Krankmeldung” ya da “die Krankschreibung” denir.",
+  "synonyms": [],
+  "topics": [
+   "saglik",
+   "is"
+  ],
+  "meaningEn": "on sick leave",
+  "exampleEn": "I'm on sick leave until Friday.",
+  "usageEn": "The doctor's certificate is “die Krankmeldung” or “die Krankschreibung”."
+ },
+ {
+  "term": "der Regenwald",
+  "meaning": "yağmur ormanı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Jedes Jahr verschwindet ein weiteres Stück Regenwald.",
+  "exampleTr": "Her yıl yağmur ormanlarının bir bölümü daha yok oluyor.",
+  "ipa": "/deːɐ̯ ˈʁeːɡn̩ˌvalt/",
+  "usage": "Çoğulu “die Regenwälder”. “Der tropische Regenwald” tropikal yağmur ormanıdır.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "rainforest",
+  "exampleEn": "Every year another piece of rainforest disappears.",
+  "usageEn": "Plural: “die Regenwälder”. “Der tropische Regenwald” is the tropical rainforest."
+ },
+ {
+  "term": "die Ehrlichkeit",
+  "meaning": "dürüstlük",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Danke für deine Ehrlichkeit, das hilft mir wirklich.",
+  "exampleTr": "Dürüstlüğün için teşekkürler, bu bana gerçekten yardımcı oldu.",
+  "ipa": "/diː ˈeːɐ̯lɪçkaɪ̯t/",
+  "usage": "Genellikle çoğulu kullanılmaz. “-keit” ile biten isimler hep dişildir.",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "honesty",
+  "exampleEn": "Thanks for your honesty, that really helps me.",
+  "usageEn": "Usually no plural. Nouns ending in “-keit” are always feminine."
+ },
+ {
+  "term": "der Daumen",
+  "meaning": "başparmak",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Das Baby lutscht am Daumen.",
+  "exampleTr": "Bebek başparmağını emiyor.",
+  "ipa": "/deːɐ̯ ˈdaʊ̯mən/",
+  "usage": "Çoğulu da “die Daumen”. “Ich drücke dir die Daumen” sana bol şans demektir.",
+  "synonyms": [],
+  "topics": [
+   "saglik",
+   "aile"
+  ],
+  "meaningEn": "thumb",
+  "exampleEn": "The baby is sucking its thumb.",
+  "usageEn": "The plural is also “die Daumen”. “Ich drücke dir die Daumen” means “fingers crossed for you”."
+ },
+ {
+  "term": "das Horn",
+  "meaning": "boynuz; korno",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Ziege hat nur noch ein Horn.",
+  "exampleTr": "Keçinin tek boynuzu kalmış.",
+  "ipa": "/das hɔʁn/",
+  "usage": "Çoğulu “die Hörner”. Araba kornası “die Hupe”dir.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "horn",
+  "exampleEn": "The goat only has one horn left.",
+  "usageEn": "Plural: “die Hörner”. A car horn is “die Hupe”."
+ },
+ {
+  "term": "auswendig lernen",
+  "meaning": "ezberlemek",
+  "pos": "ifade",
+  "level": "B1",
+  "example": "Für morgen müssen wir ein Gedicht auswendig lernen.",
+  "exampleTr": "Yarına bir şiir ezberlememiz gerekiyor.",
+  "ipa": "/ˈaʊ̯sˌvɛndɪç ˌlɛʁnən/",
+  "usage": "Perfekt: “hat auswendig gelernt”. “Auswendig können” ezbere bilmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "to learn by heart, to memorise",
+  "exampleEn": "We have to learn a poem by heart for tomorrow.",
+  "usageEn": "Perfect: “hat auswendig gelernt”. “Auswendig können” means to know something by heart."
+ },
+ {
+  "term": "der Millimeter",
+  "meaning": "milimetre",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Das Regal ist fünf Millimeter zu breit!",
+  "exampleTr": "Raf beş milimetre geniş geldi!",
+  "ipa": "/deːɐ̯ ˈmɪliˌmeːtɐ/",
+  "usage": "Çoğulu da “die Millimeter”. “Das war Millimeterarbeit!” kıl payı sığdı demektir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "millimetre",
+  "exampleEn": "The shelf is five millimetres too wide!",
+  "usageEn": "The plural is also “die Millimeter”. “Das war Millimeterarbeit!” means “that was a tight fit!”"
+ },
+ {
+  "term": "kabellos",
+  "meaning": "kablosuz",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Im neuen Auto lädt mein Handy kabellos.",
+  "exampleTr": "Yeni arabada telefonum kablosuz şarj oluyor.",
+  "ipa": "/ˈkaːbl̩loːs/",
+  "usage": "“-los” eki “-sız” demektir: “arbeitslos” işsiz, “kostenlos” ücretsiz.",
+  "synonyms": [
+   "drahtlos"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "wireless",
+  "exampleEn": "In the new car my phone charges wirelessly.",
+  "usageEn": "The ending “-los” means “without”: “arbeitslos” (unemployed), “kostenlos” (free of charge)."
+ },
+ {
+  "term": "unbegrenzt",
+  "meaning": "sınırsız",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Mit diesem Tarif kannst du unbegrenzt telefonieren.",
+  "exampleTr": "Bu tarifeyle sınırsız konuşabilirsin.",
+  "ipa": "/ˈʊnbəˌɡʁɛntst/",
+  "usage": "Karşıtı “begrenzt” (sınırlı). “Unbegrenzt haltbar” süresiz dayanır, bozulmaz demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "alisveris"
+  ],
+  "meaningEn": "unlimited",
+  "exampleEn": "With this plan you can make unlimited calls.",
+  "usageEn": "The opposite is “begrenzt” (limited). “Unbegrenzt haltbar” means it keeps forever."
+ },
+ {
+  "term": "der Mörder",
+  "meaning": "katil",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Wer der Mörder ist, erfährt man erst am Schluss.",
+  "exampleTr": "Katilin kim olduğu ancak sonunda ortaya çıkıyor.",
+  "ipa": "/deːɐ̯ ˈmœʁdɐ/",
+  "usage": "Çoğulu da “die Mörder”. Kadın katile “die Mörderin” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "murderer",
+  "exampleEn": "You only find out at the end who the murderer is.",
+  "usageEn": "The plural is also “die Mörder”. A female murderer is “die Mörderin”."
+ },
+ {
+  "term": "vermasseln",
+  "meaning": "batırmak, berbat etmek",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Ich habe die Führerscheinprüfung total vermasselt.",
+  "exampleTr": "Ehliyet sınavını fena batırdım.",
+  "ipa": "/fɛɐ̯ˈmasl̩n/",
+  "usage": "Perfekt: “hat vermasselt”. Samimi dildedir; resmî yazıda kullanılmaz.",
+  "synonyms": [],
+  "topics": [
+   "okul",
+   "gunluk"
+  ],
+  "meaningEn": "to mess up, to blow",
+  "exampleEn": "I completely messed up my driving test.",
+  "usageEn": "Perfect: “hat vermasselt”. It is informal, so don't use it in formal writing."
+ },
+ {
+  "term": "zurückzahlen",
+  "meaning": "geri ödemek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Das Geld zahle ich dir am Montag zurück.",
+  "exampleTr": "Parayı sana pazartesi geri öderim.",
+  "ipa": "/tsuˈʁʏkˌtsaːlən/",
+  "usage": "Perfekt: “hat zurückgezahlt”. “Einen Kredit zurückzahlen” krediyi geri ödemek demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to pay back",
+  "exampleEn": "I'll pay you back on Monday.",
+  "usageEn": "Perfect: “hat zurückgezahlt”. “Einen Kredit zurückzahlen” means to pay off a loan."
+ },
+ {
+  "term": "geschwollen",
+  "meaning": "şişmiş, şiş",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Nach dem langen Flug waren meine Füße geschwollen.",
+  "exampleTr": "Uzun uçuştan sonra ayaklarım şişmişti.",
+  "ipa": "/ɡəˈʃvɔlən/",
+  "usage": "“Schwellen” (şişmek) fiilinden gelir. “Geschwollen reden” ağdalı konuşmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "swollen",
+  "exampleEn": "My feet were swollen after the long flight.",
+  "usageEn": "From the verb “schwellen” (to swell). “Geschwollen reden” means to talk pompously."
+ },
+ {
+  "term": "die Wimper",
+  "meaning": "kirpik",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Du hast eine Wimper auf der Wange, wünsch dir was!",
+  "exampleTr": "Yanağında kirpik var, bir dilek tut!",
+  "ipa": "/diː ˈvɪmpɐ/",
+  "usage": "Çoğulu “die Wimpern”. Rimele “die Wimperntusche” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "saglik"
+  ],
+  "meaningEn": "eyelash",
+  "exampleEn": "There's an eyelash on your cheek, make a wish!",
+  "usageEn": "Plural: “die Wimpern”. Mascara is “die Wimperntusche”."
+ },
+ {
+  "term": "die Falte",
+  "meaning": "kırışıklık; kat, kıvrım",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Opa hat vom vielen Lachen Falten um die Augen.",
+  "exampleTr": "Dedemin göz kenarlarında çok gülmekten kırışıklıklar oluşmuş.",
+  "ipa": "/diː ˈfaltə/",
+  "usage": "Çoğulu “die Falten”. Kumaştaki kat ve kırışıklara da “Falten” denir.",
+  "synonyms": [],
+  "topics": [
+   "saglik",
+   "aile"
+  ],
+  "meaningEn": "wrinkle, crease, fold",
+  "exampleEn": "Grandpa has wrinkles around his eyes from laughing so much.",
+  "usageEn": "Plural: “die Falten”. It is also used for folds and creases in fabric."
+ },
+ {
+  "term": "die Pfütze",
+  "meaning": "su birikintisi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Kinder springen in jede Pfütze.",
+  "exampleTr": "Çocuklar gördükleri her su birikintisine atlıyor.",
+  "ipa": "/diː ˈpfʏtsə/",
+  "usage": "Çoğulu “die Pfützen”. Baştaki “pf” araya ünlü girmeden, birlikte okunur.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "puddle",
+  "exampleEn": "The children jump in every puddle.",
+  "usageEn": "Plural: “die Pfützen”. The initial “pf” is pronounced together, without a vowel in between."
+ },
+ {
+  "term": "schnarchen",
+  "meaning": "horlamak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Unser Hund schnarcht lauter als mein Mann.",
+  "exampleTr": "Köpeğimiz kocamdan daha yüksek sesle horluyor.",
+  "ipa": "/ˈʃnaʁçn̩/",
+  "usage": "Perfekt: “hat geschnarcht”. “ch” burada “ich”teki gibi yumuşak okunur.",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "saglik"
+  ],
+  "meaningEn": "to snore",
+  "exampleEn": "Our dog snores louder than my husband.",
+  "usageEn": "Perfect: “hat geschnarcht”. The “ch” is soft, as in “ich”."
+ },
+ {
+  "term": "der Heizkörper",
+  "meaning": "kalorifer peteği, radyatör",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Leg die nassen Socken auf den Heizkörper!",
+  "exampleTr": "Islak çorapları peteğin üstüne koy!",
+  "ipa": "/deːɐ̯ ˈhaɪ̯tsˌkœʁpɐ/",
+  "usage": "Çoğulu da “die Heizkörper”. Bütün ısıtma sistemine “die Heizung” denir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "radiator",
+  "exampleEn": "Put the wet socks on the radiator!",
+  "usageEn": "The plural is also “die Heizkörper”. The whole heating system is “die Heizung”."
+ },
+ {
+  "term": "die Minze",
+  "meaning": "nane",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Streu zum Schluss etwas Minze über den Joghurt!",
+  "exampleTr": "En son yoğurdun üzerine biraz nane serp!",
+  "ipa": "/diː ˈmɪntsə/",
+  "usage": "Genellikle çoğulu kullanılmaz. Nane çayına “der Pfefferminztee” denir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "mint",
+  "exampleEn": "Finally, sprinkle some mint over the yoghurt!",
+  "usageEn": "Usually no plural. Mint tea is “der Pfefferminztee”."
+ },
+ {
+  "term": "die Kichererbse",
+  "meaning": "nohut",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Die Kichererbsen müssen über Nacht im Wasser liegen.",
+  "exampleTr": "Nohudu akşamdan suya koymak lazım.",
+  "ipa": "/diː ˈkɪçɐˌɛʁpsə/",
+  "usage": "Genellikle çoğul kullanılır: “die Kichererbsen”. Bezelye ise “die Erbse”dir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "chickpea",
+  "exampleEn": "The chickpeas have to soak overnight.",
+  "usageEn": "Usually plural: “die Kichererbsen”. A pea is “die Erbse”."
+ },
+ {
+  "term": "der Kreuzkümmel",
+  "meaning": "kimyon",
+  "pos": "isim",
+  "level": "B1",
+  "example": "An die Linsensuppe gehört unbedingt Kreuzkümmel.",
+  "exampleTr": "Mercimek çorbasına mutlaka kimyon konur.",
+  "ipa": "/deːɐ̯ ˈkʁɔɪ̯tsˌkʏml̩/",
+  "usage": "Genellikle çoğulu kullanılmaz. “Der Kümmel” ise başka bir baharattır: keraviye (Karaman kimyonu).",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "cumin",
+  "exampleEn": "Lentil soup definitely needs cumin.",
+  "usageEn": "Usually no plural. “Der Kümmel” is a different spice: caraway."
+ },
+ {
+  "term": "satthaben",
+  "meaning": "bıkmak, usanmak",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Ich habe diesen Regen so langsam satt.",
+  "exampleTr": "Bu yağmurdan artık bıktım.",
+  "ipa": "/ˈzatˌhaːbn̩/",
+  "usage": "Perfekt: “hat sattgehabt”. Ayrılır ve Akkusativ alır: “Ich habe es satt!”",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to be fed up with",
+  "exampleEn": "I'm getting fed up with this rain.",
+  "usageEn": "Perfect: “hat sattgehabt”. It separates and takes the accusative: “Ich habe es satt!”"
+ },
+ {
+  "term": "die Reibe",
+  "meaning": "rende",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Gib mir mal die Reibe für den Käse!",
+  "exampleTr": "Peynir için rendeyi uzatır mısın?",
+  "ipa": "/diː ˈʁaɪ̯bə/",
+  "usage": "Çoğulu “die Reiben”. Rendelemek “reiben”dir: “Käse reiben”.",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "grater",
+  "exampleEn": "Pass me the grater for the cheese, would you?",
+  "usageEn": "Plural: “die Reiben”. To grate is “reiben”: “Käse reiben”."
+ },
+ {
+  "term": "das Studentenwohnheim",
+  "meaning": "öğrenci yurdu",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Im ersten Semester habe ich im Studentenwohnheim gewohnt.",
+  "exampleTr": "İlk dönem öğrenci yurdunda kaldım.",
+  "ipa": "/das ʃtuˈdɛntn̩ˌvoːnhaɪ̯m/",
+  "usage": "Çoğulu “die Studentenwohnheime”. Konuşmada kısaca “das Wohnheim” denir.",
+  "synonyms": [],
+  "topics": [
+   "okul",
+   "ev"
+  ],
+  "meaningEn": "student hall of residence, dormitory",
+  "exampleEn": "I lived in a student hall of residence in my first semester.",
+  "usageEn": "Plural: “die Studentenwohnheime”. In speech it is often just “das Wohnheim”."
+ },
+ {
+  "term": "der Screenshot",
+  "meaning": "ekran görüntüsü",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mach schnell einen Screenshot, gleich ist die Nachricht weg!",
+  "exampleTr": "Çabuk ekran görüntüsü al, mesaj birazdan silinecek!",
+  "ipa": "/deːɐ̯ ˈskʁiːnˌʃɔt/",
+  "usage": "Çoğulu “die Screenshots”. “Einen Screenshot machen” ekran görüntüsü almak demektir.",
+  "synonyms": [
+   "Bildschirmfoto"
+  ],
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "screenshot",
+  "exampleEn": "Quick, take a screenshot, the message will be gone in a second!",
+  "usageEn": "Plural: “die Screenshots”. “Einen Screenshot machen” means to take a screenshot."
+ },
+ {
+  "term": "die Suchmaschine",
+  "meaning": "arama motoru",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Gib den Namen einfach in die Suchmaschine ein!",
+  "exampleTr": "İsmi arama motoruna yazman yeter!",
+  "ipa": "/diː ˈzuːxmaˌʃiːnə/",
+  "usage": "Çoğulu “die Suchmaschinen”. “Im Internet suchen” internette aramak demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "search engine",
+  "exampleEn": "Just type the name into the search engine!",
+  "usageEn": "Plural: “die Suchmaschinen”. “Im Internet suchen” means to search online."
+ },
+ {
+  "term": "das Leck",
+  "meaning": "sızıntı, kaçak (su, gaz)",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Unter der Spüle ist ein Leck, alles ist nass.",
+  "exampleTr": "Evyenin altında su kaçağı var, her yer ıslak.",
+  "ipa": "/das lɛk/",
+  "usage": "Çoğulu “die Lecks”. “Ein Leck haben” su ya da gaz kaçırmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "leak",
+  "exampleEn": "There's a leak under the sink, everything's wet.",
+  "usageEn": "Plural: “die Lecks”. “Ein Leck haben” means to leak."
+ },
+ {
+  "term": "beleuchten",
+  "meaning": "aydınlatmak, ışıklandırmak",
+  "pos": "fiil",
+  "level": "B2",
+  "example": "Abends wird die alte Brücke schön beleuchtet.",
+  "exampleTr": "Akşamları eski köprü çok güzel ışıklandırılıyor.",
+  "ipa": "/bəˈlɔɪ̯çtn̩/",
+  "usage": "Perfekt: “hat beleuchtet”. “Ein Thema beleuchten” bir konuyu ele almak demektir.",
+  "synonyms": [],
+  "topics": [
+   "seyahat",
+   "ev"
+  ],
+  "meaningEn": "to light up, to illuminate",
+  "exampleEn": "In the evenings the old bridge is beautifully lit up.",
+  "usageEn": "Perfect: “hat beleuchtet”. “Ein Thema beleuchten” means to examine a topic."
+ },
+ {
+  "term": "naiv",
+  "meaning": "saf, naif",
+  "pos": "sıfat",
+  "level": "B2",
+  "example": "Ich war so naiv und habe ihm alles geglaubt.",
+  "exampleTr": "O kadar saftım ki söylediği her şeye inandım.",
+  "ipa": "/naˈiːf/",
+  "usage": "Sondaki “v”, “f” gibi okunur; ek alınca yine “v” duyulur: “naive Fragen”.",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "naive",
+  "exampleEn": "I was so naive that I believed everything he said.",
+  "usageEn": "The final “v” sounds like “f”; with an ending you hear a real “v”: “naive Fragen”."
+ },
+ {
+  "term": "unsichtbar",
+  "meaning": "görünmez",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Mein Sohn glaubt, unter der Decke ist er unsichtbar.",
+  "exampleTr": "Oğlum battaniyenin altında görünmez olduğunu sanıyor.",
+  "ipa": "/ˈʊnˌzɪçtbaːɐ̯/",
+  "usage": "Karşıtı “sichtbar” (görünür). “Sich unsichtbar machen” ortadan kaybolmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "aile",
+   "gunluk"
+  ],
+  "meaningEn": "invisible",
+  "exampleEn": "My son thinks he's invisible under the blanket.",
+  "usageEn": "The opposite is “sichtbar” (visible). “Sich unsichtbar machen” means to disappear quietly."
+ },
+ {
+  "term": "die Jagd",
+  "meaning": "av, avcılık",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Im Herbst geht mein Onkel oft auf die Jagd.",
+  "exampleTr": "Amcam sonbaharda sık sık ava çıkar.",
+  "ipa": "/diː jaːkt/",
+  "usage": "Çoğulu “die Jagden” seyrek kullanılır. “Auf die Jagd gehen” ava çıkmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "hunting, hunt",
+  "exampleEn": "My uncle often goes hunting in autumn.",
+  "usageEn": "The plural “die Jagden” is rare. “Auf die Jagd gehen” means to go hunting."
+ },
+ {
+  "term": "der Kamin",
+  "meaning": "şömine",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Im Winter sitzen wir abends gern am Kamin.",
+  "exampleTr": "Kışın akşamları şöminenin başında oturmayı severiz.",
+  "ipa": "/deːɐ̯ kaˈmiːn/",
+  "usage": "Çoğulu “die Kamine”. Güney Almanya'da baca anlamında da kullanılır.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "fireplace",
+  "exampleEn": "In winter we like to sit by the fireplace in the evening.",
+  "usageEn": "Plural: “die Kamine”. In southern Germany it can also mean chimney."
+ },
+ {
+  "term": "das Universum",
+  "meaning": "evren",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Gibt es im Universum noch anderes Leben?",
+  "exampleTr": "Evrende bizden başka canlı var mı?",
+  "ipa": "/das uniˈvɛʁzʊm/",
+  "usage": "Çoğulu “die Universen” seyrek kullanılır. Almanca kökenli karşılığı “das Weltall”dır.",
+  "synonyms": [
+   "Weltall"
+  ],
+  "topics": [
+   "doga",
+   "akademik"
+  ],
+  "meaningEn": "universe",
+  "exampleEn": "Is there other life in the universe?",
+  "usageEn": "The plural “die Universen” is rare. The native German word is “das Weltall”."
+ },
+ {
+  "term": "das Weltall",
+  "meaning": "uzay, evren",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Aus dem Weltall sieht die Erde ganz blau aus.",
+  "exampleTr": "Uzaydan bakınca Dünya masmavi görünüyor.",
+  "ipa": "/das ˈvɛltˌal/",
+  "usage": "Genellikle çoğulu kullanılmaz. Kısaca “das All” da denir: “ins All fliegen”.",
+  "synonyms": [
+   "Weltraum"
+  ],
+  "topics": [
+   "doga"
+  ],
+  "meaningEn": "space, universe",
+  "exampleEn": "From space the Earth looks completely blue.",
+  "usageEn": "Usually no plural. The short form is “das All”: “ins All fliegen”."
+ },
+ {
+  "term": "die Ferse",
+  "meaning": "topuk (ayakta)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Schuh drückt hinten an der Ferse.",
+  "exampleTr": "Ayakkabı arkadan topuğumu vuruyor.",
+  "ipa": "/diː ˈfɛʁzə/",
+  "usage": "Çoğulu “die Fersen”. Ayakkabının topuğuna “der Absatz” denir.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "heel (of the foot)",
+  "exampleEn": "The shoe rubs at the back of my heel.",
+  "usageEn": "Plural: “die Fersen”. The heel of a shoe is “der Absatz”."
+ },
+ {
+  "term": "der Absatz",
+  "meaning": "topuk (ayakkabıda); paragraf",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mit so hohen Absätzen kann ich nicht laufen.",
+  "exampleTr": "Bu kadar yüksek topukla yürüyemem.",
+  "ipa": "/deːɐ̯ ˈapˌzats/",
+  "usage": "Çoğulu “die Absätze”. Metinde paragraf demektir: “im zweiten Absatz” ikinci paragrafta.",
+  "synonyms": [],
+  "topics": [
+   "alisveris",
+   "okul"
+  ],
+  "meaningEn": "heel (of a shoe); paragraph",
+  "exampleEn": "I can't walk in heels this high.",
+  "usageEn": "Plural: “die Absätze”. In a text it means paragraph: “im zweiten Absatz”."
+ },
+ {
+  "term": "der Teenager",
+  "meaning": "ergen, genç",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mit zwei Teenagern ist der Kühlschrank immer leer.",
+  "exampleTr": "Evde iki ergen olunca buzdolabı hep boş.",
+  "ipa": "/deːɐ̯ ˈtiːnˌeɪ̯dʒɐ/",
+  "usage": "Çoğulu da “die Teenager”. Konuşmada kısaca “der Teenie” de denir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "teenager",
+  "exampleEn": "With two teenagers in the house, the fridge is always empty.",
+  "usageEn": "The plural is also “die Teenager”. In speech people also say “der Teenie”."
+ },
+ {
+  "term": "der Friedhof",
+  "meaning": "mezarlık",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Wir bringen Oma Blumen auf den Friedhof.",
+  "exampleTr": "Mezarlığa gidip babaanneme çiçek bırakacağız.",
+  "ipa": "/deːɐ̯ ˈfʁiːtˌhoːf/",
+  "usage": "Çoğulu “die Friedhöfe”. “Mezarlıkta” demek için “auf dem Friedhof” denir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "cemetery",
+  "exampleEn": "We're taking flowers to Grandma at the cemetery.",
+  "usageEn": "Plural: “die Friedhöfe”. “At the cemetery” is “auf dem Friedhof”."
+ },
+ {
+  "term": "die Faust",
+  "meaning": "yumruk",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Er schlug wütend mit der Faust auf den Tisch.",
+  "exampleTr": "Öfkeyle yumruğunu masaya vurdu.",
+  "ipa": "/diː faʊ̯st/",
+  "usage": "Çoğulu “die Fäuste”. “Auf eigene Faust” kimseye sormadan, kendi başına demektir.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "fist",
+  "exampleEn": "He angrily banged his fist on the table.",
+  "usageEn": "Plural: “die Fäuste”. “Auf eigene Faust” means on your own initiative."
+ },
+ {
+  "term": "der Minister",
+  "meaning": "bakan",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Minister antwortete nicht auf die Frage.",
+  "exampleTr": "Bakan soruya cevap vermedi.",
+  "ipa": "/deːɐ̯ miˈnɪstɐ/",
+  "usage": "Çoğulu da “die Minister”. Kadın bakan “die Ministerin”, bakanlık “das Ministerium”dur.",
+  "synonyms": [],
+  "topics": [
+   "is",
+   "gunluk"
+  ],
+  "meaningEn": "minister",
+  "exampleEn": "The minister didn't answer the question.",
+  "usageEn": "The plural is also “die Minister”. A woman is “die Ministerin”; the ministry is “das Ministerium”."
+ },
+ {
+  "term": "der Lügner",
+  "meaning": "yalancı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Glaub ihm kein Wort, er ist ein Lügner!",
+  "exampleTr": "Sakın ona inanma, yalancının teki!",
+  "ipa": "/deːɐ̯ ˈlyːɡnɐ/",
+  "usage": "Çoğulu da “die Lügner”. Yalan “die Lüge”, yalan söylemek “lügen”dir.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "gunluk"
+  ],
+  "meaningEn": "liar",
+  "exampleEn": "Don't believe a word he says, he's a liar!",
+  "usageEn": "The plural is also “die Lügner”. A lie is “die Lüge”; to lie is “lügen”."
+ },
+ {
+  "term": "sich trauen",
+  "meaning": "cesaret etmek, cesareti olmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Ich traue mich nicht, vom Fünfmeterbrett zu springen.",
+  "exampleTr": "Beş metreden atlamaya cesaret edemiyorum.",
+  "ipa": "/zɪç ˈtʁaʊ̯ən/",
+  "usage": "Perfekt: “hat sich getraut”. “Sich” olmadan “jemandem trauen” birine güvenmek demektir.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "spor"
+  ],
+  "meaningEn": "to dare",
+  "exampleEn": "I don't dare jump off the five-metre board.",
+  "usageEn": "Perfect: “hat sich getraut”. Without “sich”, “jemandem trauen” means to trust someone."
+ },
+ {
+  "term": "zittern",
+  "meaning": "titremek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Du zitterst ja, nimm meine Jacke!",
+  "exampleTr": "Titriyorsun, al benim ceketimi!",
+  "ipa": "/ˈtsɪtɐn/",
+  "usage": "Perfekt: “hat gezittert”. Nedeni “vor” + Dativ ile söylenir: “vor Kälte”, “vor Angst zittern”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "saglik"
+  ],
+  "meaningEn": "to tremble, to shiver",
+  "exampleEn": "You're shivering, take my jacket!",
+  "usageEn": "Perfect: “hat gezittert”. The cause takes “vor” + dative: “vor Kälte”, “vor Angst zittern”."
+ },
+ {
+  "term": "pusten",
+  "meaning": "üflemek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Puste mal, der Tee ist noch heiß!",
+  "exampleTr": "Biraz üfle, çay hâlâ sıcak!",
+  "ipa": "/ˈpuːstn̩/",
+  "usage": "Perfekt: “hat gepustet”. Doğum günü mumlarını üfleyip söndürmek “auspusten”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "yemek"
+  ],
+  "meaningEn": "to blow",
+  "exampleEn": "Blow on it, the tea is still hot!",
+  "usageEn": "Perfect: “hat gepustet”. To blow out birthday candles is “auspusten”."
+ },
+ {
+  "term": "das Badezimmer",
+  "meaning": "banyo",
+  "pos": "isim",
+  "level": "A1",
+  "example": "Im Badezimmer brennt noch Licht.",
+  "exampleTr": "Banyonun ışığı hâlâ yanıyor.",
+  "ipa": "/das ˈbaːdəˌtsɪmɐ/",
+  "usage": "Çoğulu da “die Badezimmer”. Konuşmada çoğu zaman kısaca “das Bad” denir.",
+  "synonyms": [
+   "Bad"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "bathroom",
+  "exampleEn": "The light's still on in the bathroom.",
+  "usageEn": "The plural is also “die Badezimmer”. In speech it is usually just “das Bad”."
+ },
+ {
+  "term": "der Mixer",
+  "meaning": "blender, mikser",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Gib Banane, Milch und Honig in den Mixer!",
+  "exampleTr": "Blendera muz, süt ve bal koy!",
+  "ipa": "/deːɐ̯ ˈmɪksɐ/",
+  "usage": "Çoğulu da “die Mixer”. Hamur karıştıran el mikserine “der Handmixer” denir.",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "blender, mixer",
+  "exampleEn": "Put banana, milk and honey in the blender!",
+  "usageEn": "The plural is also “die Mixer”. A hand mixer for dough is “der Handmixer”."
+ },
+ {
+  "term": "der Flaschenöffner",
+  "meaning": "şişe açacağı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Wir haben Limo, aber keinen Flaschenöffner!",
+  "exampleTr": "Gazozumuz var ama açacağımız yok!",
+  "ipa": "/deːɐ̯ ˈflaʃn̩ˌœfnɐ/",
+  "usage": "Çoğulu da “die Flaschenöffner”. Konserve açacağı “der Dosenöffner”, tirbuşon “der Korkenzieher”dir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "bottle opener",
+  "exampleEn": "We've got lemonade but no bottle opener!",
+  "usageEn": "The plural is also “die Flaschenöffner”. A tin opener is “der Dosenöffner”, a corkscrew “der Korkenzieher”."
+ },
+ {
+  "term": "der Mopp",
+  "meaning": "paspas (yer silmek için)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Boden klebt, wo ist der Mopp?",
+  "exampleTr": "Yer yapış yapış, paspas nerede?",
+  "ipa": "/deːɐ̯ mɔp/",
+  "usage": "Çoğulu “die Mopps”. Kapı önündeki paspas ise “die Fußmatte”dir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "mop",
+  "exampleEn": "The floor's sticky, where's the mop?",
+  "usageEn": "Plural: “die Mopps”. A doormat is “die Fußmatte”."
+ },
+ {
+  "term": "die Bohrmaschine",
+  "meaning": "matkap",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Ohne Bohrmaschine kriegen wir das Regal nicht an die Wand.",
+  "exampleTr": "Matkap olmadan bu rafı duvara asamayız.",
+  "ipa": "/diː ˈboːɐ̯maˌʃiːnə/",
+  "usage": "Çoğulu “die Bohrmaschinen”. Delmek “bohren”dir: “ein Loch bohren”.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "drill",
+  "exampleEn": "We won't get that shelf on the wall without a drill.",
+  "usageEn": "Plural: “die Bohrmaschinen”. To drill is “bohren”: “ein Loch bohren”."
+ },
+ {
+  "term": "der Videoanruf",
+  "meaning": "görüntülü arama",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Bei einem Videoanruf zeigte sie uns ihre neue Wohnung.",
+  "exampleTr": "Görüntülü aramada bize yeni evini gösterdi.",
+  "ipa": "/deːɐ̯ ˈviːdeoˌanʁuːf/",
+  "usage": "Çoğulu “die Videoanrufe”. Görüntülü konuşmaya “per Video telefonieren” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "video call",
+  "exampleEn": "She showed us her new flat on a video call.",
+  "usageEn": "Plural: “die Videoanrufe”. To talk on a video call is “per Video telefonieren”."
+ },
+ {
+  "term": "die SMS",
+  "meaning": "SMS, kısa mesaj",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Den Code bekommst du gleich per SMS.",
+  "exampleTr": "Kod birazdan sana SMS ile gelecek.",
+  "ipa": "/diː ɛsɛmˈɛs/",
+  "usage": "Çoğulu da “die SMS”. Avusturya'da “das SMS” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "text message",
+  "exampleEn": "You'll get the code by text in a moment.",
+  "usageEn": "The plural is also “die SMS”. In Austria people say “das SMS”."
+ },
+ {
+  "term": "die Regenjacke",
+  "meaning": "yağmurluk",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Nimm deine Regenjacke mit, es soll regnen.",
+  "exampleTr": "Yağmurluğunu al, yağmur yağacakmış.",
+  "ipa": "/diː ˈʁeːɡn̩ˌjakə/",
+  "usage": "Çoğulu “die Regenjacken”. Palto gibi uzun olanına “der Regenmantel” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "doga"
+  ],
+  "meaningEn": "rain jacket",
+  "exampleEn": "Take your rain jacket, it's supposed to rain.",
+  "usageEn": "Plural: “die Regenjacken”. A long one is “der Regenmantel”."
+ },
+ {
+  "term": "der Geldbeutel",
+  "meaning": "cüzdan",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Mein Geldbeutel liegt noch im Auto.",
+  "exampleTr": "Cüzdanım arabada kalmış.",
+  "ipa": "/deːɐ̯ ˈɡɛltˌbɔɪ̯tl̩/",
+  "usage": "Çoğulu da “die Geldbeutel”. Güney Almanya'da çok yaygındır; kuzeyde “das Portemonnaie” denir.",
+  "synonyms": [
+   "Portemonnaie",
+   "Geldbörse"
+  ],
+  "topics": [
+   "alisveris",
+   "gunluk"
+  ],
+  "meaningEn": "wallet, purse",
+  "exampleEn": "My wallet is still in the car.",
+  "usageEn": "The plural is also “die Geldbeutel”. Very common in southern Germany; in the north people say “das Portemonnaie”."
+ },
+ {
+  "term": "die Heidelbeere",
+  "meaning": "yaban mersini",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Mein Müsli esse ich am liebsten mit Heidelbeeren.",
+  "exampleTr": "Müsliyi en çok yaban mersiniyle severim.",
+  "ipa": "/diː ˈhaɪ̯dl̩ˌbeːʁə/",
+  "usage": "Çoğulu “die Heidelbeeren”. Birçok yerde “die Blaubeere” de denir.",
+  "synonyms": [
+   "Blaubeere"
+  ],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "blueberry",
+  "exampleEn": "I like my muesli best with blueberries.",
+  "usageEn": "Plural: “die Heidelbeeren”. In many places they are called “Blaubeeren”."
+ },
+ {
+  "term": "die Kokosnuss",
+  "meaning": "hindistan cevizi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Wie macht man eine Kokosnuss auf?",
+  "exampleTr": "Hindistan cevizi nasıl açılır?",
+  "ipa": "/diː ˈkoːkɔsˌnʊs/",
+  "usage": "Çoğulu “die Kokosnüsse”. Hindistan cevizi sütü “die Kokosmilch”tir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "coconut",
+  "exampleEn": "How do you open a coconut?",
+  "usageEn": "Plural: “die Kokosnüsse”. Coconut milk is “die Kokosmilch”."
+ },
+ {
+  "term": "die Walnuss",
+  "meaning": "ceviz",
+  "pos": "isim",
+  "level": "B1",
+  "example": "In Omas Baklava sind immer Walnüsse.",
+  "exampleTr": "Anneannemin baklavası hep cevizli olur.",
+  "ipa": "/diː ˈvalˌnʊs/",
+  "usage": "Çoğulu “die Walnüsse”. “Eine Walnuss knacken” ceviz kırmak demektir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "walnut",
+  "exampleEn": "Grandma's baklava always has walnuts in it.",
+  "usageEn": "Plural: “die Walnüsse”. “Eine Walnuss knacken” means to crack a walnut."
+ },
+ {
+  "term": "die Haselnuss",
+  "meaning": "fındık",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Meine Verwandten in Giresun bauen Haselnüsse an.",
+  "exampleTr": "Giresun'daki akrabalarım fındık yetiştiriyor.",
+  "ipa": "/diː ˈhaːzl̩ˌnʊs/",
+  "usage": "Çoğulu “die Haselnüsse”. Paketlerde “gemahlene Haselnüsse” öğütülmüş fındık demektir.",
+  "synonyms": [],
+  "topics": [
+   "yemek",
+   "doga"
+  ],
+  "meaningEn": "hazelnut",
+  "exampleEn": "My relatives in Giresun grow hazelnuts.",
+  "usageEn": "Plural: “die Haselnüsse”. “Gemahlene Haselnüsse” on a packet means ground hazelnuts."
+ },
+ {
+  "term": "der Ketchup",
+  "meaning": "ketçap",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Mein Bruder isst sogar Reis mit Ketchup.",
+  "exampleTr": "Kardeşim pilavı bile ketçapla yer.",
+  "ipa": "/deːɐ̯ ˈkɛtʃap/",
+  "usage": "“Das Ketchup” da doğrudur. Genellikle çoğulu kullanılmaz.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "ketchup",
+  "exampleEn": "My brother even eats rice with ketchup.",
+  "usageEn": "“Das Ketchup” is also correct. Usually no plural."
+ },
+ {
+  "term": "die Frikadelle",
+  "meaning": "köfte",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Zum Picknick bringe ich Frikadellen und Nudelsalat mit.",
+  "exampleTr": "Pikniğe köfteyle makarna salatası getiriyorum.",
+  "ipa": "/diː fʁikaˈdɛlə/",
+  "usage": "Çoğulu “die Frikadellen”. Berlin'de “Bulette” denir; çoğu kez domuz kıyması da içerir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "meatball, meat patty",
+  "exampleEn": "I'm bringing meatballs and pasta salad to the picnic.",
+  "usageEn": "Plural: “die Frikadellen”. In Berlin it is called “Bulette”; it often contains pork."
+ },
+ {
+  "term": "die Muschel",
+  "meaning": "deniz kabuğu; midye",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Am Strand haben die Kinder bunte Muscheln gesammelt.",
+  "exampleTr": "Çocuklar sahilde renk renk deniz kabuğu topladı.",
+  "ipa": "/diː ˈmʊʃl̩/",
+  "usage": "Çoğulu “die Muscheln”. Yemek olarak midye demektir: “Muscheln in Weißweinsoße”.",
+  "synonyms": [],
+  "topics": [
+   "doga",
+   "yemek"
+  ],
+  "meaningEn": "shell; mussel",
+  "exampleEn": "The children collected colourful shells on the beach.",
+  "usageEn": "Plural: “die Muscheln”. As food it means mussels: “Muscheln in Weißweinsoße”."
+ },
+ {
+  "term": "der Tintenfisch",
+  "meaning": "kalamar, mürekkep balığı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Den gegrillten Tintenfisch müsst ihr unbedingt probieren!",
+  "exampleTr": "Izgara kalamarı mutlaka denemelisiniz!",
+  "ipa": "/deːɐ̯ ˈtɪntn̩ˌfɪʃ/",
+  "usage": "Çoğulu “die Tintenfische”. Menüde “Tintenfischringe” kalamar halkası demektir.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "squid, cuttlefish",
+  "exampleEn": "You really have to try the grilled squid!",
+  "usageEn": "Plural: “die Tintenfische”. “Tintenfischringe” on a menu are squid rings."
+ },
+ {
+  "term": "der Sekt",
+  "meaning": "köpüklü şarap",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Nach der Trauung gab es für alle Sekt.",
+  "exampleTr": "Nikâhtan sonra herkese köpüklü şarap ikram edildi.",
+  "ipa": "/deːɐ̯ zɛkt/",
+  "usage": "Genellikle çoğulu kullanılmaz. “Die Sekte” bambaşka bir sözcüktür: tarikat.",
+  "synonyms": [],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "sparkling wine",
+  "exampleEn": "After the wedding ceremony there was sparkling wine for everyone.",
+  "usageEn": "Usually no plural. “Die Sekte” is a completely different word: a sect."
+ },
+ {
+  "term": "die Qualle",
+  "meaning": "denizanası",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Heute kann man wegen der Quallen nicht baden.",
+  "exampleTr": "Bugün denizanası yüzünden denize girilmiyor.",
+  "ipa": "/diː ˈkvalə/",
+  "usage": "Çoğulu “die Quallen”. Almancada “qu” hep “kv” diye okunur: “bequem”, “die Quelle”.",
+  "synonyms": [],
+  "topics": [
+   "doga",
+   "seyahat"
+  ],
+  "meaningEn": "jellyfish",
+  "exampleEn": "You can't go swimming today because of the jellyfish.",
+  "usageEn": "Plural: “die Quallen”. In German “qu” is always pronounced “kv”: “bequem”, “die Quelle”."
+ },
+ {
+  "term": "die Klippe",
+  "meaning": "kayalık uçurum, falez",
+  "pos": "isim",
+  "level": "B2",
+  "example": "Geh nicht so nah an die Klippe!",
+  "exampleTr": "Uçuruma bu kadar yaklaşma!",
+  "ipa": "/diː ˈklɪpə/",
+  "usage": "Çoğulu “die Klippen”. Deniz kıyısındaki dik kayalıktır; dağdaki uçuruma “der Abgrund” denir.",
+  "synonyms": [],
+  "topics": [
+   "doga",
+   "seyahat"
+  ],
+  "meaningEn": "cliff",
+  "exampleEn": "Don't go so close to the edge of the cliff!",
+  "usageEn": "Plural: “die Klippen”. It is a steep rock face by the sea; a mountain chasm is “der Abgrund”."
+ },
+ {
+  "term": "der Freizeitpark",
+  "meaning": "eğlence parkı, lunapark",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Morgen fahren wir alle in den Freizeitpark!",
+  "exampleTr": "Yarın hep birlikte lunaparka gidiyoruz!",
+  "ipa": "/deːɐ̯ ˈfʁaɪ̯tsaɪ̯tˌpaʁk/",
+  "usage": "Çoğulu “die Freizeitparks”. Birkaç günlüğüne kurulan panayıra “die Kirmes” denir.",
+  "synonyms": [],
+  "topics": [
+   "aile",
+   "seyahat"
+  ],
+  "meaningEn": "amusement park, theme park",
+  "exampleEn": "Tomorrow we're all going to the theme park!",
+  "usageEn": "Plural: “die Freizeitparks”. A funfair that is set up for a few days is “die Kirmes”."
+ },
+ {
+  "term": "die Rutsche",
+  "meaning": "kaydırak",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Komm, wir gehen zusammen auf die Rutsche!",
+  "exampleTr": "Gel, kaydıraktan birlikte kayalım!",
+  "ipa": "/diː ˈʁʊtʃə/",
+  "usage": "Çoğulu “die Rutschen”. Kaymak “rutschen”, çocuk parkı “der Spielplatz”tır.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "slide",
+  "exampleEn": "Come on, let's go down the slide together!",
+  "usageEn": "Plural: “die Rutschen”. To slide is “rutschen”; a playground is “der Spielplatz”."
+ },
+ {
+  "term": "das Schlagzeug",
+  "meaning": "bateri",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Ich spiele Schlagzeug in einer kleinen Band.",
+  "exampleTr": "Küçük bir grupta bateri çalıyorum.",
+  "ipa": "/das ˈʃlaːkˌtsɔɪ̯k/",
+  "usage": "Çoğulu “die Schlagzeuge”. Bateri çalmak artikelsiz söylenir: “Schlagzeug spielen”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "drums, drum kit",
+  "exampleEn": "I play the drums in a small band.",
+  "usageEn": "Plural: “die Schlagzeuge”. To play the drums takes no article: “Schlagzeug spielen”."
+ },
+ {
+  "term": "das Turnen",
+  "meaning": "jimnastik (spor dalı)",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Donnerstags geht meine Tochter zum Turnen.",
+  "exampleTr": "Kızım perşembeleri jimnastiğe gidiyor.",
+  "ipa": "/das ˈtʊʁnən/",
+  "usage": "Genellikle çoğulu kullanılmaz. Fiili “turnen”dir; sağlık için yapılan hareketlere “die Gymnastik” denir.",
+  "synonyms": [],
+  "topics": [
+   "spor"
+  ],
+  "meaningEn": "gymnastics",
+  "exampleEn": "My daughter goes to gymnastics on Thursdays.",
+  "usageEn": "Usually no plural. The verb is “turnen”; exercises you do to stay fit are “die Gymnastik”."
+ },
+ {
+  "term": "der Roller",
+  "meaning": "scooter (ayakla itilen)",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Mit dem Roller bin ich schneller als du!",
+  "exampleTr": "Scooter'la senden daha hızlıyım!",
+  "ipa": "/deːɐ̯ ˈʁɔlɐ/",
+  "usage": "Çoğulu da “die Roller”. Elektriklisi “der E-Roller”, motosiklet gibi olanı “der Motorroller”dir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "scooter",
+  "exampleEn": "I'm faster than you on my scooter!",
+  "usageEn": "The plural is also “die Roller”. An electric one is “der E-Roller”; a motor scooter is “der Motorroller”."
+ },
+ {
+  "term": "der Lieferwagen",
+  "meaning": "dağıtım aracı, kamyonet",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Lieferwagen blockiert schon wieder unsere Einfahrt.",
+  "exampleTr": "Dağıtım aracı yine garaj girişimizi kapatmış.",
+  "ipa": "/deːɐ̯ ˈliːfɐˌvaːɡn̩/",
+  "usage": "Çoğulu da “die Lieferwagen”. “Liefern” teslim etmek, “der Wagen” araba demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "is"
+  ],
+  "meaningEn": "delivery van",
+  "exampleEn": "The delivery van is blocking our driveway again.",
+  "usageEn": "The plural is also “die Lieferwagen”. “Liefern” means to deliver, “der Wagen” means car."
+ },
+ {
+  "term": "die Rakete",
+  "meaning": "roket, füze",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Im Fernsehen haben wir gesehen, wie die Rakete startete.",
+  "exampleTr": "Roketin fırlatılışını televizyonda izledik.",
+  "ipa": "/diː ʁaˈkeːtə/",
+  "usage": "Çoğulu “die Raketen”. Yılbaşında atılan havai fişeklere de “Raketen” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "rocket, missile",
+  "exampleEn": "We watched the rocket launch on TV.",
+  "usageEn": "Plural: “die Raketen”. The fireworks launched on New Year's Eve are also called “Raketen”."
+ },
+ {
+  "term": "der Fensterplatz",
+  "meaning": "cam kenarı (koltuk)",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Haben Sie noch einen Fensterplatz frei?",
+  "exampleTr": "Cam kenarı boş yeriniz kaldı mı?",
+  "ipa": "/deːɐ̯ ˈfɛnstɐˌplats/",
+  "usage": "Çoğulu “die Fensterplätze”. Karşıtı “der Gangplatz” (koridor tarafı).",
+  "synonyms": [],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "window seat",
+  "exampleEn": "Do you still have a window seat available?",
+  "usageEn": "Plural: “die Fensterplätze”. The opposite is “der Gangplatz” (aisle seat)."
+ },
+ {
+  "term": "der Gangplatz",
+  "meaning": "koridor tarafı (koltuk)",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Für meine langen Beine brauche ich einen Gangplatz.",
+  "exampleTr": "Bacaklarım uzun, koridor tarafında oturmam lazım.",
+  "ipa": "/deːɐ̯ ˈɡaŋˌplats/",
+  "usage": "Çoğulu “die Gangplätze”. Check-in'de “Gang oder Fenster?” diye sorulur.",
+  "synonyms": [],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "aisle seat",
+  "exampleEn": "With my long legs I need an aisle seat.",
+  "usageEn": "Plural: “die Gangplätze”. At check-in they ask: “Gang oder Fenster?”"
+ },
+ {
+  "term": "das Lagerfeuer",
+  "meaning": "kamp ateşi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Am Lagerfeuer haben wir bis spät in die Nacht gesungen.",
+  "exampleTr": "Kamp ateşinin başında gece geç saatlere kadar şarkı söyledik.",
+  "ipa": "/das ˈlaːɡɐˌfɔɪ̯ɐ/",
+  "usage": "Çoğulu da “die Lagerfeuer”. Kamp ateşi yakmak “ein Lagerfeuer machen”dir.",
+  "synonyms": [],
+  "topics": [
+   "doga",
+   "seyahat"
+  ],
+  "meaningEn": "campfire",
+  "exampleEn": "We sang around the campfire until late at night.",
+  "usageEn": "The plural is also “die Lagerfeuer”. To make a campfire is “ein Lagerfeuer machen”."
+ },
+ {
+  "term": "das Verkehrsschild",
+  "meaning": "trafik levhası, trafik tabelası",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Das Verkehrsschild habe ich im Dunkeln nicht gesehen.",
+  "exampleTr": "Karanlıkta trafik levhasını görmedim.",
+  "ipa": "/das fɛɐ̯ˈkeːɐ̯sˌʃɪlt/",
+  "usage": "Çoğulu “die Verkehrsschilder”. Resmî dilde “das Verkehrszeichen” denir.",
+  "synonyms": [
+   "Verkehrszeichen"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "road sign, traffic sign",
+  "exampleEn": "I didn't see the road sign in the dark.",
+  "usageEn": "Plural: “die Verkehrsschilder”. The official term is “das Verkehrszeichen”."
+ },
+ {
+  "term": "die Flitterwochen",
+  "meaning": "balayı",
+  "pos": "isim",
+  "level": "B1",
+  "example": "In den Flitterwochen waren sie auf den Malediven.",
+  "exampleTr": "Balayını Maldivler'de geçirdiler.",
+  "ipa": "/diː ˈflɪtɐˌvɔxn̩/",
+  "usage": "Yalnızca çoğul kullanılır. Balayı gezisine “die Hochzeitsreise” denir.",
+  "synonyms": [],
+  "topics": [
+   "aile",
+   "seyahat"
+  ],
+  "meaningEn": "honeymoon",
+  "exampleEn": "They spent their honeymoon in the Maldives.",
+  "usageEn": "Only used in the plural. The trip itself is “die Hochzeitsreise”."
+ },
+ {
+  "term": "der Ehering",
+  "meaning": "alyans, nikâh yüzüğü",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Zum Schwimmen nehme ich den Ehering immer ab.",
+  "exampleTr": "Yüzerken alyansımı hep çıkarırım.",
+  "ipa": "/deːɐ̯ ˈeːəˌʁɪŋ/",
+  "usage": "Çoğulu “die Eheringe”. Almanya'da genellikle sağ ele takılır.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "wedding ring",
+  "exampleEn": "I always take my wedding ring off to go swimming.",
+  "usageEn": "Plural: “die Eheringe”. In Germany it is usually worn on the right hand."
+ },
+ {
+  "term": "das Einzelkind",
+  "meaning": "tek çocuk",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Als Einzelkind musste ich nie etwas teilen.",
+  "exampleTr": "Tek çocuk olduğum için hiçbir şeyi paylaşmak zorunda kalmadım.",
+  "ipa": "/das ˈaɪ̯ntsl̩ˌkɪnt/",
+  "usage": "Çoğulu “die Einzelkinder”. “Tek çocuğum” derken artikel gerekmez: “Ich bin Einzelkind.”",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "only child",
+  "exampleEn": "As an only child I never had to share anything.",
+  "usageEn": "Plural: “die Einzelkinder”. No article is needed when you say “Ich bin Einzelkind.”"
+ },
+ {
+  "term": "der Landwirt",
+  "meaning": "çiftçi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Bei der Trockenheit machen sich die Landwirte große Sorgen.",
+  "exampleTr": "Kuraklık yüzünden çiftçiler çok endişeli.",
+  "ipa": "/deːɐ̯ ˈlantˌvɪʁt/",
+  "usage": "Çoğulu “die Landwirte”. Mesleğin resmî adıdır; günlük dilde “der Bauer” denir.",
+  "synonyms": [
+   "Bauer"
+  ],
+  "topics": [
+   "is",
+   "doga"
+  ],
+  "meaningEn": "farmer",
+  "exampleEn": "With this drought, farmers are very worried.",
+  "usageEn": "Plural: “die Landwirte”. It is the official job title; in everyday speech people say “der Bauer”."
+ },
+ {
+  "term": "der Mitschüler",
+  "meaning": "sınıf arkadaşı, okul arkadaşı",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Er lädt alle Mitschüler zu seinem Geburtstag ein.",
+  "exampleTr": "Doğum gününe bütün sınıf arkadaşlarını çağırıyor.",
+  "ipa": "/deːɐ̯ ˈmɪtˌʃyːlɐ/",
+  "usage": "Çoğulu da “die Mitschüler”. “Mit-” birlikteliği anlatır: “der Mitbewohner” ev arkadaşı.",
+  "synonyms": [
+   "Klassenkamerad"
+  ],
+  "topics": [
+   "okul"
+  ],
+  "meaningEn": "classmate, fellow pupil",
+  "exampleEn": "He's inviting all his classmates to his birthday.",
+  "usageEn": "The plural is also “die Mitschüler”. “Mit-” means “fellow”: “der Mitbewohner” is a flatmate."
+ },
+ {
+  "term": "die Mama",
+  "meaning": "anne (samimi)",
+  "pos": "isim",
+  "level": "A1",
+  "example": "Mama, wo ist mein Rucksack?",
+  "exampleTr": "Anne, sırt çantam nerede?",
+  "ipa": "/diː ˈmama/",
+  "usage": "Çoğulu “die Mamas”. Seslenirken artikel kullanılmaz; “die Mutter” daha resmîdir.",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "mum",
+  "exampleEn": "Mum, where's my backpack?",
+  "usageEn": "Plural: “die Mamas”. No article when you call her; “die Mutter” is more formal."
+ },
+ {
+  "term": "der Papa",
+  "meaning": "baba (samimi)",
+  "pos": "isim",
+  "level": "A1",
+  "example": "Papa kocht heute Spaghetti für uns.",
+  "exampleTr": "Bugün babam bize spagetti yapıyor.",
+  "ipa": "/deːɐ̯ ˈpapa/",
+  "usage": "Çoğulu “die Papas”. Kendi babamızdan söz ederken çoğunlukla artikel kullanılmaz: “Papa schläft noch.”",
+  "synonyms": [],
+  "topics": [
+   "aile"
+  ],
+  "meaningEn": "dad",
+  "exampleEn": "Dad's making spaghetti for us today.",
+  "usageEn": "Plural: “die Papas”. People usually leave out the article for their own dad: “Papa schläft noch.”"
+ },
+ {
+  "term": "der Nachttisch",
+  "meaning": "komodin",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Deine Brille liegt auf dem Nachttisch.",
+  "exampleTr": "Gözlüğün komodinin üstünde.",
+  "ipa": "/deːɐ̯ ˈnaxtˌtɪʃ/",
+  "usage": "Çoğulu “die Nachttische”. Üstündeki lambaya “die Nachttischlampe” denir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "bedside table",
+  "exampleEn": "Your glasses are on the bedside table.",
+  "usageEn": "Plural: “die Nachttische”. The lamp on it is “die Nachttischlampe”."
+ },
+ {
+  "term": "das Toilettenpapier",
+  "meaning": "tuvalet kâğıdı",
+  "pos": "isim",
+  "level": "A2",
+  "example": "Im Bad ist kein Toilettenpapier mehr.",
+  "exampleTr": "Banyoda tuvalet kâğıdı kalmamış.",
+  "ipa": "/das toaˈlɛtn̩paˌpiːɐ̯/",
+  "usage": "Genellikle çoğulu kullanılmaz; bir rulosu “eine Rolle Toilettenpapier”dir. Günlük dilde “Klopapier” denir.",
+  "synonyms": [
+   "Klopapier"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "toilet paper",
+  "exampleEn": "There's no toilet paper left in the bathroom.",
+  "usageEn": "Usually no plural; a roll is “eine Rolle Toilettenpapier”. In everyday speech people say “Klopapier”."
+ },
+ {
+  "term": "nach links",
+  "meaning": "sola, sola doğru",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Schau erst nach links, dann nach rechts!",
+  "exampleTr": "Önce sola bak, sonra sağa!",
+  "ipa": "/naːx ˈlɪŋks/",
+  "usage": "“Links” solda, “nach links” sola demektir. “Abbiegen” ile “nach” gerekmez: “links abbiegen”.",
+  "synonyms": [],
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to the left, left",
+  "exampleEn": "Look left first, then right!",
+  "usageEn": "“Links” means on the left, “nach links” to the left. With “abbiegen” you don't need “nach”: “links abbiegen”."
+ },
+ {
+  "term": "nach rechts",
+  "meaning": "sağa, sağa doğru",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Rutsch bitte ein bisschen nach rechts!",
+  "exampleTr": "Biraz sağa kayar mısın?",
+  "ipa": "/naːx ˈʁɛçts/",
+  "usage": "“Von links nach rechts” soldan sağa demektir; “rechts” tek başına sağda anlamındadır.",
+  "synonyms": [],
+  "topics": [
+   "seyahat",
+   "gunluk"
+  ],
+  "meaningEn": "to the right, right",
+  "exampleEn": "Could you move a bit to the right?",
+  "usageEn": "“Von links nach rechts” means from left to right; “rechts” on its own means on the right."
+ },
+ {
+  "term": "rühren",
+  "meaning": "duygulandırmak; karıştırmak (yemek)",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Dein Brief hat mich sehr gerührt.",
+  "exampleTr": "Mektubun beni çok duygulandırdı.",
+  "ipa": "/ˈʁyːʁən/",
+  "usage": "Perfekt: “hat gerührt”. Mutfakta karıştırmak demektir: “den Teig rühren”.",
+  "synonyms": [],
+  "topics": [
+   "duygular",
+   "yemek"
+  ],
+  "meaningEn": "to touch (emotionally); to stir",
+  "exampleEn": "Your letter really touched me.",
+  "usageEn": "Perfect: “hat gerührt”. In the kitchen it means to stir: “den Teig rühren”."
+ },
+ {
+  "term": "die Pute",
+  "meaning": "hindi, hindi eti",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Ist das Pute oder Hähnchen?",
+  "exampleTr": "Bu hindi mi, tavuk mu?",
+  "ipa": "/diː ˈpuːtə/",
+  "usage": "Çoğulu “die Puten”. Kasapta “Putenbrust” hindi göğsü demektir.",
+  "synonyms": [
+   "Truthahn"
+  ],
+  "topics": [
+   "yemek"
+  ],
+  "meaningEn": "turkey",
+  "exampleEn": "Is this turkey or chicken?",
+  "usageEn": "Plural: “die Puten”. “Putenbrust” at the butcher's is turkey breast."
+ },
+ {
+  "term": "ins Bett gehen",
+  "meaning": "yatmak, yatağa gitmek",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Kinder, ihr müsst jetzt ins Bett gehen!",
+  "exampleTr": "Çocuklar, artık yatmanız lazım!",
+  "ipa": "/ɪns ˈbɛt ˌɡeːən/",
+  "usage": "Perfekt: “ist ins Bett gegangen”. Çocuklara kısaca “Ab ins Bett!” denir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "ev"
+  ],
+  "meaningEn": "to go to bed",
+  "exampleEn": "Kids, you have to go to bed now!",
+  "usageEn": "Perfect: “ist ins Bett gegangen”. Children are told “Ab ins Bett!” for short."
+ },
+ {
+  "term": "flüstern",
+  "meaning": "fısıldamak, fısıldaşmak",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Was flüstert ihr da die ganze Zeit?",
+  "exampleTr": "Ne fısıldaşıp duruyorsunuz orada?",
+  "ipa": "/ˈflʏstɐn/",
+  "usage": "Perfekt: “hat geflüstert”. “Jemandem etwas ins Ohr flüstern” birinin kulağına fısıldamak demektir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "to whisper",
+  "exampleEn": "What do you keep whispering about over there?",
+  "usageEn": "Perfect: “hat geflüstert”. “Jemandem etwas ins Ohr flüstern” means to whisper in someone's ear."
+ },
+ {
+  "term": "schlagen",
+  "meaning": "vurmak, dövmek; yenmek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Hör auf, deinen Bruder zu schlagen!",
+  "exampleTr": "Kardeşine vurmayı bırak!",
+  "ipa": "/ˈʃlaːɡn̩/",
+  "usage": "“Er schlägt”, Perfekt: “hat geschlagen”. Sporda yenmek demektir: “den Gegner schlagen”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "spor"
+  ],
+  "meaningEn": "to hit, to beat; to defeat",
+  "exampleEn": "Stop hitting your brother!",
+  "usageEn": "“Er schlägt”, perfect: “hat geschlagen”. In sport it means to beat: “den Gegner schlagen”."
+ },
+ {
+  "term": "heute Abend",
+  "meaning": "bu akşam",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Heute Abend kommen Freunde zum Essen.",
+  "exampleTr": "Bu akşam yemeğe arkadaşlar geliyor.",
+  "ipa": "/ˌhɔɪ̯tə ˈaːbn̩t/",
+  "usage": "“Abend” büyük harfle yazılır. Bu sabah “heute Morgen”, bu gece “heute Nacht”tır.",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "this evening, tonight",
+  "exampleEn": "Friends are coming for dinner tonight.",
+  "usageEn": "“Abend” takes a capital letter. This morning is “heute Morgen”, during the night “heute Nacht”."
+ },
+ {
+  "term": "nächste Woche",
+  "meaning": "gelecek hafta, haftaya",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Meine Schwester kommt nächste Woche aus Antalya.",
+  "exampleTr": "Ablam haftaya Antalya'dan geliyor.",
+  "ipa": "/ˌnɛːçstə ˈvɔxə/",
+  "usage": "Artikelsiz kullanılır. Geçen hafta “letzte Woche”, öbür hafta “übernächste Woche”dir.",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "next week",
+  "exampleEn": "My sister is coming from Antalya next week.",
+  "usageEn": "Used without an article. Last week is “letzte Woche”, the week after next “übernächste Woche”."
+ },
+ {
+  "term": "jeden Tag",
+  "meaning": "her gün",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Die Blumen brauchen im Sommer jeden Tag Wasser.",
+  "exampleTr": "Çiçekler yazın her gün su ister.",
+  "ipa": "/ˌjeːdn̩ ˈtaːk/",
+  "usage": "Akkusativ kullanılır: “jeden Tag”, “jede Woche”, “jedes Jahr”.",
+  "synonyms": [
+   "täglich"
+  ],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "every day",
+  "exampleEn": "In summer the flowers need water every day.",
+  "usageEn": "It is in the accusative: “jeden Tag”, “jede Woche”, “jedes Jahr”."
+ },
+ {
+  "term": "zweimal",
+  "meaning": "iki kez, iki kere",
+  "pos": "zarf",
+  "level": "A1",
+  "example": "Das Medikament nehmen Sie zweimal am Tag.",
+  "exampleTr": "Bu ilacı günde iki kez alın.",
+  "ipa": "/ˈtsvaɪ̯maːl/",
+  "usage": "Bitişik yazılır: “einmal”, “zweimal”, “dreimal”. “Wie oft?” sorusuna cevap verir.",
+  "synonyms": [],
+  "topics": [
+   "zaman",
+   "saglik"
+  ],
+  "meaningEn": "twice, two times",
+  "exampleEn": "Take this medicine twice a day.",
+  "usageEn": "Written as one word: “einmal”, “zweimal”, “dreimal”. It answers the question “Wie oft?”"
+ },
+ {
+  "term": "wie viele",
+  "meaning": "kaç, kaç tane",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Wie viele Geschwister hast du?",
+  "exampleTr": "Kaç kardeşin var?",
+  "ipa": "/viː ˈfiːlə/",
+  "usage": "Sayılabilen çoğul isimlerle kullanılır; sayılamayanlarla “wie viel” denir: “wie viel Zeit”.",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "aile"
+  ],
+  "meaningEn": "how many",
+  "exampleEn": "How many brothers and sisters do you have?",
+  "usageEn": "Used with plural nouns you can count; otherwise say “wie viel”: “wie viel Zeit”."
+ },
+ {
+  "term": "wie lange",
+  "meaning": "ne kadar süre, ne zamandır",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Wie lange wohnst du schon in Deutschland?",
+  "exampleTr": "Ne zamandır Almanya'da yaşıyorsun?",
+  "ipa": "/viː ˈlaŋə/",
+  "usage": "Hâlâ süren durumda şimdiki zaman kullanılır: “Wie lange lernst du schon Deutsch?”",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "how long",
+  "exampleEn": "How long have you been living in Germany?",
+  "usageEn": "For something still going on, use the present tense: “Wie lange lernst du schon Deutsch?”"
+ },
+ {
+  "term": "wie oft",
+  "meaning": "ne sıklıkla, kaç kez",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Wie oft gehst du zum Sport?",
+  "exampleTr": "Ne sıklıkla spora gidiyorsun?",
+  "ipa": "/viː ˈɔft/",
+  "usage": "Cevap örnekleri: “einmal pro Woche” haftada bir, “jeden Tag” her gün, “nie” hiç.",
+  "synonyms": [],
+  "topics": [
+   "zaman",
+   "spor"
+  ],
+  "meaningEn": "how often",
+  "exampleEn": "How often do you do sport?",
+  "usageEn": "Possible answers: “einmal pro Woche” (once a week), “jeden Tag” (every day), “nie” (never)."
+ },
+ {
+  "term": "schwindlig",
+  "meaning": "başı dönen",
+  "pos": "sıfat",
+  "level": "B1",
+  "example": "Mir ist schwindlig, ich muss mich setzen.",
+  "exampleTr": "Başım dönüyor, oturmam lazım.",
+  "ipa": "/ˈʃvɪndlɪç/",
+  "usage": "Kişi Dativ olur: “Mir ist schwindlig.” “Schwindelig” yazımı da doğrudur.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "dizzy",
+  "exampleEn": "I feel dizzy, I have to sit down.",
+  "usageEn": "The person is in the dative: “Mir ist schwindlig.” The spelling “schwindelig” is also correct."
+ },
+ {
+  "term": "der Tischler",
+  "meaning": "marangoz",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Der Tischler repariert unseren alten Küchentisch.",
+  "exampleTr": "Marangoz eski mutfak masamızı tamir ediyor.",
+  "ipa": "/deːɐ̯ ˈtɪʃlɐ/",
+  "usage": "Çoğulu da “die Tischler”. Güney Almanya'da aynı mesleğe “der Schreiner” denir.",
+  "synonyms": [
+   "der Schreiner"
+  ],
+  "topics": [
+   "is",
+   "ev"
+  ],
+  "meaningEn": "a person who makes furniture from wood",
+  "exampleEn": "The carpenter is repairing our old kitchen table.",
+  "usageEn": "The plural is also “die Tischler”. In southern Germany the same job is called “der Schreiner”."
+ },
+ {
+  "term": "noch nicht",
+  "meaning": "henüz değil, daha değil",
+  "pos": "zarf",
+  "level": "A1",
+  "example": "„Ist das Essen fertig?“ „Noch nicht!“",
+  "exampleTr": "“Yemek hazır mı?” “Daha değil!”",
+  "ipa": "/nɔx ˈnɪçt/",
+  "usage": "Cümle içinde de kullanılır: “Ich bin noch nicht müde” henüz yorgun değilim.",
+  "synonyms": [],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "not yet",
+  "exampleEn": "“Is dinner ready?” “Not yet!”",
+  "usageEn": "It also works inside a sentence: “Ich bin noch nicht müde”, I'm not tired yet."
+ },
+ {
+  "term": "nicht mehr",
+  "meaning": "artık değil, artık (olumsuz)",
+  "pos": "zarf",
+  "level": "A2",
+  "example": "Wir wohnen nicht mehr in Berlin.",
+  "exampleTr": "Artık Berlin'de oturmuyoruz.",
+  "ipa": "/nɪçt ˈmeːɐ̯/",
+  "usage": "İsimle “kein … mehr” denir: “Wir haben kein Brot mehr” ekmeğimiz kalmadı.",
+  "synonyms": [],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "no longer, not any more",
+  "exampleEn": "We don't live in Berlin any more.",
+  "usageEn": "With a noun say “kein … mehr”: “Wir haben kein Brot mehr”, we have no bread left."
+ },
+ {
+  "term": "immer noch",
+  "meaning": "hâlâ",
+  "pos": "zarf",
+  "level": "A2",
+  "example": "Schläfst du immer noch? Es ist schon elf!",
+  "exampleTr": "Hâlâ uyuyor musun? Saat on bir oldu!",
+  "ipa": "/ˌɪmɐ ˈnɔx/",
+  "usage": "“Noch” tek başına da hâlâ demektir, “immer” anlamı güçlendirir.",
+  "synonyms": [
+   "noch"
+  ],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "still",
+  "exampleEn": "Are you still asleep? It's already eleven!",
+  "usageEn": "“Noch” alone also means still; “immer” makes it stronger."
+ },
+ {
+  "term": "niemals",
+  "meaning": "asla, hiçbir zaman",
+  "pos": "zarf",
+  "level": "A2",
+  "example": "Ich würde dich niemals anlügen.",
+  "exampleTr": "Sana asla yalan söylemem.",
+  "ipa": "/ˈniːmaːls/",
+  "usage": "“Nie” ile aynı anlamdadır ama daha vurguludur.",
+  "synonyms": [
+   "nie"
+  ],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "never",
+  "exampleEn": "I would never lie to you.",
+  "usageEn": "It means the same as “nie” but is more emphatic."
+ },
+ {
+  "term": "Alles Gute",
+  "meaning": "Her şey gönlünce olsun",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Alles Gute für die Prüfung!",
+  "exampleTr": "Sınavda her şey gönlünce olsun!",
+  "ipa": "/ˌaləs ˈɡuːtə/",
+  "usage": "Doğum gününde, vedalaşırken ve sınavdan önce söylenir.",
+  "synonyms": [],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "all the best",
+  "exampleEn": "All the best for your exam!",
+  "usageEn": "People say it on birthdays, when saying goodbye and before exams."
+ },
+ {
+  "term": "am Wochenende",
+  "meaning": "hafta sonu, hafta sonunda",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Am Wochenende kocht immer mein Vater.",
+  "exampleTr": "Hafta sonu yemeği hep babam yapar.",
+  "ipa": "/am ˈvɔxn̩ˌɛndə/",
+  "usage": "“Am”, “an dem” sözünün kısasıdır; günlerle de kullanılır: “am Montag” pazartesi günü.",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "at the weekend",
+  "exampleEn": "My father always cooks at the weekend.",
+  "usageEn": "“Am” is short for “an dem”; use it with days too: “am Montag”."
+ },
+ {
+  "term": "am Abend",
+  "meaning": "akşam, akşamleyin",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Am Abend telefoniere ich immer mit meiner Mutter.",
+  "exampleTr": "Akşamları hep annemle telefonda konuşurum.",
+  "ipa": "/am ˈaːbn̩t/",
+  "usage": "Her akşam olan şeyler için “abends” da denir. Geceleyin ise “in der Nacht”tır.",
+  "synonyms": [
+   "abends"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "in the evening",
+  "exampleEn": "In the evening I always talk to my mother on the phone.",
+  "usageEn": "For things you do every evening you can also say “abends”. At night is “in der Nacht”."
+ },
+ {
+  "term": "am Morgen",
+  "meaning": "sabah, sabahleyin",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Am Morgen brauche ich zuerst einen Kaffee.",
+  "exampleTr": "Sabah önce bir kahve içmem lazım.",
+  "ipa": "/am ˈmɔʁɡn̩/",
+  "usage": "Küçük harfle “morgen” yarın demektir; yarın sabah ise “morgen früh”tür.",
+  "synonyms": [
+   "morgens"
+  ],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "in the morning",
+  "exampleEn": "In the morning I need a coffee first.",
+  "usageEn": "With a small letter “morgen” means tomorrow; tomorrow morning is “morgen früh”."
+ },
+ {
+  "term": "letzte Woche",
+  "meaning": "geçen hafta",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Letzte Woche war ich krank.",
+  "exampleTr": "Geçen hafta hastaydım.",
+  "ipa": "/ˌlɛtstə ˈvɔxə/",
+  "usage": "Artikelsiz kullanılır. Geçen ay “letzten Monat”, geçen yıl “letztes Jahr”dır.",
+  "synonyms": [],
+  "topics": [
+   "zaman"
+  ],
+  "meaningEn": "last week",
+  "exampleEn": "Last week I was ill.",
+  "usageEn": "It has no article. Last month is “letzten Monat”, last year “letztes Jahr”."
+ },
+ {
+  "term": "auf dem Land",
+  "meaning": "köyde, kırsalda",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Meine Großeltern leben auf dem Land.",
+  "exampleTr": "Büyükannemle büyükbabam köyde yaşıyor.",
+  "ipa": "/aʊ̯f deːm ˈlant/",
+  "usage": "Köye taşınmak “aufs Land ziehen” olur: hareket varsa Akkusativ gelir.",
+  "synonyms": [],
+  "topics": [
+   "doga",
+   "ev"
+  ],
+  "meaningEn": "in the countryside",
+  "exampleEn": "My grandparents live in the country.",
+  "usageEn": "To move there is “aufs Land ziehen”: with movement you need the Akkusativ."
+ },
+ {
+  "term": "mit dem Auto",
+  "meaning": "arabayla",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Kommst du mit dem Auto oder mit dem Zug?",
+  "exampleTr": "Arabayla mı geliyorsun, trenle mi?",
+  "ipa": "/mɪt deːm ˈaʊ̯to/",
+  "usage": "“Mit” hep Dativ alır: “mit dem Bus”, “mit der U-Bahn”. Yürüyerek ise “zu Fuß”tur.",
+  "synonyms": [],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "by car",
+  "exampleEn": "Are you coming by car or by train?",
+  "usageEn": "“Mit” always takes the Dativ: “mit dem Bus”, “mit der U-Bahn”. On foot is “zu Fuß”."
+ },
+ {
+  "term": "Zeit haben",
+  "meaning": "vakti olmak",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Hast du am Samstag Zeit?",
+  "exampleTr": "Cumartesi vaktin var mı?",
+  "ipa": "/ˈtsaɪ̯t ˌhaːbn̩/",
+  "usage": "Olumsuzu “keine Zeit haben”dır. Vakit ayırmak “sich Zeit nehmen” demektir.",
+  "synonyms": [],
+  "topics": [
+   "zaman",
+   "gunluk"
+  ],
+  "meaningEn": "to have time",
+  "exampleEn": "Do you have time on Saturday?",
+  "usageEn": "The negative is “keine Zeit haben”. To make time is “sich Zeit nehmen”."
+ },
+ {
+  "term": "Spaß machen",
+  "meaning": "eğlenceli olmak, keyif vermek",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Macht dir die neue Arbeit Spaß?",
+  "exampleTr": "Yeni işin keyifli mi?",
+  "ipa": "/ˈʃpaːs ˌmaxn̩/",
+  "usage": "Öznesi kişi değil, yapılan iştir: “Kochen macht mir Spaß.”",
+  "synonyms": [],
+  "topics": [
+   "gunluk",
+   "duygular"
+  ],
+  "meaningEn": "to be fun",
+  "exampleEn": "Are you enjoying your new job?",
+  "usageEn": "The subject is the activity, not the person: “Kochen macht mir Spaß.”"
+ },
+ {
+  "term": "sich freuen auf",
+  "meaning": "iple çekmek, sabırsızlıkla beklemek",
+  "pos": "fiil",
+  "level": "B1",
+  "example": "Ich freue mich so auf den Urlaub!",
+  "exampleTr": "Tatili iple çekiyorum!",
+  "ipa": "/zɪç ˈfʁɔɪ̯ən aʊ̯f/",
+  "usage": "“Auf” olacak, “über” olmuş bir şey içindir: “sich über das Geschenk freuen”.",
+  "synonyms": [],
+  "topics": [
+   "duygular"
+  ],
+  "meaningEn": "to look forward to",
+  "exampleEn": "I'm so looking forward to the holiday!",
+  "usageEn": "“Auf” is for something still to come, “über” for something you already have: “sich über das Geschenk freuen”."
+ },
+ {
+  "term": "den Tisch decken",
+  "meaning": "sofrayı kurmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Deckst du bitte den Tisch? Wir sind zu fünft.",
+  "exampleTr": "Sofrayı kurar mısın? Beş kişiyiz.",
+  "ipa": "/deːn ˈtɪʃ ˌdɛkn̩/",
+  "usage": "Perfekt: “hat den Tisch gedeckt”. Sofrayı toplamak “den Tisch abräumen”dır.",
+  "synonyms": [],
+  "topics": [
+   "ev",
+   "yemek"
+  ],
+  "meaningEn": "to set the table",
+  "exampleEn": "Could you set the table? There are five of us.",
+  "usageEn": "Perfekt: “hat den Tisch gedeckt”. To clear the table is “den Tisch abräumen”."
+ },
+ {
+  "term": "das Geschirr spülen",
+  "meaning": "bulaşık yıkamak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Ich spüle das Geschirr und du trocknest ab.",
+  "exampleTr": "Ben bulaşıkları yıkayayım, sen kurula.",
+  "ipa": "/das ɡəˈʃɪʁ ˌʃpyːlən/",
+  "usage": "Perfekt: “hat das Geschirr gespült”. Günlük dilde “abwaschen” da denir.",
+  "synonyms": [
+   "abwaschen"
+  ],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to wash the dishes",
+  "exampleEn": "I'll wash the dishes and you dry.",
+  "usageEn": "Perfekt: “hat das Geschirr gespült”. People also say “abwaschen”."
+ },
+ {
+  "term": "die Wäsche waschen",
+  "meaning": "çamaşır yıkamak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Samstags waschen wir immer die Wäsche.",
+  "exampleTr": "Cumartesileri hep çamaşır yıkarız.",
+  "ipa": "/diː ˈvɛʃə ˌvaʃn̩/",
+  "usage": "“Er wäscht”, Perfekt: “hat gewaschen”. Çamaşır asmak “die Wäsche aufhängen”dir.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to do the laundry",
+  "exampleEn": "We always do the laundry on Saturdays.",
+  "usageEn": "“Er wäscht”, Perfekt: “hat gewaschen”. To hang it up is “die Wäsche aufhängen”."
+ },
+ {
+  "term": "ein Foto machen",
+  "meaning": "fotoğraf çekmek",
+  "pos": "ifade",
+  "level": "A1",
+  "example": "Warte, ich mache noch schnell ein Foto!",
+  "exampleTr": "Dur, hemen bir fotoğraf çekeyim!",
+  "ipa": "/aɪ̯n ˈfoːto ˌmaxn̩/",
+  "usage": "“Nehmen” değil “machen” kullanılır. Tek fiille “fotografieren” de denir.",
+  "synonyms": [
+   "fotografieren"
+  ],
+  "topics": [
+   "seyahat"
+  ],
+  "meaningEn": "to take a photo",
+  "exampleEn": "Wait, let me quickly take a photo!",
+  "usageEn": "Use “machen”, not “nehmen”. You can also use the single verb “fotografieren”."
+ },
+ {
+  "term": "erkältet sein",
+  "meaning": "nezle olmak, soğuk almış olmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Ich bin erkältet, küss mich lieber nicht!",
+  "exampleTr": "Nezleyim, beni öpmesen iyi olur!",
+  "ipa": "/ɛɐ̯ˈkɛltət ˌzaɪ̯n/",
+  "usage": "Üşütmek “sich erkälten”, nezle “die Erkältung”dur. Grip ise “die Grippe”dir.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to have a cold",
+  "exampleEn": "I've got a cold, better not kiss me!",
+  "usageEn": "To catch a cold is “sich erkälten”, a cold “die Erkältung”. Flu is “die Grippe”."
+ },
+ {
+  "term": "krank werden",
+  "meaning": "hastalanmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Zieh dich warm an, sonst wirst du krank!",
+  "exampleTr": "Kalın giyin, yoksa hastalanırsın!",
+  "ipa": "/ˈkʁaŋk ˌveːɐ̯dn̩/",
+  "usage": "Perfekt: “ist krank geworden”. Hasta olmak (durum) “krank sein”dir.",
+  "synonyms": [],
+  "topics": [
+   "saglik"
+  ],
+  "meaningEn": "to get ill",
+  "exampleEn": "Dress warmly or you'll get ill!",
+  "usageEn": "Perfekt: “ist krank geworden”. To be ill is “krank sein”."
+ },
+ {
+  "term": "die Polizeiwache",
+  "meaning": "karakol, polis merkezi",
+  "pos": "isim",
+  "level": "B1",
+  "example": "Auf der Polizeiwache mussten wir lange warten.",
+  "exampleTr": "Karakolda uzun süre beklememiz gerekti.",
+  "ipa": "/diː poliˈtsaɪ̯ˌvaxə/",
+  "usage": "Çoğulu “die Polizeiwachen”. Kısaca “die Wache”, bazı yerlerde “das Polizeirevier” denir.",
+  "synonyms": [
+   "das Polizeirevier"
+  ],
+  "topics": [
+   "gunluk"
+  ],
+  "meaningEn": "police station",
+  "exampleEn": "We had to wait a long time at the police station.",
+  "usageEn": "The plural is “die Polizeiwachen”. People also say “die Wache” or “das Polizeirevier”."
+ },
+ {
+  "term": "den Müll rausbringen",
+  "meaning": "çöpü çıkarmak",
+  "pos": "ifade",
+  "level": "A2",
+  "example": "Bringst du bitte noch den Müll raus?",
+  "exampleTr": "Çöpü de çıkarır mısın?",
+  "ipa": "/deːn ˈmʏl ˌʁaʊ̯sbʁɪŋən/",
+  "usage": "Ayrılabilen fiildir: “Ich bringe den Müll raus.” Perfekt: “hat rausgebracht”.",
+  "synonyms": [],
+  "topics": [
+   "ev"
+  ],
+  "meaningEn": "to take out the rubbish",
+  "exampleEn": "Could you take the rubbish out too?",
+  "usageEn": "It's a separable verb: “Ich bringe den Müll raus.” Perfekt: “hat rausgebracht”."
+ }
+]

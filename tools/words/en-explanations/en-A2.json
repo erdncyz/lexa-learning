@@ -28,7 +28,7 @@
 "usageEn": "To arrange one you “make an appointment”, and to cancel one you “cancel an appointment”."
 },
 "en:bill": {
-"meaningEn": "a piece of paper showing how much you must pay for goods or services",
+"meaningEn": "a list showing how much you must pay, for example in a restaurant or for electricity",
 "usageEn": "It is used in restaurants to ask for the amount to pay; American English says “check”."
 },
 "en:castle": {
@@ -412,7 +412,7 @@
 "usageEn": "“Be able to” is used instead of “can” in other tenses: “I'll be able to…”, “I was able to…”."
 },
 "en:achieve": {
-"meaningEn": "to succeed in doing or getting something, usually after effort",
+"meaningEn": "to succeed in doing or getting something through effort",
 "usageEn": "It is used with “achieve a goal/success”; the noun is “achievement”."
 },
 "en:act": {
@@ -492,7 +492,7 @@
 "usageEn": "It is used in negative sentences and at the end of a sentence; British spelling uses “any more”."
 },
 "en:anyway": {
-"meaningEn": "in spite of that; used to change the subject or end a topic",
+"meaningEn": "despite that; also used to change the subject",
 "usageEn": "In conversation, “Anyway, …” is used to change the subject."
 },
 "en:anywhere": {
@@ -504,7 +504,7 @@
 "usageEn": "It is short for “application”; “download an app” is a common phrase."
 },
 "en:appear": {
-"meaningEn": "to come into view; to seem",
+"meaningEn": "to start to be seen; to seem",
 "usageEn": "It also means to seem: “He appears to be tired.”"
 },
 "en:appearance": {
@@ -532,7 +532,7 @@
 "usageEn": "“Join the army” means to become a soldier."
 },
 "en:arrangement": {
-"meaningEn": "a plan or preparation for something; the way things are placed",
+"meaningEn": "a plan or preparation for something; the way things are organised",
 "usageEn": "It is usually plural: “make arrangements” (to prepare or organise)."
 },
 "en:asleep": {
@@ -544,7 +544,7 @@
 "usageEn": "“Shop assistant” means a person who serves customers in a shop."
 },
 "en:athlete": {
-"meaningEn": "a person who is very good at sport and takes part in competitions",
+"meaningEn": "a person who is good at sports and takes part in competitions",
 "usageEn": "It has two syllables: “ATH-leet”, not “ath-a-lete”."
 },
 "en:attack": {
@@ -604,7 +604,7 @@
 "usageEn": "As a verb it means to put up with something: “I can't bear the noise.” It is irregular: bear – bore – borne."
 },
 "en:beef": {
-"meaningEn": "the meat from a cow",
+"meaningEn": "meat from a cow",
 "usageEn": "It is an uncountable noun. The animal is a “cow”, but its meat is “beef”."
 },
 "en:behavior": {
@@ -628,7 +628,7 @@
 "usageEn": "“Give birth to” means to have a baby; “date/place of birth” often appears on forms."
 },
 "en:bit": {
-"meaningEn": "a small piece or amount of something; a little",
+"meaningEn": "a small amount or piece; “a bit” means slightly",
 "usageEn": "“A bit” (a little) is very common in speech: “a bit late”, “a bit of sugar”."
 },
 "en:block": {
@@ -676,7 +676,7 @@
 "usageEn": "“Cross a bridge” is a common phrase."
 },
 "en:bright": {
-"meaningEn": "giving out or reflecting a lot of light; clever",
+"meaningEn": "full of light or shining strongly; intelligent",
 "usageEn": "For people it means clever: “a bright student”. For colours it means strong: “bright red”."
 },
 "en:brilliant": {
@@ -729,7 +729,7 @@
 },
 "en:carefully": {
 "meaningEn": "in a way that shows attention and avoids mistakes or danger",
-"usageEn": "It describes a verb and usually comes after the verb or its object."
+"usageEn": "The adjective is “careful”: “a careful driver” but “drive carefully”."
 },
 "en:carpet": {
 "meaningEn": "a thick soft covering for a floor",
@@ -891,10 +891,6 @@
 "meaningEn": "to join one thing to another; to link to a network",
 "usageEn": "Used in the pattern “connect A to/with B”."
 },
-"en:connected": {
-"meaningEn": "joined to something; having a link to something",
-"usageEn": "“Be connected with” means to be related to something."
-},
 "en:consider": {
 "meaningEn": "to think carefully about something before deciding",
 "usageEn": "When a verb follows, it takes “-ing”: “consider doing”."
@@ -937,7 +933,7 @@
 },
 "en:correctly": {
 "meaningEn": "in a way that is right and has no mistakes",
-"usageEn": "It describes a verb; the adjective is “correct”."
+"usageEn": "The adjective is “correct”: “the correct answer” but “answer correctly”."
 },
 "en:count": {
 "meaningEn": "to say numbers in order; to calculate how many there are",
@@ -972,7 +968,7 @@
 "usageEn": "As an adjective it means relating to crime: “criminal record”."
 },
 "en:cross": {
-"meaningEn": "to go from one side of something to the other; a mark shaped like an X",
+"meaningEn": "to go from one side of a road, river or border to the other",
 "usageEn": "In British English, as an adjective it means angry: “I'm cross with you.” As a noun it is a mark like an X."
 },
 "en:crowd": {
@@ -1004,7 +1000,7 @@
 "usageEn": "It is an adjective; the verb is “die” and the noun is “death”. For a battery, “My phone is dead” means it has no power left."
 },
 "en:deal": {
-"meaningEn": "an agreement, especially in business; to take action about something",
+"meaningEn": "an agreement, especially in business; something bought at a good price",
 "usageEn": "As a verb: “deal with” (handle something). “It's a deal!” means “We agree!”"
 },
 "en:death": {
@@ -1053,7 +1049,7 @@
 },
 "en:differently": {
 "meaningEn": "in a way that is not the same",
-"usageEn": "It describes a verb; the adjective is “different”."
+"usageEn": "The adjective is “different”: “a different idea” but “think differently”."
 },
 "en:digital": {
 "meaningEn": "using or storing information as numbers, especially in computers",
@@ -1108,7 +1104,7 @@
 "usageEn": "This is American English; no “to” is used in “go downtown”."
 },
 "en:drama": {
-"meaningEn": "a play or film that is serious rather than funny; the study of acting and the theatre",
+"meaningEn": "plays and acting; a serious play, film or TV show",
 "usageEn": "In everyday speech it also means unnecessary excitement or trouble."
 },
 "en:drawing": {
@@ -1201,7 +1197,7 @@
 },
 "en:enter": {
 "meaningEn": "to go or come into a place",
-"usageEn": "It takes a direct object: “enter the room” (“enter into the room” is wrong). On a computer, it also means to type information."
+"usageEn": "Don't add “to”: “enter the room”. In conversation, “go into” is more common."
 },
 "en:environment": {
 "meaningEn": "the natural world around us; the conditions in which people live or work",
@@ -1372,7 +1368,7 @@
 "usageEn": "Used in the pattern “focus on something”."
 },
 "en:following": {
-"meaningEn": "coming next; the ones listed next",
+"meaningEn": "next in time; coming next, for example in a list",
 "usageEn": "“The following day” means the next day."
 },
 "en:foreign": {
@@ -1443,10 +1439,6 @@
 "meaningEn": "a valuable yellow metal; the colour of this metal",
 "usageEn": "“Golden” is also used as an adjective for the colour."
 },
-"en:golf": {
-"meaningEn": "a game played outside in which players hit a small ball into holes with clubs",
-"usageEn": "No “the” is used before the names of sports."
-},
 "en:government": {
 "meaningEn": "the group of people who control a country",
 "usageEn": "The first “n” is often weakly pronounced in speech."
@@ -1460,8 +1452,8 @@
 "usageEn": "The noun is “greeting”."
 },
 "en:grocery": {
-"meaningEn": "food and household goods sold in a shop; a food shop",
-"usageEn": "It is usually used in the plural “groceries”; a “grocery store” is a food shop."
+"meaningEn": "food and other things you buy at a supermarket",
+"usageEn": "Used in the plural. A “grocery store” is a shop that sells food."
 },
 "en:ground": {
 "meaningEn": "the surface of the Earth that you stand on",
@@ -1480,7 +1472,7 @@
 "usageEn": "It is used for firearms in general."
 },
 "en:guy": {
-"meaningEn": "a man",
+"meaningEn": "a man (informal)",
 "usageEn": "It is informal. “You guys” is also used to address a group of mixed people: “Hi, guys!”"
 },
 "en:habit": {
@@ -1576,7 +1568,7 @@
 "usageEn": "For infectious illnesses, “disease” is more common."
 },
 "en:image": {
-"meaningEn": "a picture or photograph; the way a person or company is seen by others",
+"meaningEn": "a picture, for example on a screen; how people see someone",
 "usageEn": "It is also used for how a person or company is seen: “public image”."
 },
 "en:immediately": {
@@ -1801,10 +1793,10 @@
 },
 "en:loudly": {
 "meaningEn": "in a way that makes a lot of noise",
-"usageEn": "It describes a verb; the opposite is “quietly”."
+"usageEn": "The adjective is “loud”: “loud music” but “sing loudly”. The opposite is “quietly”."
 },
 "en:low": {
-"meaningEn": "not high; small in amount or level",
+"meaningEn": "not high in level, amount or position",
 "usageEn": "“Low-fat” means containing little fat; “low battery” means the battery is nearly empty."
 },
 "en:luck": {
@@ -1824,7 +1816,7 @@
 "usageEn": "It is used for sex on forms; the opposite is “female”."
 },
 "en:manage": {
-"meaningEn": "to be in charge of people or an organization; also to succeed in doing something difficult",
+"meaningEn": "to succeed in doing something difficult; to run a business or team",
 "usageEn": "“Manage to do” means to succeed in doing something difficult; “manage a team” means to be in charge of a team."
 },
 "en:manager": {
@@ -1832,7 +1824,7 @@
 "usageEn": "The stress is on the first syllable: “MAN-i-jer”."
 },
 "en:manner": {
-"meaningEn": "the way in which something is done; also polite behaviour",
+"meaningEn": "the way someone does something or behaves; (plural) polite behaviour",
 "usageEn": "The plural “manners” means polite social behaviour: “good manners”."
 },
 "en:mark": {
@@ -1840,16 +1832,12 @@
 "usageEn": "In British English it is a school grade (American: “grade”); as a noun it can also mean a stain or spot."
 },
 "en:material": {
-"meaningEn": "a substance from which something is made; also information used for a purpose",
+"meaningEn": "what something is made of, for example cloth; things used for teaching",
 "usageEn": "Also used for study resources: “teaching materials”."
 },
 "en:math": {
 "meaningEn": "the study of numbers, quantities and shapes",
-"usageEn": "This is American English; British English uses “maths”. It takes a singular verb."
-},
-"en:mathematics": {
-"meaningEn": "the study of numbers, quantities and shapes",
-"usageEn": "Although it ends in “s”, it takes a singular verb: “Mathematics is…”."
+"usageEn": "Short for “mathematics”; British English says “maths”. Takes a singular verb."
 },
 "en:matter": {
 "meaningEn": "to be important; also a subject or situation that needs attention",
@@ -1877,7 +1865,7 @@
 },
 "en:metal": {
 "meaningEn": "a hard, shiny material such as iron, gold or steel",
-"usageEn": "“Heavy metal” is a type of loud rock music."
+"usageEn": "For materials use “made of”: “a door made of metal”."
 },
 "en:method": {
 "meaningEn": "a particular way of doing something",
@@ -1955,10 +1943,6 @@
 "meaningEn": "a loud or unpleasant sound; also any sound",
 "usageEn": "“Make noise” is the usual collocation; the adjective is “noisy”."
 },
-"en:normal": {
-"meaningEn": "usual, typical and expected",
-"usageEn": "“Back to normal” means returning to the usual situation."
-},
 "en:normally": {
 "meaningEn": "usually; in most situations",
 "usageEn": "Similar in meaning to “usually”."
@@ -1972,11 +1956,11 @@
 "usageEn": "It already has a negative meaning, so it is not used with “not”."
 },
 "en:nut": {
-"meaningEn": "a dry fruit with a hard shell and an edible seed inside",
+"meaningEn": "a dry fruit with a hard shell that you can eat, such as a walnut",
 "usageEn": "A hazelnut is “hazelnut” and a walnut is “walnut”."
 },
 "en:offer": {
-"meaningEn": "to say that you are willing to give something to someone; also something that is offered",
+"meaningEn": "to say that you are willing to give something to someone or do something for them",
 "usageEn": "As a noun it can also mean a special price or deal: “special offer”."
 },
 "en:officer": {
@@ -2092,8 +2076,8 @@
 "usageEn": "“Pick up” means to collect someone or something: “I'll pick you up at eight.”"
 },
 "en:pilot": {
-"meaningEn": "a person who flies an aircraft",
-"usageEn": "As an adjective it means “done as a test”: “a pilot project”."
+"meaningEn": "a person who flies a plane",
+"usageEn": "You don't “drive” a plane; you “fly” it."
 },
 "en:planet": {
 "meaningEn": "a large round object in space that moves around a star",
@@ -2136,7 +2120,7 @@
 "usageEn": "It is used for a job, a physical location, or a ranking."
 },
 "en:possession": {
-"meaningEn": "something that you own",
+"meaningEn": "something that you own; also the fact of owning something",
 "usageEn": "It is usually plural; “in possession of” means having something."
 },
 "en:possibility": {
@@ -2208,11 +2192,11 @@
 "usageEn": "The noun is “pronunciation”; “pronounciation” is wrong."
 },
 "en:provide": {
-"meaningEn": "to give someone what they need",
+"meaningEn": "to give someone something that they need or want",
 "usageEn": "Used as “provide someone with something” or “provide something for someone”."
 },
 "en:public": {
-"meaningEn": "relating to people in general; also open to everyone",
+"meaningEn": "open to everyone; also relating to people in general or to the government",
 "usageEn": "“Public transportation” means buses and trains for everyone; “in public” means in front of other people."
 },
 "en:purpose": {
@@ -2243,25 +2227,21 @@
 "meaningEn": "a competition to see who is fastest; also a group of people with shared physical features",
 "usageEn": "As a verb it means to compete in a race; as a noun it can also mean a group of people with shared physical features."
 },
-"en:railroad": {
-"meaningEn": "a track of metal rails along which trains run",
-"usageEn": "This is American English; British English uses “railway”."
-},
 "en:raise": {
 "meaningEn": "to lift something up; also to increase something; also an increase in pay",
-"usageEn": "It takes an object (“raise prices”); “rise” is used when there is no object. As a noun it means an increase in pay."
+"usageEn": "You “raise” something; something “rises” by itself."
 },
 "en:rate": {
 "meaningEn": "a measure of how often something happens or how fast; also to give a score to",
 "usageEn": "As a verb it means to judge or score: “Rate this app.” “At any rate” means anyway."
 },
 "en:rather": {
-"meaningEn": "to a fairly large degree; also preferably",
+"meaningEn": "to a fairly large degree; quite",
 "usageEn": "“Would rather” (to prefer to) and “rather than” (instead of) are common."
 },
 "en:reach": {
 "meaningEn": "to arrive at a place; also to stretch out and touch something",
-"usageEn": "It takes a direct object: “reach the top” (not “reach to”)."
+"usageEn": "Don't add “to”: “reach the top”."
 },
 "en:react": {
 "meaningEn": "to behave in a particular way because of something that has happened",
@@ -2288,7 +2268,7 @@
 "usageEn": "This is the American spelling; the British spelling is “recognise”. It can also mean “to accept as true or valid”."
 },
 "en:record": {
-"meaningEn": "an official written account of something; also the best result ever achieved; also to store sound or pictures",
+"meaningEn": "the best result ever achieved; also an official written account or stored sound",
 "usageEn": "As a verb the stress changes: /rɪˈkɔːrd/ means to store sound or pictures."
 },
 "en:recording": {
@@ -2302,10 +2282,6 @@
 "en:refer": {
 "meaningEn": "to mention or speak about someone or something",
 "usageEn": "Used in the pattern “refer to”; the past tense is “referred”."
-},
-"en:refrigerator": {
-"meaningEn": "a large kitchen machine that keeps food cold",
-"usageEn": "In everyday speech it is called a “fridge”."
 },
 "en:region": {
 "meaningEn": "a large area of a country or the world",
@@ -2369,7 +2345,7 @@
 },
 "en:rise": {
 "meaningEn": "to go up or increase; also an increase",
-"usageEn": "It is irregular and has no object: rise – rose – risen. With an object, use “raise”."
+"usageEn": "rise – rose – risen. To lift or increase something is “raise”: “raise prices”."
 },
 "en:rock": {
 "meaningEn": "a large piece of stone; also a type of loud popular music",
@@ -2400,7 +2376,7 @@
 "usageEn": "“Go running” means to go for a run; “running water” is water from a tap."
 },
 "en:sadly": {
-"meaningEn": "in a way that shows sorrow; also unfortunately",
+"meaningEn": "unfortunately; also in a way that shows sorrow",
 "usageEn": "At the start of a sentence it means “unfortunately”."
 },
 "en:sail": {
@@ -2416,7 +2392,7 @@
 "usageEn": "It is usually a fixed monthly or yearly payment; for pay by the hour, “wage” is used."
 },
 "en:sale": {
-"meaningEn": "the act of selling something; also a time when goods are sold at lower prices",
+"meaningEn": "a time when goods are sold at lower prices; also the act of selling something",
 "usageEn": "In the US “on sale” means offered at a reduced price; “for sale” means available to buy."
 },
 "en:sauce": {
@@ -2424,7 +2400,7 @@
 "usageEn": "“Soy sauce” is a dark sauce made from soya beans."
 },
 "en:save": {
-"meaningEn": "to rescue someone from danger; to keep money for later; also to store computer data",
+"meaningEn": "to keep money for later; also to rescue someone from danger or to store computer data",
 "usageEn": "On a computer, “save the file” means to store it; “save time” means to avoid wasting time."
 },
 "en:scared": {
@@ -2513,7 +2489,7 @@
 },
 "en:sheet": {
 "meaningEn": "a large piece of cloth for a bed; also a flat piece of paper",
-"usageEn": "Also used for bed sheets: “change the sheets”."
+"usageEn": "“a sheet of paper” means one piece of paper."
 },
 "en:ship": {
 "meaningEn": "a large boat for carrying people or goods by sea; also to send goods",
@@ -2560,7 +2536,7 @@
 "usageEn": "A polite way to address a man; for women, “ma'am” is used."
 },
 "en:site": {
-"meaningEn": "a place where something happens or is built; also a website",
+"meaningEn": "a website; also a place where something happens or is built",
 "usageEn": "It is short for “website”, and also means a place such as a “building site”."
 },
 "en:size": {
@@ -2607,10 +2583,6 @@
 "meaningEn": "the habit or act of breathing in smoke from cigarettes",
 "usageEn": "A “No smoking” sign is common."
 },
-"en:sneaker": {
-"meaningEn": "a soft sports shoe",
-"usageEn": "This is American English; British English uses “trainers”. It is usually used in the plural."
-},
 "en:soap": {
 "meaningEn": "a substance used with water for washing",
 "usageEn": "“Soap opera” is a long-running TV drama series."
@@ -2626,10 +2598,6 @@
 "en:society": {
 "meaningEn": "all the people living together in a country or community; also an organized group",
 "usageEn": "Also means a club or association: “the history society”."
-},
-"en:sock": {
-"meaningEn": "a soft covering for the foot, worn inside a shoe",
-"usageEn": "Usually used in the plural: “a pair of socks”."
 },
 "en:soft": {
 "meaningEn": "not hard; pleasant to touch",
@@ -2684,16 +2652,12 @@
 "usageEn": "“Teaspoon” means a small spoon for tea."
 },
 "en:square": {
-"meaningEn": "a shape with four equal sides; also an open area in a town",
+"meaningEn": "an open area with buildings around it in a town; also a shape with four equal sides",
 "usageEn": "As an adjective it means shaped like a square: “a square table”."
 },
 "en:stage": {
 "meaningEn": "a raised area in a theatre where performers stand; also a step in a process",
 "usageEn": "“At this stage” means at this point in a process."
-},
-"en:stair": {
-"meaningEn": "one of the steps in a set of steps between floors",
-"usageEn": "It is usually used in the plural: “the stairs”."
 },
 "en:stamp": {
 "meaningEn": "a small piece of paper stuck on a letter to pay for postage; also an official mark",
@@ -2713,7 +2677,7 @@
 },
 "en:stone": {
 "meaningEn": "a hard solid material found in the ground; also a small piece of rock",
-"usageEn": "As a material it is uncountable, but a single piece can be counted: “a stone”."
+"usageEn": "“A stone house” is made of stone; “a precious stone” is a jewel."
 },
 "en:storm": {
 "meaningEn": "very bad weather with strong wind and heavy rain or snow",
@@ -2896,7 +2860,7 @@
 "usageEn": "“Toy store” means a shop that sells toys."
 },
 "en:track": {
-"meaningEn": "a mark left by a person or animal; also a path or course; also a piece of music on an album",
+"meaningEn": "a piece of music on an album; also a path or course, or a mark left by a person or animal",
 "usageEn": "“Keep track of” means to follow what is happening; it is also used for running tracks."
 },
 "en:tradition": {
@@ -3008,7 +2972,7 @@
 "usageEn": "As a verb: “wave goodbye” means to move your hand to say goodbye."
 },
 "en:web": {
-"meaningEn": "a network of connected threads; also the internet",
+"meaningEn": "the internet; also the net of threads that a spider makes",
 "usageEn": "“The web” means the internet; a spider's net is a “spider web”."
 },
 "en:weight": {
@@ -3052,7 +3016,7 @@
 "usageEn": "It is used before a noun: “a wooden chair”."
 },
 "en:working": {
-"meaningEn": "having a job; also relating to work",
+"meaningEn": "relating to work; also having a job",
 "usageEn": "“In working order” means functioning properly."
 },
 "en:worried": {
@@ -3120,68 +3084,68 @@
 "usageEn": "It is also written as two words: “hair dryer”."
 },
 "en:put on": {
-"meaningEn": "to place clothes on your body to wear them",
-"usageEn": "“Put on your coat” means to wear your coat."
+"meaningEn": "to place clothes, glasses or jewellery on your body",
+"usageEn": "“put on” is the action; “wear” means to have it on."
 },
 "en:get on": {
 "meaningEn": "to enter a bus, train or plane",
-"usageEn": "“Get on the bus” means to board the bus."
+"usageEn": "Use “get on” for buses, trains and planes, “get in” for cars."
 },
 "en:turn down": {
-"meaningEn": "to reduce the volume or heat of something",
-"usageEn": "“Turn down the music” means to make the music quieter."
+"meaningEn": "to reduce the volume or heat of something; to say no to an offer",
+"usageEn": "“turn down a job offer” means to say no to it."
 },
 "en:throw away": {
 "meaningEn": "to put something in the rubbish because you do not want it",
-"usageEn": "“Throw away these boxes” means to put the boxes in the bin."
+"usageEn": "A pronoun goes in the middle: “Throw it away.”"
 },
 "en:get up": {
 "meaningEn": "to leave your bed or stand up",
-"usageEn": "Example: “We can get up.”"
+"usageEn": "“wake up” is to stop sleeping; “get up” is to leave your bed."
 },
 "en:put away": {
 "meaningEn": "to put something back where it is kept",
-"usageEn": "“Put away the dishes” means to put the dishes back in their place."
+"usageEn": "“put away some money” means to save it."
 },
 "en:pull over": {
 "meaningEn": "to move a vehicle to the side of the road and stop",
-"usageEn": "Example: “We can pull over.”"
+"usageEn": "“Pull over here, please” asks a driver to stop at the side."
 },
 "en:switch off": {
 "meaningEn": "to stop a device by pressing a switch",
-"usageEn": "“Switch off your phone” means to turn your phone off."
+"usageEn": "Same as “turn off”; the opposite is “switch on”."
 },
 "en:take off": {
-"meaningEn": "to remove clothes from your body",
-"usageEn": "For planes, “take off” also means to leave the ground."
+"meaningEn": "to remove clothes; (of a plane) to leave the ground",
+"usageEn": "“The plane took off” means it left the ground."
 },
 "en:try on": {
 "meaningEn": "to put on clothes to see if they fit or look good",
-"usageEn": "“Try on this jacket” means to put the jacket on to test it."
+"usageEn": "A pronoun goes in the middle: “Can I try it on?”"
 },
 "en:clean up": {
 "meaningEn": "to make a place tidy and clean",
-"usageEn": "Example: “We can clean up.”"
+"usageEn": "“clean up after yourself” means to tidy your own mess."
 },
 "en:give back": {
 "meaningEn": "to return something to the person who owns it",
-"usageEn": "“Give back my keys” means to return my keys."
+"usageEn": "“Give it back!” asks someone to return something."
 },
 "en:write down": {
 "meaningEn": "to record something on paper",
-"usageEn": "“Write down the address” means to put the address on paper."
+"usageEn": "“Write it down” means make a note of it."
 },
 "en:wash up": {
 "meaningEn": "to clean the dishes after a meal",
-"usageEn": "Example: “We can wash up.”"
+"usageEn": "In American English it means to wash your hands and face."
 },
 "en:get out": {
-"meaningEn": "to leave a car or taxi",
-"usageEn": "Example: “We can get out.”"
+"meaningEn": "to leave a car or taxi; to leave a place",
+"usageEn": "“Get out!” is a very rude way to tell someone to leave."
 },
 "en:hand in": {
 "meaningEn": "to give something to a person in authority, such as homework",
-"usageEn": "“Hand in your form” means to give your form to the person in charge."
+"usageEn": "“hand in your notice” means to say officially that you are leaving."
 },
 "en:look for": {
 "meaningEn": "to try to find something or someone",
@@ -3189,155 +3153,151 @@
 },
 "en:meet up": {
 "meaningEn": "to come together with someone, usually by arrangement",
-"usageEn": "Example: “We can meet up.”"
+"usageEn": "“meet up with friends” means to come together with them."
 },
 "en:turn on": {
 "meaningEn": "to make a device or light start working",
-"usageEn": "“Turn on the light” means to switch the light on."
+"usageEn": "Use “turn on” for lights and devices, “open” for doors and boxes."
 },
 "en:freshen up": {
 "meaningEn": "to wash your face and hands and feel fresh again",
-"usageEn": "Example: “We can freshen up.”"
+"usageEn": "“freshen up a room” means to make it look newer."
 },
 "en:take out": {
-"meaningEn": "to bring something from inside to outside",
-"usageEn": "“Take out the rubbish” means to carry the rubbish outside."
+"meaningEn": "to bring something from inside to outside; to get money from a bank",
+"usageEn": "“take out some cash” means to get money from a bank."
 },
 "en:head out": {
 "meaningEn": "to leave a place to go somewhere",
-"usageEn": "Example: “We can head out.”"
+"usageEn": "“head out for dinner” means to leave to have dinner."
 },
 "en:clear up": {
-"meaningEn": "to make a place tidy by removing mess",
-"usageEn": "Example: “We can clear up.”"
+"meaningEn": "(of weather) to become better; to explain something; to make a place tidy",
+"usageEn": "“clear up a misunderstanding” means to explain what was really meant."
 },
 "en:pick up": {
-"meaningEn": "to go to a place and collect someone or something",
-"usageEn": "“Pick up the kids” means to go and collect the children."
+"meaningEn": "to go to a place and collect someone or something; to lift something",
+"usageEn": "“pick up the phone” means to answer it."
 },
 "en:lie down": {
 "meaningEn": "to put your body flat on a bed or the ground",
-"usageEn": "Example: “We can lie down.”"
+"usageEn": "The past is “lay down”: “She lay down on the sofa.”"
 },
 "en:get off": {
 "meaningEn": "to leave a bus, train, plane or bike",
-"usageEn": "Example: “We can get off.”"
+"usageEn": "For cars and taxis use “get out of”."
 },
 "en:wake up": {
 "meaningEn": "to stop sleeping",
-"usageEn": "Example: “We can wake up.”"
+"usageEn": "It can take an object: “Wake me up at seven.”"
 },
 "en:cool down": {
-"meaningEn": "to become less hot",
-"usageEn": "Example: “We can cool down.”"
+"meaningEn": "to become less hot; to become calmer",
+"usageEn": "The opposite is “warm up”."
 },
 "en:hang up": {
-"meaningEn": "to put something on a hook or hanger so it hangs",
-"usageEn": "“Hang up your coat” means to put your coat on a hook or hanger."
+"meaningEn": "to end a phone call; to put something on a hook or hanger",
+"usageEn": "“hang up your coat” means to put it on a hook."
 },
 "en:set off": {
 "meaningEn": "to start a journey",
-"usageEn": "Example: “We can set off.”"
+"usageEn": "“set off the alarm” means to make it ring."
 },
 "en:look up": {
 "meaningEn": "to search for information in a dictionary or on the internet",
-"usageEn": "“Look up this word” means to find the word in a dictionary."
+"usageEn": "“look up to someone” means to admire them."
 },
 "en:bring back": {
-"meaningEn": "to return with something that you took somewhere",
-"usageEn": "“Bring back the books” means to return the books."
+"meaningEn": "to return with something that you took somewhere; to make you remember something",
+"usageEn": "“bring back memories” means to make you remember the past."
 },
 "en:fill in": {
 "meaningEn": "to write information in the empty spaces of a form",
-"usageEn": "“Fill in this form” means to complete the form."
+"usageEn": "American speakers say “fill out”."
 },
 "en:turn up": {
-"meaningEn": "to make a sound louder",
-"usageEn": "“Turn up the radio” means to make the radio louder."
+"meaningEn": "to make a sound louder; to arrive, often unexpectedly",
+"usageEn": "“He turned up late” means he arrived late."
 },
 "en:check in": {
 "meaningEn": "to register when you arrive at a hotel or airport",
-"usageEn": "It describes registering when you arrive at a hotel or for a flight."
+"usageEn": "The opposite is “check out”."
 },
 "en:come back": {
 "meaningEn": "to return to a place",
-"usageEn": "Example: “We can come back.”"
+"usageEn": "“I'll be right back” means I will return very soon."
 },
 "en:work out": {
-"meaningEn": "to do physical exercise",
-"usageEn": "Example: “We can work out.”"
+"meaningEn": "to do physical exercise; to find an answer; to end well",
+"usageEn": "“It'll all work out” means everything will be fine."
 },
 "en:tidy up": {
 "meaningEn": "to make a room neat by putting things in their places",
-"usageEn": "Example: “We can tidy up.”"
+"usageEn": "American speakers usually say “clean up”."
 },
 "en:get in": {
-"meaningEn": "to enter a car or taxi",
-"usageEn": "Example: “We can get in.”"
+"meaningEn": "to enter a car or taxi; to enter a place",
+"usageEn": "For buses, trains and planes use “get on”."
 },
 "en:switch on": {
-"meaningEn": "to make a machine start working by pressing a switch",
-"usageEn": "“Switch on the fan” means to turn the fan on."
+"meaningEn": "to make a machine or light start working by pressing a switch",
+"usageEn": "Same as “turn on”; the opposite is “switch off”."
 },
 "en:turn off": {
 "meaningEn": "to stop a machine or light from working",
-"usageEn": "The pronoun goes in the middle. “Turn it off” means to switch it off."
+"usageEn": "“Turn it off”: the pronoun goes in the middle."
 },
 "en:no thanks": {
 "meaningEn": "a polite way of refusing something that is offered",
-"usageEn": "Used when turning down an invitation."
+"usageEn": "“No, thank you” is more polite."
 },
 "en:maybe later": {
 "meaningEn": "a way of saying you might do something at a later time, not now",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "A soft way to say no for now."
 },
 "en:what's wrong": {
 "meaningEn": "used to ask what the problem is",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“What's wrong with your phone?” asks what the problem with it is."
 },
 "en:is this on sale": {
 "meaningEn": "used to ask if something is sold at a reduced price",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "In British English “on sale” can simply mean available to buy."
 },
 "en:could we have the bill": {
 "meaningEn": "a polite request for the restaurant bill",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "American speakers say “check” instead of “bill”."
 },
 "en:give me a minute": {
 "meaningEn": "used to ask someone to wait a short time",
-"usageEn": "Used when responding to someone's request for help."
-},
-"en:i'm too tired": {
-"meaningEn": "I do not have enough energy to do something",
-"usageEn": "Used when turning down an invitation."
+"usageEn": "You can name a time: “Give me five minutes.”"
 },
 "en:right away": {
 "meaningEn": "immediately; without waiting",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“right now” is at this moment; “right away” is without delay."
 },
 "en:do you have a larger size": {
 "meaningEn": "used to ask if a bigger size of clothes or shoes is available",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "For a small one: “Do you have a smaller size?”"
 },
 "en:can we sit outside": {
 "meaningEn": "used to ask if you may take a table outdoors",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "Other options: “inside” or “by the window”."
 },
 "en:do you take cash": {
 "meaningEn": "used to ask if a shop accepts payment in notes and coins",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "For cards, ask “Do you take cards?”"
 },
 "en:just a second": {
 "meaningEn": "used to ask someone to wait for a very short time",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“Just a moment” is a little more polite."
 },
 "en:sure thing": {
 "meaningEn": "a friendly way of saying yes or agreeing",
-"usageEn": "Used when accepting an invitation."
+"usageEn": "Informal and mainly American."
 },
 "en:i'll pass": {
 "meaningEn": "I do not want to do or have what you are offering",
-"usageEn": "Used when turning down an invitation."
+"usageEn": "An informal way to refuse an offer or invitation."
 },
 "en:i'd love to": {
 "meaningEn": "I would very much like to; a polite way of accepting an invitation",
@@ -3345,163 +3305,131 @@
 },
 "en:if you don't mind": {
 "meaningEn": "if it is not a problem for you; used to accept or ask politely",
-"usageEn": "Used when accepting an invitation."
-},
-"en:i'd rather stay home": {
-"meaningEn": "I would prefer to stay at home",
-"usageEn": "Used when turning down an invitation."
-},
-"en:not tonight": {
-"meaningEn": "a way of saying you cannot or do not want to do something this evening",
-"usageEn": "Used when turning down an invitation."
+"usageEn": "It makes a request or suggestion more polite."
 },
 "en:i've got plans": {
 "meaningEn": "I already have arrangements for that time",
-"usageEn": "Used when turning down an invitation."
-},
-"en:another time": {
-"meaningEn": "a polite way of saying you cannot do it now but maybe on another occasion",
-"usageEn": "Used when turning down an invitation."
-},
-"en:do you have a smaller size": {
-"meaningEn": "used to ask if a smaller size of clothes or shoes is available",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "A polite way to refuse without giving details."
 },
 "en:how much is this": {
 "meaningEn": "used to ask the price of something",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "For more than one thing: “How much are these?”"
 },
 "en:just a coffee please": {
 "meaningEn": "a polite way of ordering only a coffee and nothing else",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "In a café, “a coffee” means a cup of coffee."
 },
 "en:yes please": {
 "meaningEn": "a polite way of accepting an offer",
-"usageEn": "Used when accepting an invitation."
+"usageEn": "More polite than just “Yes” when someone offers you something."
 },
 "en:sounds good": {
 "meaningEn": "used to say you like an idea or plan",
-"usageEn": "Used when accepting an invitation."
+"usageEn": "Short for “That sounds good”; “Sounds great!” is also common."
 },
 "en:could we see the menu": {
 "meaningEn": "a polite request to look at the list of food and drinks",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "“Here you are” is what you say when you give something."
 },
 "en:does this come in blue": {
 "meaningEn": "used to ask if a product is available in the colour blue",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "Here “come in” means to be available in a colour or size."
 },
 "en:can i have this to go": {
 "meaningEn": "used to ask for food to be packed so you can take it away",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "British speakers say “to take away” instead of “to go”."
 },
 "en:a table for two please": {
 "meaningEn": "a polite request for a restaurant table for two people",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "If you have a reservation: “I've booked a table for two.”"
 },
 "en:can we pay separately": {
 "meaningEn": "used to ask if each person can pay their own part of the bill",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "“split the bill” means to share the cost."
 },
 "en:i'll be right there": {
 "meaningEn": "I will arrive or come very soon",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“right” means immediately here: “I'll be right back.”"
 },
 "en:is everything okay": {
 "meaningEn": "used to ask whether there is a problem",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "Waiters also ask this to check that you like the food."
 },
 "en:one moment please": {
 "meaningEn": "a polite way of asking someone to wait briefly",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "Used on the phone or at a desk; “Just a second” is more informal."
 },
 "en:could we have some water": {
 "meaningEn": "a polite request for water",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "“still water” has no bubbles; “sparkling water” does."
 },
 "en:not right now": {
 "meaningEn": "I cannot do it at this moment",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“right now” means at this exact moment."
 },
 "en:keep the change": {
 "meaningEn": "you may keep the money that is left over after I pay",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "“change” here means the money you get back."
 },
 "en:can i pay by card": {
 "meaningEn": "used to ask if you may pay with a bank or credit card",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "We say “pay by card” but “pay in cash”."
 },
 "en:is this available online": {
 "meaningEn": "used to ask if something can be bought on the internet",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "“available” means that you can get or buy it."
 },
 "en:what's the matter": {
 "meaningEn": "used to ask what the problem is",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "Also used with “with”: “What's the matter with your arm?”"
 },
 "en:can i get a receipt": {
 "meaningEn": "used to ask for a paper showing that you have paid",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "The “p” in “receipt” is silent."
 },
 "en:that's very kind of you": {
 "meaningEn": "a polite way of thanking someone for being generous or helpful",
-"usageEn": "Used when accepting an invitation."
-},
-"en:what do you need": {
-"meaningEn": "used to ask what someone requires or wants",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“It's kind of you to help” thanks someone for helping."
 },
 "en:i'm not in the mood": {
 "meaningEn": "I do not feel like doing something",
-"usageEn": "Used when turning down an invitation."
-},
-"en:i'll do my best": {
-"meaningEn": "I will try as hard as I can",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "Used with “for”: “I'm not in the mood for jokes.”"
 },
 "en:why not": {
 "meaningEn": "used to accept a suggestion because there is no reason to refuse",
-"usageEn": "Used when accepting an invitation."
+"usageEn": "It accepts a suggestion; after a negative sentence it asks the reason."
 },
 "en:in a minute": {
 "meaningEn": "very soon; after a short time",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“in an hour” means one hour from now."
 },
 "en:with pleasure": {
 "meaningEn": "a polite way of saying you are happy to do something",
-"usageEn": "Used when accepting an invitation."
-},
-"en:that sounds great": {
-"meaningEn": "used to say that a plan or idea seems very good",
-"usageEn": "Used when accepting an invitation."
+"usageEn": "It accepts a request; to answer thanks, say “My pleasure”."
 },
 "en:maybe next time": {
 "meaningEn": "a polite way of declining now and leaving open the chance of doing it later",
-"usageEn": "Used when turning down an invitation."
+"usageEn": "A friendly way to refuse an invitation."
 },
 "en:i'm afraid i can't": {
 "meaningEn": "a polite way of saying you are sorry but you are unable to do something",
-"usageEn": "Used when turning down an invitation."
-},
-"en:i'm a bit busy": {
-"meaningEn": "I am occupied and have little free time at the moment",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“I'm afraid” here means “unfortunately”, not fear."
 },
 "en:i'm on my way": {
 "meaningEn": "I am travelling to you or to the place now",
-"usageEn": "Used when responding to someone's request for help."
+"usageEn": "“on my way home” means while going home."
 },
 "en:no ice please": {
 "meaningEn": "a polite request for a drink without ice",
-"usageEn": "Used when addressing the staff in a restaurant."
+"usageEn": "The same pattern: “No sugar, please.”"
 },
 "en:can i return this": {
 "meaningEn": "used to ask if you may take something back to a shop",
-"usageEn": "Used when asking a shop assistant a question."
+"usageEn": "To swap it for another one, ask “Can I exchange this?”"
 },
 "en:count me in": {
 "meaningEn": "include me; I want to take part",
-"usageEn": "Used when accepting an invitation."
+"usageEn": "The opposite is “Count me out”."
 },
 "en:according to": {
 "meaningEn": "as stated by; based on what someone or something says",
@@ -3509,43 +3437,39 @@
 },
 "en:against": {
 "meaningEn": "opposed to; also touching or resting on something",
-"usageEn": "It is used both for physical contact (“lean against”) and for disagreement (“be against”)."
-},
-"en:ah": {
-"meaningEn": "used to show surprise, understanding, relief or sadness",
-"usageEn": "It is used at the start of a sentence to show surprise, understanding, relief or sadness."
+"usageEn": "“be against” = disagree with; “lean against the wall” = touch it for support."
 },
 "en:along": {
 "meaningEn": "moving in a line next to or over the length of something; also together with someone",
-"usageEn": "It often appears in phrasal verbs such as “walk along”, “bring along” and “get along with”."
+"usageEn": "“walk along the beach” = from one end towards the other; “get along” = be friends."
 },
 "en:although": {
 "meaningEn": "despite the fact that",
-"usageEn": "It is always followed by a full clause with a subject and verb."
+"usageEn": "A full sentence follows: “Although it was cold, we went out.”"
 },
 "en:among": {
 "meaningEn": "in the middle of or surrounded by several people or things",
-"usageEn": "It usually refers to three or more people or things."
+"usageEn": "Use “among” for three or more people and “between” for two."
 },
 "en:angrily": {
 "meaningEn": "in a way that shows you are angry",
-"usageEn": "It is an adverb of manner formed from “angry” plus “-ly”; it describes verbs."
+"usageEn": "It comes from “angry”: “He shouted angrily.”"
 },
 "en:anybody": {
 "meaningEn": "any person; used in questions and negative sentences",
-"usageEn": "It is mainly used in questions and negative sentences; the verb is always singular (“Is anybody...”)."
+"usageEn": "It is mainly used in questions and negative sentences; the verb is always singular (“Is anybody…”)."
 },
 "en:billion": {
 "meaningEn": "a thousand million (1,000,000,000)",
 "usageEn": "It does not take a plural “-s” after a number (“two billion”); for an unspecified large amount, “billions of” is used."
 },
 "en:bin": {
-"meaningEn": "a container for rubbish; also to throw something away",
+"meaningEn": "a container that you put rubbish in",
 "usageEn": "It is common in British English, for example in “dustbin” and “rubbish bin”."
 },
 "en:biscuit": {
 "meaningEn": "a small, flat, dry sweet cake",
-"usageEn": "In British English it means a cookie; in American English the equivalent is usually “cookie”."
+"usageEn": "People say “biscuit” in the UK and “cookie” in the US."
 },
 "en:blank": {
 "meaningEn": "empty; with nothing written or printed on it; also an empty space",
@@ -3553,11 +3477,11 @@
 },
 "en:cooker": {
 "meaningEn": "a large kitchen appliance for cooking food",
-"usageEn": "In British English it is the appliance for cooking; a person who cooks is a “cook”."
+"usageEn": "It is the appliance, not the person: a person who cooks is a “cook” or a “chef”."
 },
 "en:either": {
 "meaningEn": "one or the other of two; also used in the pattern “either … or …”",
-"usageEn": "It is used with singular countable nouns; the pattern “either … or …” is also common."
+"usageEn": "“Either … or …” gives two choices: “either tea or coffee”."
 },
 "en:except": {
 "meaningEn": "not including; apart from",
@@ -3569,19 +3493,19 @@
 },
 "en:hers": {
 "meaningEn": "belonging to her",
-"usageEn": "It is a possessive pronoun; no noun follows it and it is not written with an apostrophe (“her's”)."
+"usageEn": "No noun follows it: “This bag is hers.” With a noun, use “her”: “her bag”."
 },
 "en:herself": {
 "meaningEn": "used when a woman does something to or for herself; also to emphasize who",
-"usageEn": "It is a reflexive pronoun, used when the subject and object are the same woman, or for emphasis (“by herself” means alone)."
+"usageEn": "“By herself” means alone: “She lives by herself.”"
 },
 "en:himself": {
 "meaningEn": "used when a man does something to or for himself; also to emphasize who",
-"usageEn": "It is used when the subject and object are the same man, and in the pattern “by himself” (alone)."
+"usageEn": "“By himself” means alone, without help: “He built it by himself.”"
 },
 "en:including": {
 "meaningEn": "with something as part of the total",
-"usageEn": "It comes before the noun when naming a part of a group or total; the opposite is “excluding”."
+"usageEn": "“Including breakfast” means breakfast is part of the price. The opposite is “excluding”."
 },
 "en:inside": {
 "meaningEn": "in or into the inner part of a place or thing",
@@ -3589,11 +3513,11 @@
 },
 "en:itself": {
 "meaningEn": "used when an animal or thing does something to itself; also for emphasis",
-"usageEn": "A reflexive or emphatic pronoun for animals and things (“in itself” means by its own nature)."
+"usageEn": "It is used for animals and things: “The cat is washing itself.”"
 },
 "en:least": {
 "meaningEn": "the smallest in amount or degree",
-"usageEn": "It is the superlative of “little”; the phrase “at least” is very common."
+"usageEn": "“At least” means that number or more: “at least ten people”."
 },
 "en:less": {
 "meaningEn": "a smaller amount of; not as much",
@@ -3601,23 +3525,23 @@
 },
 "en:lorry": {
 "meaningEn": "a large road vehicle for carrying goods",
-"usageEn": "It is common in British English; the American equivalent is “truck”."
+"usageEn": "People say “lorry” in the UK and “truck” in the US."
 },
 "en:lovely": {
 "meaningEn": "very pleasant or beautiful",
-"usageEn": "It ends in “-ly” but is an adjective, not an adverb; it is often used to praise people, weather, places or time."
+"usageEn": "It ends in “-ly” but it is an adjective: “a lovely day”."
 },
 "en:might": {
 "meaningEn": "used to say that something is possible",
-"usageEn": "A modal verb for possibility; the base verb follows without “to” and it takes no “-s” with the subject."
+"usageEn": "It is a little less certain than “may”. The verb after it has no ending: “It might snow.”"
 },
 "en:mine": {
-"meaningEn": "belonging to me; also a place where minerals are dug; also an explosive device",
-"usageEn": "As a possessive pronoun it means “belonging to me” and no noun follows; as a noun it means a place where minerals are dug or an explosive device."
+"meaningEn": "belonging to me",
+"usageEn": "No noun follows it: “That coat is mine.” With a noun, use “my”: “my coat”."
 },
 "en:mobile": {
 "meaningEn": "able to move or be moved; also a mobile phone",
-"usageEn": "Very common in “mobile phone”; in British English it can also be used alone as a noun."
+"usageEn": "A phone you carry is a “mobile” in the UK and a “cell phone” in the US."
 },
 "en:neither": {
 "meaningEn": "not one and not the other of two",
@@ -3625,23 +3549,23 @@
 },
 "en:none": {
 "meaningEn": "not any; not one",
-"usageEn": "It is used alone or in “none of + noun/pronoun” with positive verbs."
+"usageEn": "“None of us” means not one of us; the verb stays positive: “None of us knew.”"
 },
 "en:onto": {
 "meaningEn": "to a position on the surface of something",
-"usageEn": "It shows movement towards a surface; for a fixed position, “on” is used."
+"usageEn": "It shows movement to a surface: “jump onto the bed”."
 },
 "en:ourselves": {
 "meaningEn": "used when we do something to or for ourselves; also for emphasis",
-"usageEn": "It is used when the subject is “we”; it is common in “enjoy ourselves” and “by ourselves” (alone)."
+"usageEn": "“By ourselves” means alone; “enjoy ourselves” means have a good time."
 },
 "en:per": {
 "meaningEn": "for each; in each",
-"usageEn": "It is used with prices, speeds and rates (“per hour”, “per person”, “per cent”)."
+"usageEn": "“Per person” means for each person, “per hour” for each hour."
 },
 "en:petrol": {
 "meaningEn": "the liquid fuel used in cars",
-"usageEn": "In British English it means car fuel; American English uses “gas” or “gasoline”."
+"usageEn": "Not Turkish “petrol”, which is “oil” in English; Americans say “gas”."
 },
 "en:pub": {
 "meaningEn": "a place where people go to drink and sometimes eat",
@@ -3661,27 +3585,27 @@
 },
 "en:several": {
 "meaningEn": "more than two but not many",
-"usageEn": "It is always used with plural countable nouns."
+"usageEn": "It is a little more than “a few”. A plural noun follows: “several times”."
 },
 "en:shall": {
 "meaningEn": "used to offer or suggest something, or to talk about the future",
-"usageEn": "In everyday English it is mostly used with “I” and “we” to make offers or suggestions (“Shall we...?”)."
+"usageEn": "Use it to suggest or offer something: “Shall we go?”, “Shall I help?”"
 },
 "en:since": {
 "meaningEn": "from a time in the past until now; also because",
-"usageEn": "In the sense of time it is usually used with the present perfect (“have lived”) to mark the starting point; as a conjunction it means “because”."
+"usageEn": "It gives the starting point: “since Monday”. For a length of time, use “for”: “for three days”."
 },
 "en:such": {
 "meaningEn": "of that kind; used to emphasize",
-"usageEn": "It is used in the pattern “such (a/an) + adjective + noun”; before an adjective alone, “so” is preferred."
+"usageEn": "Use “such” when there is a noun: “such a nice day”. With only an adjective, use “so”: “so nice”."
 },
 "en:themselves": {
 "meaningEn": "used when they do something to or for themselves; also for emphasis",
-"usageEn": "It is used when the subject is “they” or a plural noun, for reflexive use or emphasis (“by themselves” means alone)."
+"usageEn": "“By themselves” means without help: “The kids made it by themselves.”"
 },
 "en:tidy": {
 "meaningEn": "neat and well organized; also to make something neat",
-"usageEn": "As an adjective it means neat; as a verb it is often used in “tidy up”."
+"usageEn": "“Tidy up” means put things in their place: “Tidy up your room!”"
 },
 "en:towards": {
 "meaningEn": "in the direction of",
@@ -3689,7 +3613,7 @@
 },
 "en:used to": {
 "meaningEn": "did regularly in the past; also accustomed to",
-"usageEn": "“Used to + verb” describes past habits; “be used to + noun/V-ing” means to be accustomed to something."
+"usageEn": "“I used to smoke” means I smoked in the past; “I'm used to the noise” means it no longer bothers me."
 },
 "en:while": {
 "meaningEn": "during the time that; also although",
@@ -3697,19 +3621,19 @@
 },
 "en:whose": {
 "meaningEn": "of whom; used to ask who something belongs to",
-"usageEn": "As a question word it asks about possession (“Whose book?”); as a relative pronoun it describes nouns. Do not confuse it with “who's” (who is)."
+"usageEn": "Don't mix it up with “who's” (who is): “Whose bag is this?” but “Who's there?”"
 },
 "en:wow": {
-"meaningEn": "used to show surprise or admiration; also to impress someone a lot",
-"usageEn": "It is used at the start of a sentence to show surprise or admiration; as a verb it also means to impress."
+"meaningEn": "used to show surprise or admiration",
+"usageEn": "People say it when they are surprised or impressed: “Wow, what a view!”"
 },
 "en:yours": {
 "meaningEn": "belonging to you",
 "usageEn": "It is used alone, not before a noun; it also appears in “Yours sincerely” at the end of formal letters."
 },
 "en:zero": {
-"meaningEn": "the number 0; also to set a counter to nothing",
-"usageEn": "For temperatures, “zero degrees” is used; as a verb it appears in “zero in on” (to focus on)."
+"meaningEn": "the number 0",
+"usageEn": "In phone numbers, people often say “oh” instead of “zero”."
 },
 "en:grammar": {
 "meaningEn": "the rules for how words are put together in a language",
@@ -3717,15 +3641,11 @@
 },
 "en:verb": {
 "meaningEn": "a word that describes an action, event or state",
-"usageEn": "In grammar it is the word class for actions or states; “phrasal verb” is a common term."
+"usageEn": "A “phrasal verb” has two parts: “get up”, “turn off”."
 },
 "en:noun": {
 "meaningEn": "a word that names a person, place, thing or idea",
-"usageEn": "In grammar it names beings and concepts; “countable noun” is a common term."
-},
-"en:alright": {
-"meaningEn": "fine; in a satisfactory or acceptable state; also okay",
-"usageEn": "It is the informal, one-word spelling of “all right”; in formal and academic writing, “all right” is preferred."
+"usageEn": "A “countable noun” can be counted (“two cups”); an “uncountable noun” cannot (“water”)."
 },
 "en:ruler": {
 "meaningEn": "a flat tool for measuring and drawing straight lines; also a person who governs a country",
@@ -3736,16 +3656,16 @@
 "usageEn": "It is a common animal name in everyday English."
 },
 "en:minus": {
-"meaningEn": "less; with the number that follows taken away; also a minus sign",
-"usageEn": "In maths it is used for subtraction and for temperatures below zero; as a preposition it also means “without”."
+"meaningEn": "used when you take one number away from another; also below zero",
+"usageEn": "“Minus five degrees” is below zero. The opposite is “plus”."
 },
 "en:subtract": {
 "meaningEn": "to take one number away from another",
-"usageEn": "In maths and data analysis it is usually used as “subtract X from Y”."
+"usageEn": "You “subtract” two from ten and get eight. The opposite is “add”."
 },
 "en:quiz": {
-"meaningEn": "a short test or game to check knowledge",
-"usageEn": "It is shorter and narrower in scope than a big “exam”; the plural is “quizzes”."
+"meaningEn": "a short test; also a game in which people answer questions",
+"usageEn": "The plural is “quizzes”. A big, important test is an “exam”."
 },
 "en:liter": {
 "meaningEn": "a unit for measuring liquid volume",
@@ -3757,19 +3677,19 @@
 },
 "en:bucket": {
 "meaningEn": "an open container with a handle for carrying liquids",
-"usageEn": "As well as the container itself, it appears in the expression “bucket list” (a list of things to do before you die)."
+"usageEn": "A “bucket list” is a list of things you want to do before you die."
 },
 "en:chess": {
 "meaningEn": "a board game for two players who move pieces to trap the other's king",
-"usageEn": "It is uncountable; in AI and cognitive psychology research it is a classic example area."
+"usageEn": "Say “play chess”, without “the”."
 },
 "en:calculator": {
 "meaningEn": "a small electronic device or program for doing sums",
-"usageEn": "It is a device or software tool that does numerical calculations."
+"usageEn": "The app on your phone is also called a “calculator”."
 },
 "en:mister": {
-"meaningEn": "a polite word used to address a man",
-"usageEn": "It is usually used to address a man whose name you do not know, or as the title “Mr.”."
+"meaningEn": "a title used before a man's surname",
+"usageEn": "Used with a surname: “Mr Green”; “mister” on its own can sound rude."
 },
 "en:seller": {
 "meaningEn": "a person who sells something",
@@ -3777,10 +3697,10 @@
 },
 "en:calendar": {
 "meaningEn": "a chart showing the days, weeks and months of a year",
-"usageEn": "As well as a chart of days, it refers to planning meetings and events in business (“calendar year” means January to December)."
+"usageEn": "The one on your phone is also a “calendar”: “Put it in your calendar.”"
 },
 "en:cleaner": {
-"meaningEn": "a person whose job is to clean; also a substance used for cleaning",
-"usageEn": "It means both a cleaning worker and a cleaning product; it is also the comparative of “clean” (more clean)."
+"meaningEn": "a person whose job is to clean; also a product used for cleaning",
+"usageEn": "“The cleaner's” is a shop that cleans clothes."
 }
 }

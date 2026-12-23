@@ -104,7 +104,7 @@ Hepsi ücretsizdir ve API anahtarı gerektirmez.
 
 **Kelime ekleme ve düzeltme**
 
-1. Yeni kelimeleri [örnek dosyadaki](tools/words/batches/en-daily-01.json) gibi ayrı bir JSON dosyasına yaz. Her kartta seviyeyi belirt.
+1. Yeni kelimeleri [örnek dosyadaki](tools/words/batches/en-daily-01.json) gibi ayrı bir JSON dosyasına yaz. Her kartta seviyeyi belirt. Örnek cümle kısa, günlük hayattan ve o kelimeye özel olsun; “Hier geht es um …” gibi her kelimeye uyan kalıp cümle yazma. Türkçe anlamların ilki, örnekte geçen anlam olsun.
 2. Örneğin yeni bir İngilizce dosyası için `python3 tools/words/merge.py tools/words/batches/en-daily-02.json --lang en` çalıştır. Araç zorunlu alanları ve tekrarları kontrol eder, ardından kartlara kimlik verip onları dilin dosyasına (`hosting/words/v2/en.json`) ekler; en/de/es için eski sürümlerin okuduğu `hosting/words/v1.json`'ı da yeniden üretir. Mevcut kartı düzeltirken `v2/<dil>.json` dosyasında kimliğini koruyarak düzenle, sonra `python3 -c "import sys; sys.path.insert(0,'tools/words'); import wordset; wordset.rebuild_legacy()"` çalıştır.
 3. Çevrimdışı yedeği güncellemek için `cp hosting/words/v1.json Lexa/Resources/words.json` çalıştır.
 4. Yayına almak için `firebase deploy --only hosting` çalıştır. Kullanıcılar yeni seti bir sonraki çevrim içi açılışta alır. Uygulama içindeki yedek ise yeni sürümle dağıtılır.
@@ -117,10 +117,10 @@ Yayındaki diller:
 
 | Dil | Kod | Kelime | Seviyeler | Sınav hedefi | Yayın |
 |---|---|---|---|---|---|
-| İngilizce | `en` | 8.180 | A1–C2 | IELTS, TOEFL, YDS | ilk sürümden beri |
-| Almanca | `de` | 8.767 | A1–C2 | — | ilk sürümden beri |
-| İspanyolca | `es` | 6.563 | A1–C2 | — | ilk sürümden beri |
-| Fransızca | `fr` | 3.661 (A1 540, A2 686, B1 1.006, B2 824, C1 565, C2 40) | A1–C2 | — | 20 Aralık 2026, yalnızca Hosting; 3.288 kelime [Lexique 3](http://www.lexique.org/) sıklık listesinden (`fr-lexique-*.json`) |
+| İngilizce | `en` | 8.249 | A1–C2 | IELTS, TOEFL, YDS | ilk sürümden beri |
+| Almanca | `de` | 7.769 | A1–C2 | — | ilk sürümden beri |
+| İspanyolca | `es` | 6.308 | A1–C2 | — | ilk sürümden beri |
+| Fransızca | `fr` | 4.515 (A1 691, A2 1.088, B1 1.546, B2 888, C1 266, C2 36) | A1–C2 | — | 20 Aralık 2026, yalnızca Hosting; 3.228 kelime [Lexique 3](http://www.lexique.org/) sıklık listesinden (`fr-lexique-*.json`) |
 
 Adım adım (Fransızca böyle eklendi):
 
@@ -288,7 +288,7 @@ Yeni bir simülatörde Bugün’de kartı kaydır, Keşfet’te aradığın bir 
 ## Açık konular
 
 - **Destek e-postası:** `lexalearning01@gmail.com` (`Lexa/Features/Profile/SettingsScreens.swift` ve Firebase Hosting sayfaları).
-- **Kelime listesi:** 22.177 kart (İngilizce 7.908, Almanca 8.567, İspanyolca 5.702); yeni paketler `tools/words/merge.py` ile eklenebilir.
+- **Kelime listesi:** 26.841 kart (İngilizce 8.249, Almanca 7.769, İspanyolca 6.308, Fransızca 4.515); yeni paketler `tools/words/merge.py` ile eklenebilir.
 - **MyMemory kotası:** Kullanıcı sayısı artarsa `de=<e-posta>` parametresiyle günlük kota 50.000 karaktere çıkarılabilir.
 
 ---
