@@ -165,7 +165,10 @@ enum WordSync {
     }
 
     private static let legacyEtagKey = "lexa.words.etag"
-    private static func etagKey(_ lang: LearningLanguage) -> String { "lexa.words.v2.etag.\(lang.rawValue)" }
+    /// Etiket yalnızca cihazdaki dosya sunucudakinin birebir kopyasıysa vardır. 1.0.6 ve öncesi dosyayı kendi bildiği
+    /// alanlarla yeniden yazıyor, etiketi `lexa.words.v2.etag.*` altında tutuyordu. Fotoğraf ve zıt anlamlıları eksik kalan
+    /// o kopyalar, bu anahtarda etiketleri olmadığı için bir kez yeniden indirilir.
+    private static func etagKey(_ lang: LearningLanguage) -> String { "lexa.words.v2.copy.etag.\(lang.rawValue)" }
 
     private static var supportDir: URL {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -262,11 +265,12 @@ enum WordSync {
               let http = response as? HTTPURLResponse else { return .failed }
         if http.statusCode == 304 { return .unchanged }
         guard http.statusCode == 200 else { return .failed }
-        // Yalnızca bu dilin kelimeleri alınır; boş ya da okunamayan dosya cihazdakini ezmez.
-        let words = decode(data).filter { $0.lang == lang }
-        guard !words.isEmpty, let clean = try? JSONEncoder().encode(words) else { return .failed }
+        // Boş, okunamayan ya da bu dilin kelimesini içermeyen dosya cihazdakini ezmez.
+        guard decode(data).contains(where: { $0.lang == lang }) else { return .failed }
         do {
-            try clean.write(to: file, options: .atomic)
+            // Olduğu gibi saklanır: yeniden yazılsa bu sürümün bilmediği alanlar kaybolur, uygulama güncellenince de
+            // sunucudaki dosya değişmediği için bir daha gelmezdi.
+            try data.write(to: file, options: .atomic)
         } catch {
             return .failed
         }
