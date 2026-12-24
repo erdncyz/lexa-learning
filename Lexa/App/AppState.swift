@@ -37,7 +37,7 @@ final class AppState {
     var toast: ToastMessage?
 
     /// Veri setindeki hâliyle (Türkçe açıklamalı) kelimeler.
-    private var baseWords: WordRepository
+    private(set) var baseWords: WordRepository
     @ObservationIgnored private var englishWords: WordRepository?
     /// Kullanıcının seçtiği açıklama dilindeki kelimeler.
     var words: WordRepository {
@@ -236,6 +236,35 @@ final class AppState {
         let ready = words.hasWords(for: lang)
         if lang == data.effectiveLang { wordsDownloadFailed = !ready }
         return ready
+    }
+
+    /// Keşfet'te ayrıntısı açılacak kelime; ekran açınca sıfırlar.
+    var wordToOpen: String?
+
+    func openWord(id: String) {
+        wordToOpen = id
+        selectedTab = .explore
+    }
+
+    /// Paylaşılan bağlantıdaki kelimeyi hazırlar. Kelime cihazda yoksa dilini indirir, dil varsa kelimeleri tazeler.
+    func prepareSharedWord(id: String) async -> Bool {
+        if word(id: id) != nil { return true }
+        if let code = id.split(separator: ":").first, let lang = LearningLanguage(rawValue: String(code)),
+           LearningLanguage.allCases.contains(lang) {
+            showToast(ToastMessage(title: L10n.text("Kelime açılıyor…"), symbol: "arrow.down.circle"))
+            // Aynı dil zaten iniyorsa (ör. ilk açılış) onu bekle.
+            for _ in 0..<150 where preparingLanguage == lang { try? await Task.sleep(for: .milliseconds(200)) }
+            if words.hasWords(for: lang) {
+                await refreshWords()
+            } else {
+                _ = await prepareLanguage(lang)
+            }
+        }
+        guard word(id: id) == nil else { return true }
+        showToast(ToastMessage(title: L10n.text("Kelime açılamadı"),
+                               detail: L10n.text("İnternet bağlantını kontrol edip tekrar dene."),
+                               symbol: "exclamationmark.circle"))
+        return false
     }
 
     /// Kelimeleri indirilemeyen dil (seçim ekranında uyarı gösterilir).
@@ -937,10 +966,19 @@ final class AppState {
             return word
         }
 
+        // Fotoğrafı olan kelimeler somut isimlerdir; her gün onlardan seçilse fiil ve sıfat hiç gelmezdi.
+        // İki tarafta da yeterince kelime varsa bir gün fotoğraflı, ertesi gün fotoğrafsız kelime gelir.
+        let dayNumber = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        var turn = dayNumber
+        let pictured = candidates.filter { $0.picture != nil }
+        if pictured.count >= Self.minAlternatingCandidates, candidates.count - pictured.count >= Self.minAlternatingCandidates {
+            candidates = dayNumber.isMultiple(of: 2) ? pictured : candidates.filter { $0.picture == nil }
+            turn = dayNumber / 2
+        }
+
         var generator = SeededGenerator(seed: Self.stableHash("daily|\(key)"))
         candidates.shuffle(using: &generator)
-        let dayNumber = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
-        let word = candidates[dayNumber % candidates.count]
+        let word = candidates[turn % candidates.count]
         if isToday {
             UserDefaults.standard.set(["day": day, "key": key, "id": word.id], forKey: Self.dailyPinKey)
         }
@@ -948,6 +986,8 @@ final class AppState {
     }
 
     private static let dailyPinKey = "lexa.dailyWord"
+    /// Bildirimler 60 günlük kurulur ve her taraf 30 gününü doldurur; daha az kelime kalırsa kelimeler tekrar ederdi.
+    private static let minAlternatingCandidates = 30
 
     // MARK: - Kelime kararları (Bugün ve Pratik ortak)
 

@@ -106,6 +106,16 @@ struct MainTabView: View {
         .onChange(of: router.showDailyWord, initial: true) { _, show in
             if show { app.selectedTab = .practice }
         }
+        // Paylaşılan kelime bağlantısı: başka dildeyse kelimeleri indirilir, sonra Keşfet'te ayrıntısı açılır.
+        .onChange(of: router.sharedWordId, initial: true) { _, id in
+            guard let id else { return }
+            Task {
+                let ready = await app.prepareSharedWord(id: id)
+                guard router.sharedWordId == id else { return }
+                router.sharedWordId = nil
+                if ready { app.openWord(id: id) }
+            }
+        }
         // Bildirimleri kapalı kullanıcıya bir kez, sonra açana kadar haftada bir hatırlat.
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {

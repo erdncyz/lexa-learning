@@ -187,20 +187,38 @@ struct WordDetailCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
-            HStack(spacing: LexaSpacing.s) {
-                if word.level != nil || word.isCustom {
-                    LevelTag(level: word.level)
+            VStack(spacing: 0) {
+                HStack(spacing: LexaSpacing.s) {
+                    // Sınav etiketleri çoksa düğmeleri sıkıştırmak yerine kendi içinde kayar.
+                    ScrollView(.horizontal) {
+                        HStack(spacing: LexaSpacing.s) {
+                            if word.level != nil || word.isCustom {
+                                LevelTag(level: word.level)
+                            }
+                            ForEach(word.exams, id: \.self) { exam in
+                                Text(exam.uppercased())
+                                    .font(LexaFont.ui(12, weight: .semibold))
+                                    .foregroundStyle(LexaColor.ink)
+                                    .padding(.horizontal, 8)
+                                    .padding(.vertical, 4)
+                                    .background(Capsule().fill(LexaColor.glass.opacity(0.6)))
+                            }
+                        }
+                    }
+                    .scrollIndicators(.hidden)
+                    .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
+                    .mask {
+                        HStack(spacing: 0) {
+                            Color.black
+                            LinearGradient(colors: [.black, .clear], startPoint: .leading, endPoint: .trailing).frame(width: 14)
+                        }
+                    }
+                    WordShareButton(word: word)
+                    CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("Kelimelerim destesinden çıkar") : L10n.text("Kelimelerim destesine kaydet"), isOn: isSaved, action: onSave)
                 }
-                ForEach(word.exams, id: \.self) { exam in
-                    Text(exam.uppercased())
-                        .font(LexaFont.ui(12, weight: .semibold))
-                        .foregroundStyle(LexaColor.ink)
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, 4)
-                        .background(Capsule().fill(LexaColor.glass.opacity(0.6)))
+                if let picture = word.picture {
+                    WordPictureView(picture: picture, term: word.term)
                 }
-                Spacer(minLength: 0)
-                CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("Kelimelerim destesinden çıkar") : L10n.text("Kelimelerim destesine kaydet"), isOn: isSaved, action: onSave)
             }
             if let pos = word.pos, !pos.isEmpty {
                 Text(L10n.text(pos)).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
@@ -247,6 +265,11 @@ struct WordDetailCard: View {
             if !word.synonyms.isEmpty {
                 section(L10n.text("Eş anlamlılar")) {
                     Text(word.synonyms.joined(separator: ", ")).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink)
+                }
+            }
+            if !word.antonyms.isEmpty {
+                section(L10n.text("Zıt anlamlılar")) {
+                    Text(word.antonyms.joined(separator: ", ")).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink)
                 }
             }
         }

@@ -26,6 +26,14 @@
 				<string>com.googleusercontent.apps.259813578972-scpevf5kjp8j1ett5442v69n5c5vmpcu</string>
 			</array>
 		</dict>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.lexa-learning.app.word</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>lexa</string>
+			</array>
+		</dict>
 	</array>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>

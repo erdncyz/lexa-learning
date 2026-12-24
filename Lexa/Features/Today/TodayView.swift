@@ -282,8 +282,8 @@ struct ExplanationMissingNote: View {
 /// Kaydırılabilir kelime kartı: sağa = Biliyorum, sola = Öğreneceğim.
 struct WordCard: View {
     let word: Word
-    /// Kartın üst etiketi: Bugün'de widget kelimesi, Pratik'te günün kelimesi.
-    var label = L10n.text("WIDGET KELİMEN")
+    /// Bugün'de widget kelimesi, Pratik'te günün kelimesi. Günün kelimesinde makale de gösterilir.
+    var isDaily = false
     let isSaved: Bool
     let status: TodayViewModel.Decision?
     let onSave: () -> Void
@@ -291,16 +291,25 @@ struct WordCard: View {
     let onSwipe: (TodayViewModel.Decision) -> Void
 
     @State private var drag: CGFloat = 0
+    /// Hareketin yönü ilk kımıldanışta belirlenir: yataysa kart, dikeyse sayfa kayar.
+    @State private var isHorizontal: Bool?
+    @GestureState private var isTouching = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
-            HStack {
-                Text(label)
-                    .font(LexaFont.ui(12, weight: .bold))
-                    .tracking(1.2)
-                    .foregroundStyle(LexaColor.accent)
-                Spacer()
-                CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("Kelimelerim destesinden çıkar") : L10n.text("Kelimelerim destesine kaydet"), isOn: isSaved, action: onSave)
+            VStack(spacing: 0) {
+                HStack {
+                    Text(isDaily ? L10n.text("GÜNÜN KELİMESİ") : L10n.text("WIDGET KELİMEN"))
+                        .font(LexaFont.ui(12, weight: .bold))
+                        .tracking(1.2)
+                        .foregroundStyle(LexaColor.accent)
+                    Spacer()
+                    WordShareButton(word: word, isDaily: isDaily)
+                    CircleIconButton(symbol: "bookmark", label: isSaved ? L10n.text("Kelimelerim destesinden çıkar") : L10n.text("Kelimelerim destesine kaydet"), isOn: isSaved, action: onSave)
+                }
+                if let picture = word.picture {
+                    WordPictureView(picture: picture, term: word.term)
+                }
             }
             if let pos = word.pos {
                 Text(L10n.text(pos)).font(LexaFont.ui(15)).foregroundStyle(LexaColor.ink2)
@@ -327,6 +336,7 @@ struct WordCard: View {
                 .font(LexaFont.ui(20, weight: .semibold))
                 .foregroundStyle(LexaColor.ink)
             if word.explanationMissing { ExplanationMissingNote() }
+            WordRelationLines(word: word)
             if let example = word.example {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("“\(example)”")
@@ -338,24 +348,43 @@ struct WordCard: View {
                 }
                 .padding(.top, LexaSpacing.m)
             }
+            if isDaily { WordArticleRow(word: word, isCardMoving: isHorizontal != nil) }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .lexaCard(padding: 20)
         .overlay(alignment: .top) { stamp }
         .offset(x: drag)
         .rotationEffect(.degrees(Double(drag) / 40))
-        .gesture(
+        // `.gesture` sayfanın dikey kaymasını engelliyor; kart ekranı kapladığında altındakilere ulaşılamıyordu.
+        .simultaneousGesture(
             DragGesture(minimumDistance: 20)
-                .onChanged { drag = $0.translation.width }
+                .updating($isTouching) { _, state, _ in state = true }
+                .onChanged { value in
+                    let horizontal = isHorizontal ?? (abs(value.translation.width) > abs(value.translation.height))
+                    isHorizontal = horizontal
+                    if horizontal { drag = value.translation.width }
+                }
                 .onEnded { value in
-                    if value.translation.width > 110 { onSwipe(.known) }
-                    if value.translation.width < -110 { onSwipe(.learn) }
-                    withAnimation(LexaMotion.spring) { drag = 0 }
+                    if isHorizontal == true {
+                        if value.translation.width > 110 { onSwipe(.known) }
+                        if value.translation.width < -110 { onSwipe(.learn) }
+                    }
+                    settle()
                 }
         )
+        // Sayfa kaymaya başlayınca hareket `onEnded` gelmeden kesilebilir; kart o zaman da yerine döner.
+        .onChange(of: isTouching) { _, touching in
+            if !touching { settle() }
+        }
         .accessibilityElement(children: .contain)
         .accessibilityAction(named: L10n.text("Biliyorum")) { onSwipe(.known) }
         .accessibilityAction(named: L10n.text("Öğreneceğim")) { onSwipe(.learn) }
+    }
+
+    private func settle() {
+        withAnimation(LexaMotion.spring) { drag = 0 }
+        // Yön bir tur sonra silinir: parmak bir düğmenin üstünde kalktıysa düğme kartın kaydırıldığını hâlâ görür.
+        Task { isHorizontal = nil }
     }
 
     @ViewBuilder

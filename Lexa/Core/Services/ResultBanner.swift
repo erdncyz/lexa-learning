@@ -446,7 +446,7 @@ final class OpeningAds: NSObject, FullScreenContentDelegate {
             defer { coldStartResolved = true }
             let cold = counter.count == 0
             guard counter.activate(day: DateKey.string(Date())) else { return }
-            guard !AppRouter.shared.showDailyWord, !isPresenting else { return }
+            guard !AppRouter.shared.showDailyWord, AppRouter.shared.sharedWordId == nil, !isPresenting else { return }
             if cold && (app == nil || app?.phase == .launching || app?.phase == .main) {
                 let saved = UserDefaults.standard.dictionary(forKey: lastScheduleKey)
                 if let every = saved?["every"] as? Int, every > 0,

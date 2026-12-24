@@ -47,6 +47,8 @@ struct QuizSessionView: View {
         switch session.kind {
         case .daily: L10n.text("Günlük Pratik")
         case .drill(let step): L10n.text("Alıştırma %@", "\(step + 1)")
+        case .relations(.synonym): L10n.text("Eş Anlamlılar")
+        case .relations(.antonym): L10n.text("Zıt Anlamlılar")
         }
     }
 
@@ -103,6 +105,16 @@ struct QuizSessionView: View {
         switch session.kind {
         case .daily:
             Button(L10n.text("Pratik Sayfasına Dön")) { dismiss() }.buttonStyle(.lexaPrimary)
+        case .relations(let relation):
+            Button(L10n.text("Yeni Tur")) {
+                dismiss()
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(450))
+                    practice.startRelations(relation)
+                }
+            }
+            .buttonStyle(.lexaPrimary)
+            Button(L10n.text("Pratik Sayfasına Dön")) { dismiss() }.buttonStyle(.lexaSecondary)
         case .drill(let step):
             if session.passed {
                 if practice.canContinue(after: step) {
@@ -162,6 +174,15 @@ private struct MultipleChoiceView: View {
         VStack(spacing: LexaSpacing.m) {
             Button(action: speak) {
                 VStack(spacing: 6) {
+                    if let relation = question.relation {
+                        Label(relation.question, systemImage: relation.symbol)
+                            .font(LexaFont.ui(15, weight: .semibold))
+                            .foregroundStyle(LexaColor.accentInk)
+                            .padding(.horizontal, 14)
+                            .padding(.vertical, 7)
+                            .background(Capsule().fill(LexaColor.accentSoft.opacity(0.9)))
+                            .padding(.bottom, 4)
+                    }
                     Text(question.prompt)
                         .font(LexaFont.display(question.prompt.count > 12 ? 36 : 48, weight: .medium))
                         .foregroundStyle(LexaColor.ink)
@@ -173,16 +194,24 @@ private struct MultipleChoiceView: View {
                             .font(.system(size: 14))
                             .foregroundStyle(LexaColor.ink2)
                     }
+                    if session.picked != nil, let meaning = question.meanings[question.prompt] {
+                        Text(meaning)
+                            .font(LexaFont.ui(15, weight: .medium))
+                            .foregroundStyle(LexaColor.ink2)
+                            .multilineTextAlignment(.center)
+                            .transition(.opacity)
+                    }
                 }
                 .frame(maxWidth: .infinity, minHeight: 130)
                 .lexaCard()
             }
             .buttonStyle(.plain)
             .disabled(!question.speakable)
-            .accessibilityLabel(question.prompt + (question.speakable ? L10n.text(", dinlemek için dokun") : ""))
+            .accessibilityLabel((question.relation.map { $0.question + " " } ?? "") + question.prompt + (question.speakable ? L10n.text(", dinlemek için dokun") : ""))
 
             ForEach(Array(question.options.enumerated()), id: \.element) { index, option in
-                QuizOptionButton(label: option, state: optionState(index: index, option: option)) {
+                QuizOptionButton(label: option, detail: session.picked == nil ? nil : question.meanings[option],
+                                 state: optionState(index: index, option: option)) {
                     session.pick(index)
                 }
             }
@@ -198,6 +227,7 @@ private struct MultipleChoiceView: View {
                     .transition(.opacity.combined(with: .move(edge: .bottom)))
             }
         }
+        .animation(LexaMotion.fast, value: session.picked)
     }
 
     private func optionState(index: Int, option: String) -> QuizOptionButton.State {
@@ -212,6 +242,8 @@ struct QuizOptionButton: View {
     enum State { case idle, correct, wrong, dimmed }
 
     let label: String
+    /// Seçeneğin altında küçük yazıyla gösterilen açıklama (eş/zıt anlam sorusunda cevaptan sonra anlamı).
+    var detail: String? = nil
     let state: State
     let action: () -> Void
 
@@ -219,9 +251,17 @@ struct QuizOptionButton: View {
         Button(action: action) {
             HStack {
                 Spacer(minLength: 24)
-                Text(label)
-                    .font(LexaFont.ui(17, weight: .semibold))
-                    .multilineTextAlignment(.center)
+                VStack(spacing: 1) {
+                    Text(label)
+                        .font(LexaFont.ui(17, weight: .semibold))
+                    if let detail {
+                        Text(detail)
+                            .font(LexaFont.ui(13))
+                            .lineLimit(2)
+                    }
+                }
+                .multilineTextAlignment(.center)
+                .padding(.vertical, detail == nil ? 0 : 6)
                 Spacer(minLength: 0)
                 Group {
                     switch state {
@@ -421,11 +461,18 @@ private struct QuizResultView: View {
     private var title: String {
         switch session.kind {
         case .daily: L10n.text("Günlük pratiğini tamamladın!")
+        case .relations(.synonym): L10n.text("Eş anlam turunu tamamladın!")
+        case .relations(.antonym): L10n.text("Zıt anlam turunu tamamladın!")
         case .drill(let step): session.passed ? L10n.text("Alıştırma %@ Tamamlandı!", "\(step + 1)") : L10n.text("Çok Yaklaştın!")
         }
     }
 
     private var cheer: String {
+        if case .relations = session.kind {
+            return session.correct * 10 >= session.total * 8
+                ? L10n.text("Harika! Kelimeler arasındaki bağları çok iyi kuruyorsun.")
+                : L10n.text("Yeni turda başka kelimeler gelir. Bir tur daha dene!")
+        }
         switch session.drillOutcome {
         case .unlockedNext:
             return L10n.text("Harika! Bir sonraki adımın kilidi açıldı.")

@@ -64,14 +64,37 @@ struct CircleIconButton: View {
 
     var body: some View {
         Button(action: action) {
-            Image(systemName: isOn ? "\(symbol).fill" : symbol)
-                .font(.system(size: 16, weight: .medium))
-                .foregroundStyle(LexaColor.ink)
-                .frame(width: 40, height: 40)
-                .background(Circle().fill(LexaColor.glass.opacity(0.6)))
-                .overlay(Circle().strokeBorder(LexaColor.glass.opacity(0.8)))
+            CircleIcon(symbol: isOn ? "\(symbol).fill" : symbol)
         }
         .buttonStyle(.plain)
         .accessibilityLabel(label)
+    }
+}
+
+/// Yuvarlak cam zeminli simge; düğmelerde ve paylaşma bağlantılarında ortak.
+struct CircleIcon: View {
+    let symbol: String
+
+    var body: some View {
+        Image(systemName: symbol)
+            .font(.system(size: 16, weight: .medium))
+            .foregroundStyle(LexaColor.ink)
+            .frame(width: 40, height: 40)
+            .background(Circle().fill(LexaColor.glass.opacity(0.6)))
+            .overlay(Circle().strokeBorder(LexaColor.glass.opacity(0.8)))
+    }
+}
+
+/// Kelimeyi anlamı, örnek cümlesi ve bağlantısıyla paylaşır.
+struct WordShareButton: View {
+    let word: Word
+    var isDaily = false
+
+    var body: some View {
+        ShareLink(item: WordLink.message(for: word, isDaily: isDaily)) {
+            CircleIcon(symbol: "square.and.arrow.up")
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(L10n.text("%@ kelimesini paylaş", word.term))
     }
 }

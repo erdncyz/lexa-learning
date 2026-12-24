@@ -18,6 +18,8 @@ final class AppRouter {
     var showDailyWord = false
     /// Bildirimle gelen belirli kelime kimliği (ör. dünkü bildirime bugün basıldığında doğru kartı açmak için).
     var dailyWordId: String?
+    /// Paylaşılan bağlantıdan açılan kelime → Keşfet › kelime ayrıntısı.
+    var sharedWordId: String?
 }
 
 /// Duyuru tercihi bu kuruluma aittir, kullanıcı hesabıyla başka cihaza taşınmaz.
@@ -232,8 +234,14 @@ struct LexaApp: App {
                 }
             }
             .overlay { LaunchSplashOverlay(app: app) }
-            // Google giriş penceresi kapandıktan sonra sonucu uygulamaya geri verir.
-            .onOpenURL { url in _ = GIDSignIn.sharedInstance.handle(url) }
+            .onOpenURL { url in
+                if let id = WordLink.wordId(from: url) {
+                    AppRouter.shared.sharedWordId = id
+                } else {
+                    // Google giriş penceresi kapandıktan sonra sonucu uygulamaya geri verir.
+                    _ = GIDSignIn.sharedInstance.handle(url)
+                }
+            }
             .onAppear { appearance.apply() }
             .onChange(of: app?.adAudience, initial: true) { _, audience in
                 LexaAds.shared.observeSettings(for: audience)

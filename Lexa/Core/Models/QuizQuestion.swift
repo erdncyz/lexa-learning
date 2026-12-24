@@ -15,6 +15,10 @@ enum QuizQuestion: Identifiable, Equatable {
         let speakable: Bool
         /// Sorulan kelimenin kimliği (sonuçta "Biliyorum" önerisi için)
         var wordId: String? = nil
+        /// Eş / zıt anlam sorusuysa sorulan ilişki; anlam sorularında yoktur.
+        var relation: WordRelation? = nil
+        /// Cevaptan sonra gösterilen anlamlar: sorulan kelimenin ve seçeneklerin yazılışından anlamına.
+        var meanings: [String: String] = [:]
     }
 
     struct Match: Equatable {

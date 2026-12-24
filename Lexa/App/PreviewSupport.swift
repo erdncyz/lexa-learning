@@ -25,7 +25,7 @@ struct PreviewUserRepository: UserRepositing {
 }
 
 struct PreviewDictionary: DictionaryServicing {
-    func lookup(_ term: String, lang: LearningLanguage, explanation: ExplanationLanguage) async throws -> Word {
+    func lookup(_ term: String, lang: LearningLanguage, explanation: ExplanationLanguage, words: WordRepository) async throws -> Word {
         Word(lang: lang, term: term, meaning: "örnek anlam")
     }
 }

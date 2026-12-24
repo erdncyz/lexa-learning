@@ -27,8 +27,9 @@ LEXA, kelimeleri kilit ekranına ve ana ekrana taşıyan bir iOS kelime öğrenm
 | **Tanıtım** | 4 slaytlık tanıtım + Giriş yap / Hesap oluştur / Hesapsız devam |
 | **Kurulum (5 adım)** | Dil → Seviye (A1–C2) → Amaç (IELTS/TOEFL dahil) → Kelime sıklığı → Hatırlatıcı |
 | **Bugün** | Günün kelimesi kartı; sağa kaydır = *Biliyorum*, sola = *Öğreneceğim*, yer imi, sesli okunuş |
+| **Kelime kartı** | Kelimeyi anlatan Wikimedia fotoğrafı (fotoğrafı olan kelimelerde), örnek, eş ve zıt anlamlılar, paylaşma bağlantısı |
 | **Keşfet** | Kelime arama (yerel + çevrim içi sözlük), Kelimelerim / Öğreneceklerim koleksiyonları, kendi destelerin ve flashcard çalışması |
-| **Pratik** | 5 soruluk *Günlük Pratik* (seri takibi) + seviye kelime sayısına göre dinamik *Alıştırmalar* yolu (15 soru, geçme notu 12) + *Oyun*: 21 kelime oyunu (11 aksiyon, 8 bulmaca, 2 sesli) |
+| **Pratik** | *Günün Kelimesi* (bir gün fotoğraflı, ertesi gün fotoğrafsız kelime; kelimenin geçtiği Wikipedia makalesi) + 5 soruluk *Günlük Pratik* (seri takibi; biri eş, biri zıt anlam sorusu) + *Eş ve Zıt Anlam* turları (4 şık, 10 soru) + seviye kelime sayısına göre dinamik *Alıştırmalar* yolu (15 soru, geçme notu 12) + *Oyun*: 21 kelime oyunu (11 aksiyon, 8 bulmaca, 2 sesli) |
 | **Widget’lar** | Kilit / ana ekran önizlemesi, widget ayarları, kurulum rehberi |
 | **Profil** | Hesap, öğrenme tercihleri, bildirimler, yardım (SSS), hakkında |
 | **Widget eklentisi** | Kilit ekranı (dikdörtgen, satır içi) ve ana ekran (küçük, orta) |
@@ -100,14 +101,29 @@ Hepsi ücretsizdir ve API anahtarı gerektirmez.
 | Eski kelime seti — [`words/v1.json`](https://lexa-learning.web.app/words/v1.json) | 1.0.5 (13) ve öncesi | Yalnızca en/de/es ve A1–C2. Araçlar v2 dosyalarından üretir; elle düzenlenmez |
 | [Free Dictionary API](https://dictionaryapi.dev/) | Keşfet araması (İngilizce) | Okunuş, kelime türü, örnek cümle; ~0,4 sn |
 | [MyMemory](https://mymemory.translated.net/) | Keşfet araması (EN/DE/ES → TR) | Anonim kota günde ~5.000 karakter |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | Kelime kartı, paylaşım sayfası | Fotoğrafın adresi, çeken kişi ve lisans kartın `picture` alanındadır. Fotoğraf kaynağından yüklenir, cihazda saklanır; yüklenemezse kart fotoğrafsız görünür |
+| [Wikipedia](https://www.mediawiki.org/wiki/API:Search) | Günün kelimesi → makale | Kelime, öğrenilen dildeki Wikipedia’da aranır (İngilizcede önce Simple English). Sonuç cihazda saklanır; uygun makale yoksa satır gizlenir |
 | [Kaikki.org](https://kaikki.org/) | — | Gerçek zamanlı API değil; ileride `words.json`'ı büyütmek için |
 
 **Kelime ekleme ve düzeltme**
 
 1. Yeni kelimeleri [örnek dosyadaki](tools/words/batches/en-daily-01.json) gibi ayrı bir JSON dosyasına yaz. Her kartta seviyeyi belirt. Örnek cümle kısa, günlük hayattan ve o kelimeye özel olsun; “Hier geht es um …” gibi her kelimeye uyan kalıp cümle yazma. Türkçe anlamların ilki, örnekte geçen anlam olsun.
-2. Örneğin yeni bir İngilizce dosyası için `python3 tools/words/merge.py tools/words/batches/en-daily-02.json --lang en` çalıştır. Araç zorunlu alanları ve tekrarları kontrol eder, ardından kartlara kimlik verip onları dilin dosyasına (`hosting/words/v2/en.json`) ekler; en/de/es için eski sürümlerin okuduğu `hosting/words/v1.json`'ı da yeniden üretir. Mevcut kartı düzeltirken `v2/<dil>.json` dosyasında kimliğini koruyarak düzenle, sonra `python3 -c "import sys; sys.path.insert(0,'tools/words'); import wordset; wordset.rebuild_legacy()"` çalıştır.
-3. Çevrimdışı yedeği güncellemek için `cp hosting/words/v1.json Lexa/Resources/words.json` çalıştır.
-4. Yayına almak için `firebase deploy --only hosting` çalıştır. Kullanıcılar yeni seti bir sonraki çevrim içi açılışta alır. Uygulama içindeki yedek ise yeni sürümle dağıtılır.
+2. Örneğin yeni bir İngilizce dosyası için `python3 tools/words/merge.py tools/words/batches/en-daily-02.json --lang en` çalıştır. Araç zorunlu alanları ve tekrarları kontrol eder, ardından kartlara kimlik verip onları dilin dosyasına (`hosting/words/v2/en.json`) ekler; en/de/es için eski sürümlerin okuduğu `hosting/words/v1.json`'ı da yeniden üretir. Mevcut kartı düzeltirken `v2/<dil>.json` dosyasında kimliğini koruyarak düzenle.
+3. `python3 tools/words/enrich.py --write` çalıştır. Fotoğrafları, eş ve zıt anlamlıları kartlara işler; `words/v1.json`'ı ve uygulamadaki çevrimdışı yedeği (`Lexa/Resources/words.json`) yeniden üretir. `--write` olmadan yalnızca ne değişeceğini gösterir.
+4. `python3 tools/words/validate.py --enrichment` ile denetle.
+5. Yayına almak için `firebase deploy --only hosting` çalıştır. Kullanıcılar yeni seti bir sonraki çevrim içi açılışta alır. Uygulama içindeki yedek ise yeni sürümle dağıtılır. Kartlara yeni alan ekleyen bir uygulama sürümünden (ör. fotoğraf, zıt anlam) **önce** hosting’i yayınla: uygulama açılışta sunucudaki kelimeleri alır, sunucu eskiyse fotoğraflar ve zıt anlamlılar görünmez.
+
+Kartlardaki `picture` ve `antonyms` alanlarını elle düzenleme; `enrich.py` onları şu dosyalardan üretir:
+
+| Dosya (`tools/words/`) | İçerik |
+|---|---|
+| `pictures/photos.json` | İngilizce kelimenin Commons fotoğrafı, çeken kişi ve lisans |
+| `antonyms/<dil>.txt` | Zıt anlamlılar, kelime türüne göre bölümlü |
+| `synonyms/de.txt`, `synonyms/es.txt` | Eş anlam grupları; yalnızca eş anlamlısı olmayan kartlara işlenir |
+
+**Paylaşım bağlantıları**
+
+Karttaki paylaş düğmesi `lexa-learning.web.app/k/<dil>/<kelime>` adresini gönderir (ör. `/k/en/wane`). Sayfaları `tools/words/share_pages.py` üretir; `firebase deploy` bu betiği kendiliğinden çalıştırır. Çıktı klasörü `hosting/k/` git’e girmez. Sayfadaki “LEXA’da aç” düğmesi `lexa://kelime/<kart kimliği>` bağlantısıyla kelimeyi uygulamada açar. Adresi `share_pages.py` içindeki `slug` ile `WordLink.swift` içindeki `slug` aynı kuralla üretir; birini değiştirirsen öbürünü de değiştir.
 
 **Yeni dil ya da seviye ekleme (sürüm gerekmez)**
 
@@ -117,7 +133,7 @@ Yayındaki diller:
 
 | Dil | Kod | Kelime | Seviyeler | Sınav hedefi | Yayın |
 |---|---|---|---|---|---|
-| İngilizce | `en` | 8.249 | A1–C2 | IELTS, TOEFL, YDS | ilk sürümden beri |
+| İngilizce | `en` | 8.250 | A1–C2 | IELTS, TOEFL, YDS | ilk sürümden beri |
 | Almanca | `de` | 7.769 | A1–C2 | — | ilk sürümden beri |
 | İspanyolca | `es` | 6.308 | A1–C2 | — | ilk sürümden beri |
 | Fransızca | `fr` | 4.515 (A1 691, A2 1.088, B1 1.546, B2 888, C1 266, C2 36) | A1–C2 | — | 20 Aralık 2026, yalnızca Hosting; 3.228 kelime [Lexique 3](http://www.lexique.org/) sıklık listesinden (`fr-lexique-*.json`) |
@@ -254,6 +270,12 @@ xcrun simctl launch booted com.lexa-learning.app -lexaOnboarding 0    # kurulum 
 
 `done` → bugünkü pratiği tamamlanmış hâliyle açar.
 
+Eş ya da zıt anlam turunu açmak için `-lexaRelations synonym|antonym` ekle; `-lexaPick right|wrong` ilk soruyu cevaplar:
+
+```bash
+xcrun simctl launch booted com.lexa-learning.app -lexaDemo practice -lexaRelations synonym -lexaPick right
+```
+
 Bir oyunu doğrudan açmak için:
 
 ```bash
@@ -277,6 +299,8 @@ Yeni bir simülatörde Bugün’de kartı kaydır, Keşfet’te aradığın bir 
 - [ ] Çıkış yap → tekrar giriş → veriler geri geliyor mu?
 - [ ] Şifre sıfırlama e-postası geliyor mu?
 - [ ] Günlük pratik: 5 soru, sonuç ekranı, seri artışı
+- [ ] Kelime kartı: paylaş, kaydet ve dinle düğmeleri dokununca çalışıyor; kart yana kayıyor, sayfa kartın üstünden de aşağı kayıyor mu?
+- [ ] Günün kelimesi: fotoğraf (fotoğrafı olan kelimede), makale bağlantısı, paylaşılan bağlantı WhatsApp’ta önizlemeyle görünüyor ve “LEXA’da aç” kelimeyi açıyor mu?
 - [ ] Alıştırma: 12+ doğruda sonraki adım açılıyor mu, 11 ve altında "Tekrar Dene"
 - [ ] Keşfet araması: yerel sonuç, çevrim içi sonuç, internet kapalıyken hata mesajı
 - [ ] Bildirim izni: ver / reddet / Ayarlar'dan geri aç
@@ -288,7 +312,7 @@ Yeni bir simülatörde Bugün’de kartı kaydır, Keşfet’te aradığın bir 
 ## Açık konular
 
 - **Destek e-postası:** `lexalearning01@gmail.com` (`Lexa/Features/Profile/SettingsScreens.swift` ve Firebase Hosting sayfaları).
-- **Kelime listesi:** 26.841 kart (İngilizce 8.249, Almanca 7.769, İspanyolca 6.308, Fransızca 4.515); yeni paketler `tools/words/merge.py` ile eklenebilir.
+- **Kelime listesi:** 26.842 kart (İngilizce 8.250, Almanca 7.769, İspanyolca 6.308, Fransızca 4.515); yeni paketler `tools/words/merge.py` ile eklenebilir.
 - **MyMemory kotası:** Kullanıcı sayısı artarsa `de=<e-posta>` parametresiyle günlük kota 50.000 karaktere çıkarılabilir.
 
 ---
@@ -297,3 +321,4 @@ Yeni bir simülatörde Bugün’de kartı kaydır, Keşfet’te aradığın bir 
 
 - Yazı tipleri: [Newsreader](https://fonts.google.com/specimen/Newsreader), [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) — SIL Open Font License (`Lexa/Resources/Fonts/OFL-*.txt`)
 - Sözlük verileri: Free Dictionary API, MyMemory
+- Kelime fotoğrafları: Wikimedia Commons; çeken kişi ve lisans her kartta yazar

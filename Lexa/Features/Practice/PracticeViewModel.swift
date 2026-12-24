@@ -46,6 +46,16 @@ final class PracticeViewModel {
         let exam: Exam?
     }
 
+    private struct RelationKey: Equatable {
+        let wordsVersion: Int
+        let lang: LearningLanguage
+        let explanation: ExplanationLanguage
+    }
+
+    @ObservationIgnored private var cachedRelationQuiz: (key: RelationKey, quiz: RelationQuiz)?
+    /// Bu açılışta eş/zıt anlam turlarında sorulanlar; yeterince kelime kaldıkça yeni turda tekrar gelmez.
+    @ObservationIgnored private var askedRelations: Set<String> = []
+
     @ObservationIgnored private var cachedPoolKey: PoolKey?
     @ObservationIgnored private var cachedDrillPool: [Word] = []
 
@@ -71,9 +81,10 @@ final class PracticeViewModel {
             }
         }
         if UserDefaults.standard.string(forKey: "lexaDemo") == "practice",
+           UserDefaults.standard.string(forKey: "lexaRelations") == nil,
            UserDefaults.standard.bool(forKey: "lexaResult") {
             // Gerçek kelimelerle tamamen doğru cevaplanmış günlük pratik (sonuçtaki "Biliyorum" önerisi görünsün).
-            var questions = QuizBuilder.daily(pool: drillPool, known: Set(app.data.known))
+            var questions = QuizBuilder.daily(pool: drillPool, known: Set(app.data.known), relations: relationQuiz)
             if questions.isEmpty {
                 questions = Array(repeating: .multipleChoice(.init(prompt: "cozy", answer: "rahat", options: ["rahat"], speakable: false)), count: 5)
             }
@@ -91,6 +102,19 @@ final class PracticeViewModel {
                 demo.advance()
             }
             activeSession = demo
+        }
+        if let raw = UserDefaults.standard.string(forKey: "lexaRelations"), let relation = WordRelation(rawValue: raw) {
+            // Ekran her hesaplandığında yeni bir model kurulur; turu yalnızca ekranda kalan model başlatsın.
+            Task { @MainActor [weak self] in
+                self?.startRelations(relation)
+                // `-lexaPick right|wrong`: ilk soruyu cevaplar (cevaptan sonraki görünüm); `-lexaResult YES` ile turun tamamını.
+                guard let session = self?.activeSession, let pick = UserDefaults.standard.string(forKey: "lexaPick") else { return }
+                while !session.finished, case .multipleChoice(let q) = session.current {
+                    session.pick(q.options.firstIndex { ($0 == q.answer) == (pick == "right") } ?? 0)
+                    guard UserDefaults.standard.bool(forKey: "lexaResult") else { return }
+                    session.advance()
+                }
+            }
         }
         #endif
     }
@@ -143,13 +167,39 @@ final class PracticeViewModel {
     func startDaily() {
         guard !isDoneToday else { return }
         let pool = drillPool
-        let questions = QuizBuilder.daily(pool: pool, known: Set(app.data.known), focus: Set(app.data.learning))
+        let questions = QuizBuilder.daily(pool: pool, known: Set(app.data.known), focus: Set(app.data.learning), relations: relationQuiz)
         guard !questions.isEmpty else { return }
         let key = todayKey
         let lang = app.data.effectiveLang
         activeSession = QuizSessionViewModel(kind: .daily, questions: questions) { [weak app] correct, _ in
             app?.update { $0.recordDailyPractice(score: correct, lang: lang, day: key) }
         }
+    }
+
+    // MARK: Eş ve zıt anlam
+
+    /// Yalnız dil, kelime sürümü veya açıklama dili değiştiğinde yeniden kurulur.
+    private var relationQuiz: RelationQuiz {
+        let key = RelationKey(wordsVersion: app.wordsVersion, lang: app.data.effectiveLang, explanation: app.words.explanation)
+        if let cached = cachedRelationQuiz, cached.key == key { return cached.quiz }
+        let quiz = RelationQuiz(lang: key.lang, source: app.baseWords, shown: app.words)
+        cachedRelationQuiz = (key, quiz)
+        return quiz
+    }
+
+    /// Öğrenilen dilde sunulan turlar.
+    var relationRounds: [WordRelation] {
+        WordRelation.allCases.filter { RelationQuiz.isOffered($0, lang: app.data.effectiveLang, in: app.words) }
+    }
+
+    func startRelations(_ relation: WordRelation) {
+        let questions = relationQuiz.round(relation, pool: drillPool, known: Set(app.data.known), focus: Set(app.data.learning),
+                                           exclude: askedRelations)
+        guard !questions.isEmpty else { return }
+        for case .multipleChoice(let question) in questions {
+            if let id = question.wordId { askedRelations.insert(id) }
+        }
+        activeSession = QuizSessionViewModel(kind: .relations(relation), questions: questions) { _, _ in }
     }
 
     // MARK: Sonuçta "Biliyorum" önerisi
@@ -276,7 +326,7 @@ final class PracticeViewModel {
         let count = journeyCount
         guard step <= journeyDone, step < count else { return }
         let key = app.data.currentJourneyKey
-        let questions = QuizBuilder.drill(pool: drillPool, step: step, wordsPerStep: Self.wordsPerStep)
+        let questions = QuizBuilder.drill(pool: drillPool, step: step, wordsPerStep: Self.wordsPerStep, relations: relationQuiz)
         guard !questions.isEmpty else { return }
         var sessionRef: QuizSessionViewModel?
         let session = QuizSessionViewModel(kind: .drill(step: step), questions: questions) { [weak app] correct, _ in

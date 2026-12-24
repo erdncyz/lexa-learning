@@ -13,6 +13,7 @@ import Foundation
 /// `-lexaExplain tr|en` (+ `-lexaDemo`): açıklama dili. `-lexaLang en|de|es` (+ `-lexaDemo`): öğrenme dili.
 /// `-lexaOfflineWords YES`: kelime setini indirmez; cihazdaki `lexa-words-v1.json` kullanılır.
 /// `-lexaDailyWord YES` (+ `-lexaDemo`): günün kelimesi bildirimine basılmış gibi açar.
+/// `-lexaRelations synonym|antonym` (+ `-lexaDemo practice`): eş / zıt anlam turunu açar; `-lexaPick right|wrong` ilk soruyu cevaplar (`-lexaResult YES` ile bütün turu).
 /// `-lexaJourneyDone <n>` (+ `-lexaDemo`): alıştırma yolunda tamamlanan adım sayısı (varsayılan 2).
 /// `-lexaRate YES` (+ `-lexaDemo`): uygulama puanlama penceresini hemen gösterir.
 /// `-lexaAuth login|signup` (+ `-lexa.session ""`): giriş / kayıt ekranını açar (LandingView).

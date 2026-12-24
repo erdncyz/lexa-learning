@@ -148,6 +148,7 @@ private struct DailyPracticePane: View {
                 TipView(LexaTip.dailyPractice, arrowEdge: .top)
             }
 
+            RelationRoundsCard(viewModel: viewModel)
             DailyWordSection(viewModel: viewModel)
         }
         .onChange(of: scenePhase, initial: true) { _, phase in
@@ -155,6 +156,37 @@ private struct DailyPracticePane: View {
         }
         .onReceive(NotificationCenter.default.publisher(for: UIApplication.significantTimeChangeNotification)) { _ in
             today = Date()
+        }
+    }
+}
+
+/// Eş ve zıt anlam turları: dört seçeneğin hepsi öğrenilen dilde.
+private struct RelationRoundsCard: View {
+    let viewModel: PracticeViewModel
+
+    var body: some View {
+        let rounds = viewModel.relationRounds
+        if !rounds.isEmpty {
+            VStack(alignment: .leading, spacing: LexaSpacing.m) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(L10n.text("Eş ve Zıt Anlam"))
+                        .font(LexaFont.ui(19, weight: .semibold))
+                        .foregroundStyle(LexaColor.ink)
+                    Text(L10n.text("Dört şıktan doğru kelimeyi bul."))
+                        .font(LexaFont.ui(15))
+                        .foregroundStyle(LexaColor.ink2)
+                }
+                HStack(spacing: LexaSpacing.m) {
+                    ForEach(rounds, id: \.self) { relation in
+                        Button { viewModel.startRelations(relation) } label: {
+                            Label(relation.title, systemImage: relation.symbol)
+                        }
+                        .buttonStyle(.lexaSecondary)
+                    }
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .lexaCard(padding: 18)
         }
     }
 }
@@ -177,7 +209,7 @@ private struct DailyWordSection: View {
                         .font(LexaFont.ui(13, weight: .medium))
                         .foregroundStyle(LexaColor.ink2)
                 }
-                WordCard(word: word, label: L10n.text("GÜNÜN KELİMESİ"), isSaved: viewModel.isDailySaved, status: viewModel.dailyStatus,
+                WordCard(word: word, isDaily: true, isSaved: viewModel.isDailySaved, status: viewModel.dailyStatus,
                          onSave: viewModel.toggleDailySave, onSpeak: viewModel.speakDaily,
                          onSwipe: decide)
                     .id(word.id)

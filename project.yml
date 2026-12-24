@@ -156,6 +156,10 @@ targets:
         CFBundleURLTypes:
           - CFBundleURLSchemes:
               - com.googleusercontent.apps.259813578972-scpevf5kjp8j1ett5442v69n5c5vmpcu
+          # Paylaşılan kelime sayfasındaki "LEXA'da aç": lexa://kelime/<kelime kimliği>
+          - CFBundleURLName: com.lexa-learning.app.word
+            CFBundleURLSchemes:
+              - lexa
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.lexa-learning.app

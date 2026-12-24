@@ -146,13 +146,13 @@ final class ExploreViewModel {
         remote = .loading
         let preferred = app.data.effectiveExplainLang
         let explanation: ExplanationLanguage = preferred.isAvailable(for: searchLang) ? preferred : .tr
-        searchTask = Task { [weak self, dictionary = app.dictionary] in
+        searchTask = Task { [weak self, dictionary = app.dictionary, words = app.baseWords] in
             try? await Task.sleep(for: .milliseconds(400))
             guard !Task.isCancelled, let self,
                   self.lang == searchLang,
                   self.query.trimmingCharacters(in: .whitespacesAndNewlines) == term else { return }
             do {
-                let word = try await dictionary.lookup(term, lang: searchLang, explanation: explanation)
+                let word = try await dictionary.lookup(term, lang: searchLang, explanation: explanation, words: words)
                 guard !Task.isCancelled,
                       self.lang == searchLang,
                       self.query.trimmingCharacters(in: .whitespacesAndNewlines) == term else { return }

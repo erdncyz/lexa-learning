@@ -9,6 +9,8 @@ final class QuizSessionViewModel {
     enum Kind: Equatable {
         case daily
         case drill(step: Int)
+        /// Eş ya da zıt anlam turu.
+        case relations(WordRelation)
     }
 
     enum DrillOutcome: Equatable {
@@ -64,7 +66,11 @@ final class QuizSessionViewModel {
     var current: QuizQuestion? { questions.indices.contains(index) ? questions[index] : nil }
     var progress: Double { total == 0 ? 0 : Double(index + 1) / Double(total) }
     var isLast: Bool { index >= total - 1 }
-    var passed: Bool { kind == .daily || correct >= Self.drillPassMark }
+    /// Geçme sınırı yalnızca alıştırma adımlarında vardır.
+    var passed: Bool {
+        if case .drill = kind { return correct >= Self.drillPassMark }
+        return true
+    }
 
     var canAdvance: Bool {
         guard !finished else { return false }
@@ -170,10 +176,13 @@ final class QuizSessionViewModel {
 
 /// Soru üretimi — uygulamayla gelen kelime havuzundan.
 enum QuizBuilder {
-    /// Günlük pratik: 5 soru (ÇS, eşleştir, ÇS, eşleştir, ÇS).
+    private enum DailySlot { case meaning, match, relation(WordRelation) }
+
+    /// Günlük pratik: 5 soru (anlam, eşleştirme, eş anlam, eşleştirme, zıt anlam).
+    /// Eş ya da zıt anlamlısı olan kelime çıkmazsa yerine anlam sorusu gelir.
     /// `known`: kullanıcının "Biliyorum" dediği kelimeler soru olarak gelmez (yalnızca çeldirici olabilir).
     /// `focus`: "Öğreneceklerim" kelimeleri; havuzdaysa sorulara öncelikle girer.
-    static func daily(pool: [Word], known: Set<String> = [], focus: Set<String> = []) -> [QuizQuestion] {
+    static func daily(pool: [Word], known: Set<String> = [], focus: Set<String> = [], relations: RelationQuiz? = nil) -> [QuizQuestion] {
         var bag = targets(from: pool, known: known, focus: focus, minimum: 9)
         guard bag.count >= 9 else { return [] }
         func takeOne() -> Word? {
@@ -202,21 +211,36 @@ enum QuizBuilder {
             // Çok dar havuzda katı kural yetmezse havuzun tamamından tamamla.
             return buildMatchTriplet(anchor: bag.first, from: pool)
         }
-        let plan: [Bool] = [true, false, true, false, true]
-        return plan.compactMap { isMC in
-            if isMC {
-                guard let w = takeOne() else { return nil }
-                return forwardChoice(for: w, pool: pool)
+        func takeRelation(_ relation: WordRelation) -> QuizQuestion? {
+            guard let relations else { return nil }
+            for (index, word) in bag.enumerated() {
+                guard let question = relations.question(for: word, relation, pool: pool) else { continue }
+                bag.remove(at: index)
+                return .multipleChoice(question)
             }
-            guard let words = takeDistinctMatchTriplet(), words.count == 3 else { return nil }
-            return match(words)
+            return nil
+        }
+        let plan: [DailySlot] = [.meaning, .match, .relation(.synonym), .match, .relation(.antonym)]
+        return plan.compactMap { slot in
+            switch slot {
+            case .match:
+                guard let words = takeDistinctMatchTriplet(), words.count == 3 else { return nil }
+                return match(words)
+            case .relation(let relation):
+                if let question = takeRelation(relation) { return question }
+            case .meaning:
+                break
+            }
+            return takeOne().map { forwardChoice(for: $0, pool: pool) }
         }
     }
 
     /// Alıştırma: 15 soru (5 yabancı→TR, 5 TR→yabancı, 5 eşleştirme), karışık sırada.
+    /// Adımın kelimeleri arasında varsa yabancı→TR sorularından biri eş, biri zıt anlam sorusu olur;
+    /// bunlar kelimelerin anlamı görüldükten sonra, sona yakın gelir.
     /// Her adım havuzdaki sıradaki `wordsPerStep` yeni kelimeye odaklanır; son adım 5'ten az
     /// kelime içeriyorsa önceki adımlardan farklı tekrar kelimeleriyle 5'e tamamlanır.
-    static func drill(pool: [Word], step: Int, wordsPerStep: Int) -> [QuizQuestion] {
+    static func drill(pool: [Word], step: Int, wordsPerStep: Int, relations: RelationQuiz? = nil) -> [QuizQuestion] {
         guard pool.count >= 8 else { return [] }
         var generator = SeededGenerator(seed: UInt64(step * 7919 + Int.random(in: 0...999)))
         let start = step * wordsPerStep
@@ -236,8 +260,17 @@ enum QuizBuilder {
         let matchSet = fresh.isEmpty ? pool : (fresh + review)
 
         var items: [QuizQuestion] = []
-        let forward = focus.shuffled(using: &generator)
-        for i in 0..<5 {
+        var forward = focus.shuffled(using: &generator)
+        var late: [QuizQuestion] = []
+        for relation in WordRelation.allCases where forward.count > 1 {
+            for (index, word) in forward.enumerated() {
+                guard let question = relations?.question(for: word, relation, pool: pool) else { continue }
+                forward.remove(at: index)
+                late.append(.multipleChoice(question))
+                break
+            }
+        }
+        for i in 0..<(5 - late.count) {
             let w = forward[i % forward.count]
             items.append(forwardChoice(for: w, pool: pool))
         }
@@ -252,7 +285,11 @@ enum QuizBuilder {
             let triplet = buildMatchTriplet(anchor: anchor, from: candidates, fallback: pool.shuffled(using: &generator)) ?? [anchor]
             items.append(match(triplet))
         }
-        return items.shuffled(using: &generator)
+        items.shuffle(using: &generator)
+        for question in late {
+            items.insert(question, at: Int.random(in: max(0, items.count - 3)...items.count, using: &generator))
+        }
+        return items
     }
 
     /// Sapan oyunu: 3 seçenekli sorular (yabancı→TR ve TR→yabancı dönüşümlü).

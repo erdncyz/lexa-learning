@@ -22,10 +22,14 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
     /// İngilizce açıklama istendi ama bu kelimede yok: Türkçe gösteriliyor. Kaydedilmez.
     var explanationMissing = false
     var synonyms: [String]
+    /// Zıt anlamlılar; ilki en yakın karşıttır.
+    var antonyms: [String]
     var topics: [String]
     var exams: [String]
     /// Kullanıcı tarafından oluşturulan kart mı?
     var isCustom: Bool
+    /// Kelimeyi anlatan fotoğraf (her kelimede yoktur).
+    var picture: WordPicture?
 
     init(
         id: String? = nil,
@@ -39,12 +43,14 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
         exampleTr: String? = nil,
         usage: String? = nil,
         synonyms: [String] = [],
+        antonyms: [String] = [],
         topics: [String] = [],
         exams: [String] = [],
         isCustom: Bool = false,
         meaningEn: String? = nil,
         exampleEn: String? = nil,
-        usageEn: String? = nil
+        usageEn: String? = nil,
+        picture: WordPicture? = nil
     ) {
         self.id = id ?? "\(lang.rawValue):\(term.lowercased())"
         self.lang = lang
@@ -57,17 +63,19 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
         self.exampleTr = exampleTr
         self.usage = usage
         self.synonyms = synonyms
+        self.antonyms = antonyms
         self.topics = topics
         self.exams = exams
         self.isCustom = isCustom
         self.meaningEn = meaningEn
         self.exampleEn = exampleEn
         self.usageEn = usageEn
+        self.picture = picture
     }
 
     enum CodingKeys: String, CodingKey {
-        case id, lang, term, ipa, pos, level, meaning, example, exampleTr, usage, synonyms, topics, exams, isCustom
-        case meaningEn, exampleEn, usageEn
+        case id, lang, term, ipa, pos, level, meaning, example, exampleTr, usage, synonyms, antonyms, topics, exams, isCustom
+        case meaningEn, exampleEn, usageEn, picture
     }
 
     init(from decoder: Decoder) throws {
@@ -86,12 +94,15 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
             exampleTr: try c.decodeIfPresent(String.self, forKey: .exampleTr),
             usage: try c.decodeIfPresent(String.self, forKey: .usage),
             synonyms: try c.decodeIfPresent([String].self, forKey: .synonyms) ?? [],
+            antonyms: try c.decodeIfPresent([String].self, forKey: .antonyms) ?? [],
             topics: try c.decodeIfPresent([String].self, forKey: .topics) ?? [],
             exams: try c.decodeIfPresent([String].self, forKey: .exams) ?? [],
             isCustom: try c.decodeIfPresent(Bool.self, forKey: .isCustom) ?? false,
             meaningEn: try c.decodeIfPresent(String.self, forKey: .meaningEn),
             exampleEn: try c.decodeIfPresent(String.self, forKey: .exampleEn),
-            usageEn: try c.decodeIfPresent(String.self, forKey: .usageEn)
+            usageEn: try c.decodeIfPresent(String.self, forKey: .usageEn),
+            // Fotoğrafı olmayan ya da biçimi tanınmayan resim yok sayılır; kelime yine de okunur.
+            picture: try? c.decodeIfPresent(WordPicture.self, forKey: .picture)
         )
     }
 }
@@ -113,6 +124,35 @@ extension Word {
         copy.usage = usageEn
         return copy
     }
+
+    /// Terimin tanımlıksız hali: "die Reise" → "Reise", "l'ami" → "ami", "sich erinnern" → "erinnern".
+    var bareTerm: String { Self.bareTerm(term, lang: lang) }
+
+    static func bareTerm(_ term: String, lang: LearningLanguage) -> String {
+        let lowered = term.lowercased()
+        guard let lead = leads[lang.rawValue]?.first(where: lowered.hasPrefix), term.count > lead.count else { return term }
+        return String(term.dropFirst(lead.count))
+    }
+
+    /// "sich erinnern", "se laver", "s'asseoir".
+    static func isReflexive(_ term: String, lang: LearningLanguage) -> Bool {
+        let lowered = term.lowercased()
+        return switch lang.rawValue {
+        case "de": lowered.hasPrefix("sich ")
+        case "fr": ["se ", "s’", "s'"].contains(where: lowered.hasPrefix)
+        default: false
+        }
+    }
+
+    private static let leads: [String: [String]] = [
+        "en": ["to ", "a ", "an ", "the "],
+        "de": ["der/die ", "der ", "die ", "das ", "ein ", "eine ", "sich "],
+        "es": ["el/la ", "el ", "la ", "los ", "las ", "un ", "una "],
+        "fr": ["le/la ", "le ", "la ", "les ", "l’", "l'", "un ", "une ", "des ", "se ", "s’", "s'"]
+    ]
+
+    /// Açıklama dili İngilizceyken tür de İngilizce yazılır; iki yazım da tanınır.
+    var isNoun: Bool { pos == "isim" || pos == "noun" }
 
     static func englishPartOfSpeech(_ pos: String) -> String {
         switch pos {
@@ -140,6 +180,7 @@ extension Word {
         lang: .en, term: "cozy", ipa: "/ˈkoʊzi/", pos: "sıfat", level: .b1,
         meaning: "rahat, sıcacık",
         example: "We found a cozy café near the station.",
-        exampleTr: "İstasyonun yakınında sıcacık bir kafe bulduk."
+        exampleTr: "İstasyonun yakınında sıcacık bir kafe bulduk.",
+        synonyms: ["snug", "comfortable"], antonyms: ["uncomfortable"]
     )
 }

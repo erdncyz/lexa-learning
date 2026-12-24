@@ -36,6 +36,16 @@ final class WordRepository: Sendable {
         byId[id] ?? custom.first { $0.id == id }
     }
 
+    /// Türkçe bir karşılığın kartlarda en sık kullanıldığı tür: "hızlı" → "sıfat". Hiçbir kartta geçmiyorsa `nil`.
+    func partOfSpeech(ofMeaning meaning: String) -> String? {
+        var counts: [String: Int] = [:]
+        for word in all where word.meaning.contains(meaning) {
+            guard let pos = word.pos, QuizBuilder.meaningTokens(word.meaning).contains(meaning) else { continue }
+            counts[pos, default: 0] += 1
+        }
+        return counts.max { ($0.value, $1.key) < ($1.value, $0.key) }?.key
+    }
+
     /// Bugün kartı ve widget için: seçilen dil ve seviyedeki zengin içerikli kelimeler.
     /// Sınav hedefi varsa o sınavın seviyeye yakın kelimeleri öncelikli gelir.
     /// Seviyede kelime kalmazsa bir alt / üst seviyelere genişler.
@@ -111,7 +121,8 @@ final class WordRepository: Sendable {
         let termQuery = trimmed.lowercased(with: termLocale)
 
         var ranked: [(rank: Int, word: Word)] = []
-        for word in all + custom where word.lang == lang {
+        // Sözlükten kaydedilmiş bir kelime sonradan kelime setine eklendiyse yalnızca setteki kartı gösterilir.
+        for word in all + custom.filter({ byId[$0.id] == nil }) where word.lang == lang {
             let loweredTerm = word.term.lowercased(with: termLocale)
             if loweredTerm == termQuery {
                 ranked.append((0, word))

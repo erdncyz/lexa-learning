@@ -39,6 +39,12 @@ struct ExploreView: View {
             }
             .onChange(of: viewModel.lang) { _, _ in viewModel.refreshSearch() }
             .onChange(of: viewModel.wordsVersion) { _, _ in viewModel.refreshSearch() }
+            .onChange(of: viewModel.app.wordToOpen, initial: true) { _, id in
+                guard let id else { return }
+                viewModel.app.wordToOpen = nil
+                searchFocused = false
+                viewModel.path = [.word(id)]
+            }
         }
     }
 
