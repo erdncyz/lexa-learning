@@ -1,0 +1,48 @@
+/* Paylaşılan kelime sayfaları (/k/<dil>/<kelime>). Hafif kalsın diye yazı tipi indirmez. */
+:root {
+  --ink: #14171c; --ink-2: #3a414c; --paper: #f6f3ec; --card: #fffcf7;
+  --accent: #14555c; --on-accent: #fff; --line: #e4ddd2; --photo: #e7e1d6;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f2f3f5; --ink-2: #c5cad1; --paper: #101214; --card: #1a1d22;
+    --accent: #c5d4d2; --on-accent: #121618; --line: #343a42; --photo: #262b32;
+  }
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--paper); color: var(--ink); padding: 20px 20px 48px;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.brand { display: flex; align-items: center; gap: 10px; color: inherit; font-weight: 700; text-decoration: none; }
+.brand img { border-radius: 8px; }
+.brand, main { max-width: 480px; margin-inline: auto; }
+article {
+  margin-top: 20px; padding: 20px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 22px;
+}
+figure { position: relative; height: 210px; margin-bottom: 16px; overflow: hidden; border-radius: 16px; background: var(--photo); }
+figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+figcaption {
+  position: absolute; right: 8px; bottom: 8px; max-width: 80%; padding: 2px 8px; border-radius: 99px;
+  background: rgb(0 0 0 / .5); font-size: 11px; line-height: 18px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+figcaption a { color: #fff; text-decoration: none; }
+h1 { font: 600 44px/1.1 ui-serif, Georgia, serif; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; }
+h1.small { font-size: 28px; }
+.kind, .ipa, .translation, .english, .note { color: var(--ink-2); }
+.ipa { margin-top: 4px; }
+.meaning { margin-top: 8px; font-size: 20px; font-weight: 600; }
+.relation { margin-top: 6px; }
+blockquote { margin-top: 16px; font: italic 19px/1.4 ui-serif, Georgia, serif; }
+.translation { margin-top: 6px; }
+.actions { margin-top: 20px; }
+.button {
+  display: block; padding: 14px 20px; border: 1px solid var(--accent); border-radius: 99px;
+  background: var(--accent); color: var(--on-accent); font-weight: 600; text-align: center; text-decoration: none;
+}
+.button.quiet { background: transparent; color: var(--accent); }
+.note { margin-top: 16px; font-size: 14px; text-align: center; }
+.no-app .open { display: none; }

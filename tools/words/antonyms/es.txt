@@ -1,0 +1,872 @@
+# İspanyolca zıt anlamlılar. Biçim: kelime | zıt, zıt   (bölüm başlığı kelimenin türüdür)
+# Zıt anlam, kartın Türkçe anlamına göre yazılır; "kelime | -" araca o karta zıt anlam işletmez.
+
+[sıfat]
+listo | -
+verde | -
+curioso | indiferente
+agradecido | desagradecido, ingrato
+ingrato | agradecido
+resiliente | frágil, vulnerable
+reacio | dispuesto
+reticente | dispuesto
+ubicuo | escaso
+grande | pequeño
+pequeño | grande
+luminoso | oscuro
+oscuro | claro, luminoso
+bonito | feo
+feo | bonito, guapo
+guapo | feo
+hermoso | feo
+limpio | sucio
+sucio | limpio
+tranquilo | nervioso, inquieto
+nervioso | tranquilo, relajado
+ruidoso | silencioso
+silencioso | ruidoso
+cálido | frío
+frío | caliente, cálido
+caliente | frío
+caro | barato
+barato | caro
+costoso | barato, económico
+económico | caro
+moderno | antiguo, anticuado
+antiguo | moderno, nuevo
+anticuado | moderno
+nuevo | viejo, usado
+viejo | nuevo, joven
+joven | viejo, anciano
+anciano | joven
+usado | nuevo
+feliz | triste, infeliz
+infeliz | feliz
+triste | feliz, alegre
+alegre | triste
+contento | descontento, triste
+enfermo | sano
+sano | enfermo
+saludable | perjudicial, insalubre
+solo | acompañado
+ocupado | libre, desocupado
+libre | ocupado
+despierto | dormido
+dormido | despierto
+amable | antipático, grosero
+simpático | antipático
+antipático | simpático
+divertido | aburrido
+aburrido | divertido, interesante
+interesante | aburrido
+honesto | deshonesto, corrupto
+paciente | impaciente
+impaciente | paciente
+educado | maleducado, grosero
+maleducado | educado
+valiente | cobarde
+cobarde | valiente
+inteligente | tonto
+tonto | inteligente, listo
+fuerte | débil
+débil | fuerte
+rápido | lento
+lento | rápido
+veloz | lento
+generoso | tacaño, egoísta
+tacaño | generoso
+avaro | generoso
+egoísta | generoso, altruista
+altruista | egoísta
+cuidadoso | descuidado
+largo | corto
+corto | largo
+ancho | estrecho
+estrecho | ancho
+peligroso | seguro
+seguro | peligroso, inseguro
+inseguro | seguro
+empinado | llano
+difícil | fácil
+fácil | difícil
+sencillo | complicado
+complicado | sencillo, simple
+simple | complicado
+arduo | fácil
+regular | irregular
+irregular | regular
+aliviado | preocupado
+preocupado | despreocupado, tranquilo
+decepcionado | satisfecho
+satisfecho | insatisfecho, decepcionado
+enfadado | contento
+furioso | tranquilo
+relajado | tenso, estresado
+estresado | relajado
+entusiasmado | desanimado
+desanimado | animado, entusiasmado
+avergonzado | orgulloso
+orgulloso | avergonzado
+puntual | impuntual
+experimentado | inexperto
+flexible | rígido
+rígido | flexible
+atento | distraído
+responsable | irresponsable
+irresponsable | responsable
+independiente | dependiente
+dependiente | independiente
+decidido | indeciso
+modesto | presumido, arrogante
+presumido | modesto
+arrogante | humilde, modesto
+engreído | humilde, modesto
+humilde | arrogante, orgulloso
+abierto | cerrado
+cerrado | abierto
+optimista | pesimista
+pesimista | optimista
+detallado | breve
+comprensible | incomprensible
+incomprensible | comprensible
+completo | incompleto
+incompleto | completo
+claro | oscuro, confuso
+preciso | impreciso
+impreciso | preciso
+objetivo | subjetivo
+subjetivo | objetivo
+útil | inútil
+inútil | útil
+contradictorio | coherente
+coherente | incoherente, contradictorio
+extenso | breve
+breve | largo, extenso
+confidencial | público
+público | privado
+privado | público
+provisional | definitivo, permanente
+definitivo | provisional
+pertinente | irrelevante
+irrelevante | relevante, importante
+adecuado | inadecuado
+inapropiado | apropiado, adecuado
+necesario | innecesario
+innecesario | necesario
+indispensable | prescindible
+imprescindible | prescindible, innecesario
+prescindible | imprescindible, indispensable
+superfluo | necesario, esencial
+esencial | superfluo, secundario
+fundamental | secundario
+sensato | insensato, absurdo
+absurdo | lógico, sensato
+lógico | ilógico, absurdo
+viable | inviable
+factible | imposible
+posible | imposible
+imposible | posible
+innovador | tradicional
+tradicional | moderno, innovador
+unilateral | mutuo, bilateral
+equilibrado | desequilibrado
+superficial | profundo
+profundo | superficial
+hondo | superficial
+ambiguo | inequívoco, claro
+inequívoco | ambiguo
+sesgado | imparcial
+imparcial | parcial, sesgado
+neutral | parcial
+equivalente | distinto, diferente
+diferente | igual, parecido
+distinto | igual, parecido
+igual | diferente, distinto
+parecido | diferente, distinto
+similar | diferente, distinto
+idéntico | diferente, distinto
+mismo | distinto, otro
+valioso | insignificante
+frecuente | infrecuente, raro
+lúcido | confuso
+maduro | inmaduro, verde
+inmaduro | maduro
+liso | áspero, rizado
+áspero | suave, liso
+suave | áspero, duro
+rizado | liso
+cortés | descortés, grosero
+descortés | cortés
+grosero | educado, cortés
+hábil | torpe
+torpe | hábil
+concreto | abstracto
+abstracto | concreto
+tangible | intangible, abstracto
+extranjero | autóctono
+autóctono | extranjero
+romo | afilado
+afilado | romo, desafilado
+urbano | rural
+rural | urbano
+amargo | dulce
+dulce | amargo, salado
+salado | dulce
+ácido | dulce
+agrio | dulce
+soso | sabroso, salado
+sabroso | soso
+delicioso | asqueroso
+repugnante | delicioso
+asqueroso | delicioso
+evidente | dudoso
+mental | físico
+físico | mental
+grave | leve
+leve | grave
+serio | gracioso, divertido
+gracioso | serio
+pesado | ligero
+ligero | pesado
+horrible | maravilloso, precioso
+horroroso | maravilloso, precioso
+terrible | maravilloso, estupendo
+maravilloso | horrible, terrible
+estupendo | horrible, terrible
+excelente | pésimo
+pésimo | excelente
+bueno | malo
+malo | bueno
+mejor | peor
+peor | mejor
+desagradable | agradable
+agradable | desagradable
+placentero | desagradable
+imprevisto | previsto, predecible
+inesperado | esperado, predecible
+predecible | impredecible, sorprendente
+sorprendente | predecible
+correcto | incorrecto
+inválido | válido
+vigente | caducado, obsoleto
+obsoleto | actual, moderno
+deficiente | excelente, suficiente
+contiguo | alejado
+alejado | cercano
+lejano | cercano
+cercano | lejano, alejado
+ilegal | legal
+legal | ilegal
+global | local
+local | global, internacional
+internacional | nacional, local
+nacional | internacional
+previo | posterior
+anterior | posterior, siguiente
+posterior | anterior, previo
+siguiente | anterior
+próximo | pasado, anterior
+pasado | próximo, futuro
+primero | último
+último | primero
+actual | pasado, antiguo
+transitorio | permanente
+permanente | temporal, transitorio
+eterno | efímero, pasajero
+tardío | temprano
+democrático | autoritario
+autoritario | democrático
+analógico | digital
+digital | analógico
+impulsivo | reflexivo, cauteloso
+cauteloso | imprudente, temerario
+cauto | imprudente
+imprudente | prudente, cauteloso
+temerario | prudente, cauteloso
+cómodo | incómodo
+incómodo | cómodo
+feroz | manso, dócil
+dócil | rebelde
+nublado | despejado, soleado
+despejado | nublado
+soleado | nublado, lluvioso
+lluvioso | soleado, seco
+ignorante | culto, sabio
+artificial | natural
+abundante | escaso
+escaso | abundante
+flojo | apretado, fuerte
+ajustado | suelto, holgado
+hablador | callado
+soltero | casado
+casado | soltero, divorciado
+divorciado | casado
+finito | infinito
+ilimitado | limitado
+tierno | duro
+duro | blando
+blando | duro
+cotidiano | excepcional, extraordinario
+ordinario | extraordinario, excepcional
+excepcional | corriente, ordinario
+habitual | inusual, excepcional
+inusual | habitual, común
+común | inusual, raro
+virtual | real
+real | irreal, virtual
+grueso | fino, delgado
+fino | grueso
+gordo | delgado, flaco
+delgado | gordo
+flaco | gordo
+pasivo | activo
+activo | pasivo
+defectuoso | perfecto, impecable
+perfecto | defectuoso, imperfecto
+apasionado | indiferente, frío
+indiferente | interesado, apasionado
+astuto | ingenuo
+ingenuo | astuto
+enorme | minúsculo, diminuto
+colosal | diminuto, minúsculo
+minúsculo | enorme
+diminuto | enorme, gigante
+enano | gigante
+gigante | enano, diminuto
+nulo | válido
+torcido | recto
+recto | torcido, curvo
+escondido | visible
+visible | invisible
+invisible | visible
+horizontal | vertical
+vertical | horizontal
+desconocido | conocido, famoso
+famoso | desconocido
+discreto | indiscreto
+indiscreto | discreto
+mojado | seco
+húmedo | seco
+seco | mojado, húmedo
+árido | húmedo, fértil
+jugoso | seco
+decente | indecente
+verdadero | falso
+falso | verdadero, auténtico
+genuino | falso
+glacial | cálido
+agudo | grave
+eficiente | ineficiente
+ineficiente | eficiente
+verbal | escrito
+escrito | oral, verbal
+vivo | muerto
+muerto | vivo
+increíble | creíble
+creíble | increíble
+resistente | frágil
+frágil | resistente
+duradero | efímero, pasajero
+sobrio | borracho
+borracho | sobrio
+impasible | emocionado
+entusiasta | indiferente, apático
+perjudicial | beneficioso
+inofensivo | peligroso, dañino
+tóxico | inofensivo
+peludo | calvo
+calvo | peludo
+desafortunado | afortunado
+afortunado | desafortunado
+injusto | justo
+justo | injusto
+ocioso | ocupado, activo
+malvado | bondadoso, bueno
+respetuoso | irrespetuoso, grosero
+blanco | negro
+negro | blanco
+inocente | culpable
+culpable | inocente
+desechable | reutilizable
+reutilizable | desechable
+rico | pobre
+pobre | rico, acaudalado
+acaudalado | pobre
+importante | insignificante, irrelevante
+bajo | alto
+alto | bajo
+desordenado | ordenado
+ordenado | desordenado
+entretenido | aburrido
+emocionante | aburrido
+fresco | podrido, caliente
+podrido | fresco
+picante | suave
+superior | inferior
+inferior | superior
+exterior | interior
+interior | exterior
+capaz | incapaz
+incapaz | capaz
+negativo | positivo
+positivo | negativo
+típico | atípico, inusual
+sincero | falso, hipócrita
+
+[fiil]
+alterar | -
+recordar | olvidar
+olvidar | recordar, acordarse
+acordarse | olvidar
+mitigar | agravar, exacerbar
+paliar | agravar, exacerbar
+exacerbar | mitigar, aliviar
+dormir | despertarse
+dormirse | despertarse
+despertarse | dormirse
+escribir | borrar
+borrar | escribir
+ir | venir
+venir | ir, irse
+empezar | terminar, acabar
+comenzar | terminar, acabar
+iniciar | finalizar, terminar
+terminar | empezar, comenzar
+acabar | empezar, comenzar
+parar | seguir, continuar
+detenerse | seguir, avanzar
+seguir | parar, detenerse
+continuar | parar, interrumpir
+quedarse | irse, marcharse
+irse | quedarse, venir
+marcharse | quedarse, llegar
+ayudar | entorpecer, estorbar
+levantarse | acostarse, sentarse
+acostarse | levantarse
+sentarse | levantarse
+hacer | deshacer
+deshacer | hacer, atar
+encontrar | perder
+hallar | perder
+perder | ganar, encontrar
+ganar | perder
+comprar | vender
+vender | comprar
+traer | llevar
+llevar | traer
+coger | soltar, dejar
+abrir | cerrar
+cerrar | abrir
+mostrar | ocultar, esconder
+esconder | mostrar, revelar
+ocultar | mostrar, revelar
+disimular | mostrar
+revelar | ocultar, esconder
+salir | entrar
+entrar | salir
+llegar | irse, marcharse
+volver | irse, marcharse
+limpiar | ensuciar
+ensuciar | limpiar
+guardar | sacar
+enviar | recibir
+mandar | recibir
+recibir | enviar, dar
+dar | recibir, quitar
+reparar | estropear, romper
+arreglar | estropear, romper
+romper | arreglar, reparar
+estropear | arreglar, reparar
+responder | preguntar
+contestar | preguntar
+preguntar | responder, contestar
+subir | bajar
+bajar | subir
+subirse | bajarse
+mejorar | empeorar
+empeorar | mejorar
+confirmar | desmentir, negar
+reducir | aumentar
+aumentar | disminuir, reducir
+disminuir | aumentar
+aclarar | confundir
+eliminar | añadir
+añadir | quitar, eliminar
+quitar | poner, añadir
+respaldar | socavar
+apoyar | oponerse, rechazar
+refutar | demostrar, corroborar
+demostrar | refutar
+corroborar | desmentir, refutar
+desmentir | confirmar, ratificar
+ratificar | anular, desmentir
+encubrir | revelar
+negar | admitir, afirmar
+admitir | negar
+confesar | negar, ocultar
+incluir | excluir, omitir
+omitir | incluir
+hundirse | flotar
+flotar | hundirse
+aislar | conectar
+causar | impedir, evitar
+impedir | permitir
+evitar | enfrentar
+enfrentar | evitar, eludir
+eludir | enfrentar, afrontar
+alabar | criticar, denigrar
+elogiar | criticar, reprochar
+denigrar | elogiar, alabar
+vivir | morir
+morir | vivir, sobrevivir
+sobrevivir | morir
+ponerse | quitarse
+quitarse | ponerse
+derogar | promulgar
+molestar | agradar
+ignorar | prestar atención
+ascender | descender
+diferir | parecerse, coincidir
+parecerse | diferenciarse
+enfriar | calentar
+calentar | enfriar
+rebelarse | obedecer, someterse
+obedecer | desobedecer
+acatar | desobedecer, incumplir
+enseñar | aprender
+aprender | enseñar, olvidar
+adquirir | perder, vender
+desperdiciar | aprovechar, ahorrar
+ahorrar | gastar, derrochar
+gastar | ahorrar
+derrochar | ahorrar
+malgastar | ahorrar, aprovechar
+desistir | insistir, persistir
+insistir | desistir, ceder
+persistir | desistir
+rendirse | resistir, luchar
+apagar | encender
+encender | apagar
+crecer | decrecer, menguar
+menguar | crecer, aumentar
+mermar | aumentar
+calmar | alterar, inquietar
+capturar | liberar
+liberar | capturar, encarcelar
+instalar | desinstalar
+aprobar | suspender, rechazar
+suspender | aprobar
+construir | destruir, derribar
+destruir | construir, crear
+derribar | construir, levantar
+crear | destruir
+sumar | restar
+restar | sumar
+multiplicar | dividir
+dividir | multiplicar, unir
+introducir | sacar
+sacar | meter
+meter | sacar
+debilitar | fortalecer
+fortalecer | debilitar
+empujar | tirar
+permitir | prohibir, impedir
+prohibir | permitir
+despreciar | admirar, apreciar
+admirar | despreciar
+amar | odiar
+odiar | amar, querer
+alejar | acercar
+acercarse | alejarse
+frenar | acelerar
+acelerar | frenar
+creer | dudar
+dudar | creer
+llenar | vaciar
+vaciar | llenar
+separar | unir, juntar
+unir | separar, dividir
+juntar | separar
+aunar | dividir, separar
+aceptar | rechazar
+rechazar | aceptar
+casarse | divorciarse
+divorciarse | casarse
+respetar | faltar al respeto, despreciar
+importar | exportar
+exportar | importar
+anular | confirmar, ratificar
+cancelar | confirmar
+tirar | recoger, guardar
+convencer | disuadir
+persuadir | disuadir
+disuadir | convencer, persuadir
+confundir | aclarar, distinguir
+despedir | contratar
+contratar | despedir
+gritar | susurrar
+susurrar | gritar
+aparecer | desaparecer
+desaparecer | aparecer
+posponer | adelantar
+aplazar | adelantar
+retrasar | adelantar
+adelantar | aplazar, retrasar
+avanzar | retroceder
+retroceder | avanzar
+fracasar | triunfar, tener éxito
+fallar | acertar
+lograr | fracasar
+llorar | reírse
+reírse | llorar
+preocuparse | tranquilizarse, relajarse
+relajarse | ponerse nervioso
+vestirse | desvestirse
+desvestirse | vestirse
+mezclar | separar
+curar | herir, enfermar
+herir | curar
+curarse | enfermar
+ingresar | retirar
+retirar | ingresar
+enchufar | desenchufar
+desenchufar | enchufar
+despegar | aterrizar
+aterrizar | despegar
+derretir | congelar
+congelar | descongelar, derretir
+entorpecer | facilitar, propiciar
+propiciar | impedir, dificultar
+discrepar | coincidir
+coincidir | discrepar
+
+[isim]
+la fortuna | -
+la fortaleza | -
+la contracción | -
+el desarrollo | el retroceso
+el amigo | el enemigo
+el enemigo | el amigo
+la noche | el día
+el día | la noche
+la ciudad | el pueblo, el campo
+el campo | la ciudad
+el pueblo | la ciudad
+el experto | el principiante
+el principiante | el experto
+la entrada | la salida
+la salida | la entrada
+el sótano | el desván
+el desván | el sótano
+la enfermedad | la salud
+la salud | la enfermedad
+la montaña | el valle
+el valle | la montaña
+la cima | el fondo
+el atardecer | el amanecer
+el amanecer | el atardecer, el anochecer
+la sequía | la inundación
+la inundación | la sequía
+la pregunta | la respuesta
+la respuesta | la pregunta
+la introducción | la conclusión
+la solución | el problema
+el problema | la solución
+la diferencia | la semejanza
+la semejanza | la diferencia
+el mediodía | la medianoche
+la medianoche | el mediodía
+el verano | el invierno
+el invierno | el verano
+el otoño | la primavera
+la primavera | el otoño
+el acuerdo | el desacuerdo
+la causa | el efecto, la consecuencia
+el efecto | la causa
+el aumento | el descenso, la disminución
+el descenso | el aumento, el ascenso
+la ventaja | la desventaja
+la desventaja | la ventaja
+el peligro | la seguridad
+la seguridad | el peligro, la inseguridad
+la teoría | la práctica
+la práctica | la teoría
+la justicia | la injusticia
+la injusticia | la justicia
+la igualdad | la desigualdad
+la desigualdad | la igualdad
+el desempleo | el empleo
+el paro | el empleo
+el empleo | el desempleo, el paro
+la pobreza | la riqueza
+la riqueza | la pobreza
+la prosperidad | la miseria
+la miseria | la prosperidad, la riqueza
+la autonomía | la dependencia
+la dependencia | la independencia
+la independencia | la dependencia
+el infortunio | la suerte, la fortuna
+el techo | el suelo
+el suelo | el techo
+el final | el principio, el comienzo
+el fin | el principio, el comienzo
+el principio | el final, el fin
+el comienzo | el final, el fin
+la pérdida | la ganancia
+la ganancia | la pérdida
+la crueldad | la compasión, la bondad
+la bondad | la maldad, la crueldad
+la ficción | la realidad
+la realidad | la ficción, la fantasía
+el elogio | la crítica
+la crítica | el elogio, la alabanza
+la caída | la subida
+la altura | la profundidad
+la profundidad | la altura
+la escasez | la abundancia
+la abundancia | la escasez
+la ira | la calma, el sosiego
+el sosiego | la agitación
+la tragedia | la comedia
+la comedia | la tragedia
+el orgullo | la vergüenza, la humildad
+la vergüenza | el orgullo
+el pesimismo | el optimismo
+el optimismo | el pesimismo
+la discordia | la armonía, la concordia
+la armonía | la discordia
+la derecha | la izquierda
+la izquierda | la derecha
+la modestia | la soberbia, la arrogancia
+la soberbia | la humildad, la modestia
+la ignorancia | la sabiduría, el conocimiento
+el progreso | el retroceso
+la exportación | la importación
+la importación | la exportación
+el apoyo | la oposición, el rechazo
+la indiferencia | el interés
+el interés | la indiferencia, el desinterés
+la duda | la certeza
+la debilidad | la fortaleza, la fuerza
+la fuerza | la debilidad
+la vida | la muerte
+la muerte | la vida, el nacimiento
+el nacimiento | la muerte
+el ruido | el silencio
+el silencio | el ruido
+el caos | el orden
+el orden | el desorden, el caos
+el desorden | el orden
+el norte | el sur
+el sur | el norte
+el oriente | el occidente
+el oeste | el este
+la luz | la oscuridad
+la oscuridad | la luz
+la felicidad | la infelicidad, la tristeza
+la tristeza | la alegría, la felicidad
+la alegría | la tristeza
+la pena | la alegría
+la juventud | la vejez
+la vejez | la juventud
+el crecimiento | el declive
+el declive | el crecimiento, el auge
+el auge | el declive
+el villano | el héroe
+el héroe | el villano
+la decepción | la satisfacción
+la satisfacción | la insatisfacción, la decepción
+la derrota | la victoria
+la victoria | la derrota
+el entusiasmo | la apatía, la indiferencia
+la creación | la destrucción
+la destrucción | la creación, la construcción
+la confianza | la desconfianza
+el coraje | la cobardía, el miedo
+el miedo | el valor, el coraje
+el temor | el valor, el coraje
+el adversario | el aliado
+el gasto | el ingreso, el ahorro
+el ingreso | el gasto
+el dolor | el placer
+el placer | el dolor
+la mentira | la verdad
+la verdad | la mentira
+la guerra | la paz
+la paz | la guerra
+la expansión | la contracción
+la jornada completa | la media jornada
+la media jornada | la jornada completa
+el huésped | el anfitrión
+el conflicto | la paz, el acuerdo
+
+[zarf]
+jamás | siempre
+nunca | siempre
+siempre | nunca, jamás
+generalmente | raramente
+raramente | frecuentemente, a menudo
+normalmente | raramente
+rápidamente | lentamente, despacio
+lentamente | rápidamente
+despacio | deprisa, rápidamente
+deprisa | despacio
+aproximadamente | exactamente
+exactamente | aproximadamente
+detrás | delante
+dentro | fuera
+fuera | dentro
+cerca | lejos
+lejos | cerca
+enseguida | luego
+desgraciadamente | afortunadamente
+afortunadamente | desgraciadamente
+después | antes
+luego | antes, ahora
+antes | después
+ahora | luego, antes
+aquí | allí, ahí
+allí | aquí
+bien | mal
+mal | bien
+más | menos
+menos | más
+mucho | poco
+poco | mucho
+no | sí
+sí | no
+arriba | abajo
+abajo | arriba
+actualmente | antiguamente
+antiguamente | actualmente
+
+[edat]
+con | sin
+sin | con
+
+[ifade]
+Gire a la izquierda | Gire a la derecha
+Gire a la derecha | Gire a la izquierda
+a causa de | a pesar de
+de pronto | poco a poco
+de repente | poco a poco
+de golpe | poco a poco
+poco a poco | de golpe, de repente
+en general | en particular
+en particular | en general
+por la mañana | por la noche
+por la noche | por la mañana
+antes de que | después de que
+pasar por alto | darse cuenta de, fijarse en
+
+[zamir]
+algo | nada
+nada | todo, algo
+todo | nada
+alguien | nadie
+nadie | alguien
+esto | aquello, eso
+
+[ünlem]
+hola | adiós
+adiós | hola

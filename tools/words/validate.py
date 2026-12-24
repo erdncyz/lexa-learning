@@ -15,6 +15,9 @@ parti içinde ve yayındaki sette (hosting/words/v2/<dil>.json) tekrar yok; dil 
         yayındaki setin kendisini denetler ve dil başına doluluk raporu verir.
 Türkçe karakter ya da Türkçe sözcük içeren İngilizce değerler uyarı olarak raporlanır.
 
+Fotoğraflar ve zıt anlamlılar (tools/words/enrich.py üretir):
+    python3 tools/words/validate.py --enrichment
+
 Dil/seviye kataloğu (hosting/catalog/v1.json) ve kelime dosyaları:
     python3 tools/words/validate.py --catalog
 """
@@ -70,6 +73,49 @@ def check_english(tag, w, lang, errors, warnings, source=None):
     if lang == "en" and isinstance(w.get("meaningEn"), str) and w["meaningEn"].strip().lower() == str(base.get("term", "")).lower():
         warnings.append(f"{tag}: 'meaningEn' kelimenin kendisi")
 
+PHOTO_HOSTS = ("https://upload.wikimedia.org/", "https://thumb.wikimedia.org/")
+
+def check_picture(tag, picture, errors):
+    if not isinstance(picture, dict) or not isinstance(picture.get("photo"), str):
+        errors.append(f"{tag}: 'picture' içinde 'photo' yok")
+        return
+    if not picture["photo"].startswith(PHOTO_HOSTS):
+        errors.append(f"{tag}: fotoğraf Wikimedia adresi değil")
+    if not picture.get("credit", "").strip():
+        errors.append(f"{tag}: fotoğrafın 'credit' alanı yok")
+    if not picture.get("source", "").startswith("https://commons.wikimedia.org/wiki/File:"):
+        errors.append(f"{tag}: fotoğrafın 'source' sayfası yok")
+    extra = set(picture) - {"photo", "credit", "source"}
+    if extra:
+        errors.append(f"{tag}: 'picture' içinde beklenmeyen alan {sorted(extra)}")
+
+def check_enrichment():
+    """Yayındaki kartların fotoğraf ve zıt anlamlılarını denetler, dil başına doluluk raporu verir."""
+    errors, warnings, stats = [], [], {}
+    for w in wordset.load_all():
+        s = stats.setdefault(w["lang"], {"toplam": 0, "fotoğraf": 0, "eş": 0, "zıt": 0})
+        s["toplam"] += 1
+        s["eş"] += bool(w.get("synonyms"))
+        if "picture" in w:
+            check_picture(w["id"], w["picture"], errors)
+            s["fotoğraf"] += 1
+        if "antonyms" in w:
+            s["zıt"] += 1
+            lower = [str(a).strip().lower() for a in w["antonyms"]]
+            if not lower or not all(lower) or len(set(lower)) != len(lower):
+                errors.append(f"{w['id']}: 'antonyms' boş ya da tekrarlı")
+            if w["term"].lower() in lower:
+                errors.append(f"{w['id']}: kelime kendi zıt anlamlısı")
+            both = set(lower) & {s.lower() for s in w.get("synonyms") or []}
+            if both:
+                errors.append(f"{w['id']}: hem eş hem zıt anlamlı {sorted(both)}")
+    for lang, s in sorted(stats.items()):
+        print(f"{lang}: {s['toplam']} kart · {s['fotoğraf']} fotoğraf · {s['eş']} eş anlamlı · {s['zıt']} zıt anlamlı")
+    bundle = wordset.read_json(wordset.BUNDLED_WORDS)
+    if bundle != wordset.legacy_cards():
+        warnings.append("uygulamadaki yedek (Lexa/Resources/words.json) yayındakinden farklı; enrich.py --write yeniler")
+    finish("Yayındaki set · fotoğraflar ve zıt anlamlılar", errors, warnings)
+
 def finish(header, errors, warnings):
     print(header)
     for e in errors: print("HATA  ", e)
@@ -114,6 +160,7 @@ def main():
     ap.add_argument("--lang")
     ap.add_argument("--explanations", metavar="DOSYA", help="kimlik -> İngilizce alanlar dosyasını denetle")
     ap.add_argument("--coverage", action="store_true", help="yayındaki setin İngilizce açıklamalarını denetle")
+    ap.add_argument("--enrichment", action="store_true", help="fotoğrafları ve zıt anlamlıları denetle")
     ap.add_argument("--catalog", action="store_true", help="dil/seviye kataloğunu ve kelime dosyalarını denetle")
     ap.add_argument("--level", choices=sorted(LEVELS), help="Partideki tüm kelimelerin seviyesi; yoksa her kelimede 'level' olmalı")
     a = ap.parse_args()
@@ -121,6 +168,8 @@ def main():
         return check_explanations(a.explanations)
     if a.coverage:
         return check_coverage()
+    if a.enrichment:
+        return check_enrichment()
     if a.catalog:
         errors, warnings = wordset.check_catalog()
         app_copy = wordset.read_json(wordset.BUNDLED_CATALOG) if wordset.BUNDLED_CATALOG.exists() else None
@@ -149,6 +198,9 @@ def main():
         bad_exams = set(w.get("exams", [])) - EXAMS
         if bad_exams:
             errors.append(f"{tag}: geçersiz sınav etiketi {sorted(bad_exams)}")
+        generated = [f for f in wordset.ENRICHED if f in w]
+        if generated:
+            errors.append(f"{tag}: {generated} partide olmamalı (tools/words/enrich.py üretir)")
         if w.get("pos") not in POS:
             errors.append(f"{tag}: geçersiz tür '{w.get('pos')}'")
         ipa = w.get("ipa", "")

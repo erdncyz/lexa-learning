@@ -1,0 +1,490 @@
+# Almanca eş anlam grupları. Her satırdaki kelimeler birbirinin eş anlamlısıdır.
+# tools/words/enrich.py bunları yalnızca eş anlamlısı hiç olmayan kartlara işler (kart başına en çok 3).
+
+# --- fiiller ---
+leihen, verleihen
+sich erinnern, sich entsinnen
+sprechen, reden
+laufen, rennen
+bezahlen, zahlen
+anfangen, beginnen, starten
+verstehen, begreifen, nachvollziehen
+durchführen, ausführen, vornehmen
+machen, tun
+kaufen, anschaffen, erwerben
+erhalten, bekommen, kriegen
+öffnen, aufmachen
+anmachen, einschalten
+ausmachen, ausschalten
+schließen, zumachen
+ankommen, eintreffen
+zurückkommen, zurückkehren
+gewinnen, siegen
+sich ausruhen, sich erholen
+putzen, saubermachen, reinigen
+verkaufen, veräußern
+übergeben, abgeben
+schicken, senden, verschicken
+benutzen, verwenden, gebrauchen, nutzen
+wechseln, austauschen, tauschen
+prüfen, überprüfen, kontrollieren
+planen, vorhaben
+erklären, erläutern
+unterschreiben, unterzeichnen
+hinzufügen, einfügen
+anhängen, beifügen, beilegen
+weiterleiten, übermitteln
+vereinfachen, erleichtern
+bewerten, evaluieren
+testen, erproben, ausprobieren
+genehmigen, bewilligen
+senken, herabsetzen
+reduzieren, verringern, drosseln
+berechnen, ausrechnen
+begrenzen, beschränken
+beseitigen, beheben
+belegen, nachweisen, beweisen
+widerlegen, entkräften
+verschleiern, verbergen, kaschieren
+produzieren, erzeugen, herstellen
+wollen, möchten
+vergeben, verzeihen
+versäumen, verpassen
+bemerken, merken, feststellen
+ablehnen, zurückweisen, abschlagen
+fürchten, befürchten
+heulen, weinen
+verbieten, untersagen
+betreuen, versorgen
+gucken, schauen
+ansehen, sich anschauen
+nachschauen, nachsehen
+davonlaufen, weglaufen
+zurechtkommen, klarkommen
+lagern, aufbewahren
+passieren, geschehen, vorkommen
+überzeugen, überreden
+absagen, stornieren
+anheben, heben
+nachdenken, überlegen
+empfinden, spüren, fühlen
+implementieren, umsetzen
+bitten, erbitten
+erwischen, fangen
+plaudern, sich unterhalten
+unterstützen, fördern
+bestimmen, festlegen
+laden, aufladen
+zugeben, beichten
+gestatten, erlauben, zulassen
+vorankommen, vorwärtskommen
+entscheiden, beschließen
+stürzen, fallen
+beisteuern, beitragen, einbringen
+erzählen, berichten
+sich niederlassen, sich ansiedeln
+annehmen, akzeptieren
+stattfinden, erfolgen
+schädigen, schaden, beschädigen
+bevorzugen, favorisieren
+vorbeischauen, vorbeikommen
+klagen, sich beschweren
+genügen, reichen
+teilnehmen, mitmachen, sich beteiligen
+anbieten, bieten
+brauchen, benötigen
+danken, sich bedanken
+sich kümmern, sorgen
+abschließen, zuschließen
+aufpassen, achten
+sich beeilen, eilen
+einpacken, verpacken
+vereinbaren, abmachen
+wählen, aussuchen, auswählen
+sich amüsieren, sich vergnügen
+einstellen, anstellen
+begrüßen, grüßen
+dekorieren, schmücken
+sich einigen, übereinkommen
+enthalten, beinhalten, umfassen
+erhöhen, steigern, verstärken
+führen, leiten
+konsumieren, verbrauchen
+sich konzentrieren, sich fokussieren
+sich lohnen, sich rentieren
+zerstören, vernichten
+zuschauen, zusehen
+ausbauen, erweitern
+erschaffen, kreieren
+entwerfen, gestalten, konzipieren
+beibringen, lehren, unterrichten
+aufhören, enden
+
+# --- isimler ---
+die Reise, die Fahrt
+die Erfahrung, das Erlebnis
+das Auto, der Wagen
+die Schlange, die Warteschlange
+der Großvater, der Opa
+die Großmutter, die Oma
+der Arzt, der Doktor
+der Kellner, die Bedienung
+der Chef, der Boss
+der Bauer, der Landwirt
+der Leiter, der Manager
+der Mitarbeiter, der Arbeitnehmer, der/die Angestellte
+der Spezialist, der Experte, der Fachmann
+das Bad, das Badezimmer
+der Flur, der Gang
+das Sofa, die Couch
+der Computer, der Rechner
+der Backofen, der Ofen
+der Lappen, das Tuch
+das Hähnchen, das Huhn, das Hühnchen
+der Nachtisch, das Dessert
+die Kette, die Halskette
+der Regenschirm, der Schirm
+die Geldbörse, das Portemonnaie, die Brieftasche, der Geldbeutel
+der Kopf, das Haupt
+die Kehle, der Rachen, der Hals
+die Tablette, die Pille
+die Haltestelle, die Station
+die Burg, die Festung
+das Geschäft, der Laden
+der Zug, die Bahn
+das Flugzeug, der Flieger
+der Lastwagen, der Lkw
+der Pass, der Reisepass
+die Fahrkarte, das Ticket
+der Bahnsteig, das Gleis
+die Adresse, die Anschrift
+die Reservierung, die Buchung
+die Genehmigung, die Erlaubnis, die Bewilligung
+die Verspätung, die Verzögerung
+der Unfall, das Unglück
+die Entfernung, die Distanz, der Abstand
+die Geschwindigkeit, das Tempo
+die Route, die Strecke
+die Aussicht, der Ausblick
+das Feld, der Acker
+die Überschwemmung, das Hochwasser
+der Kugelschreiber, der Kuli
+die Zeitschrift, das Magazin
+die Regel, die Vorschrift
+die Erklärung, die Erläuterung
+die Rede, die Ansprache
+der Auszug, der Ausschnitt
+die Bedeutung, der Sinn
+die Methode, das Verfahren
+die Folge, die Konsequenz
+die Besprechung, das Meeting, die Versammlung
+der Plan, das Vorhaben
+der Vortrag, die Präsentation, das Referat
+der Bildschirm, das Display
+die Verbindung, der Zusammenhang
+das Netzwerk, das Netz
+die Durchführung, die Umsetzung
+das Gerät, der Apparat
+der Vorschlag, die Anregung
+die Vereinbarung, das Abkommen, die Abmachung, die Absprache
+die Entscheidung, der Beschluss
+die Bitte, das Anliegen
+der Rat, der Ratschlag
+der Auftrag, die Bestellung
+der Beweis, der Nachweis
+die Ursache, der Grund
+das Motiv, der Beweggrund
+die Wirkung, der Effekt
+die Veränderung, der Wandel, die Änderung
+die Zunahme, die Steigerung, die Erhöhung
+die Tendenz, der Trend, die Neigung
+die Struktur, das Gefüge
+die Eigenschaft, das Merkmal
+die Umgebung, das Umfeld, die Gegend
+die Auslegung, die Interpretation
+die Schlussfolgerung, der Rückschluss
+die Absicht, die Intention
+die Grundlage, die Basis
+die Vielfalt, die Diversität
+die Ungewissheit, die Unwägbarkeit
+die Eigenständigkeit, die Unabhängigkeit
+die Voreingenommenheit, das Vorurteil
+das Symbol, das Sinnbild
+der Boden, der Fußboden
+die Auswertung, die Bewertung, die Evaluation
+die Bekanntmachung, die Mitteilung, die Ankündigung
+die Kiste, die Box, die Schachtel
+die Prognose, die Vorhersage
+die Filiale, die Niederlassung
+die Konferenz, die Tagung
+die Auskunft, die Information
+die Kenntnisse, das Wissen
+der Sieger, der Gewinner
+die Karriere, die Laufbahn
+der Vorwurf, die Anschuldigung
+das Lexikon, die Enzyklopädie
+der Buchladen, die Buchhandlung
+der Angriff, die Attacke
+der Schadenersatz, die Entschädigung
+die Ermahnung, die Verwarnung
+die Broschüre, der Prospekt
+die Entwicklung, die Entfaltung
+die Ansicht, die Meinung
+der Verbrauch, der Konsum
+die Sache, das Ding
+die Zahl, die Anzahl
+die Solidarität, der Zusammenhalt
+die Innovation, die Neuerung
+der Autor, der Schriftsteller
+der Klub, der Verein
+die Ausstellung, die Schau
+der Körper, der Leib
+die Versorgung, die Pflege, die Betreuung
+das Nummernschild, das Kennzeichen
+die Kathedrale, der Dom
+der Student, der/die Studierende
+die Belegschaft, das Personal
+der Kredit, das Darlehen
+das Examen, die Abschlussprüfung
+die Werbung, die Reklame
+der Ton, das Geräusch
+der Haufen, der Stapel
+der Lärm, der Krach
+die Furcht, die Angst
+die Region, das Gebiet, die Zone
+der Beginn, der Anfang, der Start, der Auftakt
+das Marketing, die Vermarktung
+die Durchsage, die Ansage
+die Beschäftigung, die Tätigkeit, die Arbeit, der Job
+die Staatsbürgerschaft, die Staatsangehörigkeit
+die Anmeldung, die Registrierung
+die Anwendung, die Nutzung, die Benutzung, der Gebrauch
+die Lieferung, die Zustellung
+die Kommission, der Ausschuss
+der Dokumentarfilm, die Dokumentation
+der Ausbau, die Ausweitung
+der Beifall, der Applaus
+die Demonstration, die Demo
+die Vorstellung, die Show
+das Lokal, das Gasthaus, die Gaststätte
+das Recht, der Anspruch
+der Zugang, der Zugriff
+der Vergleich, die Gegenüberstellung
+die Stimmung, die Atmosphäre
+das Zimmer, der Raum
+die Halle, der Saal
+die Zauberei, die Magie
+der Busch, der Strauch
+der Deckel, die Abdeckung
+die Forschung, die Recherche
+das Problem, die Problematik
+der Konkurs, der Bankrott
+das Detail, die Einzelheit
+die Elektrizität, der Strom
+die Firma, das Unternehmen
+das Stück, das Teil
+die Teilnahme, die Beteiligung, die Teilhabe
+der Gurt, der Sicherheitsgurt
+der Etat, das Budget
+die Anordnung, die Anweisung
+die Unterstützung, die Förderung, der Rückhalt
+das Aussehen, die Optik
+der Bedarf, das Bedürfnis
+die Vergütung, das Entgelt, die Bezahlung
+der Käufer, der Abnehmer
+der Empfänger, der Adressat
+die Sammlung, die Kollektion
+die Prozedur, der Vorgang
+der Lehrling, der Azubi
+die Situation, die Lage
+der Geldschein, der Schein
+die Leitung, das Management
+der Skandal, die Affäre
+der Empfang, die Rezeption
+der Abfall, der Müll
+das Einkommen, die Einnahme
+die Geldstrafe, das Bußgeld
+die Ausbildung, die Lehre
+der Bürger, der Staatsbürger
+der Bezug, die Hülle
+das Zeichen, das Signal
+die Debatte, die Diskussion
+der Treibstoff, der Brennstoff
+der Ursprung, die Herkunft
+der Kunststoff, das Plastik
+die Bemühung, die Anstrengung, die Mühe
+die Beziehung, das Verhältnis
+die Überprüfung, die Kontrolle
+die Backe, die Wange
+der Besitzer, der Inhaber
+das Zertifikat, die Urkunde
+die Kampagne, die Aktion
+der Passagier, der Fahrgast
+der Schluss, das Ende
+das Vorstellungsgespräch, das Bewerbungsgespräch
+das Stockwerk, die Etage
+die Befragung, die Umfrage
+der Kauf, die Anschaffung
+das Design, die Gestaltung
+die Speisekarte, das Menü
+der Truthahn, die Pute
+das Echo, die Resonanz
+der Genuss, das Vergnügen
+die Behörde, das Amt
+die Einrichtung, die Möbel
+der Dreck, der Schmutz
+der Klassenkamerad, der Mitschüler
+die Wirtschaft, die Ökonomie
+der Bestand, der Vorrat
+der Verstand, der Intellekt
+der Arbeitstag, der Werktag
+die Reduktion, der Abbau
+der Wechsel, die Umstellung
+der Verlust, die Einbuße
+das Feedback, die Rückmeldung
+die Gymnastik, das Turnen
+die Großstadt, die Metropole
+der Gegner, der Konkurrent
+der Anhänger, der Fan
+das Gericht, die Speise, das Essen
+der Moment, der Augenblick
+die Unterlagen, die Papiere
+die Idee, der Einfall
+die Ermäßigung, der Rabatt
+der Service, die Dienstleistung
+die Fortbildung, die Weiterbildung
+der Hörer, der Zuhörer
+der Mülleimer, die Mülltonne
+die Agenda, die Tagesordnung
+das Klopapier, das Toilettenpapier
+
+# --- sıfatlar ---
+widerstandsfähig, belastbar, robust
+vorläufig, provisorisch
+schmutzig, dreckig
+glücklich, froh
+traurig, betrübt
+nervös, angespannt
+bereit, fertig
+freundlich, nett, lieb
+lustig, witzig
+mutig, tapfer, kühn
+klug, schlau, intelligent
+stark, kräftig
+schnell, rasch
+kreativ, einfallsreich
+eng, schmal
+eindeutig, klar, deutlich
+offen, geöffnet
+ausführlich, detailliert, eingehend
+objektiv, sachlich
+relevant, einschlägig
+angemessen, geeignet
+notwendig, nötig, erforderlich
+sinnvoll, vernünftig
+unverzichtbar, unabdingbar, unerlässlich, essenziell
+abwegig, absurd
+treffend, treffsicher
+leise, still
+unterschiedlich, verschieden
+vorhanden, verfügbar
+weich, sanft
+mental, geistig
+preiswert, günstig, billig
+großartig, herrlich, wunderbar, fantastisch
+toll, super, klasse, prima
+kaputt, defekt
+ermüdend, anstrengend
+richtig, korrekt, zutreffend
+übermäßig, maßlos, exzessiv
+fröhlich, vergnügt
+merkwürdig, seltsam, komisch, skurril
+neidisch, eifersüchtig
+fern, entfernt, weit
+einig, einverstanden
+gerecht, fair
+unhöflich, unfreundlich, grob
+physisch, körperlich
+lästig, ärgerlich
+makellos, einwandfrei, perfekt
+arrogant, überheblich
+dreist, frech
+allgemein, pauschal
+durchsichtig, transparent
+schrecklich, furchtbar, fürchterlich, grässlich
+fremd, ausländisch
+verbreitet, üblich, gängig
+ernst, ernsthaft
+juristisch, rechtlich
+legal, gesetzlich
+glitschig, glatt
+kontinuierlich, stetig
+schick, elegant
+schlimm, schlecht
+verantwortlich, zuständig
+frei, vakant
+amtlich, offiziell
+farbenfroh, bunt
+bewusstlos, ohnmächtig
+echt, real
+ungültig, nichtig
+egal, wurscht
+fettig, fett
+ganz, gesamt, sämtlich
+kostenlos, gratis
+beruflich, dienstlich
+finanziell, materiell
+getrennt, gesondert
+städtisch, kommunal
+monoton, eintönig
+verbindlich, bindend
+belanglos, unerheblich
+elementar, grundlegend
+fatal, verhängnisvoll
+perplex, verdutzt
+riesig, enorm
+wütend, böse, sauer
+schön, hübsch
+reich, wohlhabend
+interessant, spannend
+berühmt, bekannt
+altmodisch, veraltet
+hilfsbereit, zuvorkommend
+schwierig, schwer
+einfach, leicht, simpel
+ehrlich, aufrichtig
+erschöpft, müde
+
+# --- zarflar ---
+zuerst, zunächst
+bald, demnächst
+momentan, derzeit, zurzeit
+hierher, hierhin
+daher, deshalb, darum, deswegen
+jetzt, nun
+wahrscheinlich, vermutlich
+völlig, vollkommen, gänzlich, total
+zumindest, wenigstens
+wirklich, tatsächlich
+ungefähr, etwa, circa
+immer, stets
+fast, beinahe, nahezu
+meistens, größtenteils
+dorthin, dahin
+oft, häufig
+besonders, insbesondere
+ständig, dauernd
+mehrmals, mehrfach
+auch, ebenfalls
+vielleicht, möglicherweise, eventuell
+warum, weshalb, wieso
+außerdem, zudem
+heraus, raus
+herein, rein
+natürlich, selbstverständlich
+desto, umso
+inzwischen, mittlerweile
+kürzlich, neulich
+ziemlich, recht
+trotzdem, dennoch
+nie, niemals

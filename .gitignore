@@ -7,3 +7,5 @@ xcuserdata/
 .firebase/
 firebase-debug.log
 .claude/
+# Paylaşılan kelime sayfaları: tools/words/share_pages.py üretir (firebase deploy öncesi kendiliğinden)
+hosting/k/

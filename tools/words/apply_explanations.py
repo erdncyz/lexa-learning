@@ -42,7 +42,7 @@ def main():
             wordset.save_lang(lang, words)
     wordset.rebuild_legacy()
     # Uygulamadaki yedek, eski tek dosyayla aynı içeriği taşır (en/de/es).
-    wordset.BUNDLED_WORDS.write_text(wordset.LEGACY.read_text(encoding="utf-8"), encoding="utf-8")
+    wordset.rebuild_bundle()
     for u in unknown: print("BİLİNMEYEN KİMLİK", u)
     print(f"{len(files)} dosya · {applied} kart işlendi · {len(unknown)} bilinmeyen kimlik")
 

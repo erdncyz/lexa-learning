@@ -4,7 +4,8 @@ Kullanım:
     python3 tools/words/merge.py tools/words/batches/en-A1-01.json --lang en --level A1
     python3 tools/words/merge.py tools/words/batches/en-ACAD-01.json --lang en   # seviye kelimede
 Dil, katalogda (hosting/catalog/v1.json) olmalı. en/de/es için eski sürümlerin okuduğu
-hosting/words/v1.json da yeniden üretilir. Sonra: firebase deploy --only hosting
+hosting/words/v1.json da yeniden üretilir. Sonra: python3 tools/words/enrich.py --write
+(fotoğraf, zıt anlamlı ve uygulamadaki yedek) ve firebase deploy --only hosting
 """
 import argparse, json, pathlib, subprocess, sys
 

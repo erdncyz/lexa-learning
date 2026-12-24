@@ -6,6 +6,9 @@ Düzen (Firebase Hosting, `hosting/`):
     words/v1.json          1.0.5 ve öncesi için: yalnızca en/de/es ve A1–C2. `rebuild_legacy()` üretir,
                            elle düzenlenmez. Eski sürümler bilinmeyen dil/seviye görünce tüm dosyayı
                            okuyamadığı için yeni diller buraya asla girmez.
+
+Uygulamadaki çevrimdışı yedeği (`Lexa/Resources/words.json`) `rebuild_bundle()` üretir: v1.json ile aynı
+kartlar, ek olarak eski sürümlerin göstermediği `antonyms` ve `picture` alanları.
 """
 import json, pathlib, re
 
@@ -19,8 +22,10 @@ BUNDLED_WORDS = ROOT / "Lexa/Resources/words.json"
 
 LEGACY_LANGS = ["en", "de", "es"]
 LEGACY_LEVELS = {"A1", "A2", "B1", "B2", "C1", "C2"}
-ORDER = ["id", "lang", "term", "meaning", "pos", "level", "example", "exampleTr", "ipa", "usage", "synonyms", "topics", "exams",
-         "meaningEn", "exampleEn", "usageEn"]
+ORDER = ["id", "lang", "term", "meaning", "pos", "level", "example", "exampleTr", "ipa", "usage", "synonyms", "antonyms",
+         "topics", "exams", "meaningEn", "exampleEn", "usageEn", "picture"]
+# Bu alanları tools/words/enrich.py üretir. 1.0.6 ve öncesi okumaz; eski sürümlerin dosyasını büyütmesin.
+ENRICHED = ("antonyms", "picture")
 GAMES = {"slingshot", "basketball", "balloon", "penalty", "fruit", "hangman", "riddle", "listen", "sentence", "speak", "fast"}
 EXAMS = {"ielts", "toefl", "yds"}
 HEX = re.compile(r"#?[0-9A-Fa-f]{6}")
@@ -76,15 +81,23 @@ def load_all():
     return words
 
 
+def legacy_cards():
+    return [ordered(w) for lang in LEGACY_LANGS for w in load_lang(lang)
+            if w.get("lang") == lang and w.get("level", "A1") in LEGACY_LEVELS]
+
+
 def rebuild_legacy():
     """Eski sürümlerin okuduğu words/v1.json'ı v2 dosyalarından üretir (yalnızca en/de/es, A1–C2)."""
-    legacy = []
-    for lang in LEGACY_LANGS:
-        for w in load_lang(lang):
-            if w.get("lang") == lang and w.get("level", "A1") in LEGACY_LEVELS:
-                legacy.append(ordered(w))
+    legacy = [{k: v for k, v in w.items() if k not in ENRICHED} for w in legacy_cards()]
     write_json(LEGACY, legacy)
     return len(legacy)
+
+
+def rebuild_bundle():
+    """Uygulamadaki çevrimdışı yedeği (Lexa/Resources/words.json) v2 dosyalarından üretir."""
+    bundle = legacy_cards()
+    write_json(BUNDLED_WORDS, bundle)
+    return len(bundle)
 
 
 def check_catalog(data=None):

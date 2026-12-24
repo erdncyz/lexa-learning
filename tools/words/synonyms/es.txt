@@ -1,0 +1,322 @@
+# İspanyolca eş anlam grupları. Her satırdaki kelimeler birbirinin eş anlamlısıdır.
+# tools/words/enrich.py bunları yalnızca eş anlamlısı hiç olmayan kartlara işler (kart başına en çok 3).
+
+# --- fiiller ---
+recordar, acordarse
+negociar, regatear
+mitigar, paliar
+escribir, redactar
+irse, marcharse
+empezar, comenzar
+parar, detenerse
+esperar, aguardar
+entender, comprender
+encontrar, hallar
+señalar, indicar
+descansar, reposar
+enviar, mandar
+usar, utilizar
+cambiar, modificar
+reparar, arreglar
+comprobar, verificar, revisar
+planificar, planear
+responder, contestar
+corregir, enmendar
+debatir, discutir
+exponer, exhibir
+confirmar, corroborar, ratificar
+repartir, distribuir
+investigar, indagar
+distinguir, discernir
+aclarar, puntualizar
+respaldar, apoyar
+refutar, rebatir
+desvirtuar, tergiversar
+enfatizar, recalcar, acentuar
+masticar, mascar
+andar, caminar
+alabar, elogiar
+reunir, aglutinar
+proponer, sugerir
+evitar, eludir
+escoger, elegir
+desperdiciar, malgastar, derrochar
+brincar, saltar
+solucionar, resolver, dirimir
+juzgar, enjuiciar
+capturar, atrapar
+continuar, seguir
+fundar, establecer
+cruzar, atravesar
+comportarse, portarse
+conversar, charlar
+suprimir, eliminar, quitar
+anular, cancelar
+tirar, lanzar, echar
+huir, escaparse
+convencer, persuadir
+aportar, contribuir
+pensar, opinar
+suceder, ocurrir
+inferir, deducir
+educar, criar
+forzar, obligar
+posponer, aplazar, retrasar
+ocultar, esconder, disimular
+terminar, acabar
+unir, juntar, aunar
+regañar, reñir
+conseguir, obtener
+fracasar, fallar
+partir, dividir
+disminuir, menguar
+crear, generar
+
+# --- isimler ---
+el viaje, el desplazamiento
+la escuela, el colegio
+la manera, el modo
+la nevera, el frigorífico
+el médico, el doctor
+el profesor, el maestro
+el agricultor, el granjero
+el asesor, el consultor, el consejero
+el director, el gerente
+el experto, el especialista, el perito
+el aseo, el servicio
+la introducción, el preámbulo
+la oficina, el despacho
+el piso, el apartamento
+la pila, la batería
+el trapo, el paño
+el cuenco, el bol
+la olla, la cacerola
+la tarta, el pastel
+el champiñón, la seta
+el bocadillo, el sándwich
+el idioma, el lenguaje
+el medicamento, la medicina
+el barco, el buque, la nave
+la velocidad, la rapidez
+la ruta, el itinerario, el trayecto
+el paisaje, la vista
+la montaña, el monte
+la cascada, la catarata
+la costa, el litoral
+la pradera, el prado
+la cima, la cumbre
+el atardecer, el ocaso
+la tormenta, la tempestad
+la frase, la oración
+la lección, la clase
+el resumen, la síntesis
+el significado, el sentido, la acepción
+el error, el fallo
+el resultado, la consecuencia
+la reunión, la junta
+el fin de semana, el finde
+la oferta, el ofrecimiento
+la conexión, el enlace
+el aparato, el dispositivo
+la queja, la reclamación
+el acuerdo, el pacto
+el permiso, la autorización
+la exigencia, la demanda
+el encargo, el pedido
+la prueba, la evidencia
+el efecto, el impacto
+la oportunidad, la ocasión
+la característica, el rasgo, la cualidad
+el entorno, el ambiente
+la suposición, el supuesto, la premisa
+el concepto, la noción
+la validez, la vigencia
+la cooperación, la colaboración
+el desempleo, el paro
+la perseverancia, la constancia
+el estudiante, el alumno
+el final, el fin, el desenlace
+la habitación, el cuarto
+la cara, el rostro
+la rodaja, la rebanada
+la catástrofe, el desastre, la calamidad
+el portero, el conserje
+el dueño, el amo
+la pared, el muro
+la apariencia, el aspecto
+el uso, la utilización
+el cristal, el vidrio
+la excusa, el pretexto
+el pelo, el cabello
+la compasión, la piedad, la misericordia
+la razón, el motivo, la causa
+la precaución, la prudencia
+la ira, la furia, la rabia, el enfado
+la tela, el tejido
+la obsesión, la manía
+el progreso, el avance
+el comienzo, el principio
+la envidia, los celos
+la excepción, la salvedad
+el lugar, el sitio, el paraje
+el escritor, el autor
+la investigación, el estudio
+la encuesta, el cuestionario
+la indiferencia, la displicencia
+el caramelo, la golosina
+la pelota, el balón
+la zanja, el foso
+el trozo, el pedazo
+la multitud, la muchedumbre
+la tontería, el disparate
+la perspectiva, el punto de vista
+el recibo, el comprobante
+la honestidad, la honradez
+el futuro, el porvenir
+la empresa, la compañía
+la fila, la hilera
+el miedo, el temor
+la señal, el signo
+la forma, la figura
+el huerto, la huerta
+el inodoro, el váter
+el dilema, la disyuntiva
+el salario, el sueldo
+la situación, la tesitura
+el fraude, la estafa
+el énfasis, el hincapié
+la afición, el pasatiempo
+el ferry, el transbordador
+el antepasado, el ancestro
+el concurso, la competición
+el tribunal, el juzgado
+la guindilla, el chile
+el moratón, el cardenal
+la polémica, la controversia
+el aguacero, el diluvio
+el entretenimiento, la diversión
+la costumbre, el hábito
+el esfuerzo, el empeño
+la guarnición, el acompañamiento
+el tema, el asunto
+el folleto, el panfleto
+el barrio, el vecindario
+la lealtad, la fidelidad
+la casualidad, la coincidencia
+la época, el período
+el desconcierto, la perplejidad
+el daño, el detrimento
+la furgoneta, la camioneta
+el tarro, el bote
+la profesión, el oficio
+la bocina, el claxon
+el cuerpo, el organismo
+el hacker, el pirata informático
+la ladera, la vertiente
+el puesto, la posición
+el invitado, el huésped
+el rival, el adversario
+el percance, el contratiempo
+la gestión, la administración
+el pasajero, el viajero
+el formulario, el impreso
+la alegría, el regocijo
+la tristeza, la pena
+
+# --- sıfatlar ---
+resistente, duradero
+reacio, reticente
+tibio, templado
+caro, costoso
+antiguo, viejo
+contento, satisfecho
+listo, preparado, dispuesto
+amigable, afable, simpático
+honesto, sincero
+perezoso, vago
+rápido, veloz
+largo, extenso
+corto, breve
+llano, liso
+fácil, sencillo
+emocionado, ilusionado
+dolido, molesto
+entusiasta, entusiasmado
+fiable, fidedigno
+humilde, modesto
+completo, íntegro
+creíble, verosímil
+provisional, transitorio
+tajante, rotundo
+viable, factible
+imprescindible, indispensable
+arrogante, engreído
+fiel, leal
+sano, saludable
+concreto, tangible
+atractivo, seductor
+delgado, flaco
+diferente, distinto
+magnífico, espectacular
+mental, intelectual
+serio, grave
+inevitable, ineludible
+asqueroso, repugnante
+desempleado, parado
+gratis, gratuito
+horrible, terrible, horroroso
+inesperado, imprevisto
+correcto, cierto
+inválido, nulo
+grosero, maleducado, descortés
+anterior, previo
+celoso, envidioso
+maravilloso, fabuloso, estupendo, genial
+imparcial, neutral
+terco, testarudo, obstinado
+lejano, alejado
+obvio, evidente, manifiesto
+famoso, célebre
+sorprendente, asombroso
+parecido, similar
+ecológico, orgánico
+esencial, fundamental
+innecesario, superfluo
+marrón, castaño
+diminuto, minúsculo
+delicioso, sabroso
+verdadero, real
+afilado, agudo
+blando, suave
+morado, violeta
+cordial, entrañable
+inmóvil, inerte
+tacaño, avaro
+agradable, placentero, ameno
+profundo, hondo
+repentino, súbito
+rosa, rosado
+afortunado, suertudo
+gruñón, arisco
+agrio, ácido
+raro, bizarro
+anticuado, obsoleto
+mismo, igual
+enorme, gigante, colosal
+furioso, enfadado
+divertido, entretenido
+bonito, hermoso, precioso
+amable, cortés, educado
+difícil, arduo
+cauteloso, cauto
+imprudente, temerario
+rico, acaudalado
+
+# --- zarflar ---
+nunca, jamás
+inmediatamente, enseguida
+solamente, simplemente
+completamente, totalmente
+lentamente, despacio
+rápidamente, deprisa
+generalmente, normalmente

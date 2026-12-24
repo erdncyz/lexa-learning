@@ -1,0 +1,2288 @@
+# İngilizce zıt anlamlılar. Biçim: kelime | zıt, zıt   (bölüm başlığı kelimenin türüdür)
+# Zıt anlam, kartın Türkçe anlamına göre yazılır; akrabalık çiftleri (anne/baba gibi) zıt sayılmaz.
+# tools/words/enrich.py ilişkiyi, aynı türde kartı olan karşı kelimeye de işler.
+# "kelime | -" satırı: araç bu karta karşı kelimeden zıt anlam işlemesin (kartın anlamı farklı).
+
+[sıfat]
+involved | -
+sorry | -
+working | -
+free | busy, occupied
+able | unable, incapable
+absent | present
+absolute | partial
+abstemious | self-indulgent
+absurd | sensible, reasonable
+abundant | scarce, meagre
+acceptable | unacceptable
+accessible | inaccessible
+accountable | unaccountable
+accurate | inaccurate, wrong
+accustomed | unaccustomed
+acidic | alkaline
+acrimonious | friendly, cordial
+active | passive, inactive
+actual | imaginary, hypothetical
+acute | mild
+adequate | inadequate, insufficient
+adjacent | distant
+advanced | elementary, basic
+adverse | favorable, beneficial
+affable | unfriendly, aloof
+affluent | poor, penurious
+affordable | expensive, costly
+afraid | brave, fearless
+aged | young
+aggressive | peaceful, gentle
+alarming | reassuring
+alcoholic | non-alcoholic
+alike | different
+alive | dead
+all | none
+alone | together
+aloof | friendly, sociable
+amateur | professional
+amazing | terrible, awful
+ambiguous | clear, unambiguous
+ambitious | unambitious
+ambivalent | certain, decisive
+amiable | unfriendly, hostile
+ample | meagre, insufficient
+amused | bored
+amusing | boring, dull
+ancient | modern, contemporary
+angry | calm, pleased
+annoyed | pleased
+annoying | pleasant, delightful
+anonymous | named, known
+anxious | calm, relaxed
+apparent | hidden, unclear
+appealing | unappealing, repulsive
+applicable | irrelevant, inapplicable
+apprehensive | confident, calm
+appropriate | inappropriate, unsuitable
+approximate | exact, precise
+arcane | familiar, well-known
+arduous | easy, effortless
+armed | unarmed
+arrogant | humble, modest
+articulate | inarticulate
+artificial | natural, real
+ashamed | proud
+asleep | awake
+assertive | timid, submissive
+astonished | unsurprised
+astute | naive, foolish
+athletic | unfit
+attractive | unattractive, ugly
+audacious | timid, cautious
+austere | luxurious, lavish
+authentic | fake, counterfeit
+automatic | manual
+autonomous | dependent
+available | unavailable, busy
+average | exceptional, outstanding
+averse | willing, keen
+avid | indifferent
+aware | unaware, ignorant
+awesome | awful, terrible
+awful | wonderful, excellent
+awkward | graceful
+bad | good
+balanced | unbalanced, biased
+bald | hairy
+banal | original
+bankrupt | solvent
+bare | covered
+basic | advanced, complex
+beautiful | ugly
+bellicose | peaceful
+belligerent | peaceful, friendly
+beloved | hated
+beneficial | harmful, detrimental
+benign | malignant
+bent | straight
+best | worst
+better | worse
+big | small, little
+bilateral | unilateral
+bitter | sweet
+bizarre | normal, ordinary
+black | white
+bland | spicy, tasty
+blank | full, filled
+bleak | bright, hopeful
+blind | sighted
+blithe | worried, anxious
+blunt | tactful, diplomatic
+boastful | modest, humble
+bold | timid, shy
+bombastic | plain, simple
+boorish | polite, refined
+bored | interested, excited
+boring | interesting, exciting
+bossy | easy-going
+brash | reserved, polite
+brave | cowardly, afraid
+brazen | timid
+brief | long, lengthy
+bright | dark, dim
+brilliant | terrible, stupid
+broad | narrow
+broken | intact, fixed
+brutal | gentle, kind
+burgeoning | declining, shrinking
+busy | free, idle
+callous | compassionate, caring
+calm | nervous, agitated
+candid | evasive, dishonest
+capable | incapable, unable
+capricious | steady, predictable
+captivating | boring, dull
+careful | careless, reckless
+careless | careful, cautious
+casual | formal
+caustic | kind, gentle
+cautious | reckless, careless
+central | peripheral
+certain | uncertain, doubtful
+challenging | easy, simple
+charming | unpleasant, repulsive
+cheap | expensive, costly
+cheeky | polite, respectful
+cheerful | gloomy, sad
+chief | minor
+chilly | warm
+chronic | temporary, acute
+circumspect | reckless, rash
+classic | modern
+classical | modern
+clean | dirty
+clear | unclear, vague
+clever | stupid, foolish
+closed | open
+cloudy | sunny, clear
+clumsy | graceful, skilful
+cogent | unconvincing, weak
+coherent | incoherent
+cold | hot, warm
+collaborative | individual, competitive
+collective | individual
+colloquial | formal
+colored | colourless
+colourful | colourless, dull
+comfortable | uncomfortable
+commercial | non-profit
+common | rare, uncommon
+communicative | reserved, reticent
+compact | bulky, large
+compassionate | cruel, callous
+compatible | incompatible
+compelling | unconvincing, weak
+competent | incompetent
+complex | simple
+complicated | simple, straightforward
+composed | agitated, nervous
+comprehensive | partial, limited
+compulsory | optional, voluntary
+conceited | modest, humble
+concerned | unconcerned, indifferent
+conciliatory | hostile
+concise | lengthy, verbose
+concrete | abstract
+condescending | respectful
+conditional | unconditional
+confident | insecure, shy
+confidential | public
+confused | certain
+confusing | clear
+congruent | incongruous
+conscientious | careless, negligent
+conscious | unconscious
+conservative | liberal, progressive
+considerable | negligible, slight
+considerate | inconsiderate, selfish
+consistent | inconsistent
+constant | variable, occasional
+constitutional | unconstitutional
+constructive | destructive
+contemporary | ancient, old
+contented | dissatisfied
+continuous | intermittent
+contradictory | consistent
+contrived | natural, spontaneous
+controversial | undisputed
+convenient | inconvenient
+conventional | unconventional
+convinced | doubtful, unconvinced
+convincing | unconvincing
+convoluted | simple, straightforward
+cool | warm
+cordial | hostile, cold
+correct | wrong, incorrect
+corrupt | honest
+costly | cheap, inexpensive
+counterproductive | productive, effective
+countless | few
+courteous | rude, impolite
+covered | bare, exposed
+cozy | uncomfortable
+crafty | naive, honest
+crazy | sane, sensible
+creative | unimaginative
+credible | implausible, unbelievable
+crispy | soft, soggy
+critical | trivial, unimportant
+crowded | empty, deserted
+crucial | trivial, unimportant
+crude | refined, polite
+cruel | kind, merciful
+crunchy | soft
+curious | indifferent, uninterested
+curly | straight
+current | past, previous
+curved | straight
+customary | unusual
+cute | ugly
+cynical | trusting, optimistic
+damaging | beneficial, harmless
+damp | dry
+dangerous | safe
+dark | light, bright
+daunting | encouraging
+dead | alive
+deadly | harmless
+deaf | hearing
+debatable | indisputable, certain
+deceitful | honest, sincere
+decent | improper
+decisive | indecisive, hesitant
+dedicated | indifferent
+deep | shallow
+defective | flawless, perfect
+defensive | aggressive
+defiant | obedient
+definite | uncertain, vague
+definitive | provisional, tentative
+dejected | cheerful, happy
+deleterious | beneficial, harmless
+delicate | sturdy, robust
+delicious | disgusting, tasteless
+delighted | disappointed, unhappy
+demanding | easy, undemanding
+democratic | undemocratic, authoritarian
+dense | sparse
+dependable | unreliable
+dependent | independent
+depressed | happy, cheerful
+depressing | cheerful, heartwarming
+derivative | original
+desirable | undesirable
+desperate | hopeful
+despondent | hopeful
+destructive | constructive
+desultory | systematic, methodical
+detached | involved
+detailed | brief, general
+determined | hesitant, undecided
+detrimental | beneficial
+devastated | overjoyed
+devoted | disloyal
+different | same, similar
+difficult | easy, simple
+diffident | confident, bold
+digital | analogue
+dilatory | prompt
+diligent | lazy, careless
+diplomatic | tactless, blunt
+direct | indirect
+dirty | clean
+disappointed | satisfied, pleased
+disappointing | satisfying, encouraging
+disastrous | successful
+discouraged | hopeful, encouraged
+discreet | indiscreet
+discrete | continuous
+discretionary | mandatory, compulsory
+disgusted | delighted
+disgusting | delicious, delightful
+disheartened | hopeful, encouraged
+dishonest | honest
+dismal | cheerful, bright
+disparate | similar, alike
+disposable | reusable
+disproportionate | proportional
+distant | near, close
+distasteful | pleasant
+distinct | indistinct, vague
+distinctive | ordinary, common
+disturbing | reassuring, comforting
+diverse | uniform
+divorced | married
+dogmatic | open-minded, flexible
+domestic | foreign, international
+dominant | submissive
+double | single
+doubtful | certain, sure
+downward | upward
+drained | energized, refreshed
+dramatic | slight
+dressed | naked, undressed
+drowsy | awake, alert
+drunk | sober
+dry | wet
+dual | single
+dull | interesting, bright
+dumb | smart, clever
+durable | fragile, flimsy
+dynamic | static
+eager | reluctant, unwilling
+earnest | insincere
+eastern | western
+easy | difficult, hard
+ebullient | gloomy, depressed
+eccentric | ordinary, conventional
+ecstatic | miserable
+educated | uneducated, ignorant
+effective | ineffective
+efficacious | ineffective
+efficient | inefficient
+effortless | arduous, difficult
+elastic | rigid, stiff
+elated | dejected, depressed
+elderly | young
+elegant | inelegant, clumsy
+elementary | advanced
+eligible | ineligible
+eloquent | inarticulate
+embarrassed | proud
+emotional | unemotional, rational
+empathetic | callous, insensitive
+empirical | theoretical
+empowered | powerless
+empty | full
+encouraging | discouraging
+endless | finite, limited
+energetic | lethargic, tired
+energized | drained, exhausted
+engaging | boring, dull
+enigmatic | clear, straightforward
+enjoyable | unpleasant, boring
+enormous | tiny
+enough | insufficient
+entertaining | boring, tedious
+enthusiastic | indifferent, apathetic
+entire | partial
+ephemeral | permanent, eternal
+equal | unequal
+equivalent | different
+erudite | ignorant
+esoteric | familiar
+essential | unnecessary, optional
+eternal | temporary, ephemeral
+ethical | unethical, immoral
+everyday | unusual, special
+evident | unclear, hidden
+evil | good
+exact | approximate
+excellent | terrible, poor
+exceptional | ordinary, average
+excessive | moderate, insufficient
+excited | bored, calm
+exciting | boring, dull
+exclusive | inclusive
+exempt | liable
+exhausted | energetic, refreshed
+exotic | familiar, ordinary
+expensive | cheap, inexpensive
+experienced | inexperienced
+explicit | implicit, vague
+exposed | covered, hidden
+exquisite | crude, coarse
+extemporaneous | rehearsed, planned
+extensive | limited, narrow
+external | internal
+extraordinary | ordinary
+extreme | moderate, mild
+fabulous | awful, terrible
+facetious | serious
+failed | successful
+fair | unfair, unjust
+fair-minded | biased, prejudiced
+fake | genuine, real
+fallacious | valid, correct
+false | true
+familiar | unfamiliar, strange
+famous | unknown
+fancy | plain, simple
+fantastic | awful, terrible
+fascinating | boring, dull
+fashionable | old-fashioned, outmoded
+fast | slow
+fastidious | careless, sloppy
+fat | thin, slim
+fatal | harmless
+favorable | unfavorable, adverse
+feasible | impossible, impractical
+female | male
+few | many
+fickle | constant, loyal
+fierce | gentle, mild
+final | first, initial
+finite | infinite, endless
+first | last
+fixed | variable, flexible
+flamboyant | modest, restrained
+flat | hilly, bumpy
+flattered | offended, insulted
+flawed | flawless, perfect
+flawless | flawed, imperfect
+fledgling | established, experienced
+flexible | rigid, inflexible
+foggy | clear
+following | previous
+foreign | domestic, native
+forgettable | memorable, unforgettable
+formal | informal, casual
+former | latter, current
+forthcoming | past
+fortunate | unfortunate, unlucky
+fragile | sturdy, durable
+fragmented | unified, whole
+fraudulent | honest, genuine
+frequent | rare, infrequent
+fresh | stale, rotten
+friendly | unfriendly, hostile
+frightened | brave, calm
+frightening | reassuring, comforting
+frozen | melted
+frugal | wasteful, extravagant
+frustrated | satisfied
+frustrating | satisfying
+fulfilled | unfulfilled, dissatisfied
+full | empty, hungry
+full-time | part-time
+functional | useless
+fundamental | secondary, minor
+funny | serious
+furious | calm, pleased
+furnished | unfurnished
+furtive | open
+garrulous | taciturn, quiet
+general | specific, particular
+generous | stingy, selfish
+gentle | rough, harsh
+genuine | fake, insincere
+giant | tiny
+glad | sad, sorry
+global | local
+gloomy | cheerful, bright
+good | bad, evil
+gorgeous | ugly, hideous
+gradual | sudden, abrupt
+grand | modest
+grateful | ungrateful
+great | terrible, awful
+greedy | generous
+gregarious | shy, unsociable
+grim | cheerful, hopeful
+gripping | boring
+gross | net
+groundbreaking | conventional
+gruelling | easy, effortless
+grumpy | cheerful
+guilty | innocent
+gullible | skeptical, suspicious
+hackneyed | original
+handsome | ugly
+handy | useless, inconvenient
+haphazard | systematic, planned
+hapless | lucky, fortunate
+happy | sad, unhappy
+hard | easy, soft
+hardworking | lazy
+harmful | harmless, beneficial
+harsh | gentle, mild
+hasty | careful, unhurried
+headstrong | obedient, tractable
+healthy | unhealthy, sick
+heartwarming | heartbreaking
+heavy | light
+helpful | unhelpful, useless
+hidden | visible, obvious
+high | low
+hilarious | serious
+hollow | solid
+honest | dishonest
+hopeful | hopeless, pessimistic
+horizontal | vertical
+horrible | wonderful, lovely
+hostile | friendly
+hot | cold
+huge | tiny
+humble | arrogant, proud
+humid | dry
+humiliated | proud, honoured
+humorous | serious
+hungry | full
+hypothetical | real, actual
+icy | hot
+identical | different
+idle | busy, active
+ignominious | glorious, honourable
+ill | healthy, well
+illegal | legal, lawful
+illegitimate | legitimate
+illogical | logical
+imaginary | real
+imaginative | unimaginative
+immediate | delayed
+immense | tiny
+imminent | distant
+immoral | moral
+immune | susceptible, vulnerable
+immutable | changeable, variable
+impartial | biased, partial
+impassive | emotional, expressive
+impatient | patient
+impecunious | wealthy, rich
+impervious | susceptible, sensitive
+impetuous | cautious, patient
+implacable | merciful, forgiving
+implausible | plausible, credible
+implicit | explicit
+important | unimportant, trivial
+impossible | possible
+impressed | unimpressed
+impressive | unimpressive
+improbable | probable, likely
+impulsive | cautious
+inadequate | adequate, sufficient
+inappropriate | appropriate, suitable
+inchoate | mature, developed
+inclined | unwilling
+included | excluded
+incoherent | coherent, clear
+incomplete | complete
+incomprehensible | clear, understandable
+incongruous | compatible, harmonious
+inconsistent | consistent
+incontrovertible | debatable, questionable
+incorrect | correct, right
+incredible | credible
+incremental | sudden
+indefensible | justifiable
+independent | dependent
+indifferent | interested, concerned
+indigenous | foreign
+indirect | direct
+indispensable | unnecessary, superfluous
+indolent | hardworking, diligent
+indoor | outdoor
+ineffective | effective
+inefficient | efficient
+inevitable | avoidable
+inexplicable | understandable
+inferior | superior
+infinite | finite, limited
+influential | insignificant, powerless
+informal | formal
+informative | uninformative
+infuriated | calm, pleased
+ingenuous | cunning, crafty
+inherent | acquired
+inimical | beneficial, favorable
+initial | final
+injured | unhurt
+innate | acquired, learned
+inner | outer
+innocent | guilty
+innocuous | harmful, dangerous
+innovative | traditional, conventional
+inquisitive | indifferent, uninterested
+inscrutable | clear, obvious
+insecure | confident, secure
+insensitive | sensitive
+insightful | superficial
+insignificant | significant, important
+insipid | tasty, exciting
+instant | gradual
+insufficient | sufficient, enough
+intact | broken, damaged
+intangible | tangible, concrete
+integral | unnecessary, optional
+integrated | separate
+intelligent | stupid
+intended | accidental, unintended
+intense | mild, weak
+interested | indifferent, bored
+interesting | boring, dull
+interim | permanent
+internal | external
+international | domestic, local
+intimate | distant, formal
+intimidated | confident
+intolerant | tolerant
+intransigent | flexible
+intrepid | timid, cowardly
+intricate | simple, plain
+intrigued | bored, indifferent
+intriguing | boring
+introverted | extroverted, outgoing
+intuitive | counterintuitive
+inventive | unimaginative
+invisible | visible
+irascible | calm, easy-going
+irrational | rational, logical
+irrelevant | relevant
+irresponsible | responsible
+irreversible | reversible
+irrevocable | reversible
+irritable | easy-going, calm
+irritated | calm, pleased
+isolated | connected
+jocular | serious, solemn
+judicious | unwise, foolish
+juicy | dry
+junior | senior
+keen | reluctant, indifferent
+knowledgeable | ignorant
+laconic | verbose, talkative
+laid-back | tense, uptight
+large | small
+large-scale | small-scale
+last | first, next
+late | early
+latest | oldest
+latter | former
+laudable | shameful
+lawful | unlawful, illegal
+lazy | hardworking, diligent
+leading | minor
+least | most
+left | right
+legal | illegal
+legitimate | illegitimate, illegal
+lengthy | brief, short
+less | more
+lesser | greater
+lethal | harmless
+lethargic | energetic, lively
+liable | exempt
+liberal | conservative
+lifelong | temporary, short-lived
+likeable | unpleasant
+likely | unlikely, improbable
+limited | unlimited
+listless | energetic, lively
+little | big, much
+lively | dull, lethargic
+local | global, foreign
+logical | illogical
+long | short
+long-term | short-term
+loose | tight
+loquacious | taciturn, quiet
+lost | found
+loud | quiet, soft
+lovely | horrible, nasty
+low | high
+loyal | disloyal, perfidious
+lucid | unclear, confusing
+lucky | unlucky, unfortunate
+lucrative | unprofitable
+ludicrous | sensible, reasonable
+lugubrious | cheerful
+mad | calm, sane
+magnanimous | petty, selfish
+magnificent | ordinary, modest
+main | minor, secondary
+major | minor
+male | female
+malleable | rigid, stiff
+mandatory | optional, voluntary
+manual | automatic
+many | few
+marginal | major, significant
+married | single, divorced
+massive | tiny
+masterful | clumsy
+materialistic | spiritual
+mature | immature, childish
+maximum | minimum
+meagre | abundant, ample
+meaningful | meaningless
+mediocre | excellent, exceptional
+melancholy | cheerful, happy
+memorable | forgettable
+mendacious | truthful, honest
+menial | skilled
+mental | physical
+mercurial | steady, stable
+messy | tidy, neat
+methodical | haphazard, disorganized
+meticulous | careless, sloppy
+mild | severe, harsh
+military | civilian
+minimal | maximum
+minimum | maximum
+minor | major
+miserable | happy, cheerful
+misleading | accurate, truthful
+missing | present, found
+mixed | pure, separate
+mobile | stationary, fixed
+moderate | extreme, excessive
+modern | old-fashioned, ancient
+modest | arrogant, boastful
+monotonous | varied, exciting
+moral | immoral
+morose | cheerful
+motivated | unmotivated
+multiple | single
+mundane | extraordinary, exciting
+munificent | stingy
+mutual | one-sided
+mysterious | obvious, known
+naive | shrewd, experienced
+naked | dressed
+narrow | wide, broad
+nascent | mature, established
+nasty | nice, pleasant
+national | international, local
+nationwide | local
+native | foreign
+natural | artificial
+nearby | distant, faraway
+neat | messy, untidy
+nebulous | clear, precise
+necessary | unnecessary
+nefarious | virtuous, good
+negative | positive
+neglected | well-kept
+negligible | significant, considerable
+negotiable | fixed, non-negotiable
+nervous | calm, relaxed
+neutral | biased
+new | old
+next | previous, last
+nice | nasty, unpleasant
+noisy | quiet, silent
+non-profit | commercial
+nonchalant | anxious, concerned
+northern | southern
+nosy | discreet, uninterested
+notable | insignificant, unremarkable
+noteworthy | insignificant, unremarkable
+null | valid
+numerous | few
+obdurate | flexible, yielding
+obscure | famous, clear
+obsequious | assertive
+obsolete | current, modern
+obstinate | flexible, compliant
+obstreperous | quiet, well-behaved
+obtuse | perceptive, intelligent
+obvious | hidden, unclear
+occasional | frequent, regular
+odd | normal, even
+offended | pleased, flattered
+offensive | polite, inoffensive
+official | unofficial
+offshore | onshore
+old | new, young
+old-fashioned | modern, fashionable
+onerous | easy, light
+ongoing | finished, completed
+online | offline
+opposed | supportive
+opposite | same
+optimistic | pessimistic
+optional | compulsory, mandatory
+oral | written
+ordinary | extraordinary, unusual
+organic | synthetic, artificial
+organized | disorganized, messy
+original | derivative, copied
+ostentatious | modest, simple
+other | same
+outdoor | indoor
+outer | inner
+outgoing | shy, reserved
+outmoded | modern, fashionable
+outrageous | acceptable, reasonable
+outspoken | reserved, reticent
+outstanding | mediocre, ordinary
+overbearing | easy-going, meek
+overjoyed | devastated, heartbroken
+overpriced | cheap, affordable
+overrated | underrated
+overwhelming | negligible
+painful | painless
+painstaking | careless
+pale | dark, rosy
+parsimonious | generous
+part-time | full-time
+partial | complete, impartial
+particular | general
+passionate | indifferent, apathetic
+passive | active
+patient | impatient
+peaceful | violent, turbulent
+peculiar | normal, ordinary
+pellucid | murky, unclear
+pending | settled, resolved
+penurious | wealthy, rich
+perceptive | obtuse, insensitive
+perfect | imperfect, flawed
+perfidious | loyal, faithful
+perfunctory | thorough, careful
+peripheral | central
+permanent | temporary
+pernicious | harmless, beneficial
+perpetual | temporary, occasional
+personal | impersonal
+perspicacious | obtuse
+pervasive | rare, limited
+pessimistic | optimistic
+petty | important, major
+petulant | good-natured
+phenomenal | ordinary
+phlegmatic | excitable, emotional
+physical | mental
+picky | undemanding
+pithy | wordy, verbose
+plain | fancy, ornate
+plausible | implausible
+pleasant | unpleasant, nasty
+pleased | annoyed, displeased
+plural | singular
+pointed | blunt
+poisonous | harmless
+polite | rude, impolite
+poor | rich, wealthy
+popular | unpopular
+portable | fixed, stationary
+positive | negative
+possible | impossible
+powerful | weak, powerless
+practical | impractical, theoretical
+pragmatic | impractical, idealistic
+precious | worthless
+precise | vague, imprecise
+predictable | unpredictable
+preliminary | final
+premature | overdue
+prepared | unprepared
+pretentious | unassuming, modest
+pretty | ugly
+previous | next, following
+primary | secondary
+primitive | advanced, modern
+prior | subsequent, later
+private | public
+proactive | reactive, passive
+probable | improbable, unlikely
+problematic | straightforward
+prodigious | insignificant, tiny
+productive | unproductive
+professional | amateur
+profitable | unprofitable
+profligate | frugal, thrifty
+profound | superficial, shallow
+progressive | conservative
+prolix | concise, brief
+prominent | unknown, obscure
+promising | hopeless, unpromising
+prompt | late, slow
+prone | immune, resistant
+pronounced | slight, subtle
+proper | improper, wrong
+proportional | disproportionate
+prosaic | poetic, imaginative
+prosperous | poor
+proud | ashamed, humble
+provisional | permanent, final
+prudent | reckless, unwise
+public | private
+pugnacious | peaceful
+punctilious | careless
+punctual | late
+pure | impure, mixed
+qualified | unqualified
+qualitative | quantitative
+quantitative | qualitative
+questionable | certain, indisputable
+quick | slow
+quiet | loud, noisy
+quixotic | realistic, practical
+quotidian | extraordinary
+radical | moderate, superficial
+rainy | sunny, dry
+random | systematic, planned
+rapid | slow, gradual
+rare | common, frequent
+rational | irrational
+raw | cooked
+reactive | proactive
+ready | unprepared
+real | fake, imaginary
+realistic | unrealistic, quixotic
+reasonable | unreasonable
+reassured | worried
+recalcitrant | obedient, compliant
+recent | old, ancient
+reckless | careful, cautious
+recondite | familiar, well-known
+refreshed | tired, exhausted
+regrettable | fortunate
+regular | irregular
+related | unrelated
+relaxed | tense, nervous
+relaxing | stressful
+relevant | irrelevant
+reliable | unreliable
+relieved | worried, anxious
+religious | secular
+reluctant | willing, eager
+remarkable | ordinary, unremarkable
+remote | nearby, accessible
+renewable | non-renewable
+renowned | unknown, obscure
+repetitive | varied
+resentful | grateful, forgiving
+reserved | outgoing, open
+residential | commercial
+resilient | fragile, vulnerable
+resistant | susceptible, vulnerable
+respectful | disrespectful, rude
+responsible | irresponsible
+restless | calm, relaxed
+restrained | excessive, unrestrained
+reticent | talkative, outspoken
+retired | working
+revolutionary | conventional
+rich | poor
+ridiculous | sensible, reasonable
+right | wrong
+rigid | flexible
+rigorous | careless, lax
+ripe | unripe
+risky | safe
+robust | fragile, weak
+rotten | fresh
+rough | smooth, gentle
+rude | polite, courteous
+rural | urban
+ruthless | merciful, compassionate
+sacred | profane, secular
+sad | happy
+safe | dangerous, unsafe
+sagacious | foolish
+salty | sweet
+salubrious | unhealthy, harmful
+same | different
+sanguine | pessimistic, gloomy
+satisfactory | unsatisfactory, inadequate
+satisfied | dissatisfied, disappointed
+scarce | abundant, plentiful
+scared | brave
+scrupulous | careless, negligent
+secondary | primary, main
+secular | religious
+secure | insecure, vulnerable
+sedentary | active
+sedulous | lazy, idle
+selfish | selfless, generous
+selfless | selfish
+senior | junior
+sensible | foolish, silly
+sensitive | insensitive
+separate | joint, connected
+serious | funny, trivial
+severe | mild
+shallow | deep
+sharp | blunt
+shiny | dull
+short | long, tall
+short-sighted | far-sighted
+short-term | long-term
+shrewd | naive, foolish
+shy | confident, outgoing
+sick | healthy, well
+significant | insignificant
+silent | noisy, loud
+silly | sensible, serious
+similar | different
+simple | complex, complicated
+sincere | insincere
+single | married, multiple
+singular | plural
+skeptical | convinced, gullible
+skilled | unskilled
+sleepy | awake, alert
+slight | considerable, substantial
+slim | fat, overweight
+slow | fast, quick
+small | big, large
+smart | stupid, dumb
+smooth | rough
+sociable | unsociable, shy
+soft | hard
+solid | liquid
+soluble | insoluble
+sophisticated | simple, basic
+sour | sweet
+southern | northern
+special | ordinary
+specialized | general
+specific | general, vague
+specious | valid, true
+spectacular | unimpressive
+spicy | mild, bland
+spiritual | material, physical
+spoken | written
+spontaneous | planned
+sporadic | constant, regular
+spurious | genuine, authentic
+stable | unstable
+stale | fresh
+starving | full
+static | dynamic
+steady | unsteady, irregular
+steep | gradual, gentle
+stiff | flexible, relaxed
+stingy | generous
+stolid | excitable, emotional
+straightforward | complicated
+strange | normal, familiar
+stressed | relaxed
+strict | lenient, permissive
+striking | ordinary, unremarkable
+stringent | lax, lenient
+strong | weak
+stubborn | flexible, compliant
+stunning | ordinary
+stupid | clever, intelligent
+subjective | objective
+subsequent | previous, prior
+substantial | insignificant, small
+subtle | obvious
+successful | unsuccessful, failed
+succinct | lengthy, verbose
+sudden | gradual, expected
+sufficient | insufficient
+suitable | unsuitable
+sunny | cloudy, rainy
+superb | terrible
+superficial | deep, thorough
+superfluous | necessary, essential
+superior | inferior
+supportive | unsupportive, opposed
+sure | unsure, uncertain
+surprised | unsurprised
+surprising | predictable, expected
+surreptitious | open
+susceptible | immune, resistant
+suspicious | trusting
+sustainable | unsustainable
+sweet | sour, bitter
+sympathetic | unsympathetic
+synthetic | natural
+systematic | random, haphazard
+taciturn | talkative, garrulous
+tactful | tactless
+tactless | tactful
+talented | untalented
+talkative | quiet, taciturn
+tall | short
+tangential | relevant, central
+tangible | intangible, abstract
+tedious | interesting, exciting
+temporary | permanent
+tender | tough
+tense | relaxed
+tentative | definite, final
+tenuous | strong, substantial
+terrible | wonderful, excellent
+terrific | terrible, awful
+theoretical | practical
+thick | thin
+thin | thick, fat
+thorough | superficial, incomplete
+thoughtful | thoughtless, inconsiderate
+thrilled | disappointed
+tidy | untidy, messy
+tight | loose
+timely | untimely, late
+timid | bold, confident
+timorous | brave, bold
+tiny | huge, enormous
+tired | energetic, rested
+tortuous | straight, direct
+total | partial
+tough | easy, tender
+toxic | harmless
+tractable | stubborn, unmanageable
+traditional | modern
+tragic | comic, happy
+transient | permanent, lasting
+transparent | opaque
+tremendous | tiny, insignificant
+tricky | easy, simple
+trite | original
+trivial | important, significant
+true | false
+trustworthy | unreliable, dishonest
+turbulent | calm, peaceful
+typical | unusual, atypical
+ubiquitous | rare, scarce
+ugly | beautiful, pretty
+unable | able
+unacceptable | acceptable
+unanimous | divided
+unassuming | arrogant, pretentious
+unavoidable | avoidable
+uncertain | certain, sure
+unchanged | changed, altered
+unclear | clear
+uncomfortable | comfortable
+unconscious | conscious
+unconventional | conventional
+unctuous | sincere
+underrated | overrated
+uneasy | calm, relaxed
+unemployed | employed
+unequivocal | ambiguous, vague
+unethical | ethical
+unexpected | expected, predictable
+unfair | fair
+unfavorable | favorable
+unfortunate | fortunate, lucky
+unhappy | happy
+unintelligible | clear, intelligible
+unique | common, ordinary
+united | divided
+unjust | fair, just
+unjustified | justified
+unknown | famous, known
+unlawful | lawful, legal
+unlikely | likely, probable
+unlimited | limited
+unnecessary | necessary, essential
+unpaid | paid
+unpleasant | pleasant
+unpopular | popular
+unpredictable | predictable
+unreasonable | reasonable
+unrelated | related, connected
+unreliable | reliable
+unsettled | settled, calm
+unstable | stable
+unusual | usual, common
+unwarranted | justified
+unwilling | willing
+unwise | wise, sensible
+upcoming | past
+upper | lower
+upset | happy, calm
+urban | rural
+urbane | boorish, coarse
+urgent | unimportant
+used | new, unused
+useful | useless
+useless | useful
+usual | unusual
+vague | clear, precise
+valid | invalid, void
+valuable | worthless
+vapid | interesting, lively
+variable | constant, fixed
+varied | uniform, monotonous
+vast | tiny, limited
+verbose | concise, brief
+vertical | horizontal
+viable | unworkable, impractical
+vibrant | dull, lifeless
+vicious | gentle, kind
+vigilant | inattentive, careless
+violent | peaceful, gentle
+virtual | real, physical
+visible | invisible, hidden
+vital | unimportant, trivial
+vivid | dull, vague
+void | valid
+volatile | stable
+voluntary | compulsory, mandatory
+vulgar | refined, polite
+vulnerable | protected, resilient
+warm | cool, cold
+wary | trusting, careless
+weak | strong
+wealthy | poor
+weary | energetic, refreshed
+weird | normal
+western | eastern
+wet | dry
+whole | partial
+wholesale | retail
+wide | narrow
+widespread | rare, limited
+wild | tame, domesticated
+willing | unwilling, reluctant
+windy | calm, still
+wise | foolish, unwise
+wonderful | terrible, awful
+worried | calm, relaxed
+worse | better
+worst | best
+worthy | unworthy
+written | spoken, oral
+wrong | right, correct
+young | old
+zealous | apathetic, indifferent
+
+[fiil]
+appreciate | -
+concentrate | -
+introduce | -
+wane | wax, grow
+abandon | keep
+abate | intensify, increase
+abhor | love, adore
+abide by | violate, break
+abolish | establish
+absorb | release, emit
+abuse | respect, protect
+accelerate | slow down, decelerate
+accept | refuse, reject
+accumulate | disperse, scatter
+accuse | defend
+achieve | fail
+acknowledge | deny, ignore
+acquiesce | object, resist
+acquire | lose
+activate | deactivate, disable
+add | remove, subtract
+admire | despise, look down on
+admit | deny
+admonish | praise
+adopt | reject
+advocate | oppose
+affirm | deny
+agree | disagree
+alleviate | aggravate, worsen
+allow | forbid, prevent
+alter | preserve, keep
+ameliorate | worsen, aggravate
+amplify | reduce, weaken
+announce | conceal, hide
+annoy | please
+appear | disappear, vanish
+appease | provoke, anger
+applaud | boo
+appoint | dismiss
+approve | reject, disapprove
+argue | agree
+arrest | release
+arrive | depart, leave
+ask | answer, reply
+assemble | dismantle, take apart
+assert | deny
+assist | hinder
+assuage | aggravate, intensify
+attach | detach, remove
+attract | repel
+avert | cause
+avoid | face, confront
+back down | insist
+ban | allow, permit
+begin | end, finish
+believe | doubt, disbelieve
+bend | straighten
+berate | praise
+bind | untie, release
+blame | praise, forgive
+bless | curse
+bolster | undermine, weaken
+boost | reduce, decrease
+bore | interest, entertain
+borrow | lend
+break | fix, repair
+break up | get together
+bring | take
+bring down | raise
+bring forward | postpone, put off
+broaden | narrow
+build | destroy, demolish
+bury | dig up, unearth
+buttress | undermine
+buy | sell
+call off | go ahead with
+cancel | confirm
+capture | release, free
+carry on | stop, give up
+catch | miss, throw
+cease | begin, continue
+celebrate | mourn
+censure | praise
+centralize | decentralize
+check in | check out
+check out | check in
+clarify | confuse, obscure
+clean up | mess up
+climb | descend
+close | open
+close down | open
+coalesce | separate, split
+collect | distribute, scatter
+combine | separate, divide
+come | go
+come back | leave
+come in | go out
+commence | end, finish
+complete | begin
+complicate | simplify
+comply | disobey, refuse
+conceal | reveal, show
+concede | deny
+concur | disagree
+condemn | praise, approve
+condone | condemn, forbid
+confess | deny
+confine | free, release
+confirm | deny, cancel
+conform | rebel
+confuse | clarify
+connect | disconnect
+conquer | surrender
+conserve | waste
+construct | demolish, destroy
+consume | produce
+contain | exclude
+continue | stop
+contradict | confirm, support
+converge | diverge
+convict | acquit
+convince | dissuade
+cool down | warm up, heat up
+corroborate | contradict, refute
+create | destroy
+criticize | praise
+cry | laugh
+curb | encourage, increase
+damage | repair
+debilitate | strengthen
+debunk | prove, confirm
+decentralize | centralize
+decline | increase, accept
+decrease | increase
+defend | attack
+defer | bring forward
+defy | obey
+delay | speed up, bring forward
+delete | keep, restore
+denigrate | praise
+denounce | praise, defend
+deny | admit, confirm
+depart | arrive
+deplete | replenish, increase
+depress | cheer up
+deprive | provide, supply
+deride | praise, respect
+descend | ascend, climb
+desiccate | moisten
+destroy | build, create
+detain | release
+deter | encourage
+deteriorate | improve
+die | live, survive
+differ | resemble
+differentiate | confuse
+dilute | thicken
+diminish | increase, grow
+disable | enable, activate
+disagree | agree
+disappear | appear
+disappoint | satisfy, please
+discard | keep
+discern | overlook
+discharge | detain, hospitalize
+disclose | conceal, hide
+discontinue | continue
+discourage | encourage
+disguise | reveal
+dislike | like
+dismantle | assemble, build
+dismiss | hire, accept
+disparage | praise
+display | hide
+dispose | keep
+distribute | collect
+disturb | soothe, calm
+divide | unite, multiply
+divorce | marry
+downgrade | upgrade
+download | upload
+drop | pick up, raise
+drop off | pick up
+drown | float
+dwindle | grow, increase
+earn | spend
+ease | worsen, intensify
+ease off | intensify
+eat in | eat out
+eat out | eat in
+elevate | lower
+eliminate | add
+elucidate | obscure, confuse
+embrace | reject
+emerge | disappear
+emigrate | immigrate
+emit | absorb
+emphasize | play down
+employ | dismiss, fire
+enable | prevent, disable
+encounter | avoid
+encourage | discourage
+endorse | oppose
+enervate | energize, strengthen
+enhance | worsen, spoil
+enjoy | dislike
+enlarge | reduce, shrink
+enrich | impoverish
+ensue | precede
+enter | leave, exit
+entertain | bore
+erase | write, restore
+erect | demolish, dismantle
+escalate | decrease, ease off
+establish | abolish
+exacerbate | alleviate, ease
+exaggerate | understate
+excite | bore, calm
+exclude | include
+exculpate | blame, incriminate
+exhaust | refresh, energize
+exonerate | blame, convict
+expand | shrink, contract
+expose | protect, hide
+extend | shorten
+extract | insert
+facilitate | hinder, impede
+fail | succeed
+fall | rise
+fall behind | catch up, get ahead
+fall out | make up
+fasten | undo, unfasten
+fill | empty
+find | lose
+finish | start, begin
+fix | break
+flee | stay, face
+flourish | decline, wither
+flout | obey, respect
+fold | unfold
+follow | lead
+forbid | allow, permit
+forget | remember
+forgive | blame, resent
+foster | discourage, hinder
+freeze | melt, thaw
+frighten | reassure, calm
+frown | smile
+gain | lose
+gather | scatter
+get | give
+get along | fall out
+get in | get out
+get off | get on
+get on | get off
+get out | get in
+get up | lie down, sit down
+give | take, receive
+give back | keep
+give in | resist
+give up | continue, keep at
+go | come, stay
+go ahead with | call off, cancel
+go on | stop
+go out | stay in, come in
+grab | let go of
+grow | shrink
+halt | start, continue
+halve | double
+hamper | help, assist
+hand out | collect
+hate | love
+heal | injure, hurt
+heighten | lower, reduce
+help | hinder
+hide | show, reveal
+hinder | help, facilitate
+hire | fire, dismiss
+hit | miss
+hold on | let go of
+hold up | speed up
+hurry | slow down
+hurry up | slow down
+hurt | heal
+ignore | notice
+impair | improve
+impede | help, facilitate
+impress | disappoint
+imprison | free, release
+improve | worsen, deteriorate
+include | exclude, omit
+increase | decrease, reduce
+inflate | deflate
+inherit | bequeath
+bequeath | inherit
+inhibit | encourage, stimulate
+initiate | end, terminate
+injure | heal
+insert | remove, extract
+inspire | discourage
+install | uninstall, remove
+insult | compliment, praise
+integrate | separate
+intensify | weaken, ease
+invade | withdraw
+isolate | connect, integrate
+join | leave, separate
+keep | throw away, give
+keep away | approach
+kick off | end, finish
+lag | get ahead, lead
+lament | rejoice, celebrate
+laugh | cry
+launch | end
+lay off | hire
+lead | follow
+learn | teach, forget
+leave | stay, arrive
+leave out | include
+lend | borrow
+lessen | increase
+let | forbid, prevent
+let go of | hold on, keep
+lie down | stand up, get up
+lift | lower, put down
+like | dislike, hate
+live | die
+lock | unlock
+log in | log out
+log out | log in
+look down on | look up to
+look up to | look down on
+lose | win, find
+love | hate
+lower | raise
+lure | repel, deter
+magnify | reduce
+maintain | neglect, abandon
+make | destroy, break
+make up | fall out
+manage | fail
+marry | divorce
+maximize | minimize
+melt | freeze
+memorize | forget
+merge | split, separate
+mess up | fix
+minimize | maximize
+miss | catch
+misunderstand | understand
+mitigate | aggravate, worsen
+mix | separate
+mock | praise, respect
+modify | preserve
+mollify | anger, provoke
+motivate | discourage
+move in | move out
+move out | move in
+multiply | divide
+narrow down | widen, broaden
+nationalize | privatize
+neglect | look after
+notice | overlook, ignore
+obey | disobey, defy
+offend | compliment, please
+omit | include
+open | close, shut
+open up | bottle up
+bottle up | open up
+oppose | support
+oust | appoint
+overlook | notice
+overstate | understate
+overturn | uphold
+pack | unpack
+palliate | aggravate, worsen
+panic | calm down
+pass | fail
+permit | forbid, prohibit
+persist | stop, give up
+persuade | dissuade, discourage
+phase in | phase out
+phase out | phase in
+pick up | put down, drop off
+placate | anger, provoke
+play down | emphasize, exaggerate
+plug in | unplug
+plunge | rise, soar
+pollute | clean, purify
+possess | lack
+postpone | bring forward
+praise | criticize, blame
+precede | follow
+preclude | allow
+preserve | destroy
+prevent | allow, cause
+privatize | nationalize
+proceed | stop, halt
+produce | consume
+prohibit | allow, permit
+prolong | shorten
+promote | demote
+propitiate | anger, provoke
+prosper | fail
+protect | endanger, attack
+prove | disprove, refute
+provide | withhold, deprive
+provoke | appease, calm
+pull | push
+punish | reward
+purchase | sell
+push | pull
+push back | bring forward
+put away | take out
+put down | pick up
+put in | take out
+put off | bring forward
+put on | take off
+put out | light
+put together | take apart
+put up | take down
+quit | start, join
+raise | lower
+ramp up | scale back, reduce
+ratify | reject, veto
+reassure | worry, alarm
+rebel | obey, conform
+rebuke | praise
+recall | forget
+receive | give, send
+recover | deteriorate
+recruit | dismiss
+recuperate | deteriorate
+reduce | increase
+refuse | accept, agree
+refute | prove, confirm
+regain | lose
+reinforce | weaken, undermine
+reject | accept, approve
+relax | worry
+release | arrest, capture
+relegate | promote
+relent | insist
+relinquish | keep, retain
+remain | leave
+remember | forget
+remove | add, insert
+repair | damage, break
+reply | ask
+resemble | differ
+resist | give in, surrender
+respond | ignore
+restore | damage, destroy
+restrain | release
+resume | stop, pause
+retain | lose, discard
+retreat | advance
+reveal | hide, conceal
+rise | fall
+ruin | restore, save
+run away | stay
+rush | slow down
+safeguard | endanger
+satisfy | disappoint
+save | spend, waste
+scale back | scale up, expand
+scale up | scale back
+scatter | gather, collect
+scream | whisper
+seal | open
+secrete | absorb
+see off | welcome
+sell | buy
+send | receive
+set off | arrive
+shatter | mend
+shield | expose
+shout | whisper
+show | hide
+shrink | grow, expand
+shun | seek, welcome
+shut | open
+shut down | start up, open
+sign in | sign out
+sign out | sign in
+simplify | complicate
+sink | float, rise
+sit | stand
+sit down | stand up
+sleep | wake up
+slow down | speed up, accelerate
+smile | frown
+soar | plummet, fall
+speak up | whisper
+speed up | slow down
+spend | save, earn
+split | join, unite
+split up | get together
+squander | save
+stand | sit
+stand out | blend in
+stand up | sit down
+start | stop, finish
+starve | feed
+stay | leave, go
+stay in | go out
+stay up | go to bed
+step down | take over
+stick around | leave
+stifle | encourage
+stimulate | suppress, discourage
+stop | start, continue
+strand | rescue
+strengthen | weaken
+strive | give up
+submit | withdraw
+subscribe | unsubscribe
+substantiate | disprove, refute
+subtract | add
+succeed | fail
+succumb | resist
+support | oppose
+suppress | encourage, express
+surge | plummet, drop
+surrender | resist, fight
+survive | die
+suspend | resume, continue
+swell | shrink
+switch off | switch on
+switch on | switch off
+take | give
+take down | put up
+take off | put on, land
+take on | refuse, turn down
+take out | put in
+take over | hand over
+take up | give up
+talk into | talk out of
+teach | learn
+tear down | build, put up
+tempt | repel, deter
+terminate | begin, start
+terrify | reassure, calm
+thrive | fail, wither
+throw | catch
+throw away | keep
+throw out | keep
+thwart | help, assist
+tidy up | mess up
+tie | untie
+tighten | loosen
+tone down | intensify
+trust | distrust, doubt
+turn down | turn up, accept
+turn off | turn on
+turn on | turn off
+turn up | turn down
+uncover | hide, cover
+underestimate | overestimate
+undermine | strengthen, support
+underpin | undermine
+understand | misunderstand
+undervalue | overvalue
+unfold | fold
+unify | divide
+unite | divide, separate
+unpack | pack
+untie | tie
+unveil | conceal, hide
+upgrade | downgrade
+uphold | overturn, reject
+uplift | depress
+upload | download
+use up | save
+validate | disprove, invalidate
+vanish | appear
+venerate | despise
+vilify | praise
+vindicate | blame, convict
+violate | respect, obey
+wake up | fall asleep
+warm up | cool down
+waste | save, conserve
+water down | strengthen
+weaken | strengthen
+wed | divorce
+weep | laugh
+whisper | shout
+widen | narrow
+win | lose
+withdraw | deposit
+withhold | provide, give
+worry | relax
+worsen | improve
+wrap | unwrap
+wrap up | start, begin
+yell | whisper
+
+[isim]
+credit | -
+aid | -
+ability | inability
+absence | presence
+abundance | scarcity, shortage
+acceptance | rejection
+accuracy | inaccuracy
+achievement | failure
+addition | subtraction
+adult | child
+advantage | disadvantage, drawback
+agreement | disagreement
+ally | enemy, opponent
+ancestor | descendant
+anger | calm
+answer | question
+appearance | disappearance
+approval | rejection, disapproval
+arrival | departure
+arrogance | humility, modesty
+asset | liability
+attack | defense
+attic | basement
+awareness | ignorance
+back | front
+basement | attic
+beauty | ugliness
+beginning | end
+belief | doubt, disbelief
+benefit | drawback, harm
+birth | death
+bottom | top
+bravery | cowardice
+buyer | seller
+ceiling | floor
+certainty | uncertainty, doubt
+chaos | order
+child | adult
+city | countryside
+clarity | confusion
+comedy | tragedy
+comfort | discomfort
+compassion | cruelty
+competence | incompetence
+complexity | simplicity
+compliment | insult
+conflict | peace, harmony
+confidence | insecurity, doubt
+confusion | clarity
+consensus | disagreement
+consumer | producer
+cooperation | rivalry
+countryside | city
+courage | cowardice, fear
+creation | destruction
+criticism | praise
+danger | safety
+darkness | light
+dawn | dusk
+day | night
+death | birth, life
+defendant | plaintiff
+defense | attack
+deficit | surplus
+demand | supply
+departure | arrival
+depth | height
+destruction | creation
+difference | similarity
+difficulty | ease
+disadvantage | advantage
+disagreement | agreement
+disappointment | satisfaction
+disease | health
+disorder | order
+diversity | uniformity
+doubt | certainty
+downturn | upturn
+drawback | advantage, benefit
+drought | flood
+east | west
+effect | cause
+efficiency | inefficiency
+employee | employer
+employer | employee
+employment | unemployment
+end | beginning, start
+enemy | friend, ally
+enthusiasm | indifference, apathy
+entrance | exit
+equality | inequality
+evening | morning
+exclusion | inclusion
+exit | entrance
+expansion | contraction
+expense | income
+expert | beginner
+export | import
+fact | fiction
+failure | success
+fairness | injustice
+faith | doubt
+fame | obscurity
+fear | courage
+fiction | fact
+floor | ceiling
+foreigner | native
+freedom | captivity
+friend | enemy
+friendship | hostility
+front | back
+future | past
+generosity | greed, selfishness
+gratitude | ingratitude
+greed | generosity
+grief | joy
+growth | decline
+guest | host
+guilt | innocence
+happiness | sadness, misery
+harm | benefit
+harmony | discord, conflict
+hatred | love
+health | illness
+heaven | hell
+height | depth
+hell | heaven
+hero | villain
+honesty | dishonesty
+host | guest
+hostility | friendship
+humility | arrogance
+ignorance | knowledge
+illness | health
+import | export
+improvement | deterioration
+inclusion | exclusion
+income | expense
+independence | dependence
+indifference | interest, concern
+inequality | equality
+inflation | deflation
+injustice | justice
+innocence | guilt
+input | output
+interior | exterior
+introduction | conclusion
+joy | sorrow, grief
+justice | injustice
+kindness | cruelty
+knowledge | ignorance
+lack | abundance
+landing | takeoff
+leader | follower
+liability | asset
+life | death
+light | darkness
+loss | gain, profit
+loyalty | betrayal
+luck | misfortune
+majority | minority
+midnight | noon
+minority | majority
+misery | happiness
+morning | evening
+night | day
+noise | silence
+noon | midnight
+north | south
+novice | expert
+obstacle | aid
+opponent | ally, supporter
+opposition | support
+optimism | pessimism
+output | input
+pain | pleasure
+past | future
+patience | impatience
+peace | war
+peak | bottom
+pessimism | optimism
+pleasure | pain
+poverty | wealth
+predator | prey
+presence | absence
+prey | predator
+pride | shame
+problem | solution
+producer | consumer
+profit | loss
+progress | setback
+prosperity | poverty
+punishment | reward
+quality | quantity
+quantity | quality
+question | answer
+reality | fantasy
+rejection | acceptance
+reluctance | willingness, enthusiasm
+relief | distress
+revenue | expenditure
+reward | punishment
+sadness | happiness, joy
+safety | danger
+satisfaction | dissatisfaction
+scarcity | abundance
+security | danger
+seller | buyer
+setback | progress
+shame | pride
+shortage | surplus
+silence | noise
+similarity | difference
+simplicity | complexity
+solution | problem
+south | north
+spring | autumn
+stability | instability
+strength | weakness
+success | failure
+summer | winter
+summit | bottom
+sunrise | sunset
+sunset | sunrise
+supply | demand
+surplus | shortage, deficit
+tension | relaxation
+theory | practice
+top | bottom
+tragedy | comedy
+truth | lie
+unemployment | employment
+unity | division
+valley | mountain
+vice | virtue
+victory | defeat
+village | city
+virtue | vice
+war | peace
+weakness | strength
+wealth | poverty
+west | east
+winner | loser
+winter | summer
+wisdom | foolishness
+youth | old age
+
+[zarf]
+abroad | at home
+abruptly | gradually
+accidentally | deliberately
+accurately | inaccurately
+actively | passively
+adequately | inadequately
+afterward | beforehand
+ahead | behind
+always | never
+angrily | calmly
+apart | together
+approximately | exactly
+at first | in the end
+automatically | manually
+backward | forward
+badly | well
+beforehand | afterward
+below | above
+calmly | angrily
+carefully | carelessly
+collectively | individually
+commonly | rarely
+completely | partly
+constantly | occasionally
+correctly | incorrectly
+currently | formerly
+deliberately | accidentally
+differently | similarly
+directly | indirectly
+down | up
+downstairs | upstairs
+early | late
+entirely | partly
+everywhere | nowhere
+exactly | roughly, approximately
+explicitly | implicitly
+extremely | slightly
+far | near
+finally | initially
+formally | informally
+formerly | currently
+forth | back
+fortunately | unfortunately
+forward | backward
+frequently | rarely, seldom
+fully | partially
+generally | specifically
+gently | roughly
+globally | locally
+gradually | suddenly, abruptly
+happily | sadly
+heavily | lightly
+here | there
+immediately | later
+in the end | at first
+indirectly | directly
+individually | collectively, together
+indoors | outdoors
+initially | finally
+internally | externally
+jointly | separately
+later | earlier
+legally | illegally
+locally | globally
+loudly | quietly
+markedly | slightly
+more | less
+most | least
+much | little
+never | always
+now | then
+nowhere | everywhere
+occasionally | constantly
+officially | unofficially
+often | rarely, seldom
+openly | secretly
+outdoors | indoors
+outside | inside
+partially | completely, fully
+partly | completely
+patiently | impatiently
+permanently | temporarily
+politely | rudely
+poorly | well
+positively | negatively
+precisely | roughly
+privately | publicly
+publicly | privately
+quickly | slowly
+quietly | loudly
+randomly | systematically
+rapidly | slowly
+rarely | often, frequently
+readily | reluctantly
+reluctantly | willingly
+roughly | exactly, precisely
+seldom | often
+separately | together
+similarly | differently
+slightly | considerably, greatly
+slowly | quickly
+still | no longer
+subsequently | previously
+previously | subsequently
+suddenly | gradually
+sufficiently | insufficiently
+swiftly | slowly
+systematically | randomly
+temporarily | permanently
+then | now
+there | here
+together | apart, separately
+tomorrow | yesterday
+totally | partially
+unexpectedly | predictably
+unfortunately | fortunately
+up | down
+upstairs | downstairs
+upward | downward
+usually | rarely
+verbally | in writing
+well | badly
+wholly | partly
+yesterday | tomorrow
+
+[edat]
+above | below, under
+after | before
+before | after
+behind | in front of
+beneath | above
+despite | because of
+except | including
+from | to
+in front of | behind
+in spite of | because of
+because of | in spite of
+including | excluding, except
+inside | outside
+minus | plus
+near | far
+over | under
+plus | minus
+to | from
+under | over, above
+unlike | like
+with | without
+within | outside
+without | with
+
+[zamir]
+everybody | nobody
+everyone | no one
+everything | nothing
+no one | everyone
+nobody | everybody
+none | all
+nothing | everything
+somebody | nobody
+something | nothing
+that | this
+this | that
+
+[ünlem]
+bye | hi
+goodbye | hello
+hello | goodbye
+hi | bye
+no | yes
+yes | no
+
+[ifade]
+I agree | I disagree
+I disagree | I agree
+all the time | never
+at last | at first
+at least | at most
+at night | during the day
+be wrong | be right
+by mistake | on purpose
+fall asleep | wake up
+get better | get worse
+get divorced | get married
+get dressed | get undressed
+get married | get divorced
+get undressed | get dressed
+go to bed | get up
+in general | in particular
+in the evening | in the morning
+in the morning | in the evening
+make a profit | make a loss
+on purpose | by mistake
+on time | late
+too much | too little
+turn left | turn right
+turn right | turn left
